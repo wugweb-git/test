@@ -8,12 +8,12 @@ defined('ABSPATH') || exit;
     <section class="hero-section wrap" id="hero-section" aria-labelledby="hero-section-title">
       <div class="hero-content">
         
-        <h1 class="page-title" data-reveal id="hero-section-title">Supporting meaningful work.</h1>
+        <h1 class="page-title" data-reveal id="hero-section-title">Our work for society.</h1>
         <p class="hero-lead" data-reveal>
-          Support for meaningful work has never mattered more. We believe organisations, campaigns and people working towards positive change should have access to the expertise and capabilities they need to move their work forward.
+          Wugweb is a digital experience studio. We also use what we know, design, technology and strategy, to help organisations and campaigns working for animals and communities.
         </p>
         <p class="hero-body" data-reveal>
-          That is where we can help. Wugweb contributes through technology, design, digital support, mentorship and partnerships—using what we know to support work that matters.
+          Here is what we have built so far, and what we are building next.
         </p>
         <div class="hero-actions" data-reveal>
           <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid">Request support</a>
@@ -82,7 +82,7 @@ defined('ABSPATH') || exit;
           <p>
             If you're a purpose-driven organisation, campaign or initiative and need help with design, technology or digital support, tell us what you're working on.
           </p>
-          <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid btn-light">Request support &rarr;</a>
+          <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid btn-light">Tell us what you're working on &rarr;</a>
         </div>
         <div class="banner-visual-slot">
           <div class="visual-container ratio-4-3">
@@ -120,9 +120,12 @@ defined('ABSPATH') || exit;
 
         <div class="featured-content">
           <span class="meta-label">Campaign · Digital platform · Advocacy</span>
-          <h3>ANIMAL WRITES</h3>
+          <h3>Animal Writes: 2.5 lakh letters, and now a bigger platform</h3>
           <p>
-            We helped create and run the digital platform behind Animal Writes, supporting its campaign and helping it build momentum across India.
+            In November 2025 Animal Writes ran India Writes for Its Community Dogs. By the campaign's count it brought 2.5 lakh letters, from more than 10,000 citizens across more than 100 cities, with more than 100 coordinators. Wugweb helped create and run the digital platform behind it.
+          </p>
+          <p>
+            We are now rebuilding Animal Writes at a larger scale. It is one place to find help near you, with 7,564 vets, shelters and rescue groups across 35 states (as of 29 November 2026), animal welfare news with every source linked, the law and court orders in plain words, and campaigns people can join. We are adding email and social marketing so that more people find it.
           </p>
           <a href="https://animalwrites.in/" target="_blank" rel="noopener noreferrer" class="link-cta">
             Visit Animal Writes
@@ -142,12 +145,12 @@ defined('ABSPATH') || exit;
         <div class="contribution-row" data-reveal>
           <div class="row-main-content">
             <span class="meta-label">Digital sponsorship · Animal welfare</span>
-            <h3 id="other-contributions-section-title">Nawabi Tails Rescue</h3>
+            <h3 id="other-contributions-section-title">Nawabi Tails Rescue Foundation, Lucknow</h3>
             <p>
-              We provide digital sponsorship and support to an organisation working in animal rescue and welfare.
+              A registered animal shelter in Lucknow that does emergency rescue, veterinary care, sterilisation and lifelong refuge. By its own count it has rescued more than 7,000 animals and helps about 1,000 a month through its free outpatient clinic. We provide digital sponsorship and support.
             </p>
             <a href="https://nawabitailsrescue.org/" target="_blank" rel="noopener noreferrer" class="link-cta">
-              Visit
+              Visit Nawabi Tails Rescue Foundation
             </a>
           </div>
           
@@ -164,7 +167,7 @@ defined('ABSPATH') || exit;
             <span class="meta-label">#ExtendedGuestList · Technology Partner</span>
             <h3>Robin Hood Army</h3>
             <p>
-              Wugweb provided technology support for the 2022 campaign with Dentsu Creative and Robin Hood Army.
+              In 2022, Dentsu Creative and Robin Hood Army ran #ExtendedGuestList. Wugweb built the website and the digital campaign.
             </p>
             <a href="https://bestmediainfo.com/2022/12/why-did-dentsu-creative-bring-robin-hood-army-to-actor-hansika-motwani-s-wedding" target="_blank" rel="noopener noreferrer" class="link-cta">
               Read about the campaign
@@ -225,7 +228,7 @@ defined('ABSPATH') || exit;
             <h3>Animal Writes</h3>
             <p>Support animal-welfare advocacy and help the campaign continue its work.</p>
             <a href="https://animalwrites.in/" target="_blank" rel="noopener noreferrer" class="btn btn-solid card-btn">
-              Support Animal Writes
+              Help Animal Writes grow
             </a>
           </div>
         </div>
