@@ -38,6 +38,7 @@ foreach (parse_blocks((string) get_post_field('post_content', $id)) as $b) {
     if ($mode === 'short' || $mode === 'long') { $cur = array('title' => trim(preg_replace('/\s*\(context\)\s*/i', '', $t)), 'paras' => array(), 'tiles' => array(), 'media' => 0); }
     continue;
   }
+  if (($mode === 'short' || $mode === 'long') && $n === 'core/image' && preg_match('/<img[^>]*>/', $b['innerHTML'], $im)) { $alt = preg_match('/alt="([^"]*)"/', $im[0], $a) ? html_entity_decode($a[1]) : ''; $src = preg_match('/src="([^"]*)"/', $im[0], $s) ? $s[1] : ''; $media[] = array('alt' => $alt, 'src' => $src, 'video' => false, 'sec' => $cur ? $cur['title'] : ''); continue; }
   if ($mode === 'media' || $mode === 'gallery') {
     if ($n === 'core/image' && preg_match('/<img[^>]*>/', $b['innerHTML'], $im)) { $alt = preg_match('/alt="([^"]*)"/', $im[0], $a) ? html_entity_decode($a[1]) : ''; $src = preg_match('/src="([^"]*)"/', $im[0], $s) ? $s[1] : ''; $media[] = array('alt' => $alt, 'src' => $src, 'video' => false); }
     elseif ($n === 'core/video' && preg_match('/src="([^"]*)"/', $b['innerHTML'], $s)) { $media[] = array('alt' => '', 'src' => $s[1], 'video' => true); }

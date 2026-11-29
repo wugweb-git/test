@@ -97,6 +97,7 @@ function wugweb_cl2_collect($id) {
             if ($mode === 'short' || $mode === 'long') { $cur = array('title' => trim(preg_replace('/\s*\(context\)\s*/i', '', $t)), 'paras' => array(), 'tiles' => array(), 'raw' => array()); }
             continue;
         }
+        if (($mode === 'short' || $mode === 'long') && $n === 'core/image' && preg_match('/<img[^>]*>/', $b['innerHTML'], $im)) { $alt = preg_match('/alt="([^"]*)"/', $im[0], $a) ? html_entity_decode($a[1]) : ''; $src = preg_match('/src="([^"]*)"/', $im[0], $s) ? $s[1] : ''; $media[] = array('alt' => $alt, 'src' => $src, 'video' => false, 'sec' => $cur ? $cur['title'] : ''); continue; }
         if ($mode === 'media' || $mode === 'gallery') {
             if ($n === 'core/image' && preg_match('/<img[^>]*>/', $b['innerHTML'], $im)) { $alt = preg_match('/alt="([^"]*)"/', $im[0], $a) ? html_entity_decode($a[1]) : ''; $src = preg_match('/src="([^"]*)"/', $im[0], $s) ? $s[1] : ''; $media[] = array('alt' => $alt, 'src' => $src, 'video' => false); }
             elseif ($n === 'core/video' && preg_match('/src="([^"]*)"/', $b['innerHTML'], $s)) { $media[] = array('alt' => '', 'src' => $s[1], 'video' => true); }
@@ -114,10 +115,13 @@ function wugweb_cl2_collect($id) {
     // Route media to sections by label words (same words as the legacy page).
     $key = function ($s) { $s = strtolower($s); if (preg_match('/style/', $s)) return 'styles'; if (preg_match('/challenge|problem/', $s)) return 'challenges'; if (preg_match('/solution|approach|what we built/', $s)) return 'solutions'; if (preg_match('/philosoph|insight|thesis/', $s)) return 'philosophy'; if (preg_match('/conclusion|impact|outcome|result|filler/', $s)) return 'outcome'; if (preg_match('/about|context/', $s)) return 'about'; return $s; };
     $by = array(); $closing = array();
+    $seenSrc = array();
     foreach ($media as $md) {
         if (preg_match('/logo/i', $md['alt']) || preg_match('/^cover/i', $md['alt'])) continue;
         if (!$ok($md['src'])) continue; // missing stays missing: no grey box in v2
         if (function_exists('wugweb_cl3_active') && wugweb_cl3_active() && wugweb_cl3_skipped((string) get_post_field('post_name', $id), $md['src'])) continue; // manifest: dead link or duplicate
+        if (isset($seenSrc[$md['src']])) continue; $seenSrc[$md['src']] = 1;
+        if (!empty($md['sec'])) { $hs = -1; foreach ($secs as $i => $sec) { if ($sec['title'] === $md['sec']) { $hs = $i; break; } } if ($hs >= 0) { $by[$hs][] = $md; continue; } }
         $k = $key($md['alt']);
         $hit = -1; foreach ($secs as $i => $sec) { if ($key($sec['title']) === $k) { $hit = $i; break; } }
         if ($hit < 0 && $k === 'outcome' && $secs) $hit = count($secs) - 1;
