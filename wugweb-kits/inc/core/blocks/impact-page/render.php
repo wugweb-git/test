@@ -125,7 +125,7 @@ defined('ABSPATH') || exit;
             In November 2025 Animal Writes ran India Writes for Its Community Dogs. By the campaign's count it brought 2.5 lakh letters, from more than 10,000 citizens across more than 100 cities, with more than 100 coordinators. Wugweb helped create and run the digital platform behind it.
           </p>
           <p>
-            We are now rebuilding Animal Writes at a larger scale. It is one place to find help near you, with 7,564 vets, shelters and rescue groups across 35 states (as of 29 November 2026), animal welfare news with every source linked, the law and court orders in plain words, and campaigns people can join. We are adding email and social marketing so that more people find it.
+            We are now rebuilding Animal Writes at a larger scale. It is one place to find help near you, with more than 10,000 vets, shelters and rescue groups across India, animal welfare news with every source linked, the law and court orders in plain words, and campaigns people can join. We are adding email and social marketing so that more people find it.
           </p>
           <a href="https://animalwrites.in/" target="_blank" rel="noopener noreferrer" class="link-cta">
             Visit Animal Writes
