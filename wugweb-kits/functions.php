@@ -92,6 +92,7 @@ require_once __DIR__ . '/inc/seo-engine.php';
 require_once __DIR__ . '/inc/a11y-names.php';
 if (is_admin()) { require_once __DIR__ . '/inc/admin-registry.php'; }
 require_once __DIR__ . '/inc/seo-head.php';
+require_once __DIR__ . '/inc/amplitude.php';
 require_once __DIR__ . '/inc/ab-testing.php';
 require_once __DIR__ . '/inc/admin-comments-hidden.php';
 
