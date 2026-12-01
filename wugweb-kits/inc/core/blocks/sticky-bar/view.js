@@ -9,14 +9,16 @@
   bar.hidden = false;
   function cookieOpen() { var c = document.getElementById('wugweb-cookie-banner'); return !!(c && !c.hidden); }
   function show(on) { bar.classList.toggle('is-visible', on && !closed && mq.matches && !cookieOpen()); }
+  var idle = null;
   function frame() {
     ticking = false;
     var y = window.scrollY, d = y - last;
-    var nearEnd = window.innerHeight + y >= document.documentElement.scrollHeight - 40;
-    if (y < after) show(false);
-    else if (d > 8) show(nearEnd);   // scrolling down: tuck away (back at the end of the page)
-    else if (d < -8) show(true);     // scrolling up: return
-    if (Math.abs(d) > 8) last = y;
+    if (y < after) { show(false); last = y; return; }
+    if (d < -8) { show(true); last = y; }                 // scrolling up: come back
+    else if (d > 8) {                                      // scrolling down: go away, return once the reader pauses
+      show(false); last = y;
+      clearTimeout(idle); idle = setTimeout(function () { if (window.scrollY >= after) show(true); }, 900);
+    }
   }
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
   var close = bar.querySelector('.sticky-close');

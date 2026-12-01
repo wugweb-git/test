@@ -20,5 +20,5 @@ $wrap = get_block_wrapper_attributes(array('class' => 'wugweb-inline-cta is-tone
   <?php endif; ?>
   <?php if ($head !== '') : ?><p class="inline-cta-title"><?php echo esc_html($head); ?></p><?php endif; ?>
   <?php if ($text !== '') : ?><p class="inline-cta-text"><?php echo esc_html($text); ?></p><?php endif; ?>
-  <?php if ($label !== '' && $href !== '') : ?><a class="btn btn-solid inline-cta-btn" href="<?php echo esc_url($href); ?>"><?php echo esc_html($label); ?></a><?php endif; ?>
+  <?php if ($label !== '' && $href !== '') : ?><a class="inline-cta-btn" href="<?php echo esc_url($href); ?>"><?php echo esc_html($label); ?></a><?php endif; ?>
 </aside>

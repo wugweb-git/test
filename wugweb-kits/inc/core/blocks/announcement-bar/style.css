@@ -1,6 +1,6 @@
 .wugweb-announcement{position:relative;display:flex;align-items:center;justify-content:center;gap:var(--gap-3);min-height:44px;padding:var(--gap-2) var(--gap-10) var(--gap-2) var(--gap-4);background:var(--color-yellow);color:var(--neutral-10);font-size:var(--t-sm);line-height:1.35;text-align:center}
 .wugweb-announcement[hidden]{display:none}
-.wugweb-announcement .ann-text{margin:0}
+.wugweb-announcement .ann-text{margin:0;color:inherit}
 .wugweb-announcement .ann-link{color:inherit;font-weight:var(--font-weight-semibold);text-decoration:underline;text-underline-offset:3px}
 .wugweb-announcement .ann-close{position:absolute;right:var(--gap-2);top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:var(--radius-full);background:transparent;color:inherit;cursor:pointer}
 .wugweb-announcement .ann-close:hover{background:color-mix(in srgb,var(--neutral-10) 10%,transparent)}

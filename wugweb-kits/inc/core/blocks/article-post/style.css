@@ -466,3 +466,8 @@
 .wugweb-article-post .code-copy:hover{color:var(--fg);border-color:var(--fg-muted)}
 .wugweb-article-post .code-copy:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
 @media (pointer:coarse){.wugweb-article-post .code-copy{min-height:44px}}
+
+.wugweb-article-post .article-body .is-style-callout>:first-child{margin-top:0}
+.wugweb-article-post .article-body .is-style-callout{gap:var(--gap-3)}
+.wugweb-article-post .byline-date{flex-wrap:wrap}
+.wugweb-article-post .byline-date time{white-space:nowrap}
