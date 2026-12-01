@@ -1,8 +1,13 @@
 # test.wugweb.com — pending
 
-Updated 2026-11-28, theme 0.9.237 (deployed to test; the cache purge is the owner's).
+Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the cache purge is the owner's).
 
 ## Open, needs the owner
+
+- Set the GitHub repository secrets `HOSTINGER_SSH_KEY`, `HOSTINGER_HOST`, `HOSTINGER_PORT`, `HOSTINGER_USER`, `HOSTINGER_THEME_PATH`. Until then the deploy workflow passes without copying anything (found 2026-12-01: server was on 0.9.235).
+- SCF (live on test 2026-12-01): add an FAQ to one post and one case study, then check FAQPage in the Rich Results test; open Appearance > Design System once; confirm taxonomy edit screens open from the Taxonomy menu. Post types, taxonomies and fields are now edited in SCF, not in the theme.
+- Decide whether `inc/amplitude.php` and the contact-submit change (both from `main`, copied to test on 2026-12-01) should stay on test.
+- Optional: alt-text fields for icons and logos (master doc section 6 of the older draft) are not in SCF yet; the theme does not print them.
 
 - Purge the LiteSpeed cache after each deploy (term names, teaser, forms markup). Claude cannot purge it.
 - Fluent Forms: send one test enquiry and one newsletter signup after the purge. Form 3 notification to hello@wugweb.com is enabled. Confirm the entry shows the visitor's real IP.
