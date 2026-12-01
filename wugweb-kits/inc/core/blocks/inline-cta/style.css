@@ -17,3 +17,4 @@
 .wugweb-article-post .article-body :is(.is-tone-light,.is-tone-yellow).wugweb-inline-cta .inline-cta-btn{color:#fff}
 .wugweb-article-post .article-body .wugweb-inline-cta :is(.inline-cta-title,.inline-cta-text){max-width:56ch}
 .wugweb-inline-cta .inline-cta-btn:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.wugweb-article-post .article-body .wugweb-inline-cta .inline-cta-title{color:inherit}

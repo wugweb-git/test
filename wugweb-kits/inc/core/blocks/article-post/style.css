@@ -471,3 +471,5 @@
 .wugweb-article-post .article-body .is-style-callout{gap:var(--gap-3)}
 .wugweb-article-post .byline-date{flex-wrap:wrap}
 .wugweb-article-post .byline-date time{white-space:nowrap}
+.article-byline.is-rail .byline-dot{display:none}
+.article-byline.is-rail .byline-read{flex-basis:100%}
