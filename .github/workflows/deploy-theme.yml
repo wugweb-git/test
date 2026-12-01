@@ -1,6 +1,6 @@
 name: Deploy theme to test.wugweb.com
 
-# Publishes wugweb-kits/ to the WordPress theme folder over SSH (rsync, no --delete).
+# Publishes wugweb-kits/ to the WordPress theme folder over SSH (rsync, no --delete). acf-json/ is seed-only: SCF owns it after the first copy.
 # Runs on every push to main that touches the theme, on demand, and once a day
 # (the scheduled run re-syncs the server so it never drifts from main).
 on:
