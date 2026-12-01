@@ -29,8 +29,7 @@ function wugweb_fields_post($id) {
     if ($cat === '') { $c = get_the_category($id); $cat = $c ? $c[0]->name : ''; }
     $mins = (int) get_post_meta($id, 'wugweb_read_time', true);
     if ($mins < 1) $mins = max(1, (int) ceil(str_word_count(wp_strip_all_tags((string) get_post_field('post_content', $id))) / 200));
-    $author = (string) get_post_meta($id, 'wugweb_author_name', true);
-    if ($author === '') $author = get_the_author_meta('display_name', get_post_field('post_author', $id));
+    $author = get_the_author_meta('display_name', get_post_field('post_author', $id));
     return array('title' => get_the_title($id), 'url' => get_permalink($id),
         'image' => wugweb_img_first(array(get_the_post_thumbnail_url($id, 'large'), (string) get_post_meta($id, 'wugweb_cover_url', true))),
         'excerpt' => wp_trim_words(get_the_excerpt($id), 24), 'date' => wugweb_post_date_label($id), 'category' => $cat, 'minutes' => $mins, 'author' => $author,
@@ -39,7 +38,7 @@ function wugweb_fields_post($id) {
 
 function wugweb_fields_case_study($id) {
     $m = function ($k) use ($id) { return (string) get_post_meta($id, 'wugweb_cs_' . $k, true); };
-    $disc = $m('additional_disciplines') ?: $m('primary_discipline');
+    $disc = $m('additional_disciplines') ?: ($m('primary_discipline') ?: implode(', ', wugweb_term_names($id, 'discipline')));
     return array('title' => get_the_title($id), 'short_title' => wugweb_cs_client($id), 'url' => get_permalink($id),
         'image' => wugweb_img_first(array(get_the_post_thumbnail_url($id, 'large'), $m('cover_image'))),
         'client' => wugweb_cs_client($id), 'discipline' => $disc, 'industry' => wugweb_term_names($id, 'industry'), 'sector' => wugweb_term_names($id, 'sector'),

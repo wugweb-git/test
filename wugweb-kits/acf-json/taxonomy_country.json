@@ -6,7 +6,6 @@
     "active": true,
     "advanced_configuration": true,
     "object_type": [
-        "post",
         "case_study",
         "page"
     ],

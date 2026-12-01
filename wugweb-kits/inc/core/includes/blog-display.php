@@ -26,21 +26,5 @@ function wugweb_core_reading_time($post_id) {
     return max(1, (int) ceil($words / 200)) . ' min read';
 }
 
-/** Show the uat author (stored in meta) wherever WordPress prints the post author's name or avatar. */
-add_filter('the_author', function ($name) {
-    $id = get_the_ID();
-    if ($id && get_post_type($id) === 'post') {
-        $m = get_post_meta($id, 'wugweb_author_name', true);
-        if ($m) { return $m; }
-    }
-    return $name;
-});
-add_filter('get_the_author_display_name', function ($name) {
-    $id = get_the_ID();
-    if ($id && get_post_type($id) === 'post') {
-        $m = get_post_meta($id, 'wugweb_author_name', true);
-        if ($m) { return $m; }
-    }
-    return $name;
-});
+/* The author is the WordPress post author everywhere; no stored override. */
 

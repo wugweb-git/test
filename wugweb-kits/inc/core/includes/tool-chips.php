@@ -34,6 +34,10 @@ function wugweb_tool_chips_html( $id, $kind = 'tool', $limit = 0 ) {
 			$term = get_term_by( 'name', $nm, 'platform' );
 			$names[] = $term ? $term : (object) array( 'name' => $nm, 'term_id' => 0 );
 		}
+		if ( ! $names ) { // no stored label: use the Platforms taxonomy
+			$pt = get_the_terms( (int) $id, 'platform' );
+			foreach ( (array) ( $pt && ! is_wp_error( $pt ) ? $pt : array() ) as $term ) { $names[] = $term; }
+		}
 	}
 	if ( ! $names ) { return ''; }
 	$o = '<ul class="wugweb-chip-list">';

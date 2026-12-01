@@ -200,7 +200,7 @@ function wugweb_seo_entities() {
         $desc = trim(wp_strip_all_tags((string) (get_post_meta($id, 'rank_math_description', true) ?: get_the_excerpt($id))));
         if ($pt === 'post') {
             $cover = get_post_meta($id, 'rank_math_facebook_image', true) ?: get_post_meta($id, 'wugweb_cover_url', true) ?: (has_post_thumbnail($id) ? get_the_post_thumbnail_url($id, 'full') : '');
-            $author = get_post_meta($id, 'wugweb_author_name', true) ?: get_the_author_meta('display_name', get_post_field('post_author', $id));
+            $author = get_the_author_meta('display_name', get_post_field('post_author', $id));
             $a = array('@type' => 'BlogPosting', '@id' => $url . '#article', 'headline' => wp_strip_all_tags(get_the_title($id)), 'url' => $url, 'mainEntityOfPage' => array('@id' => $url . '#webpage'),
                 'datePublished' => get_the_date('c', $id), 'dateModified' => get_the_modified_date('c', $id), 'inLanguage' => 'en', 'publisher' => array('@type' => 'Organization', 'name' => 'Wugweb', 'url' => $home, 'logo' => $logo));
             if ($desc !== '') $a['description'] = $desc;

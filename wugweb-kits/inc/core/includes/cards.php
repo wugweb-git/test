@@ -18,6 +18,7 @@ function wugweb_card_dynamic($type, array $a) {
         $client = wugweb_cs_client($id);
         $disc = (string) get_post_meta($id, 'wugweb_cs_additional_disciplines', true);
         if ($disc === '') $disc = (string) get_post_meta($id, 'wugweb_cs_primary_discipline', true);
+        if ($disc === '' && function_exists('wugweb_term_names')) $disc = implode(', ', wugweb_term_names($id, 'discipline'));
         $a['eyebrow'] = trim($client . ($disc !== '' ? ' — ' . $disc : ''));
         $a['title'] = get_the_title($id);
         $a['text'] = '';
