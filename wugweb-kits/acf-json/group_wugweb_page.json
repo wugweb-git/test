@@ -1,0 +1,45 @@
+{
+    "key": "group_wugweb_page",
+    "title": "Page details",
+    "fields": [
+        {
+            "key": "field_wugweb_page_hero_path",
+            "label": "Hero image path",
+            "name": "wugweb_page_hero_path",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "R2 path of the page hero image (assets/...) or a full URL.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            }
+        ]
+    ],
+    "menu_order": 1,
+    "position": "side",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Page-level display options.",
+    "show_in_rest": 1
+}

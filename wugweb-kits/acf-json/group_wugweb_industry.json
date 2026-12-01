@@ -8,7 +8,7 @@
             "name": "wugweb_sector",
             "aria-label": "",
             "type": "taxonomy",
-            "instructions": "The sector this industry belongs to.",
+            "instructions": "The sector this industry belongs to. Industries without a sector are not listed on the Industries page.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -34,7 +34,7 @@
             "name": "wugweb_on_sector_card",
             "aria-label": "",
             "type": "true_false",
-            "instructions": "",
+            "instructions": "Turn on to list this industry on its sector card on the home and Industries pages.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -46,8 +46,8 @@
             "default_value": 0,
             "allow_in_bindings": 0,
             "ui": 1,
-            "ui_on_text": "",
-            "ui_off_text": ""
+            "ui_on_text": "Yes",
+            "ui_off_text": "No"
         }
     ],
     "location": [
@@ -66,6 +66,6 @@
     "instruction_placement": "label",
     "hide_on_screen": "",
     "active": true,
-    "description": "",
-    "show_in_rest": 0
+    "description": "Which sector card an industry appears under.",
+    "show_in_rest": 1
 }

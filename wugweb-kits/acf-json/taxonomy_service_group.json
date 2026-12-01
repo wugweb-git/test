@@ -1,32 +1,44 @@
 {
     "key": "taxonomy_service_group",
-    "title": "Service sub-groups",
+    "title": "Service Sub-Groups",
     "taxonomy": "service_group",
     "menu_order": 0,
     "active": true,
     "advanced_configuration": true,
     "object_type": [
         "post",
-        "case_study"
+        "case_study",
+        "page"
     ],
     "labels": {
-        "name": "Service sub-groups",
+        "name": "Service Sub-Groups",
         "singular_name": "Service sub-group",
-        "menu_name": "Service sub-groups",
-        "all_items": "All Service sub-groups",
+        "menu_name": "Service Sub-Groups",
+        "all_items": "All Service Sub-Groups",
         "edit_item": "Edit Service sub-group",
         "view_item": "View Service sub-group",
         "update_item": "Update Service sub-group",
         "add_new_item": "Add Service sub-group",
         "new_item_name": "New Service sub-group name",
-        "search_items": "Search Service sub-groups",
-        "not_found": "No service sub-groups found"
+        "search_items": "Search Service Sub-Groups",
+        "not_found": "No service sub-groups found",
+        "popular_items": "Popular Service Sub-Groups",
+        "separate_items_with_commas": "Separate service sub-groups with commas",
+        "add_or_remove_items": "Add or remove service sub-groups",
+        "choose_from_most_used": "Choose from the most used service sub-groups",
+        "no_terms": "No service sub-groups",
+        "filter_by_item": "Filter by service sub-group",
+        "items_list_navigation": "Service Sub-Groups list navigation",
+        "items_list": "Service Sub-Groups list",
+        "back_to_items": "Back to service sub-groups",
+        "item_link": "Service sub-group link",
+        "item_link_description": "A link to a service sub-group"
     },
     "public": true,
     "publicly_queryable": false,
     "hierarchical": false,
     "show_ui": true,
-    "show_in_menu": true,
+    "show_in_menu": false,
     "show_in_nav_menus": false,
     "show_tagcloud": false,
     "show_in_quick_edit": true,
@@ -37,5 +49,11 @@
     "meta_box": "default",
     "rewrite": {
         "permalink_rewrite": "no_permalink"
+    },
+    "description": "The sub-services under each service pillar, for example brand identity or on-page SEO.",
+    "rest_base": "service_group",
+    "rest_controller_class": "WP_REST_Terms_Controller",
+    "default_term": {
+        "default_term_enabled": "0"
     }
 }

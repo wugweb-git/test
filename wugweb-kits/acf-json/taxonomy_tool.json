@@ -6,26 +6,39 @@
     "active": true,
     "advanced_configuration": true,
     "object_type": [
-        "case_study"
+        "post",
+        "case_study",
+        "page"
     ],
     "labels": {
-        "name": "Tool Stack",
+        "name": "Tools",
         "singular_name": "Tool",
         "menu_name": "Tool Stack",
-        "all_items": "All Tool Stack",
+        "all_items": "All Tools",
         "edit_item": "Edit Tool",
         "view_item": "View Tool",
         "update_item": "Update Tool",
         "add_new_item": "Add Tool",
         "new_item_name": "New Tool name",
-        "search_items": "Search Tool Stack",
-        "not_found": "No tool stack found"
+        "search_items": "Search Tools",
+        "not_found": "No tools found",
+        "popular_items": "Popular Tools",
+        "separate_items_with_commas": "Separate tools with commas",
+        "add_or_remove_items": "Add or remove tools",
+        "choose_from_most_used": "Choose from the most used tools",
+        "no_terms": "No tools",
+        "filter_by_item": "Filter by tool",
+        "items_list_navigation": "Tools list navigation",
+        "items_list": "Tools list",
+        "back_to_items": "Back to tools",
+        "item_link": "Tool link",
+        "item_link_description": "A link to a tool"
     },
     "public": true,
     "publicly_queryable": false,
     "hierarchical": false,
     "show_ui": true,
-    "show_in_menu": true,
+    "show_in_menu": false,
     "show_in_nav_menus": false,
     "show_tagcloud": false,
     "show_in_quick_edit": true,
@@ -36,5 +49,11 @@
     "meta_box": "default",
     "rewrite": {
         "permalink_rewrite": "no_permalink"
+    },
+    "description": "What a project used: Figma, Shopify, WordPress, Webflow and so on.",
+    "rest_base": "tool",
+    "rest_controller_class": "WP_REST_Terms_Controller",
+    "default_term": {
+        "default_term_enabled": "0"
     }
 }

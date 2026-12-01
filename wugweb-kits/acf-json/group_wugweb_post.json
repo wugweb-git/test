@@ -8,7 +8,28 @@
             "name": "wugweb_subtitle",
             "aria-label": "",
             "type": "text",
-            "instructions": "Short tagline shown under the title.",
+            "instructions": "Short tagline shown under the title and used as the schema alternative headline.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": 160,
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_author_name",
+            "label": "Author name",
+            "name": "wugweb_author_name",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Byline shown on the post and in Article schema. Leave empty for the WordPress author.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -22,6 +43,110 @@
             "maxlength": "",
             "prepend": "",
             "append": ""
+        },
+        {
+            "key": "field_wugweb_read_time",
+            "label": "Read time",
+            "name": "wugweb_read_time",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "For example 6 min read. Calculated when empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_word_count",
+            "label": "Word count",
+            "name": "wugweb_word_count",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Used for the Article wordCount. Filled by the import; edit only to correct it.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "min": 0,
+            "max": "",
+            "step": "",
+            "prepend": "",
+            "append": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cover_url",
+            "label": "Cover image URL",
+            "name": "wugweb_cover_url",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "Cover used for cards and the social image when no featured image is set.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "https://",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_primary_category",
+            "label": "Primary category",
+            "name": "wugweb_primary_category",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Category name to show on the card when the post has several.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_featured",
+            "label": "Featured",
+            "name": "wugweb_featured",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Show this post in the featured slot on the blog index.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui": 1,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No"
         }
     ],
     "location": [
@@ -40,6 +165,6 @@
     "instruction_placement": "label",
     "hide_on_screen": "",
     "active": true,
-    "description": "",
-    "show_in_rest": 0
+    "description": "Byline, cover and display options for blog posts.",
+    "show_in_rest": 1
 }

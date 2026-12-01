@@ -1,12 +1,14 @@
 {
     "key": "taxonomy_platform",
-    "title": "Platform",
+    "title": "Platforms",
     "taxonomy": "platform",
     "menu_order": 0,
     "active": true,
     "advanced_configuration": true,
     "object_type": [
-        "post"
+        "post",
+        "case_study",
+        "page"
     ],
     "labels": {
         "name": "Platforms",
@@ -19,13 +21,24 @@
         "add_new_item": "Add Platform",
         "new_item_name": "New Platform name",
         "search_items": "Search Platforms",
-        "not_found": "No platforms found"
+        "not_found": "No platforms found",
+        "popular_items": "Popular Platforms",
+        "separate_items_with_commas": "Separate platforms with commas",
+        "add_or_remove_items": "Add or remove platforms",
+        "choose_from_most_used": "Choose from the most used platforms",
+        "no_terms": "No platforms",
+        "filter_by_item": "Filter by platform",
+        "items_list_navigation": "Platforms list navigation",
+        "items_list": "Platforms list",
+        "back_to_items": "Back to platforms",
+        "item_link": "Platform link",
+        "item_link_description": "A link to a platform"
     },
     "public": true,
     "publicly_queryable": false,
     "hierarchical": false,
     "show_ui": true,
-    "show_in_menu": true,
+    "show_in_menu": false,
     "show_in_nav_menus": false,
     "show_tagcloud": false,
     "show_in_quick_edit": true,
@@ -37,5 +50,10 @@
     "rewrite": {
         "permalink_rewrite": "no_permalink"
     },
-    "description": "Where the article appears: Medium, LinkedIn, Substack, the Wugweb blog."
+    "description": "Where an article appears: Medium, LinkedIn, Substack, the Wugweb blog. Tools are never platforms.",
+    "rest_base": "platform",
+    "rest_controller_class": "WP_REST_Terms_Controller",
+    "default_term": {
+        "default_term_enabled": "0"
+    }
 }

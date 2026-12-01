@@ -19,7 +19,7 @@ function wugweb_kits_tenant_tokens() {
         return $clean ?: $fallback;
     };
     $radius = (string) $get('corner_radius', '8px');
-    if (!preg_match('/^[0-9.]+(px|rem|em|%)$/', $radius)) $radius = '16px';
+    if (!preg_match('/^[0-9.]+(px|rem|em|%)$/', $radius)) $radius = '8px';
     $tenant = sanitize_text_field((string) $get('tenant_name', 'wugweb'));
     return array(
         'tenant' => $tenant ?: 'wugweb',
@@ -88,6 +88,7 @@ require_once __DIR__ . '/inc/design-system.php';
 if (!in_array('wugweb-core/wugweb-core.php', (array) get_option('active_plugins', array()), true)) {
     require_once __DIR__ . '/inc/core/bootstrap.php';
 }
+require_once __DIR__ . '/inc/faq-field.php';
 require_once __DIR__ . '/inc/seo-engine.php';
 require_once __DIR__ . '/inc/a11y-names.php';
 if (is_admin()) { require_once __DIR__ . '/inc/admin-registry.php'; }

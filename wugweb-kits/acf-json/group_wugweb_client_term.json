@@ -8,7 +8,7 @@
             "name": "website",
             "aria-label": "",
             "type": "url",
-            "instructions": "",
+            "instructions": "Client site. Used for schema sameAs and the client link.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -17,7 +17,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "",
+            "placeholder": "https://",
             "allow_in_bindings": 1
         },
         {
@@ -26,7 +26,7 @@
             "name": "year_first_worked",
             "aria-label": "",
             "type": "number",
-            "instructions": "",
+            "instructions": "Year of the first project with this client.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -36,9 +36,9 @@
             },
             "default_value": "",
             "placeholder": "",
-            "min": "",
-            "max": "",
-            "step": "",
+            "min": 1990,
+            "max": 2100,
+            "step": 1,
             "prepend": "",
             "append": "",
             "allow_in_bindings": 1
@@ -49,7 +49,7 @@
             "name": "status",
             "aria-label": "",
             "type": "text",
-            "instructions": "",
+            "instructions": "Active, past or paused.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -70,7 +70,7 @@
             "name": "entity_type",
             "aria-label": "",
             "type": "text",
-            "instructions": "",
+            "instructions": "Company, nonprofit, government, individual.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -91,7 +91,7 @@
             "name": "partnered_by",
             "aria-label": "",
             "type": "text",
-            "instructions": "",
+            "instructions": "Agency or partner that introduced the client, if any.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -112,7 +112,7 @@
             "name": "wugweb_wall_logo",
             "aria-label": "",
             "type": "url",
-            "instructions": "The (grey) logo shown in the Trusted by wall.",
+            "instructions": "The grey logo shown in the Trusted by wall. Needs an https URL. Leave empty to keep the client off the wall.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -121,7 +121,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "",
+            "placeholder": "https://",
             "allow_in_bindings": 1
         },
         {
@@ -130,7 +130,7 @@
             "name": "wugweb_wall_order",
             "aria-label": "",
             "type": "number",
-            "instructions": "Leave empty to keep this client off the wall.",
+            "instructions": "Lowest number first. Leave empty to keep this client off the wall.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -140,9 +140,9 @@
             },
             "default_value": "",
             "placeholder": "",
-            "min": "",
+            "min": 1,
             "max": "",
-            "step": "",
+            "step": 1,
             "prepend": "",
             "append": "",
             "allow_in_bindings": 1
@@ -164,6 +164,6 @@
     "instruction_placement": "label",
     "hide_on_screen": "",
     "active": true,
-    "description": "",
-    "show_in_rest": 0
+    "description": "Client facts and the Trusted by logo wall settings.",
+    "show_in_rest": 1
 }

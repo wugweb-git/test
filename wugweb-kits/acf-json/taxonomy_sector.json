@@ -6,7 +6,9 @@
     "active": true,
     "advanced_configuration": true,
     "object_type": [
-        "case_study"
+        "post",
+        "case_study",
+        "page"
     ],
     "labels": {
         "name": "Sectors",
@@ -19,13 +21,24 @@
         "add_new_item": "Add Sector",
         "new_item_name": "New Sector name",
         "search_items": "Search Sectors",
-        "not_found": "No sectors found"
+        "not_found": "No sectors found",
+        "popular_items": "Popular Sectors",
+        "separate_items_with_commas": "Separate sectors with commas",
+        "add_or_remove_items": "Add or remove sectors",
+        "choose_from_most_used": "Choose from the most used sectors",
+        "no_terms": "No sectors",
+        "filter_by_item": "Filter by sector",
+        "items_list_navigation": "Sectors list navigation",
+        "items_list": "Sectors list",
+        "back_to_items": "Back to sectors",
+        "item_link": "Sector link",
+        "item_link_description": "A link to a sector"
     },
     "public": true,
     "publicly_queryable": false,
     "hierarchical": false,
     "show_ui": true,
-    "show_in_menu": true,
+    "show_in_menu": false,
     "show_in_nav_menus": false,
     "show_tagcloud": false,
     "show_in_quick_edit": true,
@@ -36,5 +49,11 @@
     "meta_box": "default",
     "rewrite": {
         "permalink_rewrite": "no_permalink"
+    },
+    "description": "The seven sector cards shown on the home and Industries pages.",
+    "rest_base": "sector",
+    "rest_controller_class": "WP_REST_Terms_Controller",
+    "default_term": {
+        "default_term_enabled": "0"
     }
 }

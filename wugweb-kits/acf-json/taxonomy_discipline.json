@@ -7,12 +7,13 @@
     "advanced_configuration": true,
     "object_type": [
         "post",
-        "case_study"
+        "case_study",
+        "page"
     ],
     "labels": {
         "name": "Disciplines",
         "singular_name": "Discipline",
-        "menu_name": "Disciplines",
+        "menu_name": "Discipline",
         "all_items": "All Disciplines",
         "edit_item": "Edit Discipline",
         "view_item": "View Discipline",
@@ -20,13 +21,26 @@
         "add_new_item": "Add Discipline",
         "new_item_name": "New Discipline name",
         "search_items": "Search Disciplines",
-        "not_found": "No disciplines found"
+        "not_found": "No disciplines found",
+        "popular_items": "Popular Disciplines",
+        "separate_items_with_commas": "Separate disciplines with commas",
+        "add_or_remove_items": "Add or remove disciplines",
+        "choose_from_most_used": "Choose from the most used disciplines",
+        "no_terms": "No disciplines",
+        "filter_by_item": "Filter by discipline",
+        "items_list_navigation": "Disciplines list navigation",
+        "items_list": "Disciplines list",
+        "back_to_items": "Back to disciplines",
+        "item_link": "Discipline link",
+        "item_link_description": "A link to a discipline",
+        "parent_item": "Parent Discipline",
+        "parent_item_colon": "Parent Discipline:"
     },
     "public": true,
     "publicly_queryable": true,
     "hierarchical": true,
     "show_ui": true,
-    "show_in_menu": true,
+    "show_in_menu": false,
     "show_in_nav_menus": false,
     "show_tagcloud": false,
     "show_in_quick_edit": true,
@@ -40,5 +54,11 @@
         "slug": "discipline",
         "with_front": "1",
         "rewrite_hierarchical": "0"
+    },
+    "description": "The kind of design or strategy work: brand, UX, engineering and so on.",
+    "rest_base": "discipline",
+    "rest_controller_class": "WP_REST_Terms_Controller",
+    "default_term": {
+        "default_term_enabled": "0"
     }
 }

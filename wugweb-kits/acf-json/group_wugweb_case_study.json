@@ -8,7 +8,7 @@
             "name": "wugweb_cs_subtitle",
             "aria-label": "",
             "type": "text",
-            "instructions": "Short tagline shown under the title.",
+            "instructions": "Short tagline shown under the title and used as the schema alternative headline. About 60 to 120 characters.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -19,7 +19,7 @@
             "default_value": "",
             "placeholder": "",
             "allow_in_bindings": 1,
-            "maxlength": "",
+            "maxlength": 160,
             "prepend": "",
             "append": ""
         },
@@ -29,7 +29,7 @@
             "name": "wugweb_cs_project_url",
             "aria-label": "",
             "type": "url",
-            "instructions": "Live site or prototype.",
+            "instructions": "Live site or prototype. Include https://.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -38,7 +38,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "",
+            "placeholder": "https://",
             "allow_in_bindings": 1
         },
         {
@@ -47,7 +47,7 @@
             "name": "wugweb_cs_year",
             "aria-label": "",
             "type": "text",
-            "instructions": "",
+            "instructions": "Year the project shipped, for example 2025. A range such as 2023-24 is fine.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -56,9 +56,9 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "",
+            "placeholder": "2025",
             "allow_in_bindings": 1,
-            "maxlength": "",
+            "maxlength": 9,
             "prepend": "",
             "append": ""
         },
@@ -68,7 +68,7 @@
             "name": "wugweb_cs_timeline",
             "aria-label": "",
             "type": "text",
-            "instructions": "",
+            "instructions": "How long the engagement took, for example 12 weeks.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -77,7 +77,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "",
+            "placeholder": "12 weeks",
             "allow_in_bindings": 1,
             "maxlength": "",
             "prepend": "",
@@ -89,7 +89,7 @@
             "name": "wugweb_cs_engagement_type",
             "aria-label": "",
             "type": "text",
-            "instructions": "",
+            "instructions": "How the client worked with Wugweb: project, retainer, partnership.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -110,7 +110,7 @@
             "name": "wugweb_cs_partner",
             "aria-label": "",
             "type": "text",
-            "instructions": "",
+            "instructions": "Agency or studio that brought the work in, if any. Leave empty for direct clients.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -131,7 +131,7 @@
             "name": "wugweb_cs_team",
             "aria-label": "",
             "type": "textarea",
-            "instructions": "",
+            "instructions": "Who worked on it. One person per line, name and role.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -152,7 +152,7 @@
             "name": "wugweb_cs_special_thanks",
             "aria-label": "",
             "type": "textarea",
-            "instructions": "",
+            "instructions": "People or teams to thank. Shown only when filled.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -173,7 +173,7 @@
             "name": "wugweb_cs_results",
             "aria-label": "",
             "type": "textarea",
-            "instructions": "",
+            "instructions": "One result per line, the number first, for example: 42% faster checkout. Shown as the results strip.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -184,9 +184,153 @@
             "default_value": "",
             "placeholder": "",
             "maxlength": "",
-            "rows": 3,
+            "rows": 4,
             "new_lines": "",
             "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_cover_image",
+            "label": "Cover image URL",
+            "name": "wugweb_cs_cover_image",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "R2 or media URL of the cover. Used for cards, the social image and schema. Use the featured image when one is set.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "https://",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_primary_discipline",
+            "label": "Primary discipline",
+            "name": "wugweb_cs_primary_discipline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Main discipline name, matching a Discipline term. Shown on cards.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_additional_disciplines",
+            "label": "Additional disciplines",
+            "name": "wugweb_cs_additional_disciplines",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Other discipline names, comma separated. Also used as schema keywords.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_industry",
+            "label": "Industry (display)",
+            "name": "wugweb_cs_industry",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Industry name shown on the card. Falls back to the first Industry term when empty.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_platform",
+            "label": "Delivery format",
+            "name": "wugweb_cs_platform",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Website, Mobile App, Campaign and so on. Not a taxonomy yet.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_related_cases",
+            "label": "Related case studies",
+            "name": "wugweb_cs_related_cases",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Slugs of related case studies, comma separated, in the order to show. When empty, the latest in the same industry are used.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "client-one, client-two",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_video_poster",
+            "label": "Video poster URLs",
+            "name": "wugweb_cs_video_poster",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "One poster image URL per video in the body, in order, comma separated. A video without a poster gets no VideoObject schema.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
         }
     ],
     "location": [
@@ -199,12 +343,12 @@
         ]
     ],
     "menu_order": 0,
-    "position": "side",
+    "position": "normal",
     "style": "default",
     "label_placement": "top",
     "instruction_placement": "label",
     "hide_on_screen": "",
     "active": true,
-    "description": "",
-    "show_in_rest": 0
+    "description": "Brief, credits and results for a case study. Names match the Notion columns, so do not rename them.",
+    "show_in_rest": 1
 }

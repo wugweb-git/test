@@ -51,8 +51,12 @@ jobs:
           install -m 700 -d ~/.ssh
           printf '%s\n' "$KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
           ssh-keyscan -p "$PORT" "$HOST" >> ~/.ssh/known_hosts 2>/dev/null
-          rsync -rci --exclude '.git' -e "ssh -p $PORT -i ~/.ssh/deploy_key -o IdentitiesOnly=yes" \
-            wugweb-kits/ "$USER_@$HOST:$DEST/"
+          SSH="ssh -p $PORT -i ~/.ssh/deploy_key -o IdentitiesOnly=yes"
+          # Theme code: always synced from main.
+          rsync -rci --exclude '.git' --exclude 'acf-json/' -e "$SSH" wugweb-kits/ "$USER_@$HOST:$DEST/"
+          # SCF definitions (post types, taxonomies, field groups, options pages): seed only. New files are added; a file that
+          # already exists on the server is never overwritten, so edits made in the SCF screens survive every deploy and the daily run.
+          rsync -rci --ignore-existing -e "$SSH" wugweb-kits/acf-json/ "$USER_@$HOST:$DEST/acf-json/"
 
       - name: Smoke test
         if: steps.chk.outputs.have == 'true'

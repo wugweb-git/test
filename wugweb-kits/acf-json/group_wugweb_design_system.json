@@ -1,0 +1,144 @@
+{
+    "key": "group_wugweb_design_system",
+    "title": "Design tokens",
+    "fields": [
+        {
+            "key": "field_wugweb_ds_tenant",
+            "label": "Tenant name",
+            "name": "tenant_name",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Short site name, lowercase. Added to the body as a class (wugweb-tenant-<name>).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "wugweb",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "wugweb",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_ds_primary",
+            "label": "Primary colour",
+            "name": "primary_color",
+            "aria-label": "",
+            "type": "color_picker",
+            "instructions": "Main brand colour. Replaces the yellow preset across the theme.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "#ffbe1a",
+            "enable_opacity": 0,
+            "return_format": "string",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_wugweb_ds_secondary",
+            "label": "Secondary colour",
+            "name": "secondary_color",
+            "aria-label": "",
+            "type": "color_picker",
+            "instructions": "Replaces the blue preset.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "#2167e9",
+            "enable_opacity": 0,
+            "return_format": "string",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_wugweb_ds_accent",
+            "label": "Accent colour",
+            "name": "accent_color",
+            "aria-label": "",
+            "type": "color_picker",
+            "instructions": "Replaces the aqua preset.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "#09e2c0",
+            "enable_opacity": 0,
+            "return_format": "string",
+            "allow_in_bindings": 0
+        },
+        {
+            "key": "field_wugweb_ds_font",
+            "label": "Body font stack",
+            "name": "body_font",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "CSS font-family value. The font file must already be loaded by the theme.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Inter Tight, system-ui, sans-serif",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "Inter Tight, system-ui, sans-serif",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_ds_radius",
+            "label": "Corner radius",
+            "name": "corner_radius",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Buttons and call-to-action corners. A number with a unit: 8px, 0.5rem or 50%.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "8px",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "8px",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "wugweb-design-system"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Read by wugweb_kits_tenant_tokens() in functions.php.",
+    "show_in_rest": 0
+}

@@ -46,3 +46,14 @@ One top-level **Taxonomy** group (slug `wugweb-taxonomy`) lists every taxonomy o
 ## 5. Not done yet
 
 See `docs/pending.md`.
+
+## 6. SCF holds the structure (audited 2026-12-01)
+
+- `acf-json/` defines the `case_study` type, nine taxonomies and six field groups plus FAQ and Page groups. Every type, taxonomy and field has a description or instruction text, and every taxonomy carries the full label set.
+- Each custom taxonomy lists `post`, `case_study` and `page` in `object_type`, matching what `master-menu.php` attaches at runtime. The runtime loop can be removed once the JSON is synced on test.
+- FAQ: field `wugweb_faq` (repeater, rows `q` and `a`, max 12) on posts and case studies. `inc/faq-field.php` renders it with the FAQ block after the content, and `wugweb_seo_faq_items()` feeds the same rows into FAQPage schema. Skipped when the content already holds an FAQ block. Pages keep using the FAQ block.
+- Field groups also cover the meta the theme already reads (cover, disciplines, related cases, video posters, author, read time, hero path). Meta key names are unchanged.
+- After deploy: Custom Post Types > Tools > sync acf-json on test, then check one post with an FAQ in the Rich Results test.
+- Options page: Appearance > Design System (`ui_options_page_wugweb_design_system.json`, group `group_wugweb_design_system`). Fields `tenant_name`, `primary_color`, `secondary_color`, `accent_color`, `body_font`, `corner_radius` are read by `wugweb_kits_tenant_tokens()`. Defaults equal the code fallbacks, so an empty page changes nothing.
+- Labels use real plurals (Industries, Disciplines, Tools) in headings and search text; the Taxonomy menu keeps Industry, Discipline, Tool Stack.
+- Ownership: after the first copy, SCF owns post types, taxonomies, field groups and options pages. Edit and add them in the SCF screens (they save back to the server's `acf-json/`). The deploy only adds acf-json files that are not on the server yet (`rsync --ignore-existing`) and never overwrites an existing one. To push a repo change to an existing definition, edit it in SCF, or delete that file on the server and deploy again. Copy edited files back into the repo from time to time so it stays the seed.

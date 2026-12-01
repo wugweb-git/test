@@ -8,7 +8,7 @@
             "name": "wugweb_sector_show",
             "aria-label": "",
             "type": "true_false",
-            "instructions": "",
+            "instructions": "Turn on to show this sector as a card.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -20,8 +20,8 @@
             "default_value": 0,
             "allow_in_bindings": 0,
             "ui": 1,
-            "ui_on_text": "",
-            "ui_off_text": ""
+            "ui_on_text": "Yes",
+            "ui_off_text": "No"
         },
         {
             "key": "field_wugweb_sector_order",
@@ -29,7 +29,7 @@
             "name": "wugweb_sector_order",
             "aria-label": "",
             "type": "number",
-            "instructions": "",
+            "instructions": "Card position, lowest first. Empty goes last.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -39,9 +39,9 @@
             },
             "default_value": "",
             "placeholder": "",
-            "min": "",
+            "min": 1,
             "max": "",
-            "step": "",
+            "step": 1,
             "prepend": "",
             "append": "",
             "allow_in_bindings": 1
@@ -52,7 +52,7 @@
             "name": "wugweb_sector_icon",
             "aria-label": "",
             "type": "text",
-            "instructions": "Name of an icon in the theme icon set, for example car or landmark.",
+            "instructions": "Name of an icon in the theme icon set, for example car or landmark. Lowercase, no spaces.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -84,6 +84,6 @@
     "instruction_placement": "label",
     "hide_on_screen": "",
     "active": true,
-    "description": "",
-    "show_in_rest": 0
+    "description": "How a sector card is shown on the home and Industries pages.",
+    "show_in_rest": 1
 }

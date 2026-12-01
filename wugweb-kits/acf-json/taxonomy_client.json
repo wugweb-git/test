@@ -6,7 +6,9 @@
     "active": true,
     "advanced_configuration": true,
     "object_type": [
-        "case_study"
+        "post",
+        "case_study",
+        "page"
     ],
     "labels": {
         "name": "Clients",
@@ -19,13 +21,26 @@
         "add_new_item": "Add Client",
         "new_item_name": "New Client name",
         "search_items": "Search Clients",
-        "not_found": "No clients found"
+        "not_found": "No clients found",
+        "popular_items": "Popular Clients",
+        "separate_items_with_commas": "Separate clients with commas",
+        "add_or_remove_items": "Add or remove clients",
+        "choose_from_most_used": "Choose from the most used clients",
+        "no_terms": "No clients",
+        "filter_by_item": "Filter by client",
+        "items_list_navigation": "Clients list navigation",
+        "items_list": "Clients list",
+        "back_to_items": "Back to clients",
+        "item_link": "Client link",
+        "item_link_description": "A link to a client",
+        "parent_item": "Parent Client",
+        "parent_item_colon": "Parent Client:"
     },
     "public": true,
     "publicly_queryable": false,
     "hierarchical": true,
     "show_ui": true,
-    "show_in_menu": true,
+    "show_in_menu": false,
     "show_in_nav_menus": false,
     "show_tagcloud": false,
     "show_in_quick_edit": true,
@@ -37,5 +52,10 @@
     "rewrite": {
         "permalink_rewrite": "no_permalink"
     },
-    "rest_base": "clients"
+    "rest_base": "clients",
+    "description": "Who the work was for. Holds the logo and the order on the home logo wall.",
+    "rest_controller_class": "WP_REST_Terms_Controller",
+    "default_term": {
+        "default_term_enabled": "0"
+    }
 }

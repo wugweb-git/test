@@ -8,7 +8,7 @@
             "name": "wugweb_icon_path",
             "aria-label": "",
             "type": "text",
-            "instructions": "R2 path (assets/logos/...) or a full URL. For a client, this is its logo.",
+            "instructions": "R2 path (assets/logos/...) or a full https URL. Link a file only if it exists, otherwise leave empty so no broken image shows. For a client, this is its logo.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -17,7 +17,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "",
+            "placeholder": "assets/logos/figma.svg",
             "allow_in_bindings": 1,
             "maxlength": "",
             "prepend": "",
@@ -89,6 +89,6 @@
     "instruction_placement": "label",
     "hide_on_screen": "",
     "active": true,
-    "description": "",
-    "show_in_rest": 0
+    "description": "One icon or logo per term. Stored as an R2 path or full URL.",
+    "show_in_rest": 1
 }

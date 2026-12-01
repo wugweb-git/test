@@ -140,6 +140,10 @@ function wugweb_seo_faq_items($post) {
         }
     };
     $walk(parse_blocks((string) $post->post_content));
+    // The FAQ field is rendered after the content only when no FAQ block is in it (see inc/faq-field.php), so the same rule applies here.
+    if (function_exists('wugweb_faq_field_items') && in_array($post->post_type, array('post', 'case_study'), true) && false === strpos((string) $post->post_content, 'wugweb/faq-list')) {
+        $o = array_merge($o, wugweb_faq_field_items($post->ID));
+    }
     return $o;
 }
 /** Main image as ImageObject with Wugweb credit (no license URLs). */

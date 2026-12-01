@@ -6,7 +6,9 @@
     "active": true,
     "advanced_configuration": true,
     "object_type": [
-        "case_study"
+        "post",
+        "case_study",
+        "page"
     ],
     "labels": {
         "name": "Countries",
@@ -19,13 +21,24 @@
         "add_new_item": "Add Country",
         "new_item_name": "New Country name",
         "search_items": "Search Countries",
-        "not_found": "No countries found"
+        "not_found": "No countries found",
+        "popular_items": "Popular Countries",
+        "separate_items_with_commas": "Separate countries with commas",
+        "add_or_remove_items": "Add or remove countries",
+        "choose_from_most_used": "Choose from the most used countries",
+        "no_terms": "No countries",
+        "filter_by_item": "Filter by country",
+        "items_list_navigation": "Countries list navigation",
+        "items_list": "Countries list",
+        "back_to_items": "Back to countries",
+        "item_link": "Country link",
+        "item_link_description": "A link to a country"
     },
     "public": true,
     "publicly_queryable": false,
     "hierarchical": false,
     "show_ui": true,
-    "show_in_menu": true,
+    "show_in_menu": false,
     "show_in_nav_menus": false,
     "show_tagcloud": false,
     "show_in_quick_edit": true,
@@ -36,5 +49,11 @@
     "meta_box": "default",
     "rewrite": {
         "permalink_rewrite": "no_permalink"
+    },
+    "description": "Where the project or client is based.",
+    "rest_base": "country",
+    "rest_controller_class": "WP_REST_Terms_Controller",
+    "default_term": {
+        "default_term_enabled": "0"
     }
 }

@@ -1,0 +1,18 @@
+{
+    "key": "ui_options_page_wugweb_design_system",
+    "title": "Design System",
+    "active": true,
+    "menu_order": 0,
+    "page_title": "Design System",
+    "menu_slug": "wugweb-design-system",
+    "parent_slug": "themes.php",
+    "advanced_configuration": true,
+    "icon_url": "",
+    "menu_title": "Design System",
+    "position": "",
+    "redirect": false,
+    "description": "Brand tokens the theme prints on every page: tenant name, colours, body font and corner radius. Empty fields fall back to the Wugweb defaults.",
+    "autoload": true,
+    "update_button": "Update design system",
+    "updated_message": "Design system updated. Purge the cache to see it on the site."
+}
