@@ -72,17 +72,21 @@ $share = array(
   array('Share on LinkedIn', 'https://www.linkedin.com/sharing/share-offsite/?url=' . rawurlencode($permalink), 'LinkedIn'),
   array('Share on Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' . rawurlencode($permalink), 'Facebook'),
 );
-$tags = $f['tags'];
-$cat_pills = array();
-foreach ((array) get_the_category($id) as $c) { if (strtolower($c->name) !== 'uncategorized') { $cat_pills[] = array($c->name, get_category_link($c)); } }
-if (!$cat_pills && $f['category']) { $cat_pills[] = array($f['category'], ''); }
+$ai_prompt = rawurlencode('Summarise the article at ' . $permalink . ' in five short bullet points and name its main conclusion.');
+$ai_links = array(
+  array('ChatGPT', 'https://chatgpt.com/?q=' . $ai_prompt),
+  array('Perplexity', 'https://www.perplexity.ai/search?q=' . $ai_prompt),
+  array('Claude', 'https://claude.ai/new?q=' . $ai_prompt),
+);
+$cats = array();
+foreach ((array) get_the_category($id) as $c) { if (strtolower($c->name) !== 'uncategorized') { $cats[] = array($c->name, get_category_link($c)); } }
+if (!$cats && $f['category']) { $cats[] = array($f['category'], ''); }
+$tag_list = array();
 $tag_terms = get_the_tags($id);
-if (is_array($tag_terms)) { $have = array_map(function ($c) { return strtolower($c[0]); }, $cat_pills);
-  foreach ($tag_terms as $tt) { if (count($cat_pills) < 3 && !in_array(strtolower($tt->name), $have, true)) { $cat_pills[] = array($tt->name, get_tag_link($tt)); } } }
-elseif ($tags) { foreach ((array) $tags as $tg) { if (count($cat_pills) < 3 && $tg !== '') { $cat_pills[] = array($tg, ''); } } }
-$cat_pills = array_slice($cat_pills, 0, 3);
+if (is_array($tag_terms)) { foreach ($tag_terms as $tt) { $tag_list[] = array($tt->name, get_tag_link($tt)); } }
+elseif (!empty($f['tags'])) { foreach ((array) $f['tags'] as $tg) { if (is_string($tg) && $tg !== '') { $tag_list[] = array($tg, ''); } } }
+$read_min = max(1, (int) ceil(str_word_count(wp_strip_all_tags($body)) / 200));
 $cover = $f['image'];
-$tags = $f['tags'];
 $excerpt = get_the_excerpt($id);
 $prev = get_adjacent_post(false, '', true);
 $next = get_adjacent_post(false, '', false);
@@ -96,7 +100,7 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
 <?php ob_start(); ?>
     <div class="article-byline %CLS%">
       <?php if ($author) : ?><<?php echo $uid ? 'a href="' . esc_url(get_author_posts_url($uid)) . '"' : 'div'; ?> class="byline-card byline-author"><?php if ($photo) : ?><img src="<?php echo esc_url($photo); ?>" alt="" class="meta-avatar" width="94" height="94"><?php else : ?><span class="wugweb-ph meta-avatar" aria-hidden="true"></span><?php endif; ?><div class="byline-text"><p class="byline-main"><?php echo esc_html($author); ?></p><?php if ($role !== '') : ?><p class="byline-sub"><?php echo esc_html($role); ?></p><?php endif; ?></div></<?php echo $uid ? 'a' : 'div'; ?>><?php endif; ?>
-      <div class="byline-card byline-date"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><time datetime="<?php echo esc_attr(get_the_date('c', $id)); ?>"><?php echo esc_html(wugweb_post_date_label($id)); ?></time></div>
+      <div class="byline-card byline-date"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><time datetime="<?php echo esc_attr(get_the_date('c', $id)); ?>"><?php echo esc_html(wugweb_post_date_label($id)); ?></time><span class="byline-read"><span class="byline-dot" aria-hidden="true">&middot;</span><?php echo esc_html($read_min . ' min read'); ?></span></div>
     </div>
 <?php $byline_tpl = ob_get_clean(); ?>
 <div <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
@@ -104,10 +108,12 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
 <article class="post-article">
 <section class="wrap post-layout" id="article" style="--accent: <?php echo esc_attr($accent); ?>" aria-labelledby="article-hero-title">
   <header class="post-hero" id="article-hero">
-    <nav class="article-crumbs" aria-label="Breadcrumb"><a href="<?php echo esc_url(home_url('/blog/')); ?>"><span aria-hidden="true">&lsaquo;</span> Blog</a><?php if ($f['category']) : ?><span class="crumb-sep" aria-hidden="true">/</span><span class="crumb-current"><?php echo esc_html($f['category']); ?></span><?php endif; ?></nav>
+    <nav class="article-crumbs" aria-label="Breadcrumb"><a href="<?php echo esc_url(home_url('/blog/')); ?>"><span aria-hidden="true">&lsaquo;</span> Blog</a><?php if ($cats) : ?><span class="crumb-sep" aria-hidden="true">/</span><?php echo $cats[0][1] !== '' ? '<a class="crumb-chip" href="' . esc_url($cats[0][1]) . '">' . esc_html($cats[0][0]) . '</a>' : '<span class="crumb-chip">' . esc_html($cats[0][0]) . '</span>'; ?><?php endif; ?></nav>
     <h1 id="article-hero-title" data-reveal><?php echo esc_html(get_the_title($id)); ?></h1>
     <?php if ($excerpt) : ?><p class="article-intro" data-reveal><?php echo esc_html(wp_strip_all_tags($excerpt)); ?></p><?php endif; ?>
     <?php echo str_replace('%CLS%', 'is-hero', $byline_tpl); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>
+    <?php if (count($cats) > 1) : ?><ul class="article-cats" aria-label="Categories"><?php foreach (array_slice($cats, 1) as $ct) : ?><li><?php echo $ct[1] !== '' ? '<a class="tag-chip" href="' . esc_url($ct[1]) . '">' . esc_html($ct[0]) . '</a>' : '<span class="tag-chip">' . esc_html($ct[0]) . '</span>'; ?></li><?php endforeach; ?></ul><?php endif; ?>
+    <div class="article-ai" role="group" aria-label="Summarise this article"><span class="ai-label">Get summary on</span><?php foreach ($ai_links as $al) : ?><a class="ai-link" href="<?php echo esc_url($al[1]); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html($al[0]); ?><span class="sr-only"> (opens in a new tab)</span></a><?php endforeach; ?></div>
   </header>
   <?php if ($cover) : ?>
   <figure class="post-cover" id="article-cover" data-reveal><img src="<?php echo esc_url($cover); ?>" alt="<?php echo esc_attr(get_the_title($id)); ?>" loading="eager" fetchpriority="high" decoding="async"></figure>
@@ -132,6 +138,9 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
       <?php else : ?>
       <div class="article-empty"><p>Full article coming soon. Browse more <a href="<?php echo esc_url(home_url('/blog/')); ?>">insights</a>.</p></div>
       <?php endif; ?>
+    <?php if ($tag_list) : ?>
+    <nav class="article-tags" aria-label="Tags"><span class="tags-label">Tags</span><ul><?php foreach ($tag_list as $tg) : ?><li><?php echo $tg[1] !== '' ? '<a class="tag-chip" rel="tag" href="' . esc_url($tg[1]) . '">' . esc_html($tg[0]) . '</a>' : '<span class="tag-chip">' . esc_html($tg[0]) . '</span>'; ?></li><?php endforeach; ?></ul></nav>
+    <?php endif; ?>
     <?php if ($bio !== '') : ?>
     <aside class="article-author" aria-label="About the author">
       <?php if ($photo) : ?><img src="<?php echo esc_url($photo); ?>" alt="<?php echo esc_attr($author); ?>" class="author-photo"><?php else : ?><span class="wugweb-ph author-photo" aria-hidden="true"></span><?php endif; ?>
