@@ -309,9 +309,9 @@
         "bodySizeWide": "17px",
         "ledeSize": "17px",
         "ledeSizeWide": "18px",
-        "h1Size": "32px",
-        "h1SizeMid": "40px",
-        "h1SizeWide": "48px",
+        "titleSize": "32px",
+        "titleSizeMid": "40px",
+        "titleSizeWide": "48px",
         "lineHeight": "1.7"
       },
       "radius": {
