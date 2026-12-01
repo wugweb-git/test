@@ -272,6 +272,16 @@
       }
     },
     "custom": {
+      "article": {
+        "bodySize": "16px",
+        "bodySizeWide": "17px",
+        "ledeSize": "17px",
+        "ledeSizeWide": "18px",
+        "h1Size": "32px",
+        "h1SizeMid": "40px",
+        "h1SizeWide": "48px",
+        "lineHeight": "1.7"
+      },
       "radius": {
         "xs": "4px",
         "sm": "8px",
