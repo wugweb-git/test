@@ -148,16 +148,23 @@ add_action('init', function () {
 
 add_action('wp_head', function () { echo "<script>(function(){try{var n=performance.getEntriesByType('navigation')[0];if('scrollRestoration' in history){if(n&&n.type==='back_forward'){history.scrollRestoration='auto';}else{history.scrollRestoration='manual';if(!location.hash){window.scrollTo(0,0);}}}}catch(e){}})();</script>\n"; }, 1);
 
-/* Inter Tight (the only typeface) from Google Fonts, 400–800, swap while loading. */
-function wugweb_google_font_url() {
-    return 'https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap';
+/* Inter Tight (the only typeface), self-hosted variable woff2 (weights 100-900, swap). No third-party font request. */
+function wugweb_font_face_css() {
+    $u = get_theme_file_uri('assets/fonts/');
+    $latin = 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD';
+    $ext = 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF';
+    $face = function ($file, $style, $range) use ($u) {
+        return '@font-face{font-family:"Inter Tight";font-style:' . $style . ';font-weight:100 900;font-display:swap;src:url("' . esc_url($u . $file) . '") format("woff2");unicode-range:' . $range . '}';
+    };
+    return $face('inter-tight-normal-latin.woff2', 'normal', $latin) . $face('inter-tight-normal-latin-ext.woff2', 'normal', $ext) . $face('inter-tight-italic-latin.woff2', 'italic', $latin);
 }
-add_action('wp_enqueue_scripts', function () { wp_enqueue_style('wugweb-inter-tight', wugweb_google_font_url(), array(), null); }, 1);
-add_action('enqueue_block_editor_assets', function () { wp_enqueue_style('wugweb-inter-tight', wugweb_google_font_url(), array(), null); });
-add_filter('wp_resource_hints', function ($urls, $relation) {
-    if ($relation === 'preconnect') {
-        $urls[] = 'https://fonts.googleapis.com';
-        $urls[] = array('href' => 'https://fonts.gstatic.com', 'crossorigin' => 'anonymous');
-    }
-    return $urls;
-}, 10, 2);
+function wugweb_register_fonts() {
+    wp_register_style('wugweb-inter-tight', false, array(), null);
+    wp_add_inline_style('wugweb-inter-tight', wugweb_font_face_css());
+    wp_enqueue_style('wugweb-inter-tight');
+}
+add_action('wp_enqueue_scripts', 'wugweb_register_fonts', 1);
+add_action('enqueue_block_editor_assets', 'wugweb_register_fonts');
+add_action('wp_head', function () {
+    echo '<link rel="preload" href="' . esc_url(get_theme_file_uri('assets/fonts/inter-tight-normal-latin.woff2')) . '" as="font" type="font/woff2" crossorigin>' . "\n";
+}, 1);
