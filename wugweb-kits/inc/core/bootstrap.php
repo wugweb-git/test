@@ -56,6 +56,7 @@ add_action('wp_footer', function () {
     echo '<script>document.addEventListener("click",function(e){var t=e.target.closest("[data-copy-current-link]");if(t&&navigator.clipboard){navigator.clipboard.writeText(location.href);}});</script>';
 });
 require_once __DIR__ . '/includes/pwa-endpoints.php';
+require_once __DIR__ . '/includes/post-markdown.php';
 require_once __DIR__ . '/includes/block-bindings.php';
 require_once __DIR__ . '/includes/blog-display.php';
 require_once __DIR__ . '/includes/tool-chips.php';
