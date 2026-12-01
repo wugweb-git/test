@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wugweb/sticky-bar",
+  "version": "1.0.0",
+  "title": "Sticky mobile bar",
+  "category": "wugweb-layout",
+  "icon": "megaphone",
+  "description": "A one-line message and button pinned to the bottom of the screen on phones. Slides away while scrolling down, returns when scrolling up, and the reader can close it. Off until switched on.",
+  "keywords": ["sticky", "bottom bar", "mobile", "cta", "sale"],
+  "supports": { "html": false, "autoRegister": true, "anchor": true },
+  "attributes": {
+    "enabled": { "type": "boolean", "default": false },
+    "postsOnly": { "type": "boolean", "default": true },
+    "message": { "type": "string", "default": "" },
+    "buttonLabel": { "type": "string", "default": "" },
+    "buttonUrl": { "type": "string", "default": "" },
+    "startDate": { "type": "string", "default": "" },
+    "endDate": { "type": "string", "default": "" },
+    "showAfter": { "type": "integer", "default": 400 }
+  },
+  "render": "file:./render.php",
+  "style": "file:./style.css",
+  "viewScript": "file:./view.js",
+  "textdomain": "wugweb-kits"
+}

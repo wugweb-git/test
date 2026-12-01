@@ -36,3 +36,22 @@
     window.addEventListener('scroll', mark, { passive: true }); mark();
   }
 })();
+
+(function () {
+  // Code blocks: wrap each pre and add a Copy button; the pre is keyboard-scrollable.
+  document.querySelectorAll('.article-body pre').forEach(function (pre) {
+    if (pre.parentElement && pre.parentElement.classList.contains('code-wrap')) return;
+    pre.tabIndex = 0;
+    var w = document.createElement('div'); w.className = 'code-wrap';
+    pre.parentNode.insertBefore(w, pre); w.appendChild(pre);
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'code-copy'; b.textContent = 'Copy'; b.setAttribute('aria-label', 'Copy code');
+    b.addEventListener('click', function () {
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(pre.innerText).then(function () {
+        b.textContent = 'Copied'; b.setAttribute('aria-label', 'Code copied');
+        setTimeout(function () { b.textContent = 'Copy'; b.setAttribute('aria-label', 'Copy code'); }, 1500);
+      }).catch(function () {});
+    });
+    w.appendChild(b);
+  });
+})();

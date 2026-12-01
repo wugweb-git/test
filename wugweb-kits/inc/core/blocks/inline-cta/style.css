@@ -1,0 +1,17 @@
+.wugweb-inline-cta{display:flex;flex-direction:column;align-items:flex-start;gap:var(--gap-3);padding:var(--gap-6);border-radius:var(--radius-lg);border:var(--stroke-thin) solid var(--line);background:var(--color-surface-elevated);color:var(--fg)}
+.wugweb-inline-cta .inline-cta-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--gap-3);width:100%}
+.wugweb-inline-cta .inline-cta-logo{height:40px;width:auto;max-width:180px;object-fit:contain;object-position:left}
+.wugweb-inline-cta .inline-cta-chip{display:inline-flex;align-items:center;min-height:32px;padding:0 var(--gap-4);border-radius:var(--radius-full);background:color-mix(in srgb,currentColor 12%,transparent);font-size:var(--t-sm);font-weight:var(--font-weight-medium)}
+.wugweb-inline-cta :is(.inline-cta-title,.inline-cta-text){margin:0;max-width:56ch}
+.wugweb-inline-cta .inline-cta-title{font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);line-height:1.25}
+.wugweb-inline-cta .inline-cta-text{font-size:var(--fluid-body-md);line-height:1.6;color:var(--fg-muted)}
+.wugweb-inline-cta .inline-cta-btn{margin-top:var(--gap-2);text-decoration:none}
+.wugweb-inline-cta.is-tone-light{background:var(--neutral-1);border-color:transparent;color:var(--neutral-10)}
+.wugweb-inline-cta.is-tone-light .inline-cta-text{color:color-mix(in srgb,var(--neutral-10) 72%,transparent)}
+.wugweb-inline-cta.is-tone-yellow{background:var(--color-yellow);border-color:transparent;color:var(--neutral-10)}
+.wugweb-inline-cta.is-tone-yellow .inline-cta-text{color:color-mix(in srgb,var(--neutral-10) 78%,transparent)}
+:is(.is-tone-light,.is-tone-yellow).wugweb-inline-cta .inline-cta-btn{background:var(--neutral-10);color:var(--neutral-0,#fff);border-color:var(--neutral-10)}
+.wugweb-article-post .article-body .wugweb-inline-cta{margin:var(--gap-4) 0}
+.wugweb-article-post .article-body .wugweb-inline-cta .inline-cta-btn{text-decoration:none;color:var(--neutral-10)}
+.wugweb-article-post .article-body :is(.is-tone-light,.is-tone-yellow).wugweb-inline-cta .inline-cta-btn{color:var(--neutral-0,#fff)}
+.wugweb-inline-cta .inline-cta-btn:focus-visible{outline:2px solid currentColor;outline-offset:3px}

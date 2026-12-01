@@ -78,6 +78,8 @@ add_action('init', function () {
     register_block_style('core/group', array('name' => 'label', 'label' => 'Label'));
     foreach (array('primary' => 'Primary (yellow)', 'secondary' => 'Secondary', 'small' => 'Small') as $wb_n => $wb_l) { register_block_style('core/button', array('name' => $wb_n, 'label' => $wb_l)); }
     register_block_style('core/group', array('name' => 'surface', 'label' => 'Surface Card'));
+    register_block_style('core/table', array('name' => 'comparison', 'label' => 'Comparison'));
+    register_block_style('core/group', array('name' => 'callout', 'label' => 'Callout'));
     register_block_style('core/group', array('name' => 'pill-nav', 'label' => 'Morphing Pill Header'));
     register_block_pattern_category('wugweb-kits', array('label' => 'Wugweb Kits'));
 });

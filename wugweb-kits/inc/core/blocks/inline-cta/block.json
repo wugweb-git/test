@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wugweb/inline-cta",
+  "version": "1.0.0",
+  "title": "Inline CTA card",
+  "category": "wugweb-blog-work",
+  "icon": "megaphone",
+  "description": "A promo card for inside articles: logo, small chip, heading, short text and one button. Light, dark or yellow.",
+  "keywords": ["cta", "promo", "card", "banner", "action"],
+  "supports": { "html": false, "autoRegister": true, "anchor": true, "align": false, "spacing": { "margin": true } },
+  "attributes": {
+    "tone": { "type": "string", "enum": ["dark", "light", "yellow"], "default": "dark" },
+    "logoUrl": { "type": "string", "default": "" },
+    "logoAlt": { "type": "string", "default": "" },
+    "chip": { "type": "string", "default": "" },
+    "heading": { "type": "string", "default": "Talk to us about your project." },
+    "text": { "type": "string", "default": "Tell us what you are building and we will say how we would approach it." },
+    "buttonLabel": { "type": "string", "default": "Request a quote" },
+    "buttonUrl": { "type": "string", "default": "/contact-us/" }
+  },
+  "render": "file:./render.php",
+  "style": "file:./style.css",
+  "textdomain": "wugweb-kits"
+}
