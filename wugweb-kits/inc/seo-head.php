@@ -41,3 +41,17 @@ add_action('wp_head', function () {
 add_filter('pre_get_document_title', function ($t) { return is_post_type_archive('case_study') ? 'Our work: case studies | Wugweb' : $t; }, 30);
 add_filter('rank_math/frontend/title', function ($t) { return is_post_type_archive('case_study') ? 'Our work: case studies | Wugweb' : $t; }, 30);
 add_filter('rank_math/frontend/description', function ($d) { return is_post_type_archive('case_study') ? 'Wugweb case studies across strategy, brand, experience, engineering, growth and operations: the research, design and build behind each product and brand.' : $d; }, 30);
+
+/** Term archives: a sentence-case search title with the house separator. RankWeb's list view otherwise keeps WordPress's
+ *  own "Term – Wugweb", which carries an en dash. Category is articles, industry is case studies, discipline is both. */
+function wugweb_term_archive_title() {
+    if (!(is_category() || is_tag() || is_tax())) return '';
+    $t = get_queried_object();
+    if (!$t || empty($t->name)) return '';
+    $name = html_entity_decode($t->name, ENT_QUOTES);
+    $tail = array('category' => ' articles', 'discipline' => ': work and articles', 'industry' => ' case studies');
+    $base = $name . ($tail[$t->taxonomy] ?? '');
+    return mb_strlen($base . ' | Wugweb') <= 60 ? $base . ' | Wugweb' : $base;
+}
+add_filter('pre_get_document_title', function ($t) { $o = wugweb_term_archive_title(); return $o !== '' ? $o : $t; }, 40);
+add_filter('rank_math/frontend/title', function ($t) { $o = wugweb_term_archive_title(); return $o !== '' ? $o : $t; }, 40);

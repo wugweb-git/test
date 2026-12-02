@@ -29,7 +29,11 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
 
 - Impact page (live with the approved 29 Nov draft): Animal Writes traffic numbers need a source and dates before they go on the page; say whether Wugweb hosts the Nawabi Tails website; the directory tile shows 10,000+ (owner's figure) while animalwrites.in shows 7,564.
 
-- SEO pass (3 Dec): proposals in `case-study-drafts/site-seo-pass-2026-12-03.md` (titles, descriptions, home leftover blocks, sentence case, phrase owners). Keyword tools blocked: OpenSEO and OpenRush out of credits, Ahrefs plan insufficient, SE Ranking needs sign-in.
+- SEO pass (3 Dec): titles, descriptions, focus keywords, sentence-case headings and taxonomy meta applied on test; report in `case-study-drafts/site-seo-pass-2026-12-03.md`. Still open:
+  - /work/ H1 "What We've Built" sits in `templates/archive-case_study.html`, which has another session's uncommitted edits. Change it to "What we've built" once that lands.
+  - Home leftover block group (second H1 "Where Vision Meets Velocity", Strategy-default sections, six blog loops): owner decision.
+  - Term names in US spelling or title case (for example discipline "Data Visualization"): SCF term renames need a yes.
+  - Experience and Home body copy never says "UI/UX design services" or "UI/UX design agency" (keyphrase scores 68 and 67): content is the owner's.
 
 ## Deferred by the owner
 
