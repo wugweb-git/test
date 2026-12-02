@@ -1,9 +1,10 @@
 <?php
 /** Contact Form: the enquiry form and the office / how-we-collaborate sidebar (pages/contact-us.astro). Posts to admin-post.php, see includes/contact-submit.php. */
 $opt = wugweb_contact_options();
+$label = function ( $x ) { return str_replace( array( ' - ', '< 1 month' ), array( ' to ', 'under 1 month' ), $x ); }; // visible text only: stored values stay as they are
 $pillars = array(
 	'Strategy' => 'Product, Brand & Growth Architecture', 'Brand' => 'Identity Systems & Narrative Design', 'Experience' => 'UI/UX, Platforms & Design Systems',
-	'Engineering' => 'Web, App & Platform Modernization', 'Growth' => 'Martech, CRO & Performance', 'Operations' => 'Managed Support & Maintenance',
+	'Engineering' => 'Web, App & Platform Modernisation', 'Growth' => 'Martech, CRO & Performance', 'Operations' => 'Managed Support & Maintenance',
 );
 // A failed server check sends the visitor back with their answers (kept 15 minutes) and what to fix.
 $v = array( 'name' => '', 'company' => '', 'email' => '', 'phone' => '', 'topic' => '', 'budget' => '', 'timeline' => '', 'interests' => array(), 'newsletter' => false );
@@ -38,7 +39,7 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 <fieldset class="form-section"><legend class="section-title">02. Tell us about yourself</legend>
 <div class="inputs-row">
 <div class="field-group"><label for="cf-name">Your name <span aria-hidden="true">*</span></label><input type="text" id="cf-name" name="name" required autocomplete="name" placeholder="Jane Doe" value="<?php echo esc_attr( $v['name'] ); ?>"<?php echo $e( 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo $err( 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-<div class="field-group"><label for="cf-company">Company / organization</label><input type="text" id="cf-company" name="company" autocomplete="organization" placeholder="e.g. Acme Corp" value="<?php echo esc_attr( $v['company'] ); ?>"></div>
+<div class="field-group"><label for="cf-company">Company / organisation</label><input type="text" id="cf-company" name="company" autocomplete="organization" placeholder="e.g. Acme Corp" value="<?php echo esc_attr( $v['company'] ); ?>"></div>
 </div>
 <div class="inputs-row">
 <div class="field-group"><label for="cf-email">Work email <span aria-hidden="true">*</span></label><input type="email" id="cf-email" name="email" required autocomplete="email" placeholder="name@company.com" value="<?php echo esc_attr( $v['email'] ); ?>"<?php echo $e( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo $err( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
@@ -50,10 +51,10 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 
 <fieldset class="form-section"><legend class="section-title">04. Investment &amp; timeline</legend>
 <div class="range-group"><p class="group-label" id="cf-budget-l">Estimated budget</p><div class="chips-row" role="radiogroup" aria-labelledby="cf-budget-l">
-<?php foreach ( $opt['budget'] as $b ) : ?><label class="radio-chip"><input type="radio" name="budget" value="<?php echo esc_attr( $b ); ?>"<?php checked( $v['budget'], $b ); ?>><span><?php echo esc_html( $b ); ?></span></label><?php endforeach; ?>
+<?php foreach ( $opt['budget'] as $b ) : ?><label class="radio-chip"><input type="radio" name="budget" value="<?php echo esc_attr( $b ); ?>"<?php checked( $v['budget'], $b ); ?>><span><?php echo esc_html( $label( $b ) ); ?></span></label><?php endforeach; ?>
 </div></div>
 <div class="range-group"><p class="group-label" id="cf-timeline-l">Target timeline</p><div class="chips-row" role="radiogroup" aria-labelledby="cf-timeline-l">
-<?php foreach ( $opt['timeline'] as $t ) : ?><label class="radio-chip"><input type="radio" name="timeline" value="<?php echo esc_attr( $t ); ?>"<?php checked( $v['timeline'], $t ); ?>><span><?php echo esc_html( $t ); ?></span></label><?php endforeach; ?>
+<?php foreach ( $opt['timeline'] as $t ) : ?><label class="radio-chip"><input type="radio" name="timeline" value="<?php echo esc_attr( $t ); ?>"<?php checked( $v['timeline'], $t ); ?>><span><?php echo esc_html( $label( $t ) ); ?></span></label><?php endforeach; ?>
 </div></div></fieldset>
 
 <div class="form-footer">
@@ -69,7 +70,7 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 </div></div></div>
 <div class="info-card glass-panel"><h2 class="card-title">How we collaborate</h2><ol class="collab-steps">
 <li><span class="step-num">01</span><div><strong>Discovery &amp; alignment</strong><p>We reply within one business day and schedule a 30-minute strategy call.</p></div></li>
-<li><span class="step-num">02</span><div><strong>Tailored proposal</strong><p>Transparent scope, deliverables, timeline, and value-based pricing.</p></div></li>
+<li><span class="step-num">02</span><div><strong>Tailored proposal</strong><p>Transparent scope, deliverables, timeline and value-based pricing.</p></div></li>
 <li><span class="step-num">03</span><div><strong>Agile execution</strong><p>Dedicated squad, bi-weekly sprints, and direct Slack communication.</p></div></li>
 </ol></div>
 </aside></div></div>

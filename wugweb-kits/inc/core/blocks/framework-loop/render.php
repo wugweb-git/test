@@ -117,7 +117,7 @@ $loop_y = $H - 42;
 $loop_path = $has_loop ? 'M ' . $f($last['x']) . ' ' . $f($last['y'] + $HUB_R) . ' C ' . $f($last['x'] + 70) . ' ' . $f($loop_y) . ', ' . $f($back['x'] - 70) . ' ' . $f($loop_y) . ', ' . $f($back['x']) . ' ' . $f($back['y'] + $HUB_R) : '';
 
 $uid = wp_unique_id('pm-');
-$summary = $heading . ': ' . implode('; ', array_map(function ($p) { return $p['name'] . ': ' . implode(', ', $p['steps']); }, $phases));
+$summary = rtrim($heading, '.') . ': ' . implode('; ', array_map(function ($p) { return $p['name'] . ': ' . implode(', ', $p['steps']); }, $phases));
 
 $wrap_args = array('class' => 'process-map-section', 'data-scroll' => 'processmap', 'aria-labelledby' => 'process-map-section-title');
 if (empty($attributes['anchor'])) { $wrap_args['id'] = 'process-map-section'; }
