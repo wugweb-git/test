@@ -656,7 +656,7 @@ defined('ABSPATH') || exit;
     <section class="faq-section wrap" id="faq-section" aria-labelledby="faq-section-title">
       <div class="section-header">
         
-        <h2 data-reveal id="faq-section-title">Frequently Asked Questions</h2>
+        <h2 data-reveal id="faq-section-title">Frequently asked questions</h2>
       </div>
 
       <div class="faq-accordion" id="faq-accordion" data-reveal>

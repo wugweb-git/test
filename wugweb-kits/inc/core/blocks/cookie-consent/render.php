@@ -3,7 +3,7 @@
 defined('ABSPATH') || exit;
 $a = $attributes;
 $cats = (isset($a['cats']) && is_array($a['cats']) && count($a['cats']) === 3) ? $a['cats'] : array(
-    array('title' => 'Strictly Necessary', 'text' => ''), array('title' => 'Functional', 'text' => ''), array('title' => 'Analytics', 'text' => ''));
+    array('title' => 'Strictly necessary', 'text' => ''), array('title' => 'Functional', 'text' => ''), array('title' => 'Analytics', 'text' => ''));
 $e = function ($k) use ($a) { return esc_html((string) ($a[$k] ?? '')); };
 $policy = !empty($a['policyUrl']) ? '<a class="cookie-policy-link" href="' . esc_url($a['policyUrl']) . '">' . esc_html($a['policyLabel'] ?? 'Cookie Policy') . '</a>' : '';
 ?>

@@ -43,7 +43,7 @@
   "attributes": {
     "heading": {
       "type": "string",
-      "default": "Where Vision Meets Velocity"
+      "default": "Where vision meets velocity"
     },
     "buttonLabel": {
       "type": "string"

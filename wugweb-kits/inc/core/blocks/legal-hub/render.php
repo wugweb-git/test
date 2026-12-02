@@ -16,7 +16,7 @@ $nav = array('privacy-policy' => array('Privacy Policy', '/privacy-policy/'), 't
   <div class="legal-hub-grid">
     <nav class="legal-hub-nav" aria-label="Legal pages"><ul>
       <?php foreach ($nav as $slug => $n) : ?><li><a href="<?php echo esc_url(home_url($n[1])); ?>"<?php echo $slug === $active ? ' aria-current="page"' : ''; ?>><?php echo esc_html($n[0]); ?></a></li><?php endforeach; ?>
-      <li><button type="button" id="legal-cookie-settings-btn" class="legal-hub-action">Cookie Settings</button></li>
+      <li><button type="button" id="legal-cookie-settings-btn" class="legal-hub-action">Cookie settings</button></li>
     </ul></nav>
     <div class="legal-hub-content"><div class="legal legal-body"><?php echo $content; // phpcs:ignore WordPress.Security.EscapeOutput ?></div></div>
   </div>

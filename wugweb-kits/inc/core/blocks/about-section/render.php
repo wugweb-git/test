@@ -29,7 +29,7 @@ $culture = array('We Create Trust', 'We listen closely', 'We define your value',
 <section <?php echo get_block_wrapper_attributes(array('class' => 'wrap culture', 'id' => 'culture', 'data-scroll' => 'rise', 'aria-labelledby' => 'culture-title')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
   <div class="culture-head">
     <div>
-      <h2 data-reveal id="culture-title">Culture Reigns Supreme</h2>
+      <h2 data-reveal id="culture-title">Culture reigns supreme</h2>
       <p data-reveal>Establishing a robust foundational culture within our organisation is vital to Wugweb's long-term vision, growth, and success. We are driven by four core values: intimacy, transparency, urgency, and pivoting.</p>
     </div>
     <img class="culture-visual" src="<?php echo esc_url(wugweb_r2_url('assets/site/about/about-section-2.jpg')); ?>" alt="Wugweb team culture" loading="lazy" decoding="async">

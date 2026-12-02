@@ -24,8 +24,8 @@ $pl = array(); foreach (array_slice($posts, 0, 24) as $id) { $pl[wp_make_link_re
     <?php
     $col('01', 'Pages', $pages);
     $col('02', 'Services (' . count($svc) . ')', $svc);
-    $col('03', 'Case Studies (' . count($cs) . ')', $csl, '/work/', max(0, count($cs) - 24));
-    $col('04', 'Blog Posts (' . count($posts) . ')', $pl, '/blog/', max(0, count($posts) - 24));
+    $col('03', 'Case studies (' . count($cs) . ')', $csl, '/work/', max(0, count($cs) - 24));
+    $col('04', 'Blog posts (' . count($posts) . ')', $pl, '/blog/', max(0, count($posts) - 24));
     $col('05', 'Legal', $legal);
     ?>
   </div>

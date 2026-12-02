@@ -45,7 +45,7 @@
   "attributes": {
     "heading": {
       "type": "string",
-      "default": "Work that Leads with Clarity and Delivers with Impact"
+      "default": "Work that leads with clarity and delivers with impact"
     },
     "buttonLabel": {
       "type": "string",

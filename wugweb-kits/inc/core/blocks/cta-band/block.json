@@ -48,7 +48,7 @@
     },
     "heading": {
       "type": "string",
-      "default": "We speak your Industry's language."
+      "default": "We speak your industry's language."
     },
     "text": {
       "type": "string",
