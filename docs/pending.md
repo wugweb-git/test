@@ -30,7 +30,6 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
 - Impact page (live with the approved 29 Nov draft): Animal Writes traffic numbers need a source and dates before they go on the page; say whether Wugweb hosts the Nawabi Tails website; the directory tile shows 10,000+ (owner's figure) while animalwrites.in shows 7,564.
 
 - SEO pass (3 Dec): titles, descriptions, focus keywords, sentence-case headings and taxonomy meta applied on test; report in `case-study-drafts/site-seo-pass-2026-12-03.md`. Still open:
-  - /work/ H1 "What We've Built" sits in `templates/archive-case_study.html`, which has another session's uncommitted edits. Change it to "What we've built" once that lands.
   - Home leftover block group (second H1 "Where Vision Meets Velocity", Strategy-default sections, six blog loops): owner decision.
   - Term names in British spelling (3 Dec): Data Visualisation, Data Centralisation, Personalisation, Uncategorised. Slugs unchanged; "Google Merchant Center" kept as a product name.
   - Server `acf-json` differs from the repo in 19 files: SCF saves them there, so deploys leave them alone. Old PHP includes with no repo copy are still on the server (`inc/faq-field.php`, `inc/core/includes/post-types.php`, `page-schema.php`, `blog-schema.php` and others): check whether anything loads them before removing.
