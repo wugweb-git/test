@@ -20,5 +20,5 @@ $url = !empty($attributes['buttonUrl']) ? $attributes['buttonUrl'] : (get_post_t
     if ($disc === '') $disc = (string) get_post_meta($id, 'wugweb_cs_primary_discipline', true);
     $media = get_the_post_thumbnail_url($id, 'large') ?: (string) get_post_meta($id, 'wugweb_cs_cover_image', true);
     ?>
-<?php echo wugweb_work_card_html(array('url' => get_permalink($id), 'client' => $client . ' — ' . $disc, 'title' => get_the_title($id), 'media' => $media)); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- card helper escapes every value it prints ?>
+<?php echo wugweb_work_card_html(array('url' => get_permalink($id), 'client' => $client . ': ' . $disc, 'title' => get_the_title($id), 'media' => $media)); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- card helper escapes every value it prints ?>
 <?php endforeach; ?></ul></section>

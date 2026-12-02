@@ -1,5 +1,5 @@
 <?php
-/** Reviews Page — agency platforms, employee reviews, other recognition (footer/reviews.astro). Platform logos arrive later: grey placeholder. */
+/** Reviews Page: agency platforms, employee reviews, other recognition (footer/reviews.astro). Platform logos arrive later: grey placeholder. */
 defined('ABSPATH') || exit;
 $platforms = array(array('Clutch', 'https://clutch.co/profile/wugweb'), array('DesignRush', 'https://www.designrush.com/agency/profile/wugweb'), array('GoodFirms', 'https://www.goodfirms.co/company/wugweb'));
 ?>
@@ -7,7 +7,7 @@ $platforms = array(array('Clutch', 'https://clutch.co/profile/wugweb'), array('D
 <section class="wrap reviews-section" id="reviews-section" aria-labelledby="reviews-section-title">
   <div class="section-header">
     <h2 data-reveal id="reviews-section-title">Agency reviews</h2>
-    <p class="section-lead" data-reveal>Verified review platforms Wugweb is listed on. Ratings and counts live on each platform directly — visit the profile for the current number.</p>
+    <p class="section-lead" data-reveal>Verified review platforms Wugweb is listed on. Ratings and counts live on each platform directly. Visit the profile for the current number.</p>
   </div>
   <div class="platform-grid">
     <?php foreach ($platforms as $p) : ?>
@@ -17,12 +17,6 @@ $platforms = array(array('Clutch', 'https://clutch.co/profile/wugweb'), array('D
       <span class="platform-cta">View profile</span>
     </a>
     <?php endforeach; ?>
-  </div>
-</section>
-<section class="wrap reviews-section" id="reviews-section-3" aria-labelledby="reviews-section-3-title">
-  <div class="section-header">
-    <h2 data-reveal id="reviews-section-3-title">Employee reviews</h2>
-    <p class="section-lead" data-reveal>No verified employer-review platform profile (Glassdoor, AmbitionBox, etc.) is on record for Wugweb yet — this section is ready to go the moment there's a real, confirmed profile link to point at. Nothing is linked here to avoid guessing at a URL for a page like this.</p>
   </div>
 </section>
 <section class="wrap reviews-section" id="reviews-section-4" aria-labelledby="reviews-section-4-title">

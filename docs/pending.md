@@ -22,6 +22,10 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
 
 - Service page hero stats with no source on the page (from the 2026 services doc): Strategy 70%; Brand 306% and 71%; Experience $1→$100; Engineering 50ms; Growth 451% and 8%; Operations "0 unplanned downtime". Give a source for each, or take the stat off the page. Hero copy tidy (sentence-case tags, no Oxford commas, no dashes in related work and framework loop) done 2026-12-03.
 
+- About and /services counts disagree (deferred by the owner 2026-12-03): "112+ brands", "45+ industries", "Forty-four industries", "6+ years". Verified: 44 case studies; Industries page has 12 sector groups.
+- Contact form (Fluent Forms form 3): budget and timeline options use en dashes ("$5K – $15K", "1 – 3 months"). Changing option labels may change stored entry values; owner to decide.
+- FAQ answer "What makes your UI/UX design services stand out?" repeats "UI/UX design services" and uses US spellings (user-centered, personalize, optimize). Rewrite with the FAQ copy pass.
+
 ## Deferred by the owner
 
 Services tree audit, offline page font (`system-ui`), admin bar font, contact form mail setup beyond Fluent Forms, work-block GSAP animation, social disc positions (code defaults), PWA offline page.
