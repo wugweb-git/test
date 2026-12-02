@@ -23,13 +23,13 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
 - Service page hero stats with no source on the page (from the 2026 services doc): Strategy 70%; Brand 306% and 71%; Experience $1→$100; Engineering 50ms; Growth 451% and 8%; Operations "0 unplanned downtime". Give a source for each, or take the stat off the page. Hero copy tidy (sentence-case tags, no Oxford commas, no dashes in related work and framework loop) done 2026-12-03.
 
 - About and /services counts disagree (deferred by the owner 2026-12-03): "112+ brands", "45+ industries", "Forty-four industries", "6+ years". Verified: 44 case studies; Industries page has 12 sector groups.
-- Contact form (Fluent Forms form 3): budget and timeline options use en dashes ("$5K – $15K", "1 – 3 months"). Changing option labels may change stored entry values; owner to decide.
-- FAQ answer "What makes your UI/UX design services stand out?" repeats "UI/UX design services" and uses US spellings (user-centered, personalize, optimize). Rewrite with the FAQ copy pass.
 
 - From the 29 Nov page audit, owner decisions (3 Dec): Subscription FAQ says requests go "through your Wugweb workspace/client portal": does the portal exist? FAQ timelines "4 to 8 weeks" (brand) and "8 to 16 weeks" (web) need a yes. Contact budget is in dollars only: add INR? 404: three versions (pages 49, 64, theme 404.html); pick one. Industries: link each card to its tagged case studies; "Tobacco" under Consumer & Retail. Share image: Reviews, Contact error, 404s, Thank you, Cookie and Our work use the square icon; use the 1200 by 630 image. Terms: add a contents list.
 - SEO check (wugweb-seo, 3 Dec): Home has two H1 "Where Vision Meets Velocity" (the hero block and a core-block "Hero: Vision and Velocity" group lower on page 17): keep one. Home description is 127 characters (house range 140 to 160). twitter:image:alt missing on every page. /work/ has 8 of 35 images without width and height. Canonical www.wugweb.com and noindex are expected on staging.
 
 - Impact page (live with the approved 29 Nov draft): Animal Writes traffic numbers need a source and dates before they go on the page; say whether Wugweb hosts the Nawabi Tails website; the directory tile shows 10,000+ (owner's figure) while animalwrites.in shows 7,564.
+
+- SEO pass (3 Dec): proposals in `case-study-drafts/site-seo-pass-2026-12-03.md` (titles, descriptions, home leftover blocks, sentence case, phrase owners). Keyword tools blocked: OpenSEO and OpenRush out of credits, Ahrefs plan insufficient, SE Ranking needs sign-in.
 
 ## Deferred by the owner
 
