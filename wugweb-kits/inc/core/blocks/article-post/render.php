@@ -65,19 +65,28 @@ $title_enc = rawurlencode(wp_strip_all_tags(get_the_title($id)));
 $icons = array(
   'X' => '<path d="M17.5 3h3.1l-6.8 7.7L21.8 21h-6.3l-4.9-6.4L5 21H1.9l7.2-8.3L1.5 3h6.4l4.4 5.9L17.5 3Zm-1.1 16.2h1.7L6.9 4.7H5.1l11.3 14.5Z"/>',
   'LinkedIn' => '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5Z"/>',
+  'WhatsApp' => '<path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.3l-.3-.2-2.9.8.8-2.8-.2-.3A8.2 8.2 0 0 1 12 3.8Zm-3 3.7c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4l-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.6.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-2c-.2-.5-.4-.4-.6-.4Z"/>',
   'Facebook' => '<path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.7V13h2.7v8h3.1Z"/>',
 );
 $share = array(
   array('Share on X', 'https://twitter.com/intent/tweet?url=' . rawurlencode($permalink) . '&text=' . $title_enc, 'X'),
   array('Share on LinkedIn', 'https://www.linkedin.com/sharing/share-offsite/?url=' . rawurlencode($permalink), 'LinkedIn'),
   array('Share on Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' . rawurlencode($permalink), 'Facebook'),
+  array('Share on WhatsApp', 'https://wa.me/?text=' . $title_enc . '%20' . rawurlencode($permalink), 'WhatsApp'),
 );
 $ai_prompt = rawurlencode('Summarise the article at ' . $permalink . ' in five short bullet points and name its main conclusion.');
 $ai_links = array(
-  array('ChatGPT', 'https://chatgpt.com/?q=' . $ai_prompt),
-  array('Perplexity', 'https://www.perplexity.ai/search?q=' . $ai_prompt),
-  array('Claude', 'https://claude.ai/new?q=' . $ai_prompt),
+  array('ChatGPT', 'https://chatgpt.com/?q=' . $ai_prompt, 'chatgpt'),
+  array('Perplexity', 'https://www.perplexity.ai/search?q=' . $ai_prompt, 'perplexity'),
+  array('Claude', 'https://claude.ai/new?q=' . $ai_prompt, 'claude'),
 );
+$ai_icons = array(
+  'chatgpt' => '<path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9L12 3z"/><path d="M12 3v7.5m0 0l7.8-3m-7.8 3L4.2 7.5m7.8 3V21"/>',
+  'perplexity' => '<path d="M12 2v20M4 6l16 12M20 6L4 18M3 12h18"/>',
+  'claude' => '<path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/>',
+  'md' => '<rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M6 15V9l3 3.5L12 9v6M16.5 9v6m0 0l-2-2m2 2l2-2"/>',
+);
+$ai_svg = function($k) use ($ai_icons){ return isset($ai_icons[$k]) ? '<svg class="ai-ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . $ai_icons[$k] . '</svg>' : ''; };
 $cats = array();
 foreach ((array) get_the_category($id) as $c) { if (strtolower($c->name) !== 'uncategorized') { $cats[] = array($c->name, get_category_link($c)); } }
 if (!$cats && $f['category']) { $cats[] = array($f['category'], ''); }
@@ -100,7 +109,7 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
 <?php ob_start(); ?>
     <div class="article-byline %CLS%">
       <?php if ($author) : ?><<?php echo $uid ? 'a href="' . esc_url(get_author_posts_url($uid)) . '"' : 'div'; ?> class="byline-card byline-author"><?php if ($photo) : ?><img src="<?php echo esc_url($photo); ?>" alt="" class="meta-avatar" width="94" height="94"><?php else : ?><span class="wugweb-ph meta-avatar" aria-hidden="true"></span><?php endif; ?><div class="byline-text"><p class="byline-main"><?php echo esc_html($author); ?></p><?php if ($role !== '') : ?><p class="byline-sub"><?php echo esc_html($role); ?></p><?php endif; ?></div></<?php echo $uid ? 'a' : 'div'; ?>><?php endif; ?>
-      <div class="byline-card byline-date"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><time datetime="<?php echo esc_attr(get_the_date('c', $id)); ?>"><?php echo esc_html(wugweb_post_date_label($id)); ?></time><span class="byline-read"><span class="byline-dot" aria-hidden="true">&middot;</span><?php echo esc_html($read_min . ' min read'); ?></span></div>
+      <div class="byline-card byline-date"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><time datetime="<?php echo esc_attr(get_the_date('c', $id)); ?>"><?php echo esc_html(wugweb_post_date_label($id)); ?></time><span class="byline-read"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><?php echo esc_html($read_min . ' min read'); ?></span></div>
     </div>
 <?php $byline_tpl = ob_get_clean(); ?>
 <div <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
@@ -113,7 +122,7 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
     <?php if ($excerpt) : ?><p class="article-intro" data-reveal><?php echo esc_html(wp_strip_all_tags($excerpt)); ?></p><?php endif; ?>
     <?php echo str_replace('%CLS%', 'is-hero', $byline_tpl); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>
     <?php if (count($cats) > 1) : ?><ul class="article-cats" aria-label="Categories"><?php foreach (array_slice($cats, 1) as $ct) : ?><li><?php echo $ct[1] !== '' ? '<a class="tag-chip" href="' . esc_url($ct[1]) . '">' . esc_html($ct[0]) . '</a>' : '<span class="tag-chip">' . esc_html($ct[0]) . '</span>'; ?></li><?php endforeach; ?></ul><?php endif; ?>
-    <div class="article-ai" role="group" aria-label="Summarise this article"><span class="ai-label">Get summary on</span><?php foreach ($ai_links as $al) : ?><a class="ai-link" href="<?php echo esc_url($al[1]); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html($al[0]); ?><span class="sr-only"> (opens in a new tab)</span></a><?php endforeach; ?><a class="ai-link ai-md" href="<?php echo esc_url(wugweb_post_markdown_url($id)); ?>" type="text/markdown">View as Markdown</a></div>
+    <div class="article-ai" role="group" aria-label="Summarise this article"><span class="ai-label">Get summary on</span><?php foreach ($ai_links as $al) : ?><a class="ai-link" href="<?php echo esc_url($al[1]); ?>" target="_blank" rel="noopener noreferrer"><?php echo $ai_svg($al[2]); // phpcs:ignore WordPress.Security.EscapeOutput ?><?php echo esc_html($al[0]); ?><span class="sr-only"> (opens in a new tab)</span></a><?php endforeach; ?><a class="ai-link ai-md" href="<?php echo esc_url(wugweb_post_markdown_url($id)); ?>" type="text/markdown"><?php echo $ai_svg('md'); // phpcs:ignore WordPress.Security.EscapeOutput ?>View as Markdown</a></div>
   </header>
   <?php if ($cover) : ?>
   <figure class="post-cover" id="article-cover" data-reveal><img src="<?php echo esc_url($cover); ?>" alt="<?php echo esc_attr(get_the_title($id)); ?>" loading="eager" fetchpriority="high" decoding="async"></figure>
@@ -127,6 +136,7 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
       </ol></details></nav>
       <?php endif; ?>
       <div class="rail-share" role="group" aria-label="Share this article"><span class="share-label">Share</span><div class="share-links">
+        <button type="button" class="share-native" data-share-url="<?php echo esc_url($permalink); ?>" data-share-title="<?php echo esc_attr(get_the_title($id)); ?>"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button>
         <?php foreach ($share as $l) : ?><a href="<?php echo esc_url($l[1]); ?>" target="_blank" rel="noopener noreferrer" class="share-link" aria-label="<?php echo esc_attr($l[0]); ?>"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><?php echo $icons[$l[2]]; // phpcs:ignore WordPress.Security.EscapeOutput ?></svg></a><?php endforeach; ?>
         <button type="button" class="share-link" data-copy-link="<?php echo esc_url($permalink); ?>" aria-label="Copy link"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3A5 5 0 0 0 11 21.1l1.7-1.7"/></svg></button>
       </div></div>

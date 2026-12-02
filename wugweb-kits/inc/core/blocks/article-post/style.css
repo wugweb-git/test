@@ -433,11 +433,13 @@
 /* Focus ring + shared chip style live in wugweb-blocks.css */
 
 /* Chips (breadcrumb category, extra categories, foot tags), one shape. */
-.wugweb-article-post :is(.crumb-chip,.tag-chip){display:inline-flex;align-items:center;min-height:32px;padding:0 var(--gap-3);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-full);background:transparent;color:var(--fg);font-size:var(--t-sm);line-height:1;text-decoration:none;transition:background var(--duration-fast,.2s) var(--easing-out,ease-out),border-color var(--duration-fast,.2s) var(--easing-out,ease-out)}
-.wugweb-article-post :is(a.crumb-chip,a.tag-chip):hover{background:var(--color-surface-elevated);border-color:var(--fg-muted)}
-.wugweb-article-post :is(a.crumb-chip,a.tag-chip):focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
-@media (pointer:coarse){.wugweb-article-post :is(a.crumb-chip,a.tag-chip){min-height:44px}}
-.wugweb-article-post .article-crumbs .crumb-chip{color:var(--fg)}
+.wugweb-article-post .tag-chip{display:inline-flex;align-items:center;min-height:32px;padding:0 var(--gap-3);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-full);background:transparent;color:var(--fg);font-size:var(--t-sm);line-height:1;text-decoration:none;transition:background var(--duration-fast,.2s) var(--easing-out,ease-out),border-color var(--duration-fast,.2s) var(--easing-out,ease-out)}
+.wugweb-article-post a.tag-chip:hover{background:var(--color-surface-elevated);border-color:var(--fg-muted)}
+.wugweb-article-post a.tag-chip:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
+@media (pointer:coarse){.wugweb-article-post a.tag-chip{min-height:44px}}
+.wugweb-article-post .article-crumbs .crumb-chip{display:inline-flex;align-items:center;min-height:24px;padding:0;border:0;background:none;color:var(--fg-muted);font-size:inherit}
+.wugweb-article-post .article-crumbs a.crumb-chip:hover{color:var(--fg)}
+.wugweb-article-post .article-crumbs .crumb-sep{display:inline}
 .wugweb-article-post .article-cats,.wugweb-article-post .article-tags ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--gap-2)}
 .wugweb-article-post .article-cats{margin-top:var(--gap-4)}
 
@@ -453,6 +455,8 @@
 .wugweb-article-post .article-ai{display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-2) var(--gap-3);margin-top:var(--gap-5);padding-top:var(--gap-4);border-top:var(--stroke-thin) solid var(--line);max-width:720px}
 .wugweb-article-post .ai-label{font-size:var(--t-sm);color:var(--fg-muted)}
 .wugweb-article-post .ai-link{display:inline-flex;align-items:center;min-height:36px;padding:0 var(--gap-4);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-full);color:var(--fg);font-size:var(--t-sm);text-decoration:none;transition:background var(--duration-fast,.2s) var(--easing-out,ease-out),border-color var(--duration-fast,.2s) var(--easing-out,ease-out)}
+.wugweb-article-post .ai-link{gap:var(--gap-2)}
+.wugweb-article-post .ai-ico{flex:none;width:16px;height:16px}
 .wugweb-article-post .ai-link:hover{background:var(--color-surface-elevated);border-color:var(--fg-muted)}
 .wugweb-article-post .ai-link:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
 @media (pointer:coarse){.wugweb-article-post .ai-link{min-height:44px}}
@@ -473,3 +477,8 @@
 .wugweb-article-post .byline-date time{white-space:nowrap}
 .article-byline.is-rail .byline-dot{display:none}
 .article-byline.is-rail .byline-read{flex-basis:100%}
+
+.share-native{display:inline-flex;align-items:center;gap:var(--gap-2);min-height:var(--share-btn);padding:0 var(--gap-4);border-radius:var(--radius-full);border:var(--stroke-thin) solid var(--line-strong);background:transparent;color:var(--fg);font:inherit;font-size:var(--t-sm);cursor:pointer}
+.share-native:hover{border-color:var(--fg-muted);background:var(--color-surface-elevated)}
+.share-native:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
+.rail-share .share-links{flex-wrap:wrap}
