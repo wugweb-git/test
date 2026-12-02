@@ -42,7 +42,7 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 </div>
 <div class="inputs-row">
 <div class="field-group"><label for="cf-email">Work email <span aria-hidden="true">*</span></label><input type="email" id="cf-email" name="email" required autocomplete="email" placeholder="name@company.com" value="<?php echo esc_attr( $v['email'] ); ?>"<?php echo $e( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo $err( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-<div class="field-group"><label for="cf-phone">Phone number</label><input type="tel" id="cf-phone" name="phone" autocomplete="tel" placeholder="+1 555 000 0000" value="<?php echo esc_attr( $v['phone'] ); ?>"></div>
+<div class="field-group"><label for="cf-phone">Phone number</label><input type="tel" id="cf-phone" name="phone" autocomplete="tel" placeholder="+91 98765 43210" value="<?php echo esc_attr( $v['phone'] ); ?>"></div>
 </div></fieldset>
 
 <fieldset class="form-section"><legend class="section-title">03. Project details &amp; goals</legend>
@@ -64,11 +64,11 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 
 <aside class="sidebar-cards" aria-label="Offices and how we work">
 <div class="info-card glass-panel"><h2 class="card-title">Our offices</h2><div class="info-list"><div class="info-addresses">
-<div class="info-item"><span class="item-label">India office</span><a href="<?php echo esc_url( $map( 'Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B, Noida, UP - 201301' ) ); ?>" target="_blank" rel="noopener noreferrer" class="item-value item-value-linked"><?php echo $pin; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B, Noida, UP - 201301</a></div>
+<div class="info-item"><span class="item-label">India office</span><a href="<?php echo esc_url( $map( 'Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B, Noida, UP 201301' ) ); ?>" target="_blank" rel="noopener noreferrer" class="item-value item-value-linked"><?php echo $pin; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B, Noida, UP 201301</a></div>
 <div class="info-item"><span class="item-label">UAE presence</span><a href="<?php echo esc_url( $map( 'Dubai Silicon Oasis, DTEC Campus, Dubai, UAE' ) ); ?>" target="_blank" rel="noopener noreferrer" class="item-value item-value-linked"><?php echo $pin; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>Dubai Silicon Oasis, DTEC Campus, Dubai, UAE</a></div>
 </div></div></div>
 <div class="info-card glass-panel"><h2 class="card-title">How we collaborate</h2><ol class="collab-steps">
-<li><span class="step-num">01</span><div><strong>Discovery &amp; alignment</strong><p>We review your enquiry within 24h and schedule a 30-min strategy call.</p></div></li>
+<li><span class="step-num">01</span><div><strong>Discovery &amp; alignment</strong><p>We reply within one business day and schedule a 30-minute strategy call.</p></div></li>
 <li><span class="step-num">02</span><div><strong>Tailored proposal</strong><p>Transparent scope, deliverables, timeline, and value-based pricing.</p></div></li>
 <li><span class="step-num">03</span><div><strong>Agile execution</strong><p>Dedicated squad, bi-weekly sprints, and direct Slack communication.</p></div></li>
 </ol></div>

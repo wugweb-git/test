@@ -25,7 +25,7 @@ defined('ABSPATH') || exit;
         </div>
 
         <div class="hero-actions" data-reveal>
-          <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid trigger-checkout">Start subscription</a>
+          <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid trigger-checkout">Request a subscription</a>
           <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-ghost">Talk to us</a>
         </div>
       </div>
@@ -518,7 +518,7 @@ defined('ABSPATH') || exit;
             <span class="accordion-icon">+</span>
           </button>
           <div class="accordion-panel">
-            <p>High-security portal systems or global database systems requiring custom compliance certification are sized as fixed-scope architectures.</p>
+            <p>High-security portal systems or global database systems requiring custom compliance certification are sized as fixed-scope projects.</p>
           </div>
         </div>
 
@@ -558,7 +558,7 @@ defined('ABSPATH') || exit;
             <span class="accordion-icon">+</span>
           </button>
           <div class="accordion-panel">
-            <p>High-end multimedia video shoots or large external advertising layouts with strict deadlines fit project pricing architectures.</p>
+            <p>Video shoots or large advertising layouts with strict deadlines are priced as projects.</p>
           </div>
         </div>
 
@@ -619,7 +619,7 @@ defined('ABSPATH') || exit;
         </ul>
 
         <div class="pricing-cta-box">
-          <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid trigger-checkout">Start subscription</a>
+          <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid trigger-checkout">Request a subscription</a>
           <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-ghost">Talk to us</a>
         </div>
 
@@ -788,7 +788,7 @@ defined('ABSPATH') || exit;
         <h2 id="final-cta-title">Keep your digital work moving.</h2>
         <p>A senior team across strategy, design, technology and growth — available when you need it.</p>
         <div class="final-actions">
-          <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid trigger-checkout">Start subscription</a>
+          <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid trigger-checkout">Request a subscription</a>
           <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-ghost">Talk to us</a>
         </div>
       </div>

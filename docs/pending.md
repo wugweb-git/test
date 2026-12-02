@@ -26,6 +26,9 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
 - Contact form (Fluent Forms form 3): budget and timeline options use en dashes ("$5K – $15K", "1 – 3 months"). Changing option labels may change stored entry values; owner to decide.
 - FAQ answer "What makes your UI/UX design services stand out?" repeats "UI/UX design services" and uses US spellings (user-centered, personalize, optimize). Rewrite with the FAQ copy pass.
 
+- From the 29 Nov page audit, owner decisions (3 Dec): Subscription FAQ says requests go "through your Wugweb workspace/client portal": does the portal exist? FAQ timelines "4 to 8 weeks" (brand) and "8 to 16 weeks" (web) need a yes. Contact budget is in dollars only: add INR? 404: three versions (pages 49, 64, theme 404.html); pick one. Industries: link each card to its tagged case studies; "Tobacco" under Consumer & Retail. Share image: Reviews, Contact error, 404s, Thank you, Cookie and Our work use the square icon; use the 1200 by 630 image. Terms: add a contents list.
+- SEO check (wugweb-seo, 3 Dec): Home has two H1 "Where Vision Meets Velocity" (the hero block and a core-block "Hero: Vision and Velocity" group lower on page 17): keep one. Home description is 127 characters (house range 140 to 160). twitter:image:alt missing on every page. /work/ has 8 of 35 images without width and height. Canonical www.wugweb.com and noindex are expected on staging.
+
 ## Deferred by the owner
 
 Services tree audit, offline page font (`system-ui`), admin bar font, contact form mail setup beyond Fluent Forms, work-block GSAP animation, social disc positions (code defaults), PWA offline page.
