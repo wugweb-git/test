@@ -281,6 +281,20 @@ add_filter('rank_math/json_ld', function ($data) {
     $data = wugweb_seo_clean(wugweb_seo_merge($data, wugweb_seo_entities()));
     return wugweb_seo_origin() !== '' ? wugweb_seo_deep($data) : $data;
 }, 99);
+// RankWeb (priority 999) rebuilds a post's main node as Article with the organisation as author. Blog posts carry
+// BlogPosting with a Person author (wugweb-seo rule), so set both after it, on posts only.
+add_filter('rank_math/json_ld', function ($data) {
+    if (is_admin() || !is_array($data) || !is_singular('post')) return $data;
+    $id = get_queried_object_id(); $url = get_permalink($id);
+    $o = wugweb_seo_origin(); $ids = array($url . '#article'); if ($o !== '') $ids[] = wugweb_seo_url($url) . '#article';
+    $name = get_the_author_meta('display_name', get_post_field('post_author', $id));
+    foreach ($data as $k => $n) {
+        if (!is_array($n) || !in_array($n['@id'] ?? '', $ids, true)) continue;
+        $data[$k]['@type'] = 'BlogPosting';
+        if ($name) $data[$k]['author'] = array('@type' => 'Person', 'name' => $name, 'url' => $o !== '' ? $o . '/about/' : home_url('/about/'));
+    }
+    return $data;
+}, 1001);
 // Rank Math inactive: the same entities as one @graph (never alongside Rank Math's).
 add_action('wp_head', function () {
     if (is_admin() || wugweb_rank_math_active()) return;
