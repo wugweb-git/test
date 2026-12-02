@@ -95,7 +95,7 @@ add_action('init', function () {
         'core/columns'   => array('rising' => 'Rising folders', 'joined' => 'Joined with plus'),
         'core/cover'     => array('tile' => 'Rounded tile'),
         'core/button'    => array('icon-pill' => 'Pill with icon'),
-        'core/group'     => array('bento' => 'Bento grid', 'scroll-row' => 'Scroll row', 'link-card' => 'External link card', 'metric' => 'Metric tile', 'stat-card' => 'Number card', 'value-card' => 'Value card', 'cta-split' => 'CTA split card', 'notched' => 'Notched tile', 'pinned-row' => 'Pinned cards', 'folder' => 'Folder card', 'swatches' => 'Color swatches', 'glass' => 'Glass bar', 'layered' => 'Text over image', 'tile-yellow' => 'Yellow tile', 'tile-dark' => 'Dark tile', 'tile-logo' => 'Logo tile'),
+        'core/group'     => array('bento' => 'Bento grid', 'scroll-row' => 'Scroll row', 'link-card' => 'External link card', 'metric' => 'Metric tile', 'stat-card' => 'Number card, dark', 'value-card' => 'Value card, dark', 'cta-split' => 'CTA split card', 'notched' => 'Notched tile', 'pinned-row' => 'Pinned cards', 'folder' => 'Folder card', 'swatches' => 'Color swatches', 'glass' => 'Glass bar', 'layered' => 'Text over image', 'tile-yellow' => 'Yellow tile', 'tile-dark' => 'Dark tile', 'tile-logo' => 'Logo tile'),
         'core/heading'   => array('counter' => 'Count-up number', 'spread' => 'Spread words'),
         'core/paragraph' => array('counter' => 'Count-up number', 'chip' => 'Chip'),
     ) as $wb_blk => $wb_styles) {

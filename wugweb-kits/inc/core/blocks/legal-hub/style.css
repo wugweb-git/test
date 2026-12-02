@@ -120,7 +120,7 @@
     padding-block: 0;
   }
 
-.legal{max-width:800px}
+.legal,.legal.legal-body{max-width:720px}
 
 /* Legal body = PortableTextRenderer styling on core blocks */
 .legal-body{display:flex;flex-direction:column;gap:var(--gap-6);color:var(--color-text-secondary);line-height:var(--core-line-height-relaxed,1.7);font-size:var(--fluid-body-md);width:100%;max-width:100%}

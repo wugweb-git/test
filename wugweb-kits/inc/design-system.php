@@ -10,5 +10,5 @@ add_action('enqueue_block_editor_assets', function () {
 add_action('init', function () {
     register_block_style('core/quote', array('name' => 'wugweb-ash-quote', 'label' => 'Wugweb Ash Quote'));
     register_block_style('core/details', array('name' => 'wugweb-details', 'label' => 'Wugweb Details'));
-    register_block_style('core/table', array('name' => 'wugweb-table', 'label' => 'Wugweb Table'));
+    /* 'Wugweb Table' removed from the picker 2026-12-03: it matched the default table look and no content used it. Its CSS stays. */
 });
