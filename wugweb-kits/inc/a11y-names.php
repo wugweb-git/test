@@ -4,7 +4,8 @@
  * Every wugweb/* block gets an `a11yLabel` attribute (sidebar via supports.autoRegister). On render, each landmark-capable element
  * (section, aside, nav, form, article) that has no name gets one: aria-labelledby its own heading (heading ids made unique),
  * else a plain-English aria-label (block-level a11yLabel first, then a per-type default). Plain div/span never get aria-label.
- * The header and footer template parts get "Site header" / "Site footer" and stay the page's single banner / contentinfo.
+ * The header template part gets "Site header" and stays the page's single banner. The footer template part renders as a div
+ * (it also holds the industries, blog and CTA bands); the one contentinfo is <footer class="site-footer"> in parts/footer.html.
  */
 defined('ABSPATH') || exit;
 
