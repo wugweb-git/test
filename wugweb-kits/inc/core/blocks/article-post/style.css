@@ -452,14 +452,6 @@
 .wugweb-article-post .tags-label{font-size:var(--t-sm);color:var(--fg-muted)}
 
 /* Get summary on: ChatGPT / Perplexity / Claude. */
-.wugweb-article-post .article-ai{display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-2) var(--gap-3);margin-top:var(--gap-5);padding-top:var(--gap-4);border-top:var(--stroke-thin) solid var(--line);max-width:720px}
-.wugweb-article-post .ai-label{font-size:var(--t-sm);color:var(--fg-muted)}
-.wugweb-article-post .ai-link{display:inline-flex;align-items:center;min-height:36px;padding:0 var(--gap-4);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-full);color:var(--fg);font-size:var(--t-sm);text-decoration:none;transition:background var(--duration-fast,.2s) var(--easing-out,ease-out),border-color var(--duration-fast,.2s) var(--easing-out,ease-out)}
-.wugweb-article-post .ai-link{gap:var(--gap-2)}
-.wugweb-article-post .ai-ico{flex:none;width:16px;height:16px}
-.wugweb-article-post .ai-link:hover{background:var(--color-surface-elevated);border-color:var(--fg-muted)}
-.wugweb-article-post .ai-link:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
-@media (pointer:coarse){.wugweb-article-post .ai-link{min-height:44px}}
 
 /* Code blocks: dark card, scrolls sideways, copy button (view.js wraps each pre). */
 .wugweb-article-post .article-body pre{margin:0;padding:var(--gap-5);background:var(--color-surface-elevated);color:var(--fg);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-md);overflow-x:auto;font-size:var(--t-sm);line-height:1.6;tab-size:2;white-space:pre}
@@ -482,3 +474,8 @@
 .share-native:hover{border-color:var(--fg-muted);background:var(--color-surface-elevated)}
 .share-native:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
 .rail-share .share-links{flex-wrap:wrap}
+
+.share-native{border-radius:10px}
+.rail-share .share-links{gap:var(--gap-2)}
+.rail-share .share-native{flex:1 0 100%;justify-content:center}
+.rail-share .share-link{width:38px;height:38px;border-radius:10px}

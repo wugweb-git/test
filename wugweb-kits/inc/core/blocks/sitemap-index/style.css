@@ -1,4 +1,4 @@
-  .sitemap { padding-block: var(--space-section-lg); }
+  .sitemap {  }
   .static-head h1 { font-size: var(--t-h2); margin-top: var(--gap-4); max-width: 18ch; }
   .static-lede { margin-top: var(--gap-5); max-width: 55ch; color: var(--fg-muted); font-size: var(--t-l); line-height: var(--lh-l); }
   .sitemap-grid { display: grid; gap: var(--gap-8); margin-top: var(--space-section-lg); border-top: var(--stroke-thin) solid var(--line); padding-top: var(--space-section-md); }

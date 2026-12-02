@@ -1,4 +1,4 @@
-.work-grid-section { padding-block: var(--space-section-md) var(--space-section-xl); border-top: var(--stroke-thin) solid var(--line); }
+.work-grid-section { padding-block: var(--space-section-md) var(--space-section-xl);  }
   .work-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap-6); }
   @media (min-width: 768px) { .work-grid { grid-template-columns: repeat(2, 1fr); } }
 
@@ -63,3 +63,13 @@
 
 .work-grid img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform var(--duration-xslow) cubic-bezier(0.16, 1, 0.3, 1)}
 .work-grid a:hover img{transform:scale(1.04)}
+
+/* Portfolio Card block loads the home card sheet (work-card.css); the /work/ list keeps its own spacing. */
+.work-grid-section .work-client{margin-top:0}
+.work-grid-section .work-search{display:flex;align-items:center;gap:var(--gap-2);max-width:360px;margin:var(--gap-4) 0 0;padding:var(--gap-2) 0;border-bottom:var(--stroke-thin) solid var(--line-strong);color:var(--fg-muted)}
+.work-grid-section .work-search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--fg);font:inherit;font-size:var(--fluid-body-md)}
+.work-grid-section .work-status{margin:var(--gap-3) 0 0;font-size:var(--t-sm);color:var(--fg-muted)}
+.work-grid-section .work-status:empty{display:none}
+.work-grid-section .work-empty{display:flex;flex-direction:column;align-items:flex-start;gap:var(--gap-4);padding:var(--gap-10) 0;color:var(--fg-muted)}
+.work-grid-section .work-empty[hidden]{display:none}
+.work-grid-section .work-empty p{margin:0;font-size:var(--fluid-body-lg)}

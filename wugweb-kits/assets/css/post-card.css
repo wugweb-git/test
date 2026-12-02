@@ -155,8 +155,8 @@
 
 /* Category chip overlaid on the thumbnail (top-left). Cards are one link, so the chip is a label, not a nested anchor. */
 .pc-thumb-wrap,.featured-visual{position:relative}
-.pc-chip{position:absolute;top:var(--gap-3);left:var(--gap-3);z-index:2;display:inline-flex;align-items:center;max-width:calc(100% - var(--gap-6));padding:var(--gap-1) var(--gap-3);border-radius:var(--radius-full);background:color-mix(in srgb,var(--neutral-10) 62%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:var(--stroke-thin) solid var(--line-strong);color:var(--fg);font-family:var(--font-body);font-size:var(--fluid-label);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.post-card:hover .pc-chip,.featured-card:hover .pc-chip,.post-card:focus-visible .pc-chip{background:color-mix(in srgb,var(--neutral-10) 78%,transparent)}
+.pc-chip{position:absolute;top:var(--gap-3);left:var(--gap-3);z-index:2;display:inline-flex;align-items:center;max-width:calc(100% - var(--gap-6));padding:var(--gap-1) var(--gap-2);border-radius:var(--radius-full);background:rgb(255 255 255 / .06);-webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2);border:var(--stroke-thin) solid color-mix(in srgb,var(--card-accent,var(--color-accent-primary)) 60%,transparent);color:var(--neutral-0);text-shadow:0 1px 2px rgb(0 0 0 / .55);font-family:var(--font-body);font-size:var(--fluid-label);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.post-card:hover .pc-chip,.featured-card:hover .pc-chip,.post-card:focus-visible .pc-chip{background:rgb(255 255 255 / .12)}
 .pc-thumb-wrap:has(.pc-chip) .pc-dot{display:none}
 
 /* Stretched link: the card is a div, its title link covers it, and the topic chip is its own link above. */
@@ -166,5 +166,15 @@
 .pc-link:focus-visible{outline:none}
 .post-card:has(.pc-link:focus-visible),.featured-card:has(.pc-link:focus-visible){outline:2px solid var(--color-accent-primary);outline-offset:3px}
 a.pc-chip{text-decoration:none;color:inherit}
-a.pc-chip:hover,a.pc-chip:focus-visible{background:color-mix(in srgb,var(--neutral-10) 78%,transparent)}
+a.pc-chip:hover,a.pc-chip:focus-visible{background:rgb(255 255 255 / .12)}
 a.pc-chip:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
+/* Date sits above the title; the tag stays on the thumbnail. */
+.post-card:not(.post-card--row) .pc-meta{order:-1;margin:0 0 var(--gap-1)}
+.featured-content .post-meta{order:-1}
+/* Row markup (the grid card: full card from 768px, compact row on phones). The tag chip shows on the thumbnail in the grid from 768px; the compact row keeps the category text above the title. */
+.post-card--row .pc-chip{display:none}
+@media (min-width:768px){
+  .blog-grid .post-card--row .pc-chip{display:inline-flex}
+  .blog-grid .post-card--row .pc-cat-row{display:none}
+  .post-card--row .pc-meta{order:-1;margin:0 0 var(--gap-1)}
+}

@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/media-card",
   "version": "1.1.0",
-  "title": "Media Card (horizontal)",
+  "title": "Card · Media (image + text)",
   "category": "wugweb-cards",
   "keywords": [
     "card",
@@ -102,6 +102,6 @@
   "render": "file:./render.php",
   "style": "file:./style.css",
   "icon": "align-pull-left",
-  "description": "Horizontal card: image left, title and description right. Grey box when there is no image. Use anywhere: stats, values, team, links.",
+  "description": "Image and text card for features, strips and case study teasers.",
   "textdomain": "wugweb-kits"
 }

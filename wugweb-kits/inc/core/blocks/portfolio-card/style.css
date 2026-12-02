@@ -1,17 +1,13 @@
-.work{
-    padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--line);
-  }
-.work-head{
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--gap-6);
-  }
-.work-head h2{
-    font-size: var(--t-h3);
-    max-width: 22ch;
-  }
-.work-grid video{ width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: var(--r-2); }
-.wp-block-wugweb-portfolio-card{width:100%;max-width:36rem}
+
+
+/* Variants. Compact: tighter text and spacing. Row: image left, text right (stacks under 640px). */
+.wp-block-wugweb-portfolio-card.is-style-compact :is(.work-content,.work-client,h3){gap:var(--gap-1)}
+.wp-block-wugweb-portfolio-card.is-style-compact h3{font-size:var(--fluid-body-md);margin-top:var(--gap-1)}
+.wp-block-wugweb-portfolio-card.is-style-compact .work-client{margin-top:var(--gap-2)}
+.wp-block-wugweb-portfolio-card.is-style-compact :is(img,video){aspect-ratio:16/9}
+@media (min-width:640px){
+  .wp-block-wugweb-portfolio-card.is-style-row > a,
+  .wp-block-wugweb-portfolio-card.is-style-row li > a{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:var(--gap-5);align-items:center}
+  .wp-block-wugweb-portfolio-card.is-style-row :is(img,video,.wugweb-ph){grid-column:1;width:100%;aspect-ratio:4/3;object-fit:cover}
+  .wp-block-wugweb-portfolio-card.is-style-row :is(.work-content,.work-client,h3){grid-column:2}
+}

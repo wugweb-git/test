@@ -12,6 +12,9 @@
     // Posts already shown in the showcase blocks are listed in the grid too, but hidden until a filter/search is active.
     const items = [...document.querySelectorAll('.blog-grid > li')].filter((li) => !li.classList.contains('hidden') && (filtered || !li.dataset.dup));
     items.forEach((li, i) => li.classList.toggle('is-later', i >= shown));
+    const status = document.getElementById('blog-status'), empty = document.getElementById('blog-empty');
+    if (status) status.textContent = filtered ? items.length + (items.length === 1 ? ' article found' : ' articles found') : '';
+    if (empty) empty.hidden = !(filtered && items.length === 0);
     if (!more) return;
     more.hidden = items.length <= shown;
     if (count) count.textContent = 'Showing ' + Math.min(shown, items.length) + ' of ' + items.length;
@@ -35,9 +38,14 @@
     shown = PAGE; paginate();
     const url = new URL(location.href);
     if (active) url.searchParams.set('topic', active); else url.searchParams.delete('topic');
+    if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
     history.replaceState(null, '', url);
   }
-  document.getElementById('blog-search')?.addEventListener('input', () => applyTopic(new URLSearchParams(location.search).get('topic') ?? ''));
+  const searchBox = document.getElementById('blog-search');
+  if (searchBox) { const q0 = new URLSearchParams(location.search).get('q'); if (q0) searchBox.value = q0; }
+  searchBox?.addEventListener('input', () => applyTopic(new URLSearchParams(location.search).get('topic') ?? ''));
+  searchBox?.addEventListener('keydown', (e) => { if (e.key === 'Escape' && searchBox.value) { searchBox.value = ''; applyTopic(new URLSearchParams(location.search).get('topic') ?? ''); } });
+  document.getElementById('blog-clear')?.addEventListener('click', () => { if (searchBox) searchBox.value = ''; applyTopic(''); searchBox?.focus(); });
   chips.forEach((chip) => chip.addEventListener('click', () => applyTopic(chip.dataset.topic ?? '')));
   applyTopic(new URLSearchParams(location.search).get('topic') ?? '');
 

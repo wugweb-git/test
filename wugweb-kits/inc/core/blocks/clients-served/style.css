@@ -11,8 +11,8 @@
     /* Centre: row and column gaps must stay equal, so the grid keeps its
        natural height and the leftover is split evenly above and below. */
     align-content: center;
-    padding-block: var(--gap-8);
-    border-top: var(--stroke-thin) solid var(--line);
+    
+    
     /* Clips the scattered tiles while they are outside the grid's box. */
     overflow: hidden;
   }

@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/blog-card",
   "version": "3.0.0",
-  "title": "Blog Card",
+  "title": "Card · Blog post",
   "category": "wugweb-cards",
   "keywords": [
     "card",
@@ -83,7 +83,19 @@
     },
     {
       "name": "row",
-      "label": "Row (stacked, mobile)"
+      "label": "Row (compact, every width)"
+    },
+    {
+      "name": "featured",
+      "label": "Featured (image top, large)"
+    },
+    {
+      "name": "landscape",
+      "label": "Landscape (image left)"
+    },
+    {
+      "name": "landscape-right",
+      "label": "Landscape (image right)"
     }
   ],
   "render": "file:./render.php",
@@ -91,7 +103,7 @@
     "wugweb-post-card"
   ],
   "icon": "format-aside",
-  "description": "Blog Card — Wugweb block.",
+  "description": "Post card: Card, Row, Featured, Landscape styles. Used by /blog/ and the Query Loop patterns.",
   "usesContext": [
     "postId",
     "postType"

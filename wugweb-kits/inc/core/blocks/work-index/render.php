@@ -26,14 +26,11 @@ if (!$items) { return; }
   <div class="work-filters" role="toolbar" aria-label="Filter case studies" data-reveal>
     <?php foreach (array_merge(array('All'), $pillars) as $c) : ?><button type="button" class="filter-chip" data-category="<?php echo esc_attr($c); ?>" aria-pressed="false"><?php echo esc_html($c); ?></button><?php endforeach; ?>
   </div>
+  <label class="work-search" data-reveal><span class="sr-only">Search case studies</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="work-search" placeholder="Search by client, title or discipline" autocomplete="off"></label>
+  <p class="work-status" id="work-status" role="status" aria-live="polite"></p>
   <ul class="work-grid">
-    <?php foreach ($items as $w) : $video = (bool) preg_match('/\.(mp4|webm)(\?|$)/i', $w['media']); ?>
-    <li data-reveal data-categories="<?php echo esc_attr($w['pillar']); ?>"><a href="<?php echo esc_url($w['url']); ?>">
-      <?php if ($video) : ?><video aria-hidden="true" muted loop playsinline preload="none" data-src="<?php echo esc_url($w['media']); ?>"></video>
-      <?php elseif ($w['media']) : ?><img src="<?php echo esc_url($w['media']); ?>" alt="<?php echo esc_attr($w['title']); ?>" loading="lazy" decoding="async">
-      <?php else : ?><span class="wugweb-ph" style="--ph-ar:16/10;border-radius:0" aria-hidden="true"></span><?php endif; ?>
-      <div class="work-content"><p class="work-client"><?php echo esc_html($w['client']); ?></p><h3><?php echo esc_html($w['title']); ?></h3><span class="work-category"><?php echo esc_html($w['category']); ?></span></div>
-    </a></li>
-    <?php endforeach; ?>
+    <?php foreach ($items as $w) : echo wugweb_portfolio_card_block(array_merge($w, array('index' => true))); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block output is escaped
+    endforeach; ?>
   </ul>
+  <div class="work-empty" id="work-empty" hidden><p>No case studies match your search.</p><button type="button" class="btn btn-ghost" id="work-clear">Clear search and filters</button></div>
 </section>

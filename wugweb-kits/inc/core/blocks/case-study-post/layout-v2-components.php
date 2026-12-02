@@ -65,6 +65,7 @@ function wugweb_cl2_block($b) {
             if ($b['subtitle'] !== '') { $o .= '<p class="case-hero-subtitle">' . wugweb_cl2_inline($b['subtitle']) . '</p>'; }
             if ($b['tags']) { $o .= '<ul class="case-hero-tags" aria-label="Tags">'; foreach ($b['tags'] as $t) { $o .= '<li class="case-hero-tag">' . esc_html($t) . '</li>'; } $o .= '</ul>'; }
             if ($b['meta']) { $o .= '<dl class="case-hero-meta">'; foreach ($b['meta'] as $r) { $o .= '<dt>' . esc_html($r[0]) . '</dt><dd>' . wugweb_cl2_inline($r[1]) . '</dd>'; } $o .= '</dl>'; }
+            $o .= wugweb_ai_summary_html(get_the_ID());
             $o .= '</div>';
             if ($b['cover'] !== '') { $o .= '<div class="case-hero-cover" id="work-cover">' . wugweb_cl2_img($b['cover'], $b['coverAlt'], 'case-hero-media', true) . '</div>'; }
             return $o . '</header>';

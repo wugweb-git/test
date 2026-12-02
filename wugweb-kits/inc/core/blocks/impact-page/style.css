@@ -5,8 +5,8 @@
   
   .impact-page {
     padding-bottom: var(--space-section-xl);
-    background-color: var(--color-surface-page);
-    color: var(--color-text-primary);
+    
+    
     overflow-x: hidden;
   }
 

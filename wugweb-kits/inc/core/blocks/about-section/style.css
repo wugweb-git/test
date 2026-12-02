@@ -1,5 +1,5 @@
   /* Culture */
-  .culture { padding-block: var(--space-section-xl); border-top: var(--stroke-thin) solid var(--line); }
+  .culture {   }
   .culture-head { display: flex; gap: var(--gap-8); align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
   .culture-head h2 { font-size: var(--t-h3); }
   .culture-head p { margin-top: var(--gap-5); max-width: 60ch; color: var(--fg-muted); }
@@ -19,7 +19,7 @@
     transition: border-color var(--duration-normal) ease, color var(--duration-normal) ease;  }
   .culture-grid li:hover { border-color: var(--line-strong); color: var(--fg); }
 
-  .reviews { padding-block: var(--space-section-lg); }
+  .reviews {  }
   .reviews-teaser {
     display: flex;
     flex-wrap: wrap;

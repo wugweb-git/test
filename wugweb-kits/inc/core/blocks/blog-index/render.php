@@ -14,12 +14,14 @@ extract($D);
     <label class="blog-search"><span class="sr-only">Search articles</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="blog-search" placeholder="What would you like to read about?" autocomplete="off"></label>
   </div>
 
+  <p class="blog-status" id="blog-status" role="status" aria-live="polite"></p>
   <div class="blog-extra"><?php ob_start(); include get_theme_file_path('patterns/blog-mosaic.php'); echo do_blocks(ob_get_clean()); // phpcs:ignore ?></div>
 
   <ul class="blog-grid">
-    <?php foreach ($cards as $i => $c) : // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- card helper escapes every value it prints ?><li data-reveal data-reveal-delay="<?php echo esc_attr(number_format(min($i % 6, 5) * 0.05, 2)); ?>" data-topic="<?php echo esc_attr($c['slug_topic']); ?>"<?php echo isset($used[$c['pid']]) ? ' data-dup="1"' : ''; ?>><?php echo wugweb_post_card_html($c, true); ?></li><?php endforeach; ?>
-    <?php if ($hero) : // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- card helper escapes every value it prints ?><li data-topic="<?php echo esc_attr($hero['slug_topic']); ?>" data-dup="1"><?php echo wugweb_post_card_html($hero, false); ?></li><?php endif; ?>
+    <?php foreach ($cards as $i => $c) : // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- card helper escapes every value it prints ?><li data-reveal data-reveal-delay="<?php echo esc_attr(number_format(min($i % 6, 5) * 0.05, 2)); ?>" data-topic="<?php echo esc_attr($c['slug_topic']); ?>"<?php echo isset($used[$c['pid']]) ? ' data-dup="1"' : ''; ?>><?php echo wugweb_blog_card_block($c, true); ?></li><?php endforeach; ?>
+    <?php if ($hero) : // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- card helper escapes every value it prints ?><li data-topic="<?php echo esc_attr($hero['slug_topic']); ?>" data-dup="1"><?php echo wugweb_blog_card_block($hero, false); ?></li><?php endif; ?>
   </ul>
+  <div class="blog-empty" id="blog-empty" hidden><p>No articles match your search.</p><button type="button" class="btn btn-ghost" id="blog-clear">Clear search and filters</button></div>
   <div class="blog-more" hidden><button type="button" class="btn btn-ghost blog-more-btn">Load more articles</button><p class="blog-count" role="status" aria-live="polite"></p></div>
 </section>
 </div>

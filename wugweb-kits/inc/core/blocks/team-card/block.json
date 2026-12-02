@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/team-card",
   "version": "1.5.0",
-  "title": "Team Card",
+  "title": "Card · Team member",
   "category": "wugweb-cards",
   "keywords": [
     "card",
@@ -80,20 +80,12 @@
       "name": "default",
       "label": "Default",
       "isDefault": true
-    },
-    {
-      "name": "compact",
-      "label": "Compact"
-    },
-    {
-      "name": "row",
-      "label": "Row"
     }
   ],
   "render": "file:./render.php",
   "style": "file:./style.css",
   "icon": "admin-users",
-  "description": "Team Card — Wugweb block.",
+  "description": "Team member card with photo, name and role.",
   "usesContext": [
     "postId"
   ],

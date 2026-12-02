@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/portfolio-card",
   "version": "3.0.0",
-  "title": "Portfolio Card",
+  "title": "Card · Case study (work list)",
   "category": "wugweb-cards",
   "keywords": [
     "card",
@@ -87,7 +87,7 @@
     },
     {
       "name": "row",
-      "label": "Row"
+      "label": "Row (image left)"
     }
   ],
   "render": "file:./render.php",
@@ -96,7 +96,7 @@
     "file:./style.css"
   ],
   "icon": "portfolio",
-  "description": "Portfolio Card — Wugweb block.",
+  "description": "Case study card used as an item in the /work/ list and the home work grid.",
   "usesContext": [
     "postId",
     "postType"

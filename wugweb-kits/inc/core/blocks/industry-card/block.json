@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/industry-card",
   "version": "1.4.0",
-  "title": "Industry Card",
+  "title": "Card · Industry",
   "category": "wugweb-cards",
   "keywords": [
     "card",
@@ -80,20 +80,12 @@
       "name": "default",
       "label": "Default",
       "isDefault": true
-    },
-    {
-      "name": "compact",
-      "label": "Compact"
-    },
-    {
-      "name": "row",
-      "label": "Row"
     }
   ],
   "render": "file:./render.php",
   "style": "file:./style.css",
   "icon": "building",
-  "description": "Industry Card — Wugweb block.",
+  "description": "Industry card linked to the Industries taxonomy.",
   "usesContext": [
     "termId",
     "taxonomy"

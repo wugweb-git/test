@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/editorial-card",
   "version": "3.0.0",
-  "title": "Editorial Card",
+  "title": "Card · Blog post (alias)",
   "category": "wugweb-cards",
   "supports": {
     "html": false,
@@ -42,7 +42,7 @@
     "wugweb-post-card"
   ],
   "icon": "format-aside",
-  "description": "Editorial Card — Wugweb block.",
+  "description": "Same card as Card · Blog post, kept for older content. Renders through Blog Card, so styles stay in sync.",
   "attributes": {
     "postId": {
       "type": "integer",
@@ -61,7 +61,19 @@
     },
     {
       "name": "row",
-      "label": "Row (stacked, mobile)"
+      "label": "Row (compact, every width)"
+    },
+    {
+      "name": "featured",
+      "label": "Featured (image top, large)"
+    },
+    {
+      "name": "landscape",
+      "label": "Landscape (image left)"
+    },
+    {
+      "name": "landscape-right",
+      "label": "Landscape (image right)"
     }
   ],
   "textdomain": "wugweb-kits",
@@ -69,6 +81,7 @@
     "editorial",
     "article",
     "card",
-    "feature"
+    "feature",
+    "wugweb"
   ]
 }

@@ -1,5 +1,5 @@
 <?php
-/** Editorial Card: PostCard.astro port. Renders the current post via the shared PostCard helper. */
+/** Editorial Card: alias of Card · Blog post, kept for older content. Renders through the Blog Card block so both stay in sync (styles, variants, markup). */
 $id = wugweb_block_post_id($block ?? null, $attributes, array('post'));
-if (!$id || !function_exists('wugweb_post_card_data')) { return; }
-echo '<div ' . get_block_wrapper_attributes() . '>' . wugweb_post_card_html(wugweb_post_card_data($id), strpos((string) ($attributes['className'] ?? ''), 'is-style-row') !== false) . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core 
+if (!$id) { return; }
+echo render_block(array('blockName' => 'wugweb/blog-card', 'attrs' => array('postId' => $id, 'className' => (string) ($attributes['className'] ?? '')), 'innerBlocks' => array(), 'innerHTML' => '', 'innerContent' => array())); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Blog Card block output is escaped

@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/testimonial-card",
   "version": "1.6.0",
-  "title": "Testimonial Card",
+  "title": "Card · Testimonial",
   "category": "wugweb-cards",
   "keywords": [
     "card",
@@ -76,19 +76,11 @@
       "name": "default",
       "label": "Default",
       "isDefault": true
-    },
-    {
-      "name": "compact",
-      "label": "Compact"
-    },
-    {
-      "name": "row",
-      "label": "Row"
     }
   ],
   "render": "file:./render.php",
   "style": "file:./style.css",
   "icon": "format-quote",
-  "description": "Testimonial Card — Wugweb block.",
+  "description": "Quote card with attribution.",
   "textdomain": "wugweb-kits"
 }

@@ -8,13 +8,8 @@ $slot = (string) ($attributes['slot'] ?? 'featured');
 switch ($slot) {
 case 'featured':
   if (!$hero) { return; }
-  ?><div class="featured-card blog-featured" id="blog-featured" style="--card-accent: <?php echo esc_attr($hero['accent']); ?>">
-    <div class="featured-visual"><?php if (!empty($hero['topic'])) : ?><a class="pc-chip" href="<?php echo esc_url(wugweb_topic_url($hero['topic'])); ?>"><?php echo esc_html($hero['topic']); ?></a><?php endif; ?><?php if (!empty($hero['cover'])) : ?><img src="<?php echo esc_url($hero['cover']); ?>" alt="<?php echo esc_attr($hero['alt']); ?>" loading="eager" decoding="async"><?php else : ?><div class="wugweb-ph" style="height:100%;aspect-ratio:auto;border-radius:0" aria-hidden="true"></div><?php endif; ?></div>
-    <div class="featured-content">
-      <h2><a class="pc-link" href="<?php echo esc_url($hero['url']); ?>"><?php echo esc_html($hero['title']); ?></a></h2>
-      <p class="featured-excerpt"><?php echo esc_html($hero['excerpt']); ?></p>
-      <div class="post-meta"><span class="pc-date"><?php echo $cal; // phpcs:ignore ?><?php echo esc_html($hero['date']); ?></span></div>
-    </div></div><?php
+  $hero['_anchor'] = true; // the JS filter hides #blog-featured
+  echo wugweb_blog_card_block($hero, false, 'is-style-featured'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block output is escaped
   break;
 case 'list':
   if (!$side) { return; }
@@ -29,11 +24,11 @@ case 'strip':
   break;
 case 'picks-rows':
   if (!$picks_rows) { return; }
-  ?><div class="picks-rows"><ul class="wugweb-card-loop"><?php foreach ($picks_rows as $pr) : ?><li><?php echo wugweb_post_card_html($pr, true); // phpcs:ignore ?></li><?php endforeach; ?></ul></div><?php
+  ?><div class="picks-rows"><ul class="wugweb-card-loop"><?php foreach ($picks_rows as $pr) : ?><li><?php echo wugweb_blog_card_block($pr, true); // phpcs:ignore ?></li><?php endforeach; ?></ul></div><?php
   break;
 case 'picks-big':
   if (!$picks_big) { return; }
-  ?><div class="picks-big"><h2><?php echo esc_html($picks_label); ?></h2><ul><?php foreach ($picks_big as $pb) : ?><li><?php echo wugweb_post_card_html($pb, true); // phpcs:ignore ?></li><?php endforeach; ?></ul></div><?php
+  ?><div class="picks-big"><h2><?php echo esc_html($picks_label); ?></h2><ul><?php foreach ($picks_big as $pb) : ?><li><?php echo wugweb_blog_card_block($pb, true); // phpcs:ignore ?></li><?php endforeach; ?></ul></div><?php
   break;
 case 'newsletter':
   ?><div class="bn-card"><div class="bn-copy"><h2>Get insights like this in your inbox</h2><p>Design, product, and digital strategy. No spam, just thoughtful content.</p></div><form class="nl-form bn-form" method="POST" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>"><input type="hidden" name="action" value="wugweb_subscribe"><input type="email" name="email" aria-label="Email address" placeholder="you@company.com" required autocomplete="email" class="nl-input"><button type="submit" class="btn btn-solid">Subscribe</button></form><?php echo wugweb_subscribe_status(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static strings built above ?></div><?php

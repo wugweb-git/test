@@ -18,13 +18,13 @@ function wugweb_post_markdown_url($id) {
 
 /** Tell crawlers and tools the Markdown twin exists. */
 add_action('wp_head', function () {
-    if (!is_singular('post')) { return; }
+    if (!is_singular(array('post', 'case_study'))) { return; }
     echo '<link rel="alternate" type="text/markdown" href="' . esc_url(wugweb_post_markdown_url(get_queried_object_id())) . '">' . "\n";
 }, 6);
 
 add_action('template_redirect', function () {
     global $wp_query;
-    if (!is_singular('post') || !isset($wp_query->query_vars['md'])) { return; }
+    if (!is_singular(array('post', 'case_study')) || !isset($wp_query->query_vars['md'])) { return; }
     $post = get_queried_object();
     if (!$post || $post->post_status !== 'publish' || post_password_required($post)) { return; }
     $key = 'wugweb_md_' . $post->ID . '_' . strtotime($post->post_modified_gmt);
@@ -34,7 +34,7 @@ add_action('template_redirect', function () {
         $head = '# ' . wp_strip_all_tags(get_the_title($post)) . "\n\n";
         $ex = trim(wp_strip_all_tags(get_the_excerpt($post)));
         if ($ex !== '') { $head .= '> ' . $ex . "\n\n"; }
-        $head .= 'By ' . get_the_author_meta('display_name', $post->post_author) . ', ' . get_the_date('j F Y', $post) . '. Source: ' . get_permalink($post) . "\n\n";
+        $head .= ($post->post_type === 'post' ? 'By ' . get_the_author_meta('display_name', $post->post_author) . ', ' : '') . get_the_date('j F Y', $post) . '. Source: ' . get_permalink($post) . "\n\n";
         $md = $head . wugweb_html_to_markdown($html);
         set_transient($key, $md, DAY_IN_SECONDS);
     }

@@ -65,18 +65,61 @@ function wugweb_post_card_data($id) {
 }
 /** Blog index filtered to one topic (view.js reads ?topic=). */
 function wugweb_topic_url($topic) { return add_query_arg('topic', sanitize_title((string) $topic), home_url('/blog/')); }
+/** Render a post card through the wugweb/blog-card block, so Styles > Blocks > Blog Card governs every card slot. $c carries the showcase data (date, author, tags) the block would not otherwise have. */
+function wugweb_blog_card_block(array $c, $row = false, $style = '') {
+    $c['_row'] = (bool) $row; // responsive row markup (card on desktop, stacked row on phones); not the forced Row block style
+    $GLOBALS['wugweb_card_override'] = $c;
+    $html = render_block(array('blockName' => 'wugweb/blog-card', 'attrs' => array('postId' => (int) ($c['pid'] ?? 0), 'className' => $style), 'innerBlocks' => array(), 'innerHTML' => '', 'innerContent' => array()));
+    unset($GLOBALS['wugweb_card_override']);
+    return $html;
+}
+
+/** Large landscape/featured card markup: image with topic chip, then title, excerpt and date. Used by the Blog Card block styles Featured, Landscape and Landscape (image right). */
+function wugweb_featured_card_html(array $c, $anchor = false) {
+    $cal = '<svg class="date-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>';
+    $date = (string) ($c['date'] ?? '');
+    if ($date === '' && !empty($c['pid']) && function_exists('wugweb_post_date_label')) { $date = wugweb_post_date_label((int) $c['pid']); }
+    ob_start(); ?>
+<div class="featured-card<?php echo $anchor ? ' blog-featured' : ''; ?>"<?php echo $anchor ? ' id="blog-featured"' : ''; ?> style="--card-accent: <?php echo esc_attr($c['accent'] ?? 'var(--svc-strategy)'); ?>">
+    <div class="featured-visual"><?php if (!empty($c['topic'])) : ?><a class="pc-chip" href="<?php echo esc_url(wugweb_topic_url($c['topic'])); ?>"><?php echo esc_html($c['topic']); ?></a><?php endif; ?><?php if (!empty($c['cover'])) : ?><img src="<?php echo esc_url($c['cover']); ?>" alt="<?php echo esc_attr($c['alt'] ?? ''); ?>" loading="eager" decoding="async"><?php else : ?><div class="wugweb-ph" style="height:100%;aspect-ratio:auto;border-radius:0" aria-hidden="true"></div><?php endif; ?></div>
+    <div class="featured-content">
+      <h2><a class="pc-link" href="<?php echo esc_url($c['url']); ?>"><?php echo esc_html($c['title']); ?></a></h2>
+      <p class="featured-excerpt"><?php echo esc_html($c['excerpt'] ?? ''); ?></p>
+      <div class="post-meta"><span class="pc-date"><?php echo $cal; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><?php echo esc_html($date); ?></span></div>
+    </div></div>
+<?php return ob_get_clean();
+}
+
 function wugweb_post_card_html(array $c, $row = false, $wrapper = '') {
     $cls = 'post-card' . ($row ? ' post-card--row' : '');
     ob_start(); ?>
-<?php if ($row): ?><a href="<?php echo esc_url($c['url']); ?>" class="<?php echo esc_attr($cls); ?>" style="--card-accent: <?php echo esc_attr($c['accent']); ?>"><?php else: ?><div class="<?php echo esc_attr($cls); ?>" style="--card-accent: <?php echo esc_attr($c['accent']); ?>"><?php endif; ?><div class="pc-thumb-wrap"><?php if (!empty($c['cover'])): ?><img src="<?php echo esc_url($c['cover']); ?>" alt="<?php echo esc_attr($c['alt']); ?>" loading="<?php echo !empty($c['eager']) ? 'eager' : 'lazy'; ?>" decoding="async" class="pc-thumb"><?php else: ?><div class="pc-thumb wugweb-ph" aria-hidden="true"></div><?php endif; ?><?php if (!$row && !empty($c['topic'])): ?><a class="pc-chip" href="<?php echo esc_url(wugweb_topic_url($c['topic'])); ?>"><?php echo esc_html($c['topic']); ?></a><?php endif; ?><span class="pc-dot" aria-hidden="true"></span><span class="pc-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="19" x2="19" y2="5"></line><polyline points="9 5 19 5 19 15"></polyline></svg></span></div><div class="pc-content"><?php if ($row): ?><div class="pc-cat-row"><span class="pc-category"><?php echo esc_html($c['topic']); ?></span><?php if ($row): ?><span class="u-chip pc-launch" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M8 1.5v13M1.5 8h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg></span><?php endif; ?></div><?php endif; ?><h3><?php if ($row): echo esc_html($c['title']); else: ?><a class="pc-link" href="<?php echo esc_url($c['url']); ?>"><?php echo esc_html($c['title']); ?></a><?php endif; ?></h3><?php if (!empty($c['excerpt'])): ?><p class="pc-excerpt"><?php echo esc_html($c['excerpt']); ?></p><?php endif; ?><div class="pc-meta"><?php if (!empty($c['date'])): ?><span class="pc-date"><svg class="date-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><?php echo esc_html($c['date']); ?></span><?php endif; ?></div></div><?php echo $row ? '</a>' : '</div>'; ?>
+<?php if ($row): ?><a href="<?php echo esc_url($c['url']); ?>" class="<?php echo esc_attr($cls); ?>" style="--card-accent: <?php echo esc_attr($c['accent']); ?>"><?php else: ?><div class="<?php echo esc_attr($cls); ?>" style="--card-accent: <?php echo esc_attr($c['accent']); ?>"><?php endif; ?><div class="pc-thumb-wrap"><?php if (!empty($c['cover'])): ?><img src="<?php echo esc_url($c['cover']); ?>" alt="<?php echo esc_attr($c['alt']); ?>" loading="<?php echo !empty($c['eager']) ? 'eager' : 'lazy'; ?>" decoding="async" class="pc-thumb"><?php else: ?><div class="pc-thumb wugweb-ph" aria-hidden="true"></div><?php endif; ?><?php if (!empty($c['topic'])): if (!$row): ?><a class="pc-chip" href="<?php echo esc_url(wugweb_topic_url($c['topic'])); ?>"><?php echo esc_html($c['topic']); ?></a><?php else: ?><span class="pc-chip" aria-hidden="true"><?php echo esc_html($c['topic']); ?></span><?php endif; endif; ?><span class="pc-dot" aria-hidden="true"></span><span class="pc-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="19" x2="19" y2="5"></line><polyline points="9 5 19 5 19 15"></polyline></svg></span></div><div class="pc-content"><?php if ($row): ?><div class="pc-cat-row"><span class="pc-category"><?php echo esc_html($c['topic']); ?></span><?php if ($row): ?><span class="u-chip pc-launch" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M8 1.5v13M1.5 8h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg></span><?php endif; ?></div><?php endif; ?><h3><?php if ($row): echo esc_html($c['title']); else: ?><a class="pc-link" href="<?php echo esc_url($c['url']); ?>"><?php echo esc_html($c['title']); ?></a><?php endif; ?></h3><?php if (!empty($c['excerpt'])): ?><p class="pc-excerpt"><?php echo esc_html($c['excerpt']); ?></p><?php endif; ?><div class="pc-meta"><?php if (!empty($c['date'])): ?><span class="pc-date"><svg class="date-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><?php echo esc_html($c['date']); ?></span><?php endif; ?></div></div><?php echo $row ? '</a>' : '</div>'; ?>
 <?php return ob_get_clean();
 }
 
 /** Home work card (pages/index.astro #work li): shared by portfolio-card and case-studies-grid. $c: url, client (line), title, media. */
-function wugweb_work_card_html(array $c) {
+function wugweb_work_card_html(array $c, $li_attrs = 'data-reveal') {
     $media = (string) ($c['media'] ?? '');
     $is_video = (bool) preg_match('/\.(mp4|webm)(\?|$)/i', $media);
-    ob_start(); ?>
-<li data-reveal><a href="<?php echo esc_url($c['url']); ?>"><?php if ($is_video): ?><video aria-hidden="true" muted loop playsinline preload="none" data-src="<?php echo esc_url($media); ?>"></video><?php elseif ($media): ?><img src="<?php echo esc_url($media); ?>" alt="<?php echo esc_attr($c['title']); ?>" loading="lazy" decoding="async" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r-2)"><?php else: ?><span class="wugweb-ph" style="--ph-ar:16/10" aria-hidden="true"></span><?php endif; ?><p class="work-client"><?php echo esc_html($c['client']); ?></p><h3><?php echo esc_html($c['title']); ?></h3></a></li>
-<?php return ob_get_clean();
+    ob_start();
+    if (!empty($c['index'])) : /* /work/ index card: media, then client, title and discipline in .work-content */ ?>
+<li <?php echo $li_attrs; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>><a href="<?php echo esc_url($c['url']); ?>">
+      <?php if ($is_video) : ?><video aria-hidden="true" muted loop playsinline preload="none" data-src="<?php echo esc_url($media); ?>"></video>
+      <?php elseif ($media) : ?><img src="<?php echo esc_url($media); ?>" alt="<?php echo esc_attr($c['title']); ?>" loading="lazy" decoding="async">
+      <?php else : ?><span class="wugweb-ph" style="--ph-ar:16/10;border-radius:0" aria-hidden="true"></span><?php endif; ?>
+      <div class="work-content"><p class="work-client"><?php echo esc_html($c['client']); ?></p><h3><?php echo esc_html($c['title']); ?></h3><span class="work-category"><?php echo esc_html($c['category'] ?? ''); ?></span></div>
+    </a></li>
+<?php else : ?>
+<li <?php echo $li_attrs; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>><a href="<?php echo esc_url($c['url']); ?>"><?php if ($is_video): ?><video aria-hidden="true" muted loop playsinline preload="none" data-src="<?php echo esc_url($media); ?>"></video><?php elseif ($media): ?><img src="<?php echo esc_url($media); ?>" alt="<?php echo esc_attr($c['title']); ?>" loading="lazy" decoding="async" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r-2)"><?php else: ?><span class="wugweb-ph" style="--ph-ar:16/10" aria-hidden="true"></span><?php endif; ?><p class="work-client"><?php echo esc_html($c['client']); ?></p><h3><?php echo esc_html($c['title']); ?></h3></a></li>
+<?php endif;
+    return ob_get_clean();
+}
+
+/** Render a case-study card for a list through the wugweb/portfolio-card block (as the <li> of an existing <ul class="work-grid">). */
+function wugweb_portfolio_card_block(array $c, $style = '') {
+    $c['_item'] = true;
+    $GLOBALS['wugweb_card_override'] = $c;
+    $html = render_block(array('blockName' => 'wugweb/portfolio-card', 'attrs' => array('className' => $style), 'innerBlocks' => array(), 'innerHTML' => '', 'innerContent' => array()));
+    unset($GLOBALS['wugweb_card_override']);
+    return $html;
 }

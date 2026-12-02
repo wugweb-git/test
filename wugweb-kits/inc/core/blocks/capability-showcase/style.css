@@ -361,6 +361,6 @@
   }
 
   /* Capabilities — original grouped panels (every pillar except brand) */
-  .capabilities-section { padding-block: var(--space-section-xl); position: relative; overflow: clip; }
+  .capabilities-section {  position: relative; overflow: clip; }
   /* h2 carrying the eyebrow's look — reset the heading defaults it inherits. */
   .caps-heading { margin: 0; font-weight: inherit; }

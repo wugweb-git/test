@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/case-study-card",
   "version": "2.0.0",
-  "title": "Case Study Card",
+  "title": "Card · Case study (related / grid)",
   "category": "wugweb-cards",
   "supports": {
     "html": false,
@@ -40,7 +40,7 @@
   "render": "file:./render.php",
   "style": "file:./style.css",
   "icon": "id-alt",
-  "description": "Case Study Card — Wugweb block.",
+  "description": "Case study card for Related work and the work grid section.",
   "attributes": {
     "postId": {
       "type": "integer",
@@ -69,6 +69,7 @@
     "case study",
     "work",
     "card",
-    "project"
+    "project",
+    "wugweb"
   ]
 }

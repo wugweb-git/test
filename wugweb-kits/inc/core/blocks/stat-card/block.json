@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/stat-card",
   "version": "1.5.0",
-  "title": "Stat Card",
+  "title": "Card · Stat",
   "category": "wugweb-cards",
   "keywords": [
     "stat",
@@ -11,7 +11,9 @@
     "number",
     "count up",
     "value",
-    "metric"
+    "metric",
+    "card",
+    "wugweb"
   ],
   "attributes": {
     "eyebrow": {
@@ -92,16 +94,12 @@
     {
       "name": "dark",
       "label": "Dark (about counters)"
-    },
-    {
-      "name": "value",
-      "label": "Value card"
     }
   ],
   "render": "file:./render.php",
   "style": "file:./style.css",
   "icon": "chart-line",
-  "description": "Stat / counter / value card. Styles: Light (services), Dark (about), Value. Number counts up with GSAP; metric pulls a live count (years, projects, industries, clients).",
+  "description": "Number and label card.",
   "viewScript": "file:./view.js",
   "textdomain": "wugweb-kits"
 }
