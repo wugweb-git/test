@@ -29,6 +29,8 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
 - From the 29 Nov page audit, owner decisions (3 Dec): Subscription FAQ says requests go "through your Wugweb workspace/client portal": does the portal exist? FAQ timelines "4 to 8 weeks" (brand) and "8 to 16 weeks" (web) need a yes. Contact budget is in dollars only: add INR? 404: three versions (pages 49, 64, theme 404.html); pick one. Industries: link each card to its tagged case studies; "Tobacco" under Consumer & Retail. Share image: Reviews, Contact error, 404s, Thank you, Cookie and Our work use the square icon; use the 1200 by 630 image. Terms: add a contents list.
 - SEO check (wugweb-seo, 3 Dec): Home has two H1 "Where Vision Meets Velocity" (the hero block and a core-block "Hero: Vision and Velocity" group lower on page 17): keep one. Home description is 127 characters (house range 140 to 160). twitter:image:alt missing on every page. /work/ has 8 of 35 images without width and height. Canonical www.wugweb.com and noindex are expected on staging.
 
+- Impact page (live with the approved 29 Nov draft): Animal Writes traffic numbers need a source and dates before they go on the page; say whether Wugweb hosts the Nawabi Tails website; the directory tile shows 10,000+ (owner's figure) while animalwrites.in shows 7,564.
+
 ## Deferred by the owner
 
 Services tree audit, offline page font (`system-ui`), admin bar font, contact form mail setup beyond Fluent Forms, work-block GSAP animation, social disc positions (code defaults), PWA offline page.

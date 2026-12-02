@@ -278,7 +278,7 @@ defined('ABSPATH') || exit;
       <div class="final-cta-inner-impact">
         <h2 id="final-cta-section-title">Have meaningful work that needs support?</h2>
         <p>
-          Tell us what you're working on, who you're helping, and where Wugweb could contribute.
+          Tell us what you're working on, who you're helping and where Wugweb could contribute.
         </p>
         <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid">Request support &rarr;</a>
       </div>
