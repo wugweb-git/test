@@ -328,7 +328,7 @@
   }
 
   .huge-word {
-    font-size: clamp(2.5rem, 6.5vw + 0.5rem, 5.5rem);
+    font-size: var(--fluid-display);
     font-weight: var(--font-weight-extrabold);
     line-height: 0.9;
     letter-spacing: -0.04em;
@@ -427,7 +427,7 @@
   }
 
   .iq-row.completed {
-    border-color: rgba(255, 255, 255, 0.05);
+    border-color: var(--line);
     background-color: rgba(255, 255, 255, 0.01);
   }
   .iq-row.completed .iq-status { color: var(--color-text-muted); }
@@ -969,7 +969,7 @@
   }
 
   .pricing-card .price-val {
-    font-size: clamp(3rem, 5vw + 1rem, 5rem);
+    font-size: var(--fluid-display);
     font-weight: var(--font-weight-extrabold);
     letter-spacing: -0.02em;
   }
@@ -1405,7 +1405,7 @@
     gap: var(--gap-3);
   }
 
-  @media (min-width: 480px) {
+  @media (min-width: 640px) {
     .ob-options-grid {
       grid-template-columns: 1fr 1fr;
     }
@@ -1571,7 +1571,7 @@
     width: 140px;
     height: 90px;
     border-radius: var(--radius-md);
-    border: var(--stroke-thin) solid rgba(255, 255, 255, 0.12);
+    border: var(--stroke-thin) solid var(--line-strong);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
     background: var(--neutral-8);
     transition: transform var(--duration-slow) cubic-bezier(0.16, 1, 0.3, 1), opacity var(--duration-slow) ease;  }

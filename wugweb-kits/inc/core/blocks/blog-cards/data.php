@@ -35,7 +35,7 @@ $picks_label = (!empty($picks_rows) && !empty($picks_rows[0]['is_featured'])) ? 
 $cs_ids = get_posts(array('post_type' => 'case_study', 'post_status' => 'publish', 'numberposts' => 3, 'orderby' => 'date', 'order' => 'DESC', 'fields' => 'ids'));
 $cs = array(); foreach ($cs_ids as $cid) { $cs[] = array('id' => $cid, 'f' => wugweb_fields_case_study($cid)); }
 $strip = $cs ? array_shift($cs) : null;
-$cal = '<svg class="date-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>';
+$cal = '<svg class="date-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . wugweb_icon_use('calendar') . '</svg>';
   $d = compact('cards','topics','hero','side','picks_rows','picks_big','used','side_label','picks_label','cs','strip','cal');
   return $d;
 }

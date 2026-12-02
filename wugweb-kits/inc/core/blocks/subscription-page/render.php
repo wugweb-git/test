@@ -86,7 +86,7 @@ defined('ABSPATH') || exit;
             <span class="step-num">01</span>
             <div class="step-icon">
               <!-- plus/inbox -->
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><?php echo wugweb_icon_use('plus'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg>
             </div>
           </div>
           <h3>REQUEST</h3>
@@ -118,7 +118,7 @@ defined('ABSPATH') || exit;
             <span class="step-num">02</span>
             <div class="step-icon">
               <!-- sort/priority -->
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+              <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><?php echo wugweb_icon_use('menu'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg>
             </div>
           </div>
           <h3>PRIORITISE</h3>
@@ -143,7 +143,7 @@ defined('ABSPATH') || exit;
             <span class="step-num">03</span>
             <div class="step-icon">
               <!-- cursor/tools -->
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+              <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><?php echo wugweb_icon_use('circle-help'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg>
             </div>
           </div>
           <h3>WORK</h3>
@@ -161,7 +161,7 @@ defined('ABSPATH') || exit;
             <span class="step-num">04</span>
             <div class="step-icon">
               <!-- check/arrow -->
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><?php echo wugweb_icon_use('check'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg>
             </div>
           </div>
           <h3>DELIVER</h3>

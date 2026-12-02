@@ -30,7 +30,7 @@ if (!$items) { return; }
   <div class="work-filters" role="toolbar" aria-label="Filter case studies" data-reveal>
     <?php foreach (array_merge(array('All'), $pillars) as $c) : ?><button type="button" class="filter-chip" data-category="<?php echo esc_attr($c); ?>" aria-pressed="false"><?php echo esc_html($c); ?></button><?php endforeach; ?>
   </div>
-  <label class="work-search" data-reveal><span class="sr-only">Search case studies</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="work-search" placeholder="Search by client, title or discipline" autocomplete="off"></label>
+  <label class="work-search" data-reveal><span class="sr-only">Search case studies</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('search'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><input type="search" id="work-search" placeholder="Search by client, title or discipline" autocomplete="off"></label>
   <p class="work-status" id="work-status" role="status" aria-live="polite"></p>
   <ul class="work-grid">
     <?php foreach ($items as $w) : echo wugweb_portfolio_card_block(array_merge($w, array('index' => true))); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block output is escaped

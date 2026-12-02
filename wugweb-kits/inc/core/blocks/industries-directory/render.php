@@ -1,7 +1,6 @@
 <?php
 /** Industries Directory — port of pages/footer/industries.astro + IndustriesHero + SectorRow. Data: sector/industry terms (Notion-synced meta). */
 defined('ABSPATH') || exit;
-$icons = json_decode((string) file_get_contents(__DIR__ . '/../../includes/lucide-sector-icons.json'), true) ?: array();
 $sectors = array();
 foreach ((array) get_terms(array('taxonomy' => 'sector', 'hide_empty' => false)) as $t) {
   if (is_wp_error($t)) { continue; }
@@ -40,7 +39,7 @@ $cross_arrows = $arrows[count($cross)] ?? array();
       <div class="ind-node ind-node-centre" style="grid-area: c">Wugweb</div>
       <?php foreach ($hero as $i => $s) : ?>
       <div class="ind-node<?php echo $i >= 4 ? ' is-extra' : ''; ?>" style="grid-area: <?php echo esc_attr($cells[$i]); ?>">
-        <?php if (!empty($icons[$s['icon']])) : ?><span class="ind-node-tile"><?php echo $icons[$s['icon']]; // phpcs:ignore ?></span><?php endif; ?>
+        <?php $sicon = wugweb_sector_icon($s['icon']); if ($sicon !== '') : ?><span class="ind-node-tile"><?php echo $sicon; // phpcs:ignore ?></span><?php endif; ?>
         <span class="ind-node-name"><?php echo esc_html($s['name']); ?></span>
       </div>
       <?php endforeach; ?>

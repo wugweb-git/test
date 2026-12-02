@@ -11,10 +11,10 @@
 .wugweb-inline-cta.is-tone-light .inline-cta-text{color:color-mix(in srgb,var(--neutral-10) 72%,transparent)}
 .wugweb-inline-cta.is-tone-yellow{background:var(--color-yellow);border-color:transparent;color:var(--neutral-10)}
 .wugweb-inline-cta.is-tone-yellow .inline-cta-text{color:color-mix(in srgb,var(--neutral-10) 78%,transparent)}
-:is(.is-tone-light,.is-tone-yellow).wugweb-inline-cta .inline-cta-btn{background:var(--neutral-10);color:#fff}
+:is(.is-tone-light,.is-tone-yellow).wugweb-inline-cta .inline-cta-btn{background:var(--neutral-10);color:var(--neutral-0)}
 .wugweb-article-post .article-body .wugweb-inline-cta{margin:var(--gap-4) 0}
 .wugweb-article-post .article-body .wugweb-inline-cta .inline-cta-btn{text-decoration:none;color:var(--neutral-10)}
-.wugweb-article-post .article-body :is(.is-tone-light,.is-tone-yellow).wugweb-inline-cta .inline-cta-btn{color:#fff}
+.wugweb-article-post .article-body :is(.is-tone-light,.is-tone-yellow).wugweb-inline-cta .inline-cta-btn{color:var(--neutral-0)}
 .wugweb-article-post .article-body .wugweb-inline-cta :is(.inline-cta-title,.inline-cta-text){max-width:56ch}
 .wugweb-inline-cta .inline-cta-btn:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .wugweb-article-post .article-body .wugweb-inline-cta .inline-cta-title{color:inherit}

@@ -11,4 +11,4 @@
 .work-client{ font-family: var(--font-body); font-size: var(--t-micro); color: var(--fg-muted); margin-top: var(--gap-4); }
 .work-grid h3{ font-size: var(--t-h5); font-weight: var(--font-weight-semibold); margin-top: var(--gap-1); }
 @media (min-width: 768px){ .work-grid { grid-template-columns: repeat(2, 1fr); } }
-.work-grid video{background:var(--neutral-5,#7d7d7d)}
+.work-grid video{background:var(--neutral-5)}

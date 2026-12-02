@@ -20,7 +20,7 @@ $rate = in_array( 'rate', $flags, true );
 $e = function ( $k ) use ( $errs ) { return isset( $errs[ $k ] ) ? ' aria-invalid="true" aria-describedby="err-' . esc_attr( $k ) . '"' : ''; };
 $err = function ( $k ) use ( $errs ) { return isset( $errs[ $k ] ) ? '<p class="field-error" id="err-' . esc_attr( $k ) . '">' . esc_html( $errs[ $k ] ) . '</p>' : ''; };
 $map = function ( $q ) { return 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode( $q ); };
-$pin = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="item-icon" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>';
+$pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="item-icon" aria-hidden="true">' . wugweb_icon_use('map-pin') . '</svg>';
 // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core
 ?><div <?php echo get_block_wrapper_attributes( array( 'class' => 'contact-v2-body wrap', 'id' => 'enquiry' ) ); ?>><div class="contact-v2-grid">
 <div class="form-card">
@@ -58,7 +58,7 @@ $pin = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="curr
 
 <div class="form-footer">
 <label class="checkbox-optin"><input type="checkbox" name="newsletter" value="yes"<?php checked( $v['newsletter'] ); ?>><span>Subscribe to Wugweb insights &amp; editorial updates. Read our <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy Policy</a>.</span></label>
-<button type="submit" class="submit-btn"><span>Send enquiry</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+<button type="submit" class="submit-btn"><span>Send enquiry</span><svg stroke-linejoin="round" stroke-linecap="round" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><?php echo wugweb_icon_use('arrow-right'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg></button>
 </div>
 </form></div>
 

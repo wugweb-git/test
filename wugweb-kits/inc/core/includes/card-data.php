@@ -51,7 +51,7 @@ function wugweb_fields_industry($term_id) {
     $sid = (int) get_term_meta($t->term_id, 'wugweb_sector', true);
     if ($sid) {
         $s = get_term($sid, 'sector');
-        if ($s && !is_wp_error($s)) { $sector = html_entity_decode($s->name, ENT_QUOTES); $icons = json_decode((string) file_get_contents(__DIR__ . '/lucide-sector-icons.json'), true) ?: array(); $icon = $icons[(string) get_term_meta($s->term_id, 'wugweb_sector_icon', true)] ?? ''; }
+        if ($s && !is_wp_error($s)) { $sector = html_entity_decode($s->name, ENT_QUOTES); $icon = wugweb_sector_icon(get_term_meta($s->term_id, 'wugweb_sector_icon', true)); }
     }
     return array('name' => html_entity_decode($t->name, ENT_QUOTES), 'description' => $t->description, 'url' => get_term_link($t), 'sector' => $sector, 'icon_svg' => $icon, 'count' => (int) $t->count, 'show_on_sector_card' => (bool) get_term_meta($t->term_id, 'wugweb_on_sector_card', true));
 }

@@ -3,8 +3,8 @@
 $ok = ( $attributes['state'] ?? 'success' ) !== 'error';
 $mail = 'hello@wugweb.com';
 $icon = $ok
-	? '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>'
-	: '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.01"/></svg>';
+	? '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . wugweb_icon_use('check') . '</svg>'
+	: '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . wugweb_icon_use('circle-alert') . '</svg>';
 // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core
 ?><section <?php echo get_block_wrapper_attributes( array( 'class' => 'form-status wrap ' . ( $ok ? 'is-success' : 'is-error' ) ) ); ?>>
 <div class="form-status-card" role="<?php echo $ok ? 'status' : 'alert'; ?>" tabindex="-1" data-form-status>

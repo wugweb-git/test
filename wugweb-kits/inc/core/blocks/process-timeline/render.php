@@ -80,7 +80,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
             <div class="approach-card-head">
               <span class="u-index"><?php echo esc_html(!empty($a['n']) ? $a['n'] : str_pad((string) ($i + 1), 2, '0', STR_PAD_LEFT)); ?></span>
               <button type="button" class="u-chip approach-toggle" aria-expanded="<?php echo $i === 0 ? 'true' : 'false'; ?>" aria-label="<?php echo esc_attr('Show what happens during ' . $t); ?>" data-approach-toggle>
-                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 1.5v13M1.5 8h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+                <svg stroke-linejoin="round" stroke-linecap="round" stroke-width="2" stroke="currentColor" fill="none" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('plus'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg>
               </button>
             </div>
             <h3><?php echo esc_html($t); ?></h3>

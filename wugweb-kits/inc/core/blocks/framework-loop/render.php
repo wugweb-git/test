@@ -117,7 +117,7 @@ $loop_y = $H - 42;
 $loop_path = $has_loop ? 'M ' . $f($last['x']) . ' ' . $f($last['y'] + $HUB_R) . ' C ' . $f($last['x'] + 70) . ' ' . $f($loop_y) . ', ' . $f($back['x'] - 70) . ' ' . $f($loop_y) . ', ' . $f($back['x']) . ' ' . $f($back['y'] + $HUB_R) : '';
 
 $uid = wp_unique_id('pm-');
-$summary = $heading . ' — ' . implode('; ', array_map(function ($p) { return $p['name'] . ': ' . implode(', ', $p['steps']); }, $phases));
+$summary = $heading . ': ' . implode('; ', array_map(function ($p) { return $p['name'] . ': ' . implode(', ', $p['steps']); }, $phases));
 
 $wrap_args = array('class' => 'process-map-section', 'data-scroll' => 'processmap', 'aria-labelledby' => 'process-map-section-title');
 if (empty($attributes['anchor'])) { $wrap_args['id'] = 'process-map-section'; }
@@ -150,7 +150,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
         </g>
         <?php /* The focusable hubs sit outside the aria-hidden decoration (aria-hidden must not contain focusable elements). */ ?>
           <?php foreach ($hubs as $h) : ?>
-            <g class="pm-hub" data-pm-hub data-pm-order="<?php echo (int) $h['i']; ?>" data-pm-phase="<?php echo (int) $h['i']; ?>" tabindex="0" role="button" aria-label="<?php echo esc_attr($h['name'] . ' — ' . implode(', ', $h['steps'])); ?>">
+            <g class="pm-hub" data-pm-hub data-pm-order="<?php echo (int) $h['i']; ?>" data-pm-phase="<?php echo (int) $h['i']; ?>" tabindex="0" role="button" aria-label="<?php echo esc_attr($h['name'] . ': ' . implode(', ', $h['steps'])); ?>">
               <circle cx="<?php echo $f($h['x']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- numeric SVG geometry (number_format / integer constants) ?>" cy="<?php echo $f($h['y']); ?>" r="<?php echo $HUB_R + 7; ?>" class="pm-hub-halo" />
               <circle cx="<?php echo $f($h['x']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- numeric SVG geometry (number_format / integer constants) ?>" cy="<?php echo $f($h['y']); ?>" r="<?php echo $HUB_R; ?>" class="pm-hub-disc" />
               <text x="<?php echo $f($h['x']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- numeric SVG geometry (number_format / integer constants) ?>" y="<?php echo $f($h['y']); ?>" class="pm-hub-n" text-anchor="middle" dominant-baseline="central"><?php echo esc_html(str_pad((string) ($h['i'] + 1), 2, '0', STR_PAD_LEFT)); ?></text>
@@ -213,7 +213,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
         </li>
       <?php endforeach; ?>
       <?php if ($has_loop) : ?>
-        <li class="pm-run-loop"><span class="pm-run-loop-mark" aria-hidden="true"></span><p><?php echo esc_html($loop_label . ' — ' . $last['name'] . ' feeds back into ' . $back['name'] . '.'); ?></p></li>
+        <li class="pm-run-loop"><span class="pm-run-loop-mark" aria-hidden="true"></span><p><?php echo esc_html($loop_label . ': ' . $last['name'] . ' feeds back into ' . $back['name'] . '.'); ?></p></li>
       <?php endif; ?>
     </ol>
   </figure>

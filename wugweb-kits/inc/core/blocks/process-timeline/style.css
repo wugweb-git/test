@@ -73,7 +73,7 @@
                 box-shadow var(--duration-normal) var(--easing-smooth),
                 filter var(--duration-normal) var(--easing-smooth);
   }
-  @media (min-width: 480px) { .approach-card { grid-template-columns: 8rem minmax(0, 1fr); } }
+  @media (min-width: 640px) { .approach-card { grid-template-columns: 8rem minmax(0, 1fr); } }
 
   .approach-card-visual {
     position: relative;

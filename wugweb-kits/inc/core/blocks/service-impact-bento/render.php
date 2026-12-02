@@ -126,7 +126,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
         <?php if (!empty($t['eyebrow'])) : ?><span class="bento-eyebrow"><?php echo esc_html($t['eyebrow']); ?></span><?php endif; ?>
         <?php if (!empty($t['mark'])) : ?>
           <span class="bento-mark" aria-hidden="true">
-            <svg viewBox="0 0 16 16" focusable="false"><path d="M8 1.5v13M1.5 8h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+            <svg aria-hidden="true" focusable="false" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" stroke="currentColor" fill="none" viewBox="0 0 24 24" focusable="false"><?php echo wugweb_icon_use('plus'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg>
           </span>
         <?php endif; ?>
         <?php if (!$media && $kind === 'media') : ?>
@@ -171,7 +171,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
             <?php if (!empty($t['body'])) : ?><p><?php echo esc_html($t['body']); ?></p><?php endif; ?>
             <ul class="bento-list">
               <?php foreach (($t['list'] ?? array()) as $li) : ?>
-                <li><svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M2 7.5l3.2 3.2L12 4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg><?php echo esc_html($li); ?></li>
+                <li><svg stroke-linejoin="round" stroke-linecap="round" stroke-width="2" stroke="currentColor" fill="none" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('check'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><?php echo esc_html($li); ?></li>
               <?php endforeach; ?>
             </ul>
           <?php else : ?>

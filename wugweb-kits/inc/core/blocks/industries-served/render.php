@@ -1,9 +1,13 @@
 <?php
 $items = array();
-$icons = json_decode((string) file_get_contents(__DIR__ . '/../../includes/lucide-sector-icons.json'), true) ?: array();
+// On a service page (pillar set): the sectors and industries ticked on the page, or else those of the case studies that map to the service.
+$pillar = sanitize_key($attributes['pillar'] ?? '');
+$used_sec = $pillar ? wugweb_core_service_terms($pillar, 'sector') : array(); // ticked on the page, else from the service's case studies
+$used_ind = $pillar ? wugweb_core_service_terms($pillar, 'industry') : array();
+if ($pillar && !$used_sec) { $pillar = ''; } // no mapped case studies yet: show the full showcase
 $sectors = array();
 foreach ((array) get_terms(array('taxonomy' => 'sector', 'hide_empty' => false)) as $t) {
-    if (!get_term_meta($t->term_id, 'wugweb_sector_show', true)) continue;
+    if ($pillar ? !isset($used_sec[$t->term_id]) : !get_term_meta($t->term_id, 'wugweb_sector_show', true)) continue;
     $sectors[] = array('t' => $t, 'order' => (int) (get_term_meta($t->term_id, 'wugweb_sector_order', true) ?: 99), 'icon' => (string) get_term_meta($t->term_id, 'wugweb_sector_icon', true));
 }
 usort($sectors, function ($a, $b) { return $a['order'] <=> $b['order']; });
@@ -11,12 +15,13 @@ $inds = (array) get_terms(array('taxonomy' => 'industry', 'hide_empty' => false,
 foreach ($sectors as $s) {
     $names = array();
     foreach ($inds as $in) {
-        if (get_term_meta($in->term_id, 'wugweb_on_sector_card', true) && (int) get_term_meta($in->term_id, 'wugweb_sector', true) === (int) $s['t']->term_id) $names[] = html_entity_decode($in->name, ENT_QUOTES);
+        if (($pillar ? isset($used_ind[$in->term_id]) : get_term_meta($in->term_id, 'wugweb_on_sector_card', true)) && (int) get_term_meta($in->term_id, 'wugweb_sector', true) === (int) $s['t']->term_id) $names[] = html_entity_decode($in->name, ENT_QUOTES);
     }
-    $items[] = array(html_entity_decode($s['t']->name, ENT_QUOTES), $s['t']->slug, implode(' · ', array_slice($names, 0, 2)), $icons[$s['icon']] ?? '');
+    $items[] = array(html_entity_decode($s['t']->name, ENT_QUOTES), $s['t']->slug, implode(' · ', array_slice($names, 0, 2)), wugweb_sector_icon($s['icon']));
 };
-$heading = $attributes['heading'] ?? 'We understand the context behind the product.';
-$intro = $attributes['intro'] ?? 'From regulated sectors to fast-moving consumer markets, our experience spans industries that demand precision and creativity in equal measure.';
+$sd = $attributes['pillar'] ?? '' ? (wugweb_core_service_data($attributes['pillar'])['industries'] ?? array()) : array();
+$heading = wugweb_core_attr_or_pillar('wugweb/industries-served', $attributes, 'heading', $sd['heading'] ?? null);
+$intro = wugweb_core_attr_or_pillar('wugweb/industries-served', $attributes, 'intro', $sd['intro'] ?? null);
 $cta = $attributes['buttonLabel'] ?? 'Explore All Industries'; $href = $attributes['buttonUrl'] ?? '/industries/';
  // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?><section <?php echo get_block_wrapper_attributes(array('class' => 'sectors-section', 'id' => 'sectors', 'aria-labelledby' => 'sectors-title')); ?>><div class="wrap">
 <div class="sectors-head"><h2 id="sectors-title" data-reveal><?php echo esc_html($heading); ?></h2><?php if ($intro): ?><p class="sectors-intro" data-reveal><?php echo esc_html($intro); ?></p><?php endif; ?></div>

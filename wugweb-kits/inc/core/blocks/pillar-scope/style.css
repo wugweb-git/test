@@ -1,7 +1,7 @@
 .wugweb-pillar-scope{display:grid;gap:var(--grid-gap,16px)}
 .wugweb-pillar-tabs,.wugweb-scope-items{display:flex;flex-wrap:wrap;gap:8px}
 .wugweb-pillar-tab,.wugweb-scope-chip{border:0;border-radius:var(--radius-sm);background:var(--wp--preset--color--neutral-6);color:var(--wp--preset--color--neutral-1);padding:8px 16px;font:inherit;font-size:var(--wp--preset--font-size--label);font-weight:500;cursor:pointer;min-height:44px;transition:background 400ms cubic-bezier(.22,1,.36,1),color 400ms cubic-bezier(.22,1,.36,1)}
-.wugweb-pillar-tab:hover,.wugweb-scope-chip:hover{background:var(--wugweb-surface-hover,#555)}
+.wugweb-pillar-tab:hover,.wugweb-scope-chip:hover{background:var(--wugweb-surface-hover)}
 .wugweb-pillar-tab[aria-selected="true"],.wugweb-scope-chip.is-selected{background:var(--svc-base,var(--wp--preset--color--yellow));color:var(--wp--preset--color--ash)}
 .wugweb-pillar-active-card{border-radius:var(--radius-lg);padding:var(--wp--preset--spacing--50);background:var(--wp--preset--color--ash);color:var(--wp--preset--color--neutral-1)}
 .wugweb-pillar-active-title{font-size:var(--wp--preset--font-size--h3);letter-spacing:normal}

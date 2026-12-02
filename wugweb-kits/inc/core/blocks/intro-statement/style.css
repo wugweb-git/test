@@ -73,7 +73,7 @@
     padding: .4em .9em;
     border-radius: var(--radius-sm);
     background: var(--fg);
-    color: var(--bg, #000);
+    color: var(--bg);
     font-family: var(--font-body);
     font-size: var(--t-micro);
     font-weight: var(--font-weight-bold);

@@ -101,8 +101,8 @@ add_action('init', function () {
     ) as $wb_blk => $wb_styles) {
         foreach ($wb_styles as $wb_n => $wb_l) { register_block_style($wb_blk, array('name' => $wb_n, 'label' => $wb_l)); }
     }
-    // Pattern groups in Site Editor > Patterns (core already registers about, banner, call-to-action, contact, portfolio, query, services, team, testimonials, text).
-    foreach (array('hero' => 'Hero', 'features' => 'Features', 'faq' => 'FAQ', 'wugweb-pages' => 'Page layouts', 'wugweb-charts' => 'Charts', 'wugweb-overlays' => 'Overlays', 'wugweb-data' => 'Data and results', 'wugweb-post' => 'Blog post blocks') as $wb_slug => $wb_label) {
+    // Pattern groups in Site Editor > Patterns (core already registers about, banner, call-to-action, contact, gallery, portfolio, query, services, team, testimonials, text).
+    foreach (array('hero' => 'Hero', 'features' => 'Features', 'faq' => 'FAQ', 'wugweb-pages' => 'Page layouts', 'wugweb-charts' => 'Charts', 'wugweb-overlays' => 'Overlays', 'wugweb-data' => 'Data and results', 'wugweb-post' => 'Blog post blocks', 'careers' => 'Careers', 'events' => 'Events', 'pricing' => 'Pricing') as $wb_slug => $wb_label) {
         register_block_pattern_category($wb_slug, array('label' => $wb_label));
     }
 });
@@ -118,6 +118,7 @@ if (is_admin()) { require_once __DIR__ . '/inc/editor-metaboxes.php'; require_on
 require_once __DIR__ . '/inc/a11y-names.php';
 if (is_admin()) { require_once __DIR__ . '/inc/admin-registry.php'; }
 require_once __DIR__ . '/inc/seo-head.php';
+require_once __DIR__ . '/inc/core/includes/icons.php';
 require_once __DIR__ . '/inc/amplitude.php';
 require_once __DIR__ . '/inc/ab-testing.php';
 require_once __DIR__ . '/inc/admin-comments-hidden.php';

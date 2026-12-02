@@ -16,7 +16,7 @@
 .wugweb-form-shell .ff-btn-submit{background:var(--wp--preset--color--yellow)!important;color:var(--wp--preset--color--neutral-10)!important;border-radius:var(--radius-sm)!important;font-weight:600!important;padding:.85rem 1.75rem!important}
 .wp-block-gallery.has-nested-images figure.wp-block-image img{border-radius:var(--radius-lg)}
 :where(.wp-block-code,.wp-block-preformatted){border-radius:var(--radius-lg);background:var(--wp--preset--color--neutral-9);border:1px solid var(--line-strong)}
-@media(max-width:767px){.wugweb-kpi-strip .wp-block-columns{flex-direction:column}.wugweb-form-shell{margin-inline:var(--shell-gutter,16px)}}
+@media(max-width:767.98px){.wugweb-kpi-strip .wp-block-columns{flex-direction:column}.wugweb-form-shell{margin-inline:var(--shell-gutter,16px)}}
 
 /* Table style: Comparison (header band, row dividers, first column stays visible when it scrolls on phones). */
 .wp-block-table.is-style-comparison table{border-collapse:separate;border-spacing:0;width:100%;border:var(--stroke-thin,1px) solid var(--line-strong);border-radius:var(--radius-md);overflow:hidden}
@@ -24,7 +24,7 @@
 .wp-block-table.is-style-comparison thead th{background:var(--head-bg,var(--color-surface-elevated));color:var(--head-fg,var(--fg));font-weight:var(--font-weight-semibold);border-bottom:var(--stroke-thin,1px) solid var(--line-strong)}
 .wp-block-table.is-style-comparison tbody tr:nth-child(even) :is(td,th){background:var(--row-zebra,color-mix(in srgb,var(--fg) 3%,transparent))}
 .wp-block-table.is-style-comparison tbody tr:last-child :is(td,th){border-bottom:0}
-@media(max-width:767px){.wp-block-table.is-style-comparison :is(th,td):first-child{position:sticky;left:0;background:var(--bg);z-index:var(--layer-base,1)}.wp-block-table.is-style-comparison thead th:first-child{background:var(--head-bg,var(--color-surface-elevated))}}
+@media(max-width:767.98px){.wp-block-table.is-style-comparison :is(th,td):first-child{position:sticky;left:0;background:var(--bg);z-index:var(--layer-base,1)}.wp-block-table.is-style-comparison thead th:first-child{background:var(--head-bg,var(--color-surface-elevated))}}
 /* Group style: Callout (key takeaways, notes). */
 .wp-block-group.is-style-callout{padding:var(--callout-pad,var(--gap-6));border-radius:var(--callout-radius,var(--radius-lg));background:var(--callout-bg,var(--color-surface-elevated));border:var(--stroke-thin,1px) solid var(--line);border-left:4px solid var(--callout-accent,var(--color-yellow))}
 .wp-block-group.is-style-callout>:first-child{margin-top:0}
@@ -90,7 +90,7 @@
 .wp-block-table.is-style-pricing tbody tr:last-child :is(td,th){border-bottom:0}
 @media (hover:hover){.wp-block-table.is-style-data tbody tr:hover :is(td,th),.wp-block-table:is(.is-style-minimal,.is-style-bordered) tbody tr:hover :is(td,th){background:var(--row-hover,color-mix(in srgb,var(--fg) 4%,transparent))}}
 /* Phones: the first column stays put while the rest scrolls; the spec sheet stacks label over value. */
-@media (max-width:767px){
+@media (max-width:767.98px){
   .wp-block-table:is(.is-style-data,.is-style-matrix,.is-style-pricing) :is(th,td):first-child{position:sticky;left:0;z-index:var(--layer-base,1);background:var(--bg)}
   .wp-block-table.is-style-data thead th:first-child{background:var(--head-bg,var(--color-surface-elevated))}
   .wp-block-table.is-style-spec :is(tr,td,th){display:block;width:auto}
@@ -141,7 +141,7 @@
   .wp-block-gallery.is-style-circles.has-nested-images figure.wp-block-image:hover img{filter:none}
 }
 .wp-block-gallery.is-style-circles.has-nested-images figure.wp-block-image:focus-within{z-index:1;outline:var(--stroke-regular) solid var(--color-accent-primary);outline-offset:3px}
-@media (max-width:639px){.wp-block-gallery.is-style-circles{--circle-size:5.25rem}}
+@media (max-width:639.98px){.wp-block-gallery.is-style-circles{--circle-size:5.25rem}}
 
 /* ── Images: circle and clover masks (square crop; the shape opens as it scrolls in) ── */
 .wp-block-image:is(.is-style-circle,.is-style-clover){overflow:visible}
@@ -207,7 +207,7 @@
   .wp-block-group.is-style-bento:has(>:nth-child(8 of :not(.block-list-appender)):nth-last-child(1 of :not(.block-list-appender)))>:nth-child(6){grid-column:span 2}
 }
 /* Phones: two small tiles share a row so long grids stay short. */
-@media (max-width:639px){
+@media (max-width:639.98px){
   .wp-block-group.is-style-bento{grid-template-columns:repeat(2,minmax(0,1fr))}
   .wp-block-group.is-style-bento>:not(.block-list-appender){grid-column:span 2;min-height:8rem;padding:var(--gap-5)}
   .wp-block-group.is-style-bento:has(>:nth-child(5 of :not(.block-list-appender)))>:is(:nth-child(3),:nth-child(4)){grid-column:span 1}
@@ -276,7 +276,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
    A link in the tile makes the whole tile clickable. Size: --notch. ── */
 .wp-block-group.is-style-notched{--notch-in:calc(var(--notch,4rem) - .55rem);position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-6);min-height:18rem;padding-bottom:calc(var(--notch,4rem) + var(--gap-4))!important;-webkit-mask:radial-gradient(circle at 0 100%,#000 var(--notch-in),#0000 calc(var(--notch-in) + .5px) var(--notch,4rem),#000 calc(var(--notch,4rem) + .5px));mask:radial-gradient(circle at 0 100%,#000 var(--notch-in),#0000 calc(var(--notch-in) + .5px) var(--notch,4rem),#000 calc(var(--notch,4rem) + .5px));transition:translate var(--wb-fast) var(--wb-ease)}
 .wp-block-group.is-style-notched>*{margin:0}
-.wp-block-group.is-style-notched::after{content:"\2197";position:absolute;left:0;bottom:0;width:var(--notch-in);height:var(--notch-in);display:grid;place-items:center;padding:0 .9rem .9rem 0;box-sizing:border-box;font-size:1.35rem;line-height:1;color:var(--notch-icon-fg,var(--neutral-0));background:radial-gradient(circle at 0 100%,var(--notch-icon-bg,var(--neutral-9)) 0 calc(var(--notch-in) - .5px),#0000 var(--notch-in));transition:rotate var(--wb-mid) var(--wb-spring);transform-origin:0 100%}
+.wp-block-group.is-style-notched::after{content:"\2197";position:absolute;left:0;bottom:0;width:var(--notch-in);height:var(--notch-in);display:grid;place-items:center;padding:0 .9rem .9rem 0;box-sizing:border-box;font-size:1.375rem;line-height:1;color:var(--notch-icon-fg,var(--neutral-0));background:radial-gradient(circle at 0 100%,var(--notch-icon-bg,var(--neutral-9)) 0 calc(var(--notch-in) - .5px),#0000 var(--notch-in));transition:rotate var(--wb-mid) var(--wb-spring);transform-origin:0 100%}
 .wp-block-group.is-style-notched :is(h1,h2,h3){font-size:var(--fluid-h2);line-height:1.1;font-weight:var(--font-weight-extrabold);letter-spacing:-.02em;text-transform:uppercase}
 .wp-block-group.is-style-notched p:not(.is-style-counter,.is-style-chip){color:var(--wb-muted)}
 .wp-block-group.is-style-notched a{color:inherit;text-decoration:none}
@@ -285,7 +285,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 .wp-block-group.is-style-notched a:focus-visible{outline:none}
 @media (hover:hover){.wp-block-group.is-style-notched:has(a):hover{translate:0 var(--wb-lift)}.wp-block-group.is-style-notched:hover::after{rotate:45deg}}
 .wp-block-group.is-style-notched:has(a):active{scale:var(--wb-press)}
-@media (max-width:639px){.wp-block-group.is-style-notched{--notch:3.25rem;min-height:14rem}}
+@media (max-width:639.98px){.wp-block-group.is-style-notched{--notch:3.25rem;min-height:14rem}}
 
 /* ── Pinned cards: cards hang from a sagging line, each slightly tilted; they straighten under the pointer.
    --pin-color, --line-color, --card-bg, --card-fg, --tilt. ── */
@@ -295,7 +295,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 .wp-block-group.is-style-pinned-row>:not(.block-list-appender){position:relative;flex:0 0 min(72%,15.5rem);margin:0!important;padding:var(--gap-3) var(--gap-3) var(--gap-5);background:var(--card-bg,var(--neutral-0));color:var(--card-fg,var(--neutral-9));border-radius:var(--radius-lg);box-shadow:var(--shadow-md);scroll-snap-align:center;transform-origin:50% -.75rem;rotate:calc(var(--tilt,4deg) * -1);display:flex;flex-direction:column;gap:var(--gap-2);transition:rotate var(--wb-mid) var(--wb-spring),translate var(--wb-mid) var(--wb-spring)}
 .wp-block-group.is-style-pinned-row>:nth-child(even){rotate:var(--tilt,4deg);margin-top:var(--gap-4)!important}
 .wp-block-group.is-style-pinned-row>:nth-child(3n){rotate:calc(var(--tilt,4deg) * -.4)}
-.wp-block-group.is-style-pinned-row>:not(.block-list-appender)::before{content:"";position:absolute;top:-.7rem;left:50%;width:.9rem;height:1.3rem;translate:-50% 0;border-radius:3px;background:var(--pin-color,var(--color-yellow));box-shadow:inset 0 -.45rem 0 color-mix(in srgb,#000 18%,transparent)}
+.wp-block-group.is-style-pinned-row>:not(.block-list-appender)::before{content:"";position:absolute;top:-.7rem;left:50%;width:.9rem;height:1.3rem;translate:-50% 0;border-radius:3px;background:var(--pin-color,var(--color-yellow));box-shadow:inset 0 -.45rem 0 color-mix(in srgb,var(--neutral-10) 18%,transparent)}
 .wp-block-group.is-style-pinned-row>*>*{margin:0}
 .wp-block-group.is-style-pinned-row .wp-block-image img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-md)!important}
 .wp-block-group.is-style-pinned-row :is(h2,h3,h4){font-size:var(--fluid-h5);line-height:var(--core-line-height-snug);margin-top:var(--gap-2)!important}
@@ -306,7 +306,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 .wp-block-group.is-style-pinned-row a:focus-visible{outline:none}
 @media (hover:hover){.wp-block-group.is-style-pinned-row>:not(.block-list-appender):hover{rotate:0deg;translate:0 -6px;z-index:1}}
 @media (min-width:1024px){.wp-block-group.is-style-pinned-row{justify-content:safe center}}
-@media (max-width:639px){.wp-block-group.is-style-pinned-row{--tilt:2.5deg;gap:var(--gap-4);padding-inline:var(--gap-2)}}
+@media (max-width:639.98px){.wp-block-group.is-style-pinned-row{--tilt:2.5deg;gap:var(--gap-4);padding-inline:var(--gap-2)}}
 
 /* ── Folder card: a tab on the top-left edge, the body below (tab: --tab-width, --tab-height; colour follows the card) ── */
 .wp-block-group.is-style-folder{position:relative;margin-top:var(--tab-height,1.5rem)!important;border-top-left-radius:0!important;display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-4);min-height:12rem;transition:translate var(--wb-mid) var(--wb-spring)}
@@ -339,7 +339,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 /* ── Tilted stack (list): bars that lean left and right and overlap a little; a bar straightens and slides right on hover.
    --bar-bg, --bar-bg-alt, --bar-fg, --tilt. Size and weight in Styles. ── */
 .wp-block-list.is-style-tilted-stack{list-style:none;margin:0;padding:var(--gap-4) 0;display:flex;flex-direction:column}
-.wp-block-list.is-style-tilted-stack>li{position:relative;margin:0 0 -.4rem;padding:var(--gap-4) var(--gap-6);background:var(--bar-bg,var(--neutral-7));color:var(--bar-fg,var(--neutral-0));rotate:calc(var(--tilt,1.5deg) * -1);box-shadow:0 .5rem 1.5rem color-mix(in srgb,#000 35%,transparent);transition:rotate var(--wb-mid) var(--wb-spring),translate var(--wb-mid) var(--wb-spring),background-color var(--wb-fast) var(--wb-ease),color var(--wb-fast) var(--wb-ease)}
+.wp-block-list.is-style-tilted-stack>li{position:relative;margin:0 0 -.4rem;padding:var(--gap-4) var(--gap-6);background:var(--bar-bg,var(--neutral-7));color:var(--bar-fg,var(--neutral-0));rotate:calc(var(--tilt,1.5deg) * -1);box-shadow:0 .5rem 1.5rem color-mix(in srgb,var(--neutral-10) 35%,transparent);transition:rotate var(--wb-mid) var(--wb-spring),translate var(--wb-mid) var(--wb-spring),background-color var(--wb-fast) var(--wb-ease),color var(--wb-fast) var(--wb-ease)}
 .wp-block-list.is-style-tilted-stack>li:nth-child(even){background:var(--bar-bg-alt,var(--neutral-10));rotate:var(--tilt,1.5deg);margin-left:var(--gap-6);margin-right:calc(var(--gap-6) * -.5)}
 .wp-block-list.is-style-tilted-stack>li:nth-child(3n){margin-left:calc(var(--gap-6) * -.5);margin-right:var(--gap-6)}
 .wp-block-list.is-style-tilted-stack>li:last-child{margin-bottom:0}
@@ -348,7 +348,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 .wp-block-list.is-style-tilted-stack>li:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-accent-primary);outline-offset:2px;z-index:1}
 .wp-block-list.is-style-tilted-stack a:focus-visible{outline:none}
 @media (hover:hover){.wp-block-list.is-style-tilted-stack>li:hover{z-index:1;rotate:0deg;translate:var(--gap-4) 0;background:var(--bar-hover-bg,var(--color-yellow));color:var(--bar-hover-fg,var(--neutral-10))}}
-@media (max-width:639px){.wp-block-list.is-style-tilted-stack{--tilt:1deg}.wp-block-list.is-style-tilted-stack>li{padding:var(--gap-3) var(--gap-4)}.wp-block-list.is-style-tilted-stack>li:nth-child(even){margin-left:var(--gap-3);margin-right:0}.wp-block-list.is-style-tilted-stack>li:nth-child(3n){margin-left:0;margin-right:var(--gap-3)}}
+@media (max-width:639.98px){.wp-block-list.is-style-tilted-stack{--tilt:1deg}.wp-block-list.is-style-tilted-stack>li{padding:var(--gap-3) var(--gap-4)}.wp-block-list.is-style-tilted-stack>li:nth-child(even){margin-left:var(--gap-3);margin-right:0}.wp-block-list.is-style-tilted-stack>li:nth-child(3n){margin-left:0;margin-right:var(--gap-3)}}
 
 /* ── Button: pill with a round icon at the end (--icon-bg, --icon-fg). The arrow turns on hover. ── */
 /* The theme forces an 8px button radius with !important (wugweb-blocks.css); this style stays round. Change it in Styles → Button → Pill with icon → --pill-radius. */
@@ -370,7 +370,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 .wp-block-group.is-style-swatches>*>:first-child{font-size:inherit;line-height:inherit;font-weight:inherit}
 .wp-block-group.is-style-swatches>*>:not(:first-child){margin-top:var(--gap-2);font-size:var(--wp--preset--font-size--label);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-variant-numeric:tabular-nums}
 @media (hover:hover){.wp-block-group.is-style-swatches>:hover{rotate:0deg;translate:var(--gap-4) 0;z-index:1}}
-@media (max-width:639px){.wp-block-group.is-style-swatches{--tilt:2deg}.wp-block-group.is-style-swatches>*{padding:var(--gap-4) var(--gap-5)}}
+@media (max-width:639.98px){.wp-block-group.is-style-swatches{--tilt:2deg}.wp-block-group.is-style-swatches>*{padding:var(--gap-4) var(--gap-5)}}
 
 /* ── Glass bar: frosted, see-through pill for use over images (Cover). ── */
 .wp-block-group.is-style-glass{background:var(--glass-tint,rgb(255 255 255 / .12));border:var(--stroke-thin) solid var(--glass-edge,rgb(255 255 255 / .28));-webkit-backdrop-filter:blur(var(--glass-blur,16px)) saturate(1.2);backdrop-filter:blur(var(--glass-blur,16px)) saturate(1.2);box-shadow:inset 0 1px 0 rgb(255 255 255 / .18)}
@@ -388,7 +388,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 .wp-block-group.is-style-layered>:not(.wp-block-image){z-index:1;width:100%;color:inherit;mix-blend-mode:var(--layer-blend,difference);pointer-events:none}
 .wp-block-group.is-style-layered>:not(.wp-block-image) a{pointer-events:auto}
 .wp-block-group.is-style-layered>.wp-block-heading:not(.is-style-spread){text-align:center}
-@media (max-width:639px){.wp-block-group.is-style-layered{--layer-media:78%}}
+@media (max-width:639.98px){.wp-block-group.is-style-layered{--layer-media:78%}}
 
 /* ── Joined columns: a round "+" badge sits where the first two columns meet. ── */
 .wp-block-columns.is-style-joined{position:relative;gap:calc(var(--join-size,4.5rem) * .6)!important}
@@ -438,3 +438,8 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
   .wp-block-columns.is-style-joined::after,.wp-block-group.is-style-folder::before,.wp-block-group.is-style-folder::after,.wp-block-group.is-style-notched::after,.wp-block-button.is-style-icon-pill .wp-block-button__link::after{transition:none!important}
   .wp-block-gallery.is-style-slider,.wp-block-group.is-style-scroll-row,.wp-block-group.is-style-pinned-row{scroll-behavior:auto}
 }
+
+/* ── Icons: one shared Lucide set in assets/icons/. In PHP use wugweb_icon_use(name). In the editor add a class to any block: wb-icon-before or wb-icon-after, plus wb-i-<name>. The icon takes the text colour; set its size with --icon-size. ── */
+.wb-icon-before::before,.wb-icon-after::after{content:"";display:inline-block;flex:none;width:var(--icon-size,1em);height:var(--icon-size,1em);vertical-align:-.125em;background-color:currentColor;-webkit-mask:var(--icon) center/contain no-repeat;mask:var(--icon) center/contain no-repeat}
+.wb-icon-before::before{margin-inline-end:var(--icon-gap,.5em)}.wb-icon-after::after{margin-inline-start:var(--icon-gap,.5em)}
+.wb-i-arrow-left{--icon:url(../icons/arrow-left.svg)}.wb-i-arrow-right{--icon:url(../icons/arrow-right.svg)}.wb-i-arrow-up-right{--icon:url(../icons/arrow-up-right.svg)}.wb-i-briefcase{--icon:url(../icons/briefcase.svg)}.wb-i-building-2{--icon:url(../icons/building-2.svg)}.wb-i-calendar{--icon:url(../icons/calendar.svg)}.wb-i-car{--icon:url(../icons/car.svg)}.wb-i-chart-bar{--icon:url(../icons/chart-bar.svg)}.wb-i-check{--icon:url(../icons/check.svg)}.wb-i-chevron-down{--icon:url(../icons/chevron-down.svg)}.wb-i-chevron-right{--icon:url(../icons/chevron-right.svg)}.wb-i-circle-alert{--icon:url(../icons/circle-alert.svg)}.wb-i-circle-help{--icon:url(../icons/circle-help.svg)}.wb-i-clapperboard{--icon:url(../icons/clapperboard.svg)}.wb-i-clock{--icon:url(../icons/clock.svg)}.wb-i-cpu{--icon:url(../icons/cpu.svg)}.wb-i-external-link{--icon:url(../icons/external-link.svg)}.wb-i-graduation-cap{--icon:url(../icons/graduation-cap.svg)}.wb-i-hand-heart{--icon:url(../icons/hand-heart.svg)}.wb-i-heart-pulse{--icon:url(../icons/heart-pulse.svg)}.wb-i-house{--icon:url(../icons/house.svg)}.wb-i-landmark{--icon:url(../icons/landmark.svg)}.wb-i-link{--icon:url(../icons/link.svg)}.wb-i-mail{--icon:url(../icons/mail.svg)}.wb-i-map-pin{--icon:url(../icons/map-pin.svg)}.wb-i-menu{--icon:url(../icons/menu.svg)}.wb-i-message-circle{--icon:url(../icons/message-circle.svg)}.wb-i-minus{--icon:url(../icons/minus.svg)}.wb-i-pause{--icon:url(../icons/pause.svg)}.wb-i-phone{--icon:url(../icons/phone.svg)}.wb-i-plane{--icon:url(../icons/plane.svg)}.wb-i-play{--icon:url(../icons/play.svg)}.wb-i-plus{--icon:url(../icons/plus.svg)}.wb-i-radio-tower{--icon:url(../icons/radio-tower.svg)}.wb-i-search{--icon:url(../icons/search.svg)}.wb-i-share-2{--icon:url(../icons/share-2.svg)}.wb-i-shopping-bag{--icon:url(../icons/shopping-bag.svg)}.wb-i-truck{--icon:url(../icons/truck.svg)}.wb-i-users{--icon:url(../icons/users.svg)}.wb-i-wallet{--icon:url(../icons/wallet.svg)}.wb-i-x{--icon:url(../icons/x.svg)}.wb-i-zap{--icon:url(../icons/zap.svg)}

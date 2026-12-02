@@ -147,7 +147,7 @@ function wugweb_r2_key_from_url($url) {
  * srcset + sizes for an R2 image URL or key, or null (feature off, not in the manifest, not R2).
  * The original is listed last with a nominal 1920w (its real width is not in the manifest), so a wide or high-density slot still gets the full image.
  */
-function wugweb_r2_srcset($src_or_key, $sizes = '(max-width:767px) 100vw, (max-width:1199px) 50vw, 33vw') {
+function wugweb_r2_srcset($src_or_key, $sizes = '(max-width:767.98px) 100vw, (max-width:1199.98px) 50vw, 33vw') {
     if (!wugweb_r2_variants_enabled()) { return null; }
     $src = (string) $src_or_key;
     $key = preg_match('#^https?://#i', $src) ? wugweb_r2_key_from_url($src) : ltrim($src, '/');
@@ -168,7 +168,7 @@ add_filter('render_block', function ($html) {
         $tag = $m[0];
         if (stripos($tag, ' srcset=') !== false || !preg_match('#\ssrc="([^"]+)"#i', $tag, $s)) { return $tag; }
         $sizes = (stripos($tag, 'fetchpriority="high"') !== false || stripos($tag, 'loading="eager"') !== false)
-            ? '(max-width:1199px) 100vw, 50vw' : '(max-width:767px) 100vw, (max-width:1199px) 50vw, 33vw';
+            ? '(max-width:1199.98px) 100vw, 50vw' : '(max-width:767.98px) 100vw, (max-width:1199.98px) 50vw, 33vw';
         $v = wugweb_r2_srcset(html_entity_decode($s[1], ENT_QUOTES), $sizes);
         if (!$v) { return $tag; }
         return preg_replace('#<img\b#i', '<img srcset="' . esc_attr($v['srcset']) . '" sizes="' . esc_attr($v['sizes']) . '"', $tag, 1);

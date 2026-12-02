@@ -1,6 +1,6 @@
 # Typography
 
-Source of truth: `src/styles/global.css` `:root`. Inter Tight only · weights via tokens · fluid clamp for viewport scale.
+Source of truth: `src/styles/global.css` `:root`. Inter Tight only · weights via tokens · whole-pixel steps per breakpoint.
 
 ## Font Families
 
@@ -39,20 +39,31 @@ Source of truth: `src/styles/global.css` `:root`. Inter Tight only · weights vi
 | Caption | `--ts-caption-size` | `0.75rem` (12px) |
 | Code | `--ts-code-size` | `0.875rem` (14px) |
 
-## Fluid Type Scale (`--fluid-*`)
+## Type scale: whole pixels per breakpoint (2026-12-03)
 
-| Role | Token | clamp() | Mobile | Desktop | Weight |
-|---|---|---|---|---|---|
-| Display | `--fluid-display` | `clamp(2.5rem, 5.5vw + 0.5rem, 5rem)` | 40px | 80px | 800 |
-| H1 | `--fluid-h1` | `clamp(2rem, 4vw + 0.5rem, 3rem)` | 32px | 48px | 700 |
-| H2 | `--fluid-h2` | `clamp(1.5rem, 2.5vw + 0.5rem, 2.25rem)` | 24px | 36px | 600 |
-| H3 | `--fluid-h3` | `clamp(1.25rem, 1.5vw + 0.5rem, 1.75rem)` | 20px | 28px | 600 |
-| H4 | `--fluid-h4` | `clamp(1.06rem, 1vw + 0.5rem, 1.375rem)` | 17px | 22px | 600 |
-| Body LG | `--fluid-body-lg` | `clamp(1rem, 0.5vw + 0.875rem, 1.25rem)` | 16px | 20px | 400 |
-| Body MD | `--fluid-body-md` | `clamp(0.9375rem, 0.25vw + 0.875rem, 1rem)` | 15px | 16px | 400 |
-| Body SM | `--fluid-body-sm` | `clamp(0.8125rem, 0.1vw + 0.8rem, 0.875rem)` | 13px | 14px | 400 |
-| Label | `--fluid-label` | `clamp(0.75rem, 0.1vw + 0.73rem, 0.875rem)` | 12px | 14px | 500 |
-| Caption | `--fluid-caption` | `clamp(0.625rem, 0.05vw + 0.62rem, 0.75rem)` | 10px | 12px | 400 |
+No fluid `clamp()` for text. Each size is one whole-pixel value per breakpoint, so nothing renders at 12.07px or 16.96px.
+
+- **Source:** theme.json → `styles.css` (Styles → Additional CSS) sets `--type-<slug>` at three steps: phone, 768 up, 1200 up.
+- **Presets:** each theme.json font size is `var(--type-<slug>)`, so the editor's size picker and every block use the same values.
+- **CSS:** `--fluid-<slug>` in `site-shell.css` reads the preset. The name is kept because about 500 rules use it; the value is no longer fluid.
+
+| Preset | Phone | 768 up | 1200 up | Weight |
+|---|---|---|---|---|
+| Display | 40px | 64px | 80px | 800 |
+| H1 | 32px | 40px | 48px | 700 |
+| H2 | 24px | 32px | 36px | 600 |
+| H3 | 20px | 24px | 28px | 600 |
+| H4 | 17px | 20px | 22px | 600 |
+| H5 | 16px | 18px | 19px | 600 |
+| Body Lg | 16px | 17px | 18px | 400 |
+| Body Md | 15px | 16px | 16px | 400 |
+| Body Sm | 14px | 14px | 14px | 400 |
+| Label | 12px | 13px | 14px | 500 |
+| Caption, XS | 12px | 12px | 12px | 400 |
+
+To change a size, edit the step in Styles → Additional CSS (or theme.json `styles.css`). Don't type a font size into a block's CSS; use `var(--fluid-<slug>)` or the preset.
+
+Text sizes typed in block CSS were moved onto this scale on 2026-12-03: page hero, case-study hero and chapters, blog featured card, subscription page, stat suffix, inline code, the mobile menu (20px), and the offline page.
 
 ## Graphic Type Scale (`--type-graphic-*`): decks and cards
 
@@ -63,7 +74,7 @@ Approved by the owner, 2026-11-17. These scale with their container, not the vie
 | Title | `--type-graphic-l` | `clamp(4rem, 14cqi, 12rem)` |
 | Subtitle or key figure | `--type-graphic-m` | `clamp(2.5rem, 9cqi, 7rem)` |
 | Label or tag | `--type-graphic-s` | `clamp(1.75rem, 6cqi, 4rem)` |
-| Body text | `--fluid-body-md`, `--fluid-body-sm` | as in the fluid scale |
+| Body text | `--fluid-body-md`, `--fluid-body-sm` | as in the type scale above |
 
 ## Type Tiers (legacy aliases → Kits)
 

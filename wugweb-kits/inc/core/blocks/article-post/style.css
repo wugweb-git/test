@@ -211,7 +211,7 @@
   .toc-title::after{content:none}
   .wugweb-article-post .article-share-newsletter .article-share{display:none}
 }
-@media (max-width:767px){
+@media (max-width:767.98px){
   .wugweb-article-post .article-body :is(figure,.wp-block-image) img,.wugweb-article-post .post-cover{border-radius:var(--radius-lg)}
   .wugweb-article-post .post-body{padding-inline:0}
 }
@@ -316,7 +316,7 @@
 .wugweb-article-post .article-body blockquote:not(.is-style-statement,.is-style-testimonial){margin:var(--gap-6) 0;padding:var(--gap-4) var(--gap-6);border-left:var(--stroke-medium) solid var(--color-accent-primary);background:color-mix(in srgb,var(--color-accent-primary) 3%,transparent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-style:italic;color:var(--color-text-primary);font-size:var(--fluid-body-lg);line-height:1.6}
 .wugweb-article-post .article-body a:not(.wp-element-button,.wp-block-button__link,:is(.is-style-link-card,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-tilted-stack,.is-style-glass,.is-style-tile) a){color:var(--color-accent-primary);text-decoration:underline;text-underline-offset:3px}
 .wugweb-article-post .article-body a:not(.wp-element-button,.wp-block-button__link,:is(.is-style-link-card,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-tilted-stack,.is-style-glass,.is-style-tile) a):hover{opacity:.85}
-.wugweb-article-post .article-body code{font-family:var(--font-body);background:rgba(255,255,255,.07);color:var(--color-accent-primary);padding:.15em .45em;border-radius:var(--radius-xs);font-size:.875em;border:var(--stroke-thin) solid rgba(255,255,255,.08)}
+.wugweb-article-post .article-body code{font-family:var(--font-body);background:rgba(255,255,255,.07);color:var(--color-accent-primary);padding:.15em .45em;border-radius:var(--radius-xs);font-size:var(--fluid-body-sm);border:var(--stroke-thin) solid rgba(255,255,255,.08)}
 .wugweb-article-post .article-body :is(figure,.wp-block-image){margin:var(--gap-8) 0}
 .wugweb-article-post .article-body :is(figure,.wp-block-image) img{border-radius:var(--radius-md)}
 /* lede colour */

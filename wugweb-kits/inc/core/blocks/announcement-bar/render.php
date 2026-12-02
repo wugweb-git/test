@@ -16,6 +16,6 @@ $wrap = get_block_wrapper_attributes(array('class' => 'wugweb-announcement', 'ro
 ?>
 <div <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
   <p class="ann-text"><?php echo esc_html($msg); ?><?php if ($label !== '' && $href !== '') : ?> <a class="ann-link" href="<?php echo esc_url($href); ?>"><?php echo esc_html($label); ?></a><?php endif; ?></p>
-  <?php if (!empty($attributes['dismissible'])) : ?><button type="button" class="ann-close" aria-label="Dismiss announcement"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button><?php endif; ?>
+  <?php if (!empty($attributes['dismissible'])) : ?><button type="button" class="ann-close" aria-label="Dismiss announcement"><svg stroke-linejoin="round" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('x'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg></button><?php endif; ?>
 </div>
 <script>try{if(localStorage.getItem(<?php echo wp_json_encode($key); ?>)){document.currentScript.previousElementSibling.hidden=true;}}catch(e){}</script>

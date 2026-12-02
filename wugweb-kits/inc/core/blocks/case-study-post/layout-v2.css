@@ -41,7 +41,7 @@
   margin: 0;
   color: var(--color-text-primary);
   font-family: var(--font-body);
-  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-size: var(--fluid-h1);
   line-height: 1.1;
   font-weight: var(--font-weight-semibold);
   overflow-wrap: break-word;
@@ -49,7 +49,7 @@
 .case-hero-subtitle {
   margin-block-start: var(--space-page-md);
   color: var(--color-text-secondary);
-  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  font-size: var(--fluid-body-lg);
   line-height: 1.5;
   max-inline-size: 60ch;
 }
@@ -87,7 +87,7 @@
   background: var(--color-surface-elevated);
 }
 .case-hero-media { inline-size: 100%; block-size: auto; display: block; }
-@media (min-width: 900px) {
+@media (min-width: 1024px) {
   .case-hero {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
     align-items: start;
@@ -105,7 +105,7 @@
 .case-chapter-title {
   margin: 0;
   color: var(--color-text-primary);
-  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-size: var(--fluid-h2);
   line-height: 1.2;
   font-weight: var(--font-weight-semibold);
   max-inline-size: 30ch;
@@ -114,7 +114,7 @@
 .case-chapter-lead {
   margin-block-start: var(--space-page-md);
   color: var(--color-text-secondary);
-  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  font-size: var(--fluid-body-lg);
   line-height: 1.6;
   max-inline-size: 60ch;
 }
@@ -149,11 +149,11 @@
 .case-point-text {
   margin: 0;
   color: var(--color-text-secondary);
-  font-size: 0.95rem;
+  font-size: var(--fluid-body-md);
   line-height: 1.6;
 }
 @media (min-width: 768px) { .case-points { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1100px) { .case-points { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .case-points { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* Figure (CaseFigure.astro) */
 .case-figure { margin: var(--space-page-lg) 0; display: grid; gap: var(--space-page-sm); }
@@ -365,7 +365,7 @@
 }
 .case-related-industry { margin: var(--space-page-xs) 0 0; color: var(--color-text-muted); font-size: var(--fluid-caption); }
 @media (min-width: 768px) { .case-related-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1100px) { .case-related:not(.case-related--next) .case-related-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .case-related:not(.case-related--next) .case-related-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .case-related--next .case-related-list { grid-template-columns: 1fr; }
 
 /* Closing media: WordPress stand-in for the Astro All screens block (files no chapter claimed, plain figures, no viewer). */
@@ -384,7 +384,7 @@
 }
 .case-closing-summary:focus-visible { outline: var(--focus-primary); outline-offset: 2px; }
 @media (min-width: 768px) { .case-closing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1100px) { .case-closing-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .case-closing-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* A broken image is removed by layout-v2.js, never shown as a broken icon. */
 .case-figure[hidden],
@@ -420,7 +420,7 @@
   background: var(--color-surface-elevated);
 }
 @media (min-width: 768px) { .case-mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1100px) { .case-mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .case-mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* Wall (CaseWall.astro): 7 or more files in fixed 4/3 frames. The file is shown whole (contain), never cropped. */
 .case-wall { display: grid; gap: var(--space-page-sm); margin: var(--space-page-lg) 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -436,7 +436,7 @@
   background: var(--color-surface-elevated);
 }
 @media (min-width: 768px) { .case-wall { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (min-width: 1100px) { .case-wall { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .case-wall { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* Loop (CaseLoop.astro): the box takes the file's own ratio (inline aspect-ratio from the manifest), so nothing jumps when it starts. */
 .case-loop { margin: var(--space-page-lg) 0; display: grid; gap: var(--space-page-sm); }
@@ -532,7 +532,7 @@
   min-inline-size: 0;
 }
 .case-screens-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-page-xs); }
-.case-screens-head { margin: 0; color: var(--color-text-primary); font-size: clamp(1.5rem, 3vw, 2rem); font-weight: var(--font-weight-semibold); line-height: 1.2; }
+.case-screens-head { margin: 0; color: var(--color-text-primary); font-size: var(--fluid-h2); font-weight: var(--font-weight-semibold); line-height: 1.2; }
 .case-screens-total { margin: 0; color: var(--color-text-secondary); font-size: var(--fluid-body-sm); }
 .case-screens-chips {
   display: flex;
@@ -594,13 +594,13 @@
   border-radius: var(--radius-xs);
   background: var(--color-surface-elevated);
 }
-@media (min-width: 480px) { .case-screens-set[data-shape='wide'] .case-screens-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 640px) { .case-screens-set[data-shape='wide'] .case-screens-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 768px) {
   .case-screens-chips { flex-wrap: wrap; overflow-x: visible; }
   .case-screens-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-page-sm); }
   .case-screens-set[data-shape='wide'] .case-screens-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-@media (min-width: 1100px) {
+@media (min-width: 1024px) {
   .case-screens-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); }
   .case-screens-set[data-shape='wide'] .case-screens-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
