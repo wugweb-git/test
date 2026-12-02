@@ -43,7 +43,6 @@
   font-family: var(--font-body);
   font-size: var(--fluid-h1);
   line-height: 1.1;
-  font-weight: var(--font-weight-semibold);
   overflow-wrap: break-word;
 }
 .case-hero-subtitle {
@@ -700,7 +699,7 @@
 .wugweb-case-study-v2{--article-body-size:var(--wp--custom--article--body-size,16px);--article-body-lh:var(--wp--custom--article--line-height,1.7);--article-lede-size:var(--wp--custom--article--lede-size,17px);--article-h1-size:var(--wp--custom--article--title-size,32px)}
 @media (min-width:768px){.wugweb-case-study-v2{--article-body-size:var(--wp--custom--article--body-size-wide,17px);--article-lede-size:var(--wp--custom--article--lede-size-wide,18px);--article-h1-size:var(--wp--custom--article--title-size-mid,40px)}}
 @media (min-width:1200px){.wugweb-case-study-v2{--article-h1-size:var(--wp--custom--article--title-size-wide,48px)}}
-.wugweb-case-study-v2 .case-hero-title{font-size:var(--article-h1-size);font-weight:800;line-height:1.2}
+.wugweb-case-study-v2 .case-hero-title{font-size:var(--article-h1-size);line-height:1.2}
 .wugweb-case-study-v2 :is(.case-hero-subtitle,.case-summary,.case-chapter-lead){font-size:var(--article-lede-size);line-height:1.5}
 .wugweb-case-study-v2 .case-chapter-title{font-size:var(--fluid-h2);line-height:1.25}
 .wugweb-case-study-v2 :is(.case-chapter-para,.case-point-text,.case-stat-what){font-size:var(--article-body-size);line-height:var(--article-body-lh)}

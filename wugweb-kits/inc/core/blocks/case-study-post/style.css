@@ -1,5 +1,5 @@
 .wugweb-case-study .work-detail-hero{padding-top:var(--space-section-xl);padding-bottom:var(--space-section-md);position:relative}
-.wugweb-case-study .work-detail-hero h1{font-size:var(--t-display);font-weight:var(--font-weight-extrabold);line-height:var(--core-line-height-tight);margin-top:var(--gap-4);color:var(--fg);max-width:22ch;overflow-wrap:break-word}
+.wugweb-case-study .work-detail-hero h1{font-size:var(--t-display);line-height:var(--core-line-height-tight);margin-top:var(--gap-4);color:var(--fg);max-width:22ch;overflow-wrap:break-word}
 .wugweb-case-study .work-subtitle{font-size:var(--fluid-h5);font-weight:var(--font-weight-regular);line-height:1.4;color:var(--fg-muted);margin-top:var(--gap-4);max-width:56ch}
 .wugweb-case-study .work-meta{display:grid;grid-template-columns:1fr;gap:var(--gap-4) var(--gap-8);margin-top:var(--gap-10);border-top:var(--stroke-thin) solid var(--line);padding-top:var(--gap-6)}
 @media (min-width:768px){.wugweb-case-study .work-meta{grid-template-columns:repeat(4,1fr)}}

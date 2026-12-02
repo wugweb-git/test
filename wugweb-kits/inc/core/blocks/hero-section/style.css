@@ -40,7 +40,6 @@
   }
 
   .hero-headline {
-    font-weight: var(--font-weight-extrabold);
     margin-block: var(--gap-4) var(--gap-8);
     max-width: 16ch;
   }

@@ -29,7 +29,7 @@
     },
     "reject": {
       "type": "string",
-      "default": "Reject non-essential cookies"
+      "default": "Reject all"
     },
     "manage": {
       "type": "string",
@@ -41,7 +41,7 @@
     },
     "modalTitle": {
       "type": "string",
-      "default": "Cookie Settings"
+      "default": "Cookie settings"
     },
     "modalIntro": {
       "type": "string",
@@ -71,7 +71,7 @@
       "type": "array",
       "default": [
         {
-          "title": "Strictly Necessary",
+          "title": "Strictly necessary",
           "text": "Required for core website functionality, security, consent management and other essential functions."
         },
         {
