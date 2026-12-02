@@ -2,7 +2,7 @@
 /**
  * Title: Chart: Ring
  * Slug: wugweb-kits/chart-ring
- * Categories: featured
+ * Categories: wugweb-charts
  * Description: Chart block preset: ring chart for numbers over time or across categories.
  * Keywords: chart,ring,data
  */

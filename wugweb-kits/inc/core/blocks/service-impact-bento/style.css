@@ -206,7 +206,7 @@
   .bento-tile.is-accent .bento-stat-label { color: var(--neutral-10); opacity: var(--opacity-soft); }
 
   .bento-stack { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-2); }
-  .bento-stack li { font-family: var(--font-body); font-size: var(--fluid-caption); padding: var(--gap-2) var(--gap-3); border: var(--stroke-thin) solid var(--line-strong); border-radius: var(--r-pill); color: var(--fg-muted); display: inline-flex; align-items: center; gap: var(--gap-2); }
+  .bento-stack li { font-family: var(--font-body); font-size: var(--fluid-caption); padding: var(--gap-2) var(--gap-3); border: var(--stroke-thin) solid var(--line-strong); border-radius: var(--radius-sm); color: var(--fg-muted); display: inline-flex; align-items: center; gap: var(--gap-2); }
   .bento-stack li img { width: var(--gap-5); height: var(--gap-5); object-fit: contain; flex-shrink: 0; }
   /* A slim tile is 172 units tall by weight; unbounded chips were pushing it to
      249 and flattening the column's rhythm. Clip the overflow row instead. */

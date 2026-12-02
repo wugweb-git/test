@@ -2,7 +2,7 @@
 /**
  * Title: Chart: Count
  * Slug: wugweb-kits/chart-count
- * Categories: featured
+ * Categories: wugweb-charts
  * Description: Chart block preset: count chart for numbers over time or across categories.
  * Keywords: chart,count,data
  */

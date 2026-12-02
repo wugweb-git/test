@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Work Page
+ * Title: Page: Work
  * Slug: wugweb-kits/work-page
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Full work page: hero, then the Work Index with filter chips, search and the case study grid (Portfolio Card blocks).
  * Keywords: work,page,portfolio,filter,search
  */

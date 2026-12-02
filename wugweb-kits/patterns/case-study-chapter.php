@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Case Study Chapter
+ * Title: Text: Case study chapter
  * Slug: wugweb-kits/case-study-chapter
- * Categories: wugweb-kits
+ * Categories: text, portfolio
  * Description: One chapter of a case study: heading, copy and supporting media.
  * Keywords: case study,chapter,body
  */

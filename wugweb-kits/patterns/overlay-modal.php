@@ -2,7 +2,7 @@
 /**
  * Title: Overlay: Modal
  * Slug: wugweb-kits/overlay-modal
- * Categories: featured
+ * Categories: wugweb-overlays
  * Description: Centred modal dialog overlay.
  * Keywords: overlay,modal,dialog
  */

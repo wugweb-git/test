@@ -1,4 +1,6 @@
 .work-grid-section { padding-block: var(--space-section-md) var(--space-section-xl);  }
+/* The section owns its gutter (.wrap), so it must not also be capped at 1200 by the constrained layout: both together left a 960px column. */
+.is-layout-constrained > .work-grid-section.wrap { max-width: none; }
   .work-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap-6); }
   @media (min-width: 768px) { .work-grid { grid-template-columns: repeat(2, 1fr); } }
 
@@ -39,7 +41,7 @@
     margin-top: var(--gap-3);
     padding: var(--gap-1) var(--gap-3);
     border: var(--stroke-thin) solid color-mix(in srgb, var(--color-accent-primary) 40%, transparent);
-    border-radius: var(--r-pill);
+    border-radius: var(--radius-sm);
   }
 
   .work-filters { display: flex; gap: var(--gap-2); flex-wrap: wrap; margin-bottom: var(--gap-8); } /* top space comes from the section now */
@@ -47,7 +49,7 @@
     font-family: var(--font-body);
     font-size: var(--t-micro);
     padding: var(--gap-2) var(--gap-5);
-    border-radius: var(--r-pill);
+    border-radius: var(--radius-sm);
     border: 0;
     background: transparent;
     color: var(--fg-muted);

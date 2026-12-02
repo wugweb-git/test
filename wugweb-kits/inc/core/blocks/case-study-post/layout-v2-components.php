@@ -71,6 +71,7 @@ function wugweb_cl2_block($b) {
             return $o . '</header>';
         case 'summary':
             return '<p class="case-summary" data-reveal>' . esc_html($b['text']) . '</p>';
+        case 'html': return '<div class="case-inserted" data-reveal>' . $b['html'] . '</div>'; // already rendered by core render_block()
         case 'stats': return wugweb_cl2_stats($b, 'stats');
         case 'results': return wugweb_cl2_stats($b, 'results');
         case 'points':

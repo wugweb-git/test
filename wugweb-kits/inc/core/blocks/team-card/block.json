@@ -89,5 +89,8 @@
   "usesContext": [
     "postId"
   ],
-  "textdomain": "wugweb-kits"
+  "textdomain": "wugweb-kits",
+  "selectors": {
+    "root": ".team-card"
+  }
 }

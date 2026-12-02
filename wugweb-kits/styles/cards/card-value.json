@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Card: Value",
+  "slug": "card-value",
+  "blockTypes": [
+    "core/group"
+  ],
+  "styles": {
+    "color": {
+      "background": "color-mix(in srgb,var(--wp--preset--color--neutral-8) 55%,transparent)"
+    },
+    "border": {
+      "radius": "var(--wp--custom--radius--lg)",
+      "width": "1px",
+      "style": "solid",
+      "color": "var(--wp--preset--color--neutral-7)"
+    },
+    "spacing": {
+      "padding": {
+        "top": "var:preset|spacing|g-6",
+        "right": "var:preset|spacing|g-6",
+        "bottom": "var:preset|spacing|g-6",
+        "left": "var:preset|spacing|g-6"
+      }
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)"
+    }
+  }
+}

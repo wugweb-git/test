@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Industries Directory
+ * Title: Page: Industries directory
  * Slug: wugweb-kits/industries-directory
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Directory listing every industry served.
  * Keywords: industries,directory,sectors
  */

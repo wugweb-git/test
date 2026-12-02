@@ -95,7 +95,7 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
 ?>
 <?php ob_start(); ?>
     <div class="article-byline %CLS%">
-      <?php if ($author) : ?><<?php echo $uid ? 'a href="' . esc_url(get_author_posts_url($uid)) . '"' : 'div'; ?> class="byline-card byline-author"><?php if ($photo) : ?><img src="<?php echo esc_url($photo); ?>" alt="" class="meta-avatar" width="94" height="94"><?php else : ?><span class="wugweb-ph meta-avatar" aria-hidden="true"></span><?php endif; ?><div class="byline-text"><p class="byline-main"><?php echo esc_html($author); ?></p><?php if ($role !== '') : ?><p class="byline-sub"><?php echo esc_html($role); ?></p><?php endif; ?></div></<?php echo $uid ? 'a' : 'div'; ?>><?php endif; ?>
+      <?php if ($author) : ?><<?php echo $uid ? 'a href="' . esc_url(get_author_posts_url($uid)) . '"' : 'div'; ?> class="byline-card byline-author"><?php if ($photo) : ?><span class="wp-block-avatar"><img src="<?php echo esc_url($photo); ?>" alt="" class="avatar meta-avatar" width="94" height="94"></span><?php else : ?><span class="wugweb-ph meta-avatar" aria-hidden="true"></span><?php endif; ?><div class="byline-text"><p class="wp-block-post-author-name"><?php echo esc_html($author); ?></p><?php if ($role !== '') : ?><p class="byline-sub"><?php echo esc_html($role); ?></p><?php endif; ?></div></<?php echo $uid ? 'a' : 'div'; ?>><?php endif; ?>
       <div class="byline-card byline-date"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg><time datetime="<?php echo esc_attr(get_the_date('c', $id)); ?>"><?php echo esc_html(wugweb_post_date_label($id)); ?></time><span class="byline-read"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><?php echo esc_html($read_min . ' min read'); ?></span></div>
     </div>
 <?php $byline_tpl = ob_get_clean(); ?>
@@ -140,8 +140,8 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
     <?php endif; ?>
     <?php if ($bio !== '') : ?>
     <aside class="article-author" aria-label="About the author">
-      <?php if ($photo) : ?><img src="<?php echo esc_url($photo); ?>" alt="<?php echo esc_attr($author); ?>" class="author-photo"><?php else : ?><span class="wugweb-ph author-photo" aria-hidden="true"></span><?php endif; ?>
-      <div class="author-info"><p class="author-name"><?php echo esc_html($author); ?></p><?php if ($role !== '') : ?><p class="author-role"><?php echo esc_html($role); ?></p><?php endif; ?><p class="author-bio"><?php echo esc_html($bio); ?></p></div>
+      <?php if ($photo) : ?><div class="wp-block-avatar"><img src="<?php echo esc_url($photo); ?>" alt="<?php echo esc_attr($author); ?>" class="avatar author-photo" width="80" height="80"></div><?php else : ?><span class="wugweb-ph author-photo" aria-hidden="true"></span><?php endif; ?>
+      <div class="author-info"><p class="wp-block-post-author-name"><?php echo esc_html($author); ?></p><?php if ($role !== '') : ?><p class="author-role"><?php echo esc_html($role); ?></p><?php endif; ?><p class="wp-block-post-author-biography"><?php echo esc_html($bio); ?></p></div>
     </aside>
     <?php endif; ?>
     <?php echo $share_news; // phpcs:ignore WordPress.Security.EscapeOutput ?>

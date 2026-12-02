@@ -7,6 +7,9 @@ defined('ABSPATH') || exit;
 $variant = in_array(($attributes['variant'] ?? 'pillar'), array('why', 'about'), true) ? $attributes['variant'] : 'pillar';
 $lede = '';
 $media_image = isset($attributes['mediaImage']) ? esc_url($attributes['mediaImage']) : '';
+// Natural size of mediaImage, so the browser reserves its box before it loads.
+$media_w = absint($attributes['mediaWidth'] ?? 0);
+$media_h = absint($attributes['mediaHeight'] ?? 0);
 if ($variant === 'about') {
   // about.astro "Why Wugweb?" bento: tall light media tile + CTA, short + inset media, toolkit stack + tall media.
   $heading = 'Why Wugweb?';
@@ -14,7 +17,7 @@ if ($variant === 'about') {
   $tools = array('Figma', 'Notion', 'Slack', 'Webflow', 'Framer', 'Shopify', 'Zapier', 'HubSpot');
   $tiles = array(
     array('col'=>0,'span'=>'tall','title'=>'Strategic Brand Vision','body'=>'Resonant brand foundations are architected through the synthesis of strategic insight and creative brilliance, driving measurable business growth.','tone'=>'light','image'=>wugweb_r2_url('assets/site/services/service_benefit_6.webp'),'fit'=>'cover'),
-    array('col'=>0,'span'=>'strip','kind'=>'cta','href'=>'/contact-us','linkLabel'=>"Let's talk"),
+    array('col'=>0,'span'=>'strip','kind'=>'cta','href'=>'/contact-us/','linkLabel'=>"Let's talk"),
     array('col'=>1,'span'=>'short','title'=>'Data-Driven Brand Evolution','body'=>'Data and analytics inform brand strategy, optimizing brand performance and fueling sustainable brand evolution.'),
     array('col'=>1,'span'=>'mid','title'=>'Authentic Brand Storytelling','body'=>"Brand's core essence is unearthed, crafting authentic narratives that forge emotional connections and inspire unwavering loyalty.",'video'=>wugweb_r2_url('assets/site/about/about-7.mp4'),'fit'=>'inset'),
     array('col'=>2,'span'=>'slim','kind'=>'stack','items'=>array_map(function ($n) { return array('name' => $n); }, $tools)),
@@ -25,19 +28,19 @@ if ($variant === 'about') {
   $heading = '';
   $r = is_array($attributes['reasons'] ?? null) ? $attributes['reasons'] : array();
   $defaults = array(
-    array('t' => 'Six disciplines, one team', 'p' => 'Strategy, brand, experience, engineering, growth and operations sit under one roof — so nothing is handed across a gap between agencies.'),
-    array('t' => 'Proven across sectors', 'p' => 'Forty-four industries and counting, from fintech and logistics to luxury and OTT. Sector fluency built case by case, not claimed.'),
+    array('t' => 'Six disciplines, one team', 'p' => 'Strategy, brand, experience, engineering, growth and operations sit under one roof, so nothing is handed across a gap between agencies.'),
+    array('t' => 'Proven across sectors', 'p' => 'From fintech and logistics to luxury and OTT, with sector knowledge built case by case.'),
     array('t' => 'Systems, not one-offs', 'p' => 'Design systems, platforms and documentation you own and can run without us. The handover is the deliverable, not an afterthought.'),
     array('t' => 'Start smart, start small', 'p' => 'We scope the smallest piece that proves the idea, ship it, and scale what works. No twelve-month reveal.'),
   );
   for ($i = 0; $i < 4; $i++) { if (empty($r[$i]['t'])) { $r[$i] = $defaults[$i]; } }
   $media = array('col'=>0,'span'=>'slim','kind'=>'media','fit'=>'cover');
-  if ($media_image) { $media['image'] = $media_image; }
+  if ($media_image) { $media['image'] = $media_image; $media['w'] = $media_w; $media['h'] = $media_h; }
   $tiles = array(
     $media,
     array('col'=>0,'span'=>'tall','title'=>$r[0]['t'],'body'=>$r[0]['p'] ?? '','tone'=>'light'),
     array('col'=>1,'span'=>'tall','title'=>$r[1]['t'],'body'=>$r[1]['p'] ?? ''),
-    array('col'=>1,'span'=>'strip','kind'=>'cta','href'=>'/contact-us','linkLabel'=>'Start a project'),
+    array('col'=>1,'span'=>'strip','kind'=>'cta','href'=>'/contact-us/','linkLabel'=>'Start a project'),
     array('col'=>2,'span'=>'mid','title'=>$r[2]['t'],'body'=>$r[2]['p'] ?? ''),
     array('col'=>2,'span'=>'short','title'=>$r[3]['t'],'body'=>$r[3]['p'] ?? ''),
   );
@@ -69,10 +72,10 @@ if ($variant === 'about') {
   foreach ($layout as $i => $slot) {
     list($col, $span, $role) = $slot;
     if ($role === 'cta') {
-      $tiles[] = array('col'=>$col,'span'=>$span,'kind'=>'cta','href'=>'/contact-us','linkLabel'=>'Talk ' . $service_title);
+      $tiles[] = array('col'=>$col,'span'=>$span,'kind'=>'cta','href'=>'/contact-us/','linkLabel'=>'Talk ' . $service_title);
     } elseif ($role === 'media') {
       $t = array('col'=>$col,'span'=>$span,'kind'=>'media','fit'=>'cover');
-      if ($media_image) { $t['image'] = $media_image; }
+      if ($media_image) { $t['image'] = $media_image; $t['w'] = $media_w; $t['h'] = $media_h; }
       $tiles[] = $t;
     } else {
       $r = $why[(int) $role] ?? null;
@@ -136,7 +139,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
             <?php elseif (!empty($t['video'])) : ?>
               <video data-bento-video src="<?php echo esc_url($t['video']); ?>"<?php echo !empty($t['poster']) ? ' poster="' . esc_url($t['poster']) . '"' : ''; ?> preload="none" muted loop playsinline tabindex="-1" aria-hidden="true"></video>
             <?php else : ?>
-              <img src="<?php echo esc_url($t['image']); ?>" alt="" loading="lazy" decoding="async" />
+              <img src="<?php echo esc_url($t['image']); ?>" alt=""<?php if (!empty($t['w']) && !empty($t['h'])) : ?> width="<?php echo (int) $t['w']; ?>" height="<?php echo (int) $t['h']; ?>"<?php endif; ?> loading="lazy" decoding="async" />
             <?php endif; ?>
             <?php if ($fit === 'cover' && !empty($t['chips'])) : ?>
               <span class="bento-chips">

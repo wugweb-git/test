@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Blog Mosaic
+ * Title: Page: Blog mosaic
  * Slug: wugweb-kits/blog-mosaic
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Blog index mosaic on GenerateBlocks grids (columns per breakpoint are editable in the block editor); cards are real posts / case studies.
  * Keywords: blog,mosaic,featured
  * Inserter: no

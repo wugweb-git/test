@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Card: Stat",
+  "slug": "card-stat",
+  "blockTypes": [
+    "core/group"
+  ],
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--neutral-1)",
+      "text": "var(--wp--preset--color--ash)"
+    },
+    "border": {
+      "radius": "var(--wp--custom--radius--lg)",
+      "width": "0"
+    },
+    "spacing": {
+      "padding": {
+        "top": "var:preset|spacing|g-8",
+        "right": "var:preset|spacing|g-8",
+        "bottom": "var:preset|spacing|g-8",
+        "left": "var:preset|spacing|g-8"
+      }
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)"
+    }
+  }
+}

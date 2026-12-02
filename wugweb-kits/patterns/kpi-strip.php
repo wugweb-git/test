@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: KPI Metrics Strip
+ * Title: Chart: KPI metrics strip
  * Slug: wugweb-kits/kpi-strip
- * Categories: wugweb-kits
+ * Categories: wugweb-charts
  * Description: Strip of headline numbers with short labels.
  * Keywords: kpi,metrics,stats
  */

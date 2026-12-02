@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Media Cards: Horizontal List
+ * Title: Media cards: Horizontal list
  * Slug: wugweb-kits/media-card-list
  * Categories: wugweb-cards
  * Description: Vertical list of horizontal media cards.

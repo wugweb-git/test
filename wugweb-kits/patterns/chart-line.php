@@ -2,7 +2,7 @@
 /**
  * Title: Chart: Line
  * Slug: wugweb-kits/chart-line
- * Categories: featured
+ * Categories: wugweb-charts
  * Description: Chart block preset: line chart for numbers over time or across categories.
  * Keywords: chart,line,data
  */

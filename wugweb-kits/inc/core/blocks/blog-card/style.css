@@ -156,11 +156,9 @@
   display: grid; grid-template-columns: 1fr; gap: var(--gap-6);
   text-decoration: none; border-radius: var(--radius-xl); overflow: hidden;
   background: var(--color-surface-elevated); border: 0;
-  transition: border-color 0.35s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .wp-block-wugweb-blog-card .featured-visual { aspect-ratio: 16/10; overflow: hidden; position: relative; }
-.wp-block-wugweb-blog-card .featured-visual img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
-.wp-block-wugweb-blog-card .featured-card:hover .featured-visual img { transform: scale(1.035); }
+.wp-block-wugweb-blog-card .featured-visual img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .wp-block-wugweb-blog-card .featured-visual-fallback {
   position: relative; width: 100%; height: 100%; overflow: hidden;
   display: flex; align-items: center; justify-content: center;
@@ -199,4 +197,28 @@
   .wp-block-wugweb-blog-card.is-style-landscape .featured-content,
   .wp-block-wugweb-blog-card.is-style-landscape-right .featured-content { padding: var(--gap-8); }
   .wp-block-wugweb-blog-card.is-style-landscape-right .featured-visual { order: 2; }
+}
+
+/* ── States, every Blog Card style. Values: theme.json custom.card (see card-states.css).
+   Rest → Hover (mouse) → Focus (keyboard) → Press (touch) → Reduced motion.
+   | Style           | Hover                          | Focus      | Press        |
+   | Standard        | lift, image zoom, arrow in     | ring       | scale .98    |
+   | Row             | surface tint, image zoom       | ring       | scale .98, tint, title warm |
+   | Featured        | lift, image zoom               | ring       | scale .98    |
+   | Landscape L / R | lift, image zoom               | ring       | scale .98    |
+   ── */
+.wp-block-wugweb-blog-card :is(.post-card,.featured-card){transition:transform var(--card-dur) var(--card-ease),background-color var(--card-dur) ease}
+.wp-block-wugweb-blog-card :is(.pc-thumb,.featured-visual img){transition:transform var(--card-media-dur) var(--card-ease)}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .wp-block-wugweb-blog-card :is(.post-card:not(.post-card--row),.featured-card):hover{transform:translateY(var(--card-lift))}
+  .wp-block-wugweb-blog-card :is(.post-card,.featured-card):hover :is(.pc-thumb,.featured-visual img){transform:scale(var(--card-zoom))}
+  .wp-block-wugweb-blog-card.is-style-row .post-card--row:hover{transform:none;background:var(--surface-2)}
+}
+.wp-block-wugweb-blog-card a.post-card:focus-visible,
+.wp-block-wugweb-blog-card :is(.post-card,.featured-card):has(.pc-link:focus-visible){outline:2px solid var(--color-accent-primary);outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){
+  .wp-block-wugweb-blog-card :is(.post-card,.featured-card):active{transform:scale(var(--card-press))}
+}
+@media (prefers-reduced-motion:reduce){
+  .wp-block-wugweb-blog-card :is(.post-card,.featured-card,.pc-thumb,.featured-visual img,.pc-arrow){transition:none;transform:none!important}
 }

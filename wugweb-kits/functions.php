@@ -64,25 +64,47 @@ require_once __DIR__ . '/inc/motion-enqueue.php';
 
 add_action('wp_enqueue_scripts', function () { wp_enqueue_style('wugweb-site-shell', get_theme_file_uri('assets/css/site-shell.css'), array('wugweb-layout-shell'), wp_get_theme()->get('Version')); wp_enqueue_script('wugweb-site-header', get_theme_file_uri('assets/js/site-header.js'), array(), wp_get_theme()->get('Version'), true); wp_enqueue_style('wugweb-blocks', get_theme_file_uri('assets/css/wugweb-blocks.css'), array('wugweb-site-shell'), wp_get_theme()->get('Version')); });
 add_action('enqueue_block_editor_assets', function () { wp_enqueue_style('wugweb-site-shell-editor', get_theme_file_uri('assets/css/site-shell.css'), array(), wp_get_theme()->get('Version')); wp_enqueue_style('wugweb-blocks-editor', get_theme_file_uri('assets/css/wugweb-blocks.css'), array(), wp_get_theme()->get('Version')); });
-add_action('wp_enqueue_scripts', function () { wp_enqueue_style('wugweb-card-states', get_theme_file_uri('assets/css/card-states.css'), array('wugweb-layout-shell'), wp_get_theme()->get('Version')); }, 30);
+add_action('wp_enqueue_scripts', function () { wp_enqueue_style('wugweb-card-states'); }, 30);
 add_action('wp_enqueue_scripts', function () { wp_enqueue_style('wugweb-layout-shell', get_theme_file_uri('assets/css/layout-shell.css'), array(), wp_get_theme()->get('Version')); });
 
 add_action('init', function () {
     register_block_style('core/group', array('name' => 'stats-row', 'label' => 'Stats row'));
     register_block_style('core/group', array('name' => 'values-row', 'label' => 'Values row'));
     register_block_style('core/group', array('name' => 'team-cards', 'label' => 'Team cards grid'));
-    register_block_style('core/button', array('name' => 'magnetic', 'label' => 'Magnetic Pill'));
+    register_block_style('core/button', array('name' => 'magnetic', 'label' => 'Magnetic pill'));
     register_block_style('core/button', array('name' => 'ghost', 'label' => 'Ghost'));
     register_block_style('core/paragraph', array('name' => 'label', 'label' => 'Label'));
     register_block_style('core/paragraph', array('name' => 'caption', 'label' => 'Caption'));
     foreach (array('core/post-terms', 'core/tag-cloud', 'core/group') as $wb_blk) { register_block_style($wb_blk, array('name' => 'chip', 'label' => 'Chip')); register_block_style($wb_blk, array('name' => 'pill', 'label' => 'Pill')); }
     register_block_style('core/group', array('name' => 'label', 'label' => 'Label'));
-    foreach (array('primary' => 'Primary (yellow)', 'secondary' => 'Secondary', 'small' => 'Small') as $wb_n => $wb_l) { register_block_style('core/button', array('name' => $wb_n, 'label' => $wb_l)); }
-    register_block_style('core/group', array('name' => 'surface', 'label' => 'Surface Card'));
+    foreach (array('primary' => 'Primary', 'secondary' => 'Secondary', 'small' => 'Small') as $wb_n => $wb_l) { register_block_style('core/button', array('name' => $wb_n, 'label' => $wb_l)); }
+    register_block_style('core/group', array('name' => 'surface', 'label' => 'Surface card'));
     register_block_style('core/table', array('name' => 'comparison', 'label' => 'Comparison'));
     register_block_style('core/group', array('name' => 'callout', 'label' => 'Callout'));
-    register_block_style('core/group', array('name' => 'pill-nav', 'label' => 'Morphing Pill Header'));
-    register_block_pattern_category('wugweb-kits', array('label' => 'Wugweb Kits'));
+    register_block_style('core/group', array('name' => 'pill-nav', 'label' => 'Morphing pill header'));
+    /* Post and data block styles (CSS in assets/css/content-blocks.css). */
+    foreach (array(
+        'core/table'     => array('data' => 'Data', 'matrix' => 'Feature matrix', 'spec' => 'Spec sheet', 'minimal' => 'Minimal'),
+        'core/quote'     => array('statement' => 'Statement', 'testimonial' => 'Testimonial'),
+        'core/pullquote' => array('editorial' => 'Editorial'),
+        'core/code'      => array('terminal' => 'Terminal'),
+        'core/embed'     => array('framed' => 'Framed'),
+        'core/gallery'   => array('slider' => 'Slider', 'circles' => 'Logo circles'),
+        'core/image'     => array('circle' => 'Circle mask', 'clover' => 'Clover mask'),
+        'core/list'      => array('tilted-stack' => 'Tilted stack'),
+        'core/columns'   => array('rising' => 'Rising folders', 'joined' => 'Joined with plus'),
+        'core/cover'     => array('tile' => 'Rounded tile'),
+        'core/button'    => array('icon-pill' => 'Pill with icon'),
+        'core/group'     => array('bento' => 'Bento grid', 'scroll-row' => 'Scroll row', 'link-card' => 'External link card', 'metric' => 'Metric tile', 'stat-card' => 'Number card', 'value-card' => 'Value card', 'cta-split' => 'CTA split card', 'notched' => 'Notched tile', 'pinned-row' => 'Pinned cards', 'folder' => 'Folder card', 'swatches' => 'Color swatches', 'glass' => 'Glass bar', 'layered' => 'Text over image', 'tile-yellow' => 'Yellow tile', 'tile-dark' => 'Dark tile', 'tile-logo' => 'Logo tile'),
+        'core/heading'   => array('counter' => 'Count-up number', 'spread' => 'Spread words'),
+        'core/paragraph' => array('counter' => 'Count-up number', 'chip' => 'Chip'),
+    ) as $wb_blk => $wb_styles) {
+        foreach ($wb_styles as $wb_n => $wb_l) { register_block_style($wb_blk, array('name' => $wb_n, 'label' => $wb_l)); }
+    }
+    // Pattern groups in Site Editor > Patterns (core already registers about, banner, call-to-action, contact, portfolio, query, services, team, testimonials, text).
+    foreach (array('hero' => 'Hero', 'features' => 'Features', 'faq' => 'FAQ', 'wugweb-pages' => 'Page layouts', 'wugweb-charts' => 'Charts', 'wugweb-overlays' => 'Overlays', 'wugweb-data' => 'Data and results', 'wugweb-post' => 'Blog post blocks') as $wb_slug => $wb_label) {
+        register_block_pattern_category($wb_slug, array('label' => $wb_label));
+    }
 });
 
 require_once __DIR__ . '/inc/design-system.php';
@@ -145,7 +167,8 @@ add_action('wp_footer', function () {
 
 add_action('init', function () {
     $v = wp_get_theme()->get('Version');
-    wp_register_style('wugweb-post-card', get_theme_file_uri('assets/css/post-card.css'), array(), $v);
+    wp_register_style('wugweb-card-states', get_theme_file_uri('assets/css/card-states.css'), array(), $v);
+    wp_register_style('wugweb-post-card', get_theme_file_uri('assets/css/post-card.css'), array('wugweb-card-states'), $v);
     wp_register_style('wugweb-work-card', get_theme_file_uri('assets/css/work-card.css'), array(), $v);
 }, 5);
 

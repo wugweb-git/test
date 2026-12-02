@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Overlay: Bottom Banner
+ * Title: Overlay: Bottom banner
  * Slug: wugweb-kits/overlay-banner-bottom
- * Categories: featured
+ * Categories: wugweb-overlays
  * Description: Banner overlay pinned to the bottom of the screen.
  * Keywords: overlay,banner,bottom
  */

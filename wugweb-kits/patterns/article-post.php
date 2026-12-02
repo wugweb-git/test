@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Article Post Layout
+ * Title: Page: Article post
  * Slug: wugweb-kits/article-post
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Single blog post layout: hero, sidebar, body and related links.
  * Keywords: article,post,blog
  * Inserter: false

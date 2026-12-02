@@ -1,0 +1,10 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Service: CTA band",
+  "slug": "service-cta",
+  "blockTypes": [
+    "core/group"
+  ],
+  "styles": {}
+}

@@ -39,6 +39,11 @@
     let queued = false;
     const frame = () => {
       queued = false;
+      // The swap only makes sense while panels pin (desktop). Below 1024px they scroll normally, so leave them undimmed.
+      if (getComputedStyle(panels[0]).position !== 'sticky') {
+        inners.forEach((inner, i) => { if (inner && last[i] !== -2) { inner.style.transform = ''; inner.style.opacity = ''; last[i] = -2; } });
+        return;
+      }
       const vh = window.innerHeight;
       const ps = [];
       for (let i = 0; i < panels.length - 1; i++) {

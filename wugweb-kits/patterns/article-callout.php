@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Article: Callout
+ * Title: Text: Callout
  * Slug: wugweb-kits/article-callout
  * Categories: text
  * Description: Key takeaways or a note, set apart from the text.

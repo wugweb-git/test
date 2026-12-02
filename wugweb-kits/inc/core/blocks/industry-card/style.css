@@ -21,11 +21,6 @@
     --glyph: var(--gap-8);           /* 32 */
     flex: 1; min-width: 0;
     display: flex; align-items: center; gap: var(--gap-4);
-    padding: var(--gap-4);
-    border-radius: var(--radius-lg);
-    background: var(--surface);
-    box-shadow: var(--elevation-2);
-    color: var(--fg);
     text-decoration: none;
     transition:
       background-color var(--duration-fast) var(--easing-standard),

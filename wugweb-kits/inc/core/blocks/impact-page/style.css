@@ -40,7 +40,7 @@
     width: 100%;
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-4);
+    border-radius: var(--radius-lg);
     overflow: hidden;
     transition: border-color var(--duration-normal) ease, transform var(--duration-normal) ease;  }
 
@@ -187,7 +187,7 @@
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
     padding: var(--p-8);
-    border-radius: var(--radius-4);
+    border-radius: var(--radius-lg);
   }
 
   @media (min-width: 640px) {
@@ -250,7 +250,7 @@
   .banner-inner {
     background-color: var(--neutral-0);
     color: var(--neutral-10);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     padding: var(--p-8);
     display: grid;
     gap: var(--gap-8);
@@ -309,7 +309,7 @@
     gap: var(--gap-8);
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     padding: var(--p-6);
   }
 
@@ -489,7 +489,7 @@
   .action-card {
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-4);
+    border-radius: var(--radius-lg);
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -539,7 +539,7 @@
   .recognised-inner {
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     padding: var(--p-8);
     display: grid;
     gap: var(--gap-8);
@@ -592,7 +592,7 @@
   .final-cta-inner-impact {
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     padding: var(--p-8) var(--p-6);
     text-align: center;
     display: flex;

@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Legal Hub
+ * Title: Page: Legal hub
  * Slug: wugweb-kits/legal-hub
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Index page linking all legal and policy pages.
  * Keywords: legal,policies,privacy
  */

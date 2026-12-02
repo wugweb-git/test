@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: About Reviews Teaser
+ * Title: Testimonials: Reviews teaser
  * Slug: wugweb-kits/about-reviews-teaser
- * Categories: featured
+ * Categories: testimonials, about
  * Description: Short reviews teaser used at the end of the About page.
  * Keywords: about,reviews,teaser
  */

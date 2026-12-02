@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Subscription Page
+ * Title: Page: Subscription
  * Slug: wugweb-kits/subscription-page
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Newsletter subscription page layout.
  * Keywords: subscription,newsletter,subscribe
  */

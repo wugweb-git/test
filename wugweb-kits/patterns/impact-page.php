@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Impact Page
+ * Title: Page: Impact
  * Slug: wugweb-kits/impact-page
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Full Impact page layout.
  * Keywords: impact,page,sustainability
  */

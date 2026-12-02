@@ -19,6 +19,7 @@ $cta_body  = $cta['p'] ?? '';
 $btns = is_array($cta['btn'] ?? null) ? $cta['btn'] : array();
 $cta_btn  = $btns[0] ?? 'Start a project';
 $cta_link = $btns[1] ?? 'See the work first';
+$show_cta = !isset($attributes['showCta']) || (bool) $attributes['showCta'];
 $ad_image = isset($attributes['adImage']) ? esc_url($attributes['adImage']) : '';
 $mark_rel = file_exists(get_theme_file_path('assets/brand/logo-small.svg')) ? 'assets/brand/logo-small.svg' : 'assets/brand/favicon.svg';
 
@@ -56,7 +57,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
 <section <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
   <h2 data-reveal id="approach-section-title"><?php echo esc_html($title); ?></h2>
 
-  <div class="approach-layout">
+  <div class="approach-layout<?php echo $show_cta ? '' : ' approach-layout--solo'; ?>">
     <ol class="approach-cards" data-scroll="cardstack">
       <?php foreach ($steps as $i => $a) :
         $t = $a['t'] ?? '';
@@ -90,15 +91,17 @@ $wrap = get_block_wrapper_attributes($wrap_args);
       <?php endforeach; ?>
     </ol>
 
+    <?php if ($show_cta) : ?>
     <aside class="approach-cta" data-reveal>
       <?php if ($ad_image) : // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- esc_url() applied at assignment ?><img class="approach-cta-bg" src="<?php echo $ad_image; ?>" alt="" loading="lazy" decoding="async" /><?php endif; ?>
       <div class="approach-cta-inner">
         <img class="approach-cta-mark" src="<?php echo esc_url(get_theme_file_uri($mark_rel)); ?>" alt="Wugweb" width="36" height="36" />
         <h3><?php echo esc_html($cta_title); ?></h3>
         <?php if ($cta_body) : ?><p class="approach-cta-body"><?php echo esc_html($cta_body); ?></p><?php endif; ?>
-        <a href="<?php echo esc_url('/contact-us'); ?>" class="btn btn-solid approach-cta-btn"><?php echo esc_html($cta_btn); ?></a>
-        <a href="<?php echo esc_url('/work'); ?>" class="approach-cta-link"><?php echo esc_html($cta_link); ?></a>
+        <a href="<?php echo esc_url('/contact-us/'); ?>" class="btn btn-solid approach-cta-btn"><?php echo esc_html($cta_btn); ?></a>
+        <a href="<?php echo esc_url('/work/'); ?>" class="approach-cta-link"><?php echo esc_html($cta_link); ?></a>
       </div>
     </aside>
+    <?php endif; ?>
   </div>
 </section>

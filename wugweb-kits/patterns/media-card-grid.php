@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Media Cards: 2-Column Grid
+ * Title: Media cards: 2-column grid
  * Slug: wugweb-kits/media-card-grid
  * Categories: wugweb-cards
  * Description: Two-column grid of media cards with image and text.

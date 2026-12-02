@@ -89,8 +89,8 @@
     border-radius: var(--radius-lg);
     background: var(--color-surface-elevated);
     transition:
-      background-color var(--duration-normal) var(--easing-smooth),
-      border-color var(--duration-normal) var(--easing-smooth);
+      background-color var(--duration-ms-700) var(--easing-smooth),
+      border-color var(--duration-ms-700) var(--easing-smooth);
   }
 
   /* Logos are a set first and brands second: desaturated and softened so the
@@ -98,19 +98,22 @@
      share of the tile, not in px, so it can't exceed the tile's aspect-ratio
      height and force the box taller. */
   .logo-tile img {
-    max-width: 72%;
-    max-height: 54%;
+    max-width: 84%;
+    max-height: 64%;
     width: auto;
     height: auto;
     object-fit: contain;
-    filter: grayscale(1) brightness(1.9);
-    opacity: var(--opacity-90);
+    /* One flat white mark per logo, so thin or dark marks read on the dark tile. */
+    filter: grayscale(1) brightness(0) invert(1);
+    opacity: var(--opacity-80);
+    /* Slow blend into full colour on hover. */
     transition:
-      filter var(--duration-normal) var(--easing-smooth),
-      opacity var(--duration-normal) var(--easing-smooth);
+      filter var(--duration-ms-700) var(--easing-smooth),
+      opacity var(--duration-ms-700) var(--easing-smooth),
+      transform var(--duration-ms-700) var(--easing-smooth);
   }
   .logo-tile:hover { background: var(--surface-2); }
-  .logo-tile:hover img { filter: grayscale(0) brightness(1); opacity: var(--opacity-100); }
+  .logo-tile:hover img { filter: none; opacity: var(--opacity-100); transform: scale(1.04); }
 
   /* Phones: the first group drops from 14 to 12 so it stays 3 full rows of 4,
      the title spans the full width on its own row, and runs on one line. */

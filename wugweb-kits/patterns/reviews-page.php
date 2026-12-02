@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Reviews Page
+ * Title: Page: Reviews
  * Slug: wugweb-kits/reviews-page
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Full Reviews page layout.
  * Keywords: reviews,testimonials,page
  */

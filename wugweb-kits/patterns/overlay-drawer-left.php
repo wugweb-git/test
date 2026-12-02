@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Overlay: Left Drawer
+ * Title: Overlay: Left drawer
  * Slug: wugweb-kits/overlay-drawer-left
- * Categories: featured
+ * Categories: wugweb-overlays
  * Description: Drawer overlay that slides in from the left.
  * Keywords: overlay,drawer,left
  */

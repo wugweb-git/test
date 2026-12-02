@@ -2,7 +2,7 @@
 /**
  * Title: Chart: Sparkline
  * Slug: wugweb-kits/chart-sparkline
- * Categories: featured
+ * Categories: wugweb-charts
  * Description: Chart block preset: sparkline chart for numbers over time or across categories.
  * Keywords: chart,sparkline,data
  */

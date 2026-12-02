@@ -1,12 +1,7 @@
 .stat-card-wrap {
-  background: var(--neutral-1);
-  border: 0;
-  border-radius: var(--radius-lg);
-  padding: var(--gap-8);
   height: 100%;
   transition: border-color var(--duration-normal) ease, transform var(--duration-normal) ease;
 }
-.stat-card-wrap:hover { transform: translateY(-2px); }
 /* These cards sit on --neutral-1 (#F4F4F4), a LIGHT surface on a dark-theme
    site, so they cannot use --fg / --fg-muted. Same --color-ash pairing
    BentoBlock applies to its light tiles. */

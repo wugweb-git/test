@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Sitemap Index
+ * Title: Page: Sitemap
  * Slug: wugweb-kits/sitemap-index
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Human-readable sitemap listing site pages.
  * Keywords: sitemap,pages,links
  */

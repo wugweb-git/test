@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Section Intro
+ * Title: Text: Section intro
  * Slug: wugweb-kits/section-intro
- * Categories: featured
+ * Categories: text
  * Description: Section heading with a short lede.
  * Keywords: section,intro,heading
  */

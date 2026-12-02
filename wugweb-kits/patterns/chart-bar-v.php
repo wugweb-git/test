@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Chart: Bar (Vertical)
+ * Title: Chart: Bar (vertical)
  * Slug: wugweb-kits/chart-bar-v
- * Categories: featured
+ * Categories: wugweb-charts
  * Description: Chart block preset: bar v chart for numbers over time or across categories.
  * Keywords: chart,bar,data
  */

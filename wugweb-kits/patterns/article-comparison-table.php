@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Article: Comparison table
+ * Title: Text: Comparison table
  * Slug: wugweb-kits/article-comparison-table
  * Categories: text
  * Description: A quick-glance table with a header band and row dividers.

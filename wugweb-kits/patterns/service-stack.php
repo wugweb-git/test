@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Service Stack
+ * Title: Services: Stack
  * Slug: wugweb-kits/service-stack
- * Categories: featured
+ * Categories: services
  * Description: Stacked panels for the six service pillars.
  * Keywords: services,stack,pillars
  */

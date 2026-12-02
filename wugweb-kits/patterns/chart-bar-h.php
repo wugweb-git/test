@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Chart: Bar (Horizontal)
+ * Title: Chart: Bar (horizontal)
  * Slug: wugweb-kits/chart-bar-h
- * Categories: featured
+ * Categories: wugweb-charts
  * Description: Chart block preset: bar h chart for numbers over time or across categories.
  * Keywords: chart,bar,data
  */

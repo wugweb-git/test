@@ -10,7 +10,7 @@
 
   /* ── Filters ── */
   .blog-filters { display: flex; gap: var(--gap-2); flex-wrap: wrap; margin-bottom: var(--gap-8); } /* top space comes from the section now */
-  .filter-chip { font-family: var(--font-body); font-size: var(--t-sm); padding: var(--gap-2) var(--gap-4); border: 0; border-radius: var(--r-pill); background: transparent; color: var(--fg-muted); cursor: pointer; transition: border-color var(--duration-fast) var(--easing-out), color var(--duration-fast) var(--easing-out), background var(--duration-fast) var(--easing-out); }
+  .filter-chip { font-family: var(--font-body); font-size: var(--t-sm); padding: var(--gap-2) var(--gap-4); border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--fg-muted); cursor: pointer; transition: border-color var(--duration-fast) var(--easing-out), color var(--duration-fast) var(--easing-out), background var(--duration-fast) var(--easing-out); }
   .filter-chip:hover { color: var(--fg); }
   .filter-chip.active { color: var(--fg); background: color-mix(in srgb, var(--neutral-0) 10%, transparent); }
 
@@ -28,7 +28,7 @@
 .wugweb-blog-index .blog-grid-section{border-top:0;padding-top:0}
 .wugweb-blog-index .blog-filters{position:sticky;top:var(--header-height);z-index:5;background:var(--bg);padding-block:var(--gap-3);margin-bottom:var(--gap-6);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .wugweb-blog-index .blog-filters::-webkit-scrollbar{display:none}
-.wugweb-blog-index .filter-chip{flex:0 0 auto;font-family:var(--font-body);font-size:var(--t-sm);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-full);white-space:nowrap;min-height:40px}
+.wugweb-blog-index .filter-chip{flex:0 0 auto;font-family:var(--font-body);font-size:var(--t-sm);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-sm);white-space:nowrap;min-height:40px}
 .wugweb-blog-index .filter-chip.active{background:var(--fg);color:var(--bg);border-color:var(--fg)}
 .wugweb-blog-index .blog-grid{gap:var(--gap-8) var(--grid-gap)}
 .wugweb-blog-index .blog-grid > li.is-later{display:none}
@@ -42,7 +42,7 @@
 
 /* Tags on blog cards */
 .wugweb-blog-index .pc-tags{list-style:none;margin:var(--gap-1) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:var(--gap-2)}
-.wugweb-blog-index .pc-tag{font-size:var(--t-micro);line-height:1;padding:var(--gap-1) var(--gap-3);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-full);color:var(--fg-muted);background:var(--neutral-10)}
+.wugweb-blog-index .pc-tag{font-size:var(--t-micro);line-height:1;padding:var(--gap-1) var(--gap-3);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-sm);color:var(--fg-muted);background:var(--neutral-10)}
 
 /* Featured card radius = uat radius-xl (20). */
 
@@ -73,7 +73,7 @@
 .wugweb-blog-index .blog-grid .pc-cat-row{order:2}
 .wugweb-blog-index .blog-grid .pc-tags{order:3}
 .wugweb-blog-index .blog-grid .pc-meta{order:-1}
-.wugweb-blog-index .blog-grid .pc-category{display:inline-block;font-family:var(--font-body);font-size:var(--fluid-label);text-transform:none;letter-spacing:0;padding:2px var(--gap-3);border-radius:var(--radius-full);background:color-mix(in srgb,var(--card-accent,var(--color-accent-primary)) 16%,transparent);color:var(--fg)}
+.wugweb-blog-index .blog-grid .pc-category{display:inline-block;font-family:var(--font-body);font-size:var(--fluid-label);text-transform:none;letter-spacing:0;padding:2px var(--gap-3);border-radius:var(--radius-sm);background:color-mix(in srgb,var(--card-accent,var(--color-accent-primary)) 16%,transparent);color:var(--fg)}
 .wugweb-blog-index .blog-grid .pc-meta{flex-wrap:wrap;gap:var(--gap-1) var(--gap-3)}
 /* newsletter band */
 .wugweb-blog-index .blog-newsletter{padding-block:var(--space-section-md)}
@@ -124,3 +124,10 @@
 .wugweb-blog-index .blog-empty{display:flex;flex-direction:column;align-items:flex-start;gap:var(--gap-4);padding:var(--gap-10) 0;color:var(--fg-muted)}
 .wugweb-blog-index .blog-empty[hidden]{display:none}
 .wugweb-blog-index .blog-empty p{margin:0;font-size:var(--fluid-body-lg)}
+
+/* Mosaic layout owned by the theme (it used to come from GenerateBlocks' generated CSS, so it vanished whenever that plugin was off). Featured: card left, list right. Picks: ruled rows left, big card right. One column below 1100px. */
+.wugweb-blog-index :is(.featured-grid,.picks-grid){display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap-10);align-items:start}
+@media (min-width:1100px){
+  .wugweb-blog-index .featured-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+  .wugweb-blog-index .picks-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+}

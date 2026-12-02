@@ -24,7 +24,7 @@
   }
   .legal-hub-updated .meta-item {
     padding: 0.375rem 0.75rem;
-    border-radius: var(--radius-full);
+    border-radius: var(--radius-sm);
     background: color-mix(in srgb, var(--neutral-0) 8%, transparent);
     font-size: var(--fluid-label);
   }
@@ -83,7 +83,7 @@
     .legal-hub-action {
       width: auto;
       background: color-mix(in srgb, var(--neutral-0) 6%, transparent);
-      border-radius: var(--radius-full);
+      border-radius: var(--radius-sm);
       /* The left accent bar is a desktop-rail affordance — in a wrapped
          pill row there's no consistent "left edge" to read it against. */
       border-left-color: transparent !important;

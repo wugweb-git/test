@@ -3,7 +3,6 @@
   
   
   margin: var(--gap-8) 0;
-  border-left: var(--stroke-medium) solid var(--color-accent-primary);
   background: color-mix(in srgb, var(--color-accent-primary) 2%, transparent);
   display: flex;
   flex-direction: column;

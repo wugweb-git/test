@@ -25,9 +25,16 @@
     "typography": {
       "fontSize": true,
       "lineHeight": true,
-      "fontFamily": true,
-      "letterSpacing": true,
-      "textTransform": true
+      "__experimentalFontWeight": true,
+      "__experimentalDefaultControls": {
+        "fontSize": true,
+        "lineHeight": true,
+        "fontWeight": true,
+        "letterSpacing": true
+      },
+      "__experimentalLetterSpacing": true,
+      "__experimentalFontFamily": true,
+      "__experimentalTextTransform": true
     },
     "__experimentalBorder": {
       "color": true,
@@ -142,5 +149,11 @@
     "postType"
   ],
   "viewScript": "file:./view.js",
-  "textdomain": "wugweb-kits"
+  "textdomain": "wugweb-kits",
+  "selectors": {
+    "root": ".wp-block-wugweb-page-hero",
+    "typography": {
+      "root": ".wp-block-wugweb-page-hero .page-title"
+    }
+  }
 }

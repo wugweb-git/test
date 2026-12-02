@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Card: Industry",
+  "slug": "card-industry",
+  "blockTypes": [
+    "core/group"
+  ],
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--ash)",
+      "text": "var(--wp--preset--color--neutral-1)"
+    },
+    "border": {
+      "radius": "var(--wp--custom--radius--lg)"
+    },
+    "shadow": "var(--wp--preset--shadow--sm)",
+    "spacing": {
+      "padding": {
+        "top": "var:preset|spacing|g-4",
+        "right": "var:preset|spacing|g-4",
+        "bottom": "var:preset|spacing|g-4",
+        "left": "var:preset|spacing|g-4"
+      }
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)"
+    }
+  }
+}

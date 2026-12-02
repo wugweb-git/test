@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Section Intro: Why
+ * Title: Text: Section intro, why
  * Slug: wugweb-kits/section-intro-why
- * Categories: featured
+ * Categories: text
  * Description: Section heading and lede for the Why section.
  * Keywords: section,intro,why
  */

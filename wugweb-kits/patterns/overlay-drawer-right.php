@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Overlay: Right Drawer
+ * Title: Overlay: Right drawer
  * Slug: wugweb-kits/overlay-drawer-right
- * Categories: featured
+ * Categories: wugweb-overlays
  * Description: Drawer overlay that slides in from the right.
  * Keywords: overlay,drawer,right
  */

@@ -4,8 +4,8 @@
   .svc-num { font-family: var(--font-body); font-size: var(--t-sm); letter-spacing: .08em; opacity: var(--opacity-muted); }
   .svc-title { font-size: var(--t-display); font-weight: var(--font-weight-extrabold); line-height: .92; color: var(--svc-fg); margin-top: var(--gap-1); }
   .svc-sub { margin-top: var(--gap-3); font-size: var(--t-l); line-height: var(--lh-l); color: color-mix(in srgb, var(--svc-fg) 88%, transparent); max-width: 42ch; }
-  .svc-tabs { display: flex; gap: 0; margin-top: var(--gap-6); padding: var(--gap-1); border-radius: var(--radius-full); background: color-mix(in srgb, var(--neutral-0) 8%, transparent); width: fit-content; }
-  .svc-tab { font-family: var(--font-body); font-size: var(--t-sm); letter-spacing: .02em; padding: var(--gap-2) var(--gap-5); border-radius: var(--radius-full); border: 0; background: transparent; color: inherit; opacity: var(--opacity-subtle); cursor: pointer; transition: background 0.3s ease, opacity 0.3s ease; }
+  .svc-tabs { display: flex; gap: 0; margin-top: var(--gap-6); padding: var(--gap-1); border-radius: var(--radius-md); background: color-mix(in srgb, var(--neutral-0) 8%, transparent); width: fit-content; }
+  .svc-tab { font-family: var(--font-body); font-size: var(--t-sm); letter-spacing: .02em; padding: var(--gap-2) var(--gap-5); border-radius: var(--radius-sm); border: 0; background: transparent; color: inherit; opacity: var(--opacity-subtle); cursor: pointer; transition: background 0.3s ease, opacity 0.3s ease; }
   .svc-tab:hover { opacity: var(--opacity-hover); }
   .svc-tab.active { background: color-mix(in srgb, var(--neutral-0) 14%, transparent); opacity: var(--opacity-active); }
   
@@ -43,7 +43,7 @@
 .svc-panel .svc-btn:hover{background:var(--svc-accent);border-color:var(--svc-accent);color:var(--color-ash)}
 /* Touch targets: 44px tall tabs and buttons below desktop. */
 @media (max-width: 1023.98px) {
-  .svc-tab { min-height: 40px; }
+  .svc-tab { min-height: 44px; }
   .svc-panel .svc-btn { min-height: 44px; display: inline-flex; align-items: center; }
 }
 

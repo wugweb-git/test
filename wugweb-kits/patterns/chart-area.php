@@ -2,7 +2,7 @@
 /**
  * Title: Chart: Area
  * Slug: wugweb-kits/chart-area
- * Categories: featured
+ * Categories: wugweb-charts
  * Description: Chart block preset: area chart for numbers over time or across categories.
  * Keywords: chart,area,data
  */

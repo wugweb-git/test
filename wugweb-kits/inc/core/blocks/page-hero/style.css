@@ -1,7 +1,8 @@
 
 /* Page hero: sources are pages/*.astro heroes (about, services, work, blog, faq, contact-us, 404, thank-you, footer/*, services/[slug], blog/[slug], work/[slug]). */
 .wp-block-wugweb-page-hero{max-width:none!important;width:100%}
-.wp-block-wugweb-page-hero .page-title{font-size:var(--t-display);font-weight:var(--font-weight-semibold);line-height:.96;letter-spacing:-.03em;text-wrap:balance}
+/* Title size, weight, line height and letter spacing: Styles > Blocks > Page Hero > Typography. */
+.wp-block-wugweb-page-hero .page-title{text-wrap:balance}
 .wp-block-wugweb-page-hero .eyebrow{font-family:var(--font-body);font-size:var(--t-micro);text-transform:uppercase;letter-spacing:var(--tracking-label);color:var(--fg-muted);margin:0}
 /* about */
 .about-hero{padding-block:var(--space-page-head) 0}
@@ -29,12 +30,12 @@
 .faq-updated{font-family:var(--font-body);font-size:var(--t-sm);color:var(--fg-muted);margin-top:var(--gap-2)}
 /* contact */
 .contact-v2-hero{max-width:800px;margin-bottom:var(--space-section-md);padding-top:var(--space-page-head)}
-.hero-badge{display:inline-flex;align-items:center;gap:var(--gap-2);padding:var(--gap-1) var(--gap-3);border-radius:var(--radius-full);background:var(--surface-elevated);border:var(--stroke-thin) solid var(--line);font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);margin-bottom:var(--gap-4)}
+.hero-badge{display:inline-flex;align-items:center;gap:var(--gap-2);padding:var(--gap-1) var(--gap-3);border-radius:var(--radius-sm);background:var(--surface-elevated);border:var(--stroke-thin) solid var(--line);font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);margin-bottom:var(--gap-4)}
 .pulse-dot{width:8px;height:8px;border-radius:50%;background:var(--color-feedback-success);box-shadow:0 0 8px var(--color-feedback-success)}
 .hero-statement{margin-top:var(--gap-5);font-size:var(--fluid-h2);font-weight:var(--font-weight-semibold);line-height:var(--core-line-height-tight);letter-spacing:-.02em;color:var(--fg);max-width:24ch}
 .hero-subtext{margin-top:var(--gap-4);font-size:var(--fluid-body-md);color:var(--fg-muted);max-width:65ch}
 .hero-quick-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3);margin-top:var(--gap-6)}
-.quick-chip{display:inline-flex;align-items:center;gap:var(--gap-2);padding:var(--gap-2) var(--gap-4);border-radius:var(--radius-full);background:var(--surface-2);border:var(--stroke-thin) solid var(--line);color:var(--fg);text-decoration:none;font-family:var(--font-body);font-size:var(--fluid-label);transition:var(--transition-fast)}
+.quick-chip{display:inline-flex;align-items:center;gap:var(--gap-2);padding:var(--gap-2) var(--gap-4);border-radius:var(--radius-sm);background:var(--surface-2);border:var(--stroke-thin) solid var(--line);color:var(--fg);text-decoration:none;font-family:var(--font-body);font-size:var(--fluid-label);transition:var(--transition-fast)}
 .quick-chip:hover{border-color:var(--accent-warm);color:var(--accent-warm)}
 .quick-sla{display:inline-flex;align-items:center;gap:var(--gap-1);font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted)}
 /* 404 / thank you */
@@ -52,12 +53,12 @@
 .is-split .hero-lead{font-size:var(--fluid-body-lg);line-height:var(--lh-xl);color:var(--color-text-primary);margin-bottom:var(--gap-4);max-width:45ch}
 .hero-body{font-size:var(--fluid-body-md);line-height:var(--lh-body);color:var(--color-text-secondary);margin-bottom:var(--gap-8);max-width:50ch}
 .hero-actions{display:flex;gap:var(--gap-4)}
-.hero-price-box{background-color:var(--neutral-8);border:var(--stroke-thin) solid var(--color-border-subtle);padding:var(--p-6);border-radius:var(--radius-4);margin-bottom:var(--gap-8);max-width:500px}
+.hero-price-box{background-color:var(--neutral-8);border:var(--stroke-thin) solid var(--color-border-subtle);padding:var(--p-6);border-radius:var(--radius-lg);margin-bottom:var(--gap-8);max-width:500px}
 .price-row{display:flex;align-items:baseline;gap:var(--gap-2);margin-bottom:var(--gap-2)}
 .price-val{font-size:var(--fluid-h1);font-weight:var(--font-weight-bold);color:var(--color-text-primary)}
 .price-period{font-size:var(--fluid-body-md);color:var(--color-text-muted)}
 .price-support{font-size:var(--fluid-caption);color:var(--color-text-secondary);margin:0}
-.visual-container{position:relative;width:100%;border-radius:var(--radius-4);overflow:hidden}
+.visual-container{position:relative;width:100%;border-radius:var(--radius-lg);overflow:hidden}
 .visual-container.ratio-16-9{aspect-ratio:16/9}
 .visual-container img,.visual-container video{width:100%;height:100%;object-fit:cover;display:block}
 /* narrow (footer/reviews, sitemap) */
@@ -71,7 +72,7 @@
 .hero-sub{font-size:var(--t-xl);color:var(--neutral-0);margin-top:var(--gap-2);line-height:var(--lh-xl);font-weight:var(--font-weight-semibold)}
 .hero-text{margin-top:var(--gap-6);max-width:55ch;font-size:var(--t-l);line-height:var(--lh-l);color:rgba(255,255,255,.8)}
 .detail-hero .service-tags{list-style:none;margin:var(--gap-6) 0;padding:0;display:flex;flex-wrap:wrap;gap:var(--gap-2)}
-.detail-hero .service-tags li{font-family:var(--font-body);font-size:var(--t-micro);padding:var(--gap-2) var(--gap-5);border:var(--stroke-thin) solid color-mix(in srgb,var(--neutral-0) 25%,transparent);border-radius:var(--r-pill);color:var(--text,#f4f4f4);background:color-mix(in srgb,var(--neutral-0) 12%,transparent);backdrop-filter:var(--glass-light)}
+.detail-hero .service-tags li{font-family:var(--font-body);font-size:var(--t-micro);padding:var(--gap-2) var(--gap-5);border:var(--stroke-thin) solid color-mix(in srgb,var(--neutral-0) 25%,transparent);border-radius:var(--radius-sm);color:var(--text,#f4f4f4);background:color-mix(in srgb,var(--neutral-0) 12%,transparent);backdrop-filter:var(--glass-light)}
 .detail-hero .btn{margin-top:var(--gap-4);display:inline-flex}
 /* article / case */
 .post-hero h1{font-size:var(--article-title-size,var(--fluid-h1));font-weight:var(--font-weight-extrabold);line-height:var(--core-line-height-tight);color:var(--fg);max-width:22ch;overflow-wrap:break-word}

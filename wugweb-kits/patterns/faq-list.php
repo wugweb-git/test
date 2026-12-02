@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: FAQ List
+ * Title: FAQ: List
  * Slug: wugweb-kits/faq-list
- * Categories: text, wugweb-kits
+ * Categories: faq
  * Description: Accordion list of frequently asked questions.
  * Keywords: faq,accordion,questions
  */

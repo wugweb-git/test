@@ -82,5 +82,8 @@
   "style": "file:./style.css",
   "icon": "format-quote",
   "description": "Quote card with attribution.",
-  "textdomain": "wugweb-kits"
+  "textdomain": "wugweb-kits",
+  "selectors": {
+    "root": ".pt-quote-block"
+  }
 }

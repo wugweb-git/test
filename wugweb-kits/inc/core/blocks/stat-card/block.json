@@ -101,5 +101,8 @@
   "icon": "chart-line",
   "description": "Number and label card.",
   "viewScript": "file:./view.js",
-  "textdomain": "wugweb-kits"
+  "textdomain": "wugweb-kits",
+  "selectors": {
+    "root": ".stat-card-wrap"
+  }
 }

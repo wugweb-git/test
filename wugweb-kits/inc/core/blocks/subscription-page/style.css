@@ -74,7 +74,7 @@
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
     padding: var(--p-6);
-    border-radius: var(--radius-4);
+    border-radius: var(--radius-lg);
     margin-bottom: var(--gap-8);
     max-width: 500px;
   }
@@ -111,7 +111,7 @@
   .queue-panel {
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     overflow: hidden;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
   }
@@ -242,7 +242,7 @@
   .step-card {
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-4);
+    border-radius: var(--radius-lg);
     padding: var(--p-6);
     transition: border-color var(--duration-normal) ease, transform var(--duration-normal) ease, opacity var(--duration-normal) ease;    cursor: pointer;
   }
@@ -348,7 +348,7 @@
   .queue-interactive-panel {
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     padding: var(--p-6);
   }
 
@@ -375,7 +375,7 @@
     font-family: var(--font-body);
     font-size: var(--fluid-caption);
     font-weight: var(--font-weight-medium);
-    border-radius: var(--radius-2);
+    border-radius: var(--radius-sm);
     cursor: pointer;
     transition: background-color var(--duration-fast), color var(--duration-fast);  }
 
@@ -396,7 +396,7 @@
     align-items: center;
     padding: var(--p-3) var(--p-4);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-2);
+    border-radius: var(--radius-sm);
     background-color: var(--color-surface-page);
     transition: all var(--duration-normal) ease;  }
 
@@ -566,7 +566,7 @@
     padding: var(--p-3) var(--p-5);
     font-family: var(--font-body);
     font-size: var(--fluid-caption);
-    border-radius: var(--radius-2);
+    border-radius: var(--radius-sm);
     cursor: pointer;
     transition: all var(--duration-fast) ease;  }
 
@@ -602,7 +602,7 @@
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
     padding: var(--p-5) var(--p-6);
-    border-radius: var(--radius-3);
+    border-radius: var(--radius-md);
     color: var(--color-text-primary);
     font-family: var(--font-body);
     font-size: var(--fluid-body-md);
@@ -941,7 +941,7 @@
   .pricing-card {
     background-color: var(--neutral-8);
     border: var(--stroke-regular) solid var(--color-border-subtle);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     padding: var(--p-8);
     max-width: 640px;
     margin-inline: auto;
@@ -1029,7 +1029,7 @@
   .pc-inner {
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-4);
+    border-radius: var(--radius-lg);
     padding: var(--p-6) var(--p-8);
     display: flex;
     flex-direction: column;
@@ -1070,7 +1070,7 @@
     background-color: var(--color-accent-primary);
     color: var(--neutral-10);
     padding: 3px var(--gap-2);
-    border-radius: var(--r-1);
+    border-radius: var(--radius-xs);
     font-weight: var(--font-weight-bold);
     letter-spacing: 0.05em;
   }
@@ -1108,7 +1108,7 @@
   .final-inner {
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     padding: var(--p-8) var(--p-6);
     text-align: center;
     display: flex;
@@ -1164,7 +1164,7 @@
   .checkout-modal {
     background-color: var(--neutral-9);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     width: 100%;
     max-width: 520px;
     padding: var(--p-8);
@@ -1209,7 +1209,7 @@
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
     padding: var(--p-6);
-    border-radius: var(--radius-3);
+    border-radius: var(--radius-md);
     margin-bottom: var(--gap-6);
     display: flex;
     flex-direction: column;
@@ -1256,7 +1256,7 @@
   .form-group input, .ob-textarea {
     padding: var(--p-3) var(--p-4);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-2);
+    border-radius: var(--radius-sm);
     background-color: var(--neutral-8);
     color: var(--color-text-primary);
     font-family: var(--font-body);
@@ -1318,7 +1318,7 @@
     gap: var(--gap-3);
     padding: var(--p-4);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-2);
+    border-radius: var(--radius-sm);
     cursor: pointer;
   }
 
@@ -1362,7 +1362,7 @@
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
     padding: var(--p-4);
-    border-radius: var(--radius-2);
+    border-radius: var(--radius-sm);
     margin-bottom: var(--gap-6);
     font-family: var(--font-body);
     font-size: var(--fluid-body-sm);
@@ -1418,7 +1418,7 @@
     padding: var(--p-4);
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-2);
+    border-radius: var(--radius-sm);
     cursor: pointer;
     font-size: var(--fluid-body-md);
   }
@@ -1464,7 +1464,7 @@
     background: color-mix(in srgb, var(--color-accent-primary) 8%, transparent);
     border: var(--stroke-thin) solid color-mix(in srgb, var(--color-accent-primary) 25%, transparent);
     padding: var(--p-2) var(--p-4);
-    border-radius: var(--r-pill);
+    border-radius: var(--radius-sm);
     white-space: nowrap;
   }
 
@@ -1604,7 +1604,7 @@
     color: var(--color-accent-primary);
     background: color-mix(in srgb, var(--color-accent-primary) 10%, transparent);
     padding: var(--p-1) var(--p-3);
-    border-radius: var(--r-pill);
+    border-radius: var(--radius-sm);
   }
 
   /* Hover effect fanning out stack */

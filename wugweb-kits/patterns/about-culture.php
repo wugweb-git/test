@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: About Culture
+ * Title: About: Culture
  * Slug: wugweb-kits/about-culture
- * Categories: featured
+ * Categories: about
  * Description: Culture section from the About page: team photo, values and working style.
  * Keywords: about,culture,team
  */

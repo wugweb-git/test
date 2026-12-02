@@ -71,5 +71,8 @@
     "card",
     "project",
     "wugweb"
-  ]
+  ],
+  "selectors": {
+    "root": ".case-related-link"
+  }
 }

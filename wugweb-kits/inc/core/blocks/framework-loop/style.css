@@ -268,4 +268,18 @@
   }
   .pm-run-loop p { margin: 0; font-size: var(--fluid-label); color: var(--fg-muted); }
 
+  /* ---- outcomes: one line per phase. Mobile shows it inside .pm-run; from 1024 a row under the map. ---- */
+  .pm-outcome-label { color: var(--fg); font-weight: var(--font-weight-semibold); }
+  .pm-run-outcome { margin: var(--gap-3) 0 0; font-size: var(--fluid-label); line-height: var(--core-line-height-tight); color: var(--fg-muted); }
+  .pm-outcomes { display: none; list-style: none; margin: var(--gap-5) 0 0; padding: 0; }
+  @media (min-width: 1024px) {
+    .pm-outcomes { display: grid; grid-template-columns: repeat(var(--pm-n, 5), minmax(0, 1fr)); gap: var(--gap-4); }
+  }
+  .pm-outcome {
+    padding-top: var(--gap-3);
+    border-top: var(--stroke-thin) solid color-mix(in srgb, var(--line) 70%, transparent);
+  }
+  .pm-outcome-phase { display: block; font-size: var(--fluid-label); font-weight: var(--font-weight-semibold); color: var(--fg); }
+  .pm-outcome p { margin: var(--gap-2) 0 0; font-size: var(--fluid-label); line-height: var(--core-line-height-tight); color: var(--fg-muted); }
+
   .pm-note { margin: var(--gap-4) 0 0; font-size: var(--fluid-label); color: var(--fg-muted); max-width: 70ch; }

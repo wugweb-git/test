@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Work Cards: Row List
+ * Title: Work cards: Row list
  * Slug: wugweb-kits/work-cards-row-list
  * Categories: wugweb-cards
  * Description: Latest case studies as Row-style Portfolio Cards, image left and text right.

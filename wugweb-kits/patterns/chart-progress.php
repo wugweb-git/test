@@ -2,7 +2,7 @@
 /**
  * Title: Chart: Progress
  * Slug: wugweb-kits/chart-progress
- * Categories: featured
+ * Categories: wugweb-charts
  * Description: Chart block preset: progress chart for numbers over time or across categories.
  * Keywords: chart,progress,data
  */

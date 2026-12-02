@@ -1,11 +1,11 @@
 /* "Get summary on" row, shared by blog posts and case studies. */
 .article-ai{display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-2) var(--gap-3);margin-top:var(--gap-5);padding-top:var(--gap-4);border-top:var(--stroke-thin) solid var(--line);max-width:720px}
 .ai-label{font-size:var(--t-sm);color:var(--fg-muted)}
-.ai-link{display:inline-flex;align-items:center;min-height:36px;padding:0 var(--gap-4);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-full);color:var(--fg);font-size:var(--t-sm);text-decoration:none;transition:background var(--duration-fast,.2s) var(--easing-out,ease-out),border-color var(--duration-fast,.2s) var(--easing-out,ease-out)}
+.ai-link{display:inline-flex;align-items:center;min-height:36px;padding:0 var(--gap-4);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-sm);color:var(--fg);font-size:var(--t-sm);text-decoration:none;transition:background var(--duration-fast,.2s) var(--easing-out,ease-out),border-color var(--duration-fast,.2s) var(--easing-out,ease-out)}
 .ai-link{gap:var(--gap-2)}
 .ai-ico{flex:none;width:16px;height:16px}
 .ai-link:hover{background:var(--color-surface-elevated);border-color:var(--fg-muted)}
 .ai-link:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
 @media (pointer:coarse){.ai-link{min-height:44px}}
-.ai-link{border-radius:10px}
+.ai-link{border-radius:var(--radius-md)}
 .ai-link.ai-icon{justify-content:center;width:40px;height:40px;padding:0}

@@ -1,6 +1,12 @@
 <?php
 $args = array('post_type' => 'post', 'post_status' => 'publish', 'posts_per_page' => max(1, min(12, (int) ($attributes['count'] ?? 4))), 'ignore_sticky_posts' => true);
-if (!empty($attributes['category'])) { $cats = get_terms(array('taxonomy' => 'category', 'name__like' => (string) $attributes['category'], 'fields' => 'ids', 'hide_empty' => true)); if (!$cats || is_wp_error($cats)) { return; } $args['category__in'] = $cats; }
+/* On a service page (child of /services/), show only posts tagged with that service. */
+$svc_page = is_page() ? get_queried_object() : null;
+if ($svc_page && $svc_page->post_parent && get_post_field('post_name', $svc_page->post_parent) === 'services' && term_exists($svc_page->post_name, 'services')) {
+    $args['tax_query'] = array(array('taxonomy' => 'services', 'field' => 'slug', 'terms' => $svc_page->post_name));
+}
+/* The service filter replaces the old category setting on service pages. */
+if (empty($args['tax_query']) && !empty($attributes['category'])) { $cats = get_terms(array('taxonomy' => 'category', 'name__like' => (string) $attributes['category'], 'fields' => 'ids', 'hide_empty' => true)); if (!$cats || is_wp_error($cats)) { return; } $args['category__in'] = $cats; }
 $q = new WP_Query($args);
 if (!$q->have_posts()) { return; }
 $heading = $attributes['heading'] ?? 'Thoughts on design, product, and strategy';

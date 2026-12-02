@@ -34,6 +34,8 @@
     /* Even split. The cards were on 1.55fr against the CTA's 1fr, which read as
        a main column with a sidebar bolted on rather than two halves. */
     .approach-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-6); }
+    /* No standing CTA (showCta false): the page's own CTA follows, so the cards take the full row. */
+    .approach-layout--solo { grid-template-columns: minmax(0, 1fr); }
   }
 
   .approach-cards {
@@ -293,4 +295,12 @@
   @media (prefers-reduced-motion: reduce) {
     .approach-card, .approach-seg, .approach-rule,
     .approach-card-desc, .approach-toggle { transition: none; }
+  }
+
+  /* 44px tap areas on phones without changing the look: the 36px toggle and the text link get an invisible hit box.
+     (The link's phone rule used to come from the service-mid-cta stylesheet, which no longer loads on service pages.) */
+  @media (max-width: 767.98px) {
+    .approach-toggle, .approach-cta-link { position: relative; }
+    .approach-toggle::after { content: ""; position: absolute; inset: -4px; }
+    .approach-cta-link::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 44px; translate: 0 -50%; }
   }

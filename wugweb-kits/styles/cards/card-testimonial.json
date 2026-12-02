@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Card: Testimonial",
+  "slug": "card-testimonial",
+  "blockTypes": [
+    "core/group"
+  ],
+  "styles": {
+    "border": {
+      "left": {
+        "width": "3px",
+        "style": "solid",
+        "color": "var(--wp--preset--color--neutral-2)"
+      },
+      "radius": "var(--wp--custom--radius--lg)"
+    },
+    "spacing": {
+      "padding": {
+        "top": "var:preset|spacing|g-8",
+        "right": "var:preset|spacing|g-8",
+        "bottom": "var:preset|spacing|g-8",
+        "left": "var:preset|spacing|g-8"
+      }
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)"
+    }
+  }
+}

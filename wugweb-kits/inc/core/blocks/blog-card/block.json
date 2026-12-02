@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/blog-card",
   "version": "3.0.0",
-  "title": "Card · Blog post",
+  "title": "Card \u00b7 Blog post",
   "category": "wugweb-cards",
   "keywords": [
     "card",
@@ -78,35 +78,40 @@
   "styles": [
     {
       "name": "default",
-      "label": "Card",
+      "label": "Standard",
       "isDefault": true
     },
     {
       "name": "row",
-      "label": "Row (compact, every width)"
+      "label": "Row"
     },
     {
       "name": "featured",
-      "label": "Featured (image top, large)"
+      "label": "Featured"
     },
     {
       "name": "landscape",
-      "label": "Landscape (image left)"
+      "label": "Landscape left"
     },
     {
       "name": "landscape-right",
-      "label": "Landscape (image right)"
+      "label": "Landscape right"
     }
   ],
   "render": "file:./render.php",
   "style": [
+    "wugweb-card-states",
     "wugweb-post-card"
   ],
   "icon": "format-aside",
-  "description": "Post card: Card, Row, Featured, Landscape styles. Used by /blog/ and the Query Loop patterns.",
+  "description": "Blog post card. Styles: Standard (image top), Row (small thumbnail left), Featured (large, image top), Landscape left, Landscape right. States: hover, keyboard focus, press, reduced motion.",
   "usesContext": [
     "postId",
     "postType"
   ],
-  "textdomain": "wugweb-kits"
+  "textdomain": "wugweb-kits",
+  "selectors": {
+    "root": ".wugweb-bc",
+    "typography": ".wugweb-bc .bc-title"
+  }
 }

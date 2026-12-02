@@ -11,9 +11,10 @@ if (!$d) { return; }
 
 $phases = array();
 foreach ((is_array($d['phases'] ?? null) ? $d['phases'] : array()) as $p) {
-  $phases[] = array('name' => $p['t'] ?? '', 'steps' => array_values(is_array($p['items'] ?? null) ? $p['items'] : array()));
+  $phases[] = array('name' => $p['t'] ?? '', 'outcome' => trim((string) ($p['outcome'] ?? '')), 'steps' => array_values(is_array($p['items'] ?? null) ? $p['items'] : array()));
 }
 if (!$phases) { return; }
+$has_outcomes = (bool) array_filter(array_column($phases, 'outcome'));
 
 $map_by_pillar = array(
   'strategy'    => array('descending', 1, 'Re-test'),
@@ -185,6 +186,17 @@ $wrap = get_block_wrapper_attributes($wrap_args);
      </div>
     </div>
 
+    <?php if ($has_outcomes) : ?>
+    <ol class="pm-outcomes" style="--pm-n:<?php echo (int) $n; ?>">
+      <?php foreach ($hubs as $h) : ?>
+        <li class="pm-outcome">
+          <span class="pm-outcome-phase"><?php echo esc_html(str_pad((string) ($h['i'] + 1), 2, '0', STR_PAD_LEFT) . ' ' . $h['name']); ?></span>
+          <?php if ($h['outcome'] !== '') : ?><p><span class="pm-outcome-label">Outcome:</span> <?php echo esc_html($h['outcome']); ?></p><?php endif; ?>
+        </li>
+      <?php endforeach; ?>
+    </ol>
+    <?php endif; ?>
+
     <ol class="pm-run">
       <?php foreach ($hubs as $h) : ?>
         <li class="pm-run-phase">
@@ -196,6 +208,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
                 <li><svg viewBox="0 0 16 16" class="pm-icon" aria-hidden="true"><path d="<?php echo esc_attr(wugweb_fl_icon_for($st)); ?>" /></svg><span><?php echo esc_html($st); ?></span></li>
               <?php endforeach; ?>
             </ul>
+            <?php if ($h['outcome'] !== '') : ?><p class="pm-run-outcome"><span class="pm-outcome-label">Outcome:</span> <?php echo esc_html($h['outcome']); ?></p><?php endif; ?>
           </div>
         </li>
       <?php endforeach; ?>

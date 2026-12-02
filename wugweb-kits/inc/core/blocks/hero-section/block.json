@@ -25,9 +25,10 @@
     "typography": {
       "fontSize": true,
       "lineHeight": true,
-      "fontFamily": true,
-      "letterSpacing": true,
-      "textTransform": true
+      "__experimentalLetterSpacing": true,
+      "__experimentalFontFamily": true,
+      "__experimentalTextTransform": true,
+      "__experimentalFontWeight": true
     },
     "__experimentalBorder": {
       "color": true,

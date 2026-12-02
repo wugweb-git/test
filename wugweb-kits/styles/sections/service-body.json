@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Service: Body panel",
+  "slug": "service-body",
+  "blockTypes": [
+    "core/group"
+  ],
+  "styles": {
+    "spacing": {
+      "padding": {
+        "top": "var:preset|spacing|s-md",
+        "bottom": "var:preset|spacing|s-lg"
+      }
+    }
+  }
+}

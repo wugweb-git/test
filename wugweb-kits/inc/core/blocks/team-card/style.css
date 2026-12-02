@@ -1,7 +1,6 @@
   .team-card {
     position: relative;
     z-index: var(--layer-base);
-    border-radius: var(--radius-lg);
     overflow: hidden;
     /* The stagger: every other card drops by a fixed amount, so the row reads
        as people rather than a table. Margin, not transform — `data-reveal` is a

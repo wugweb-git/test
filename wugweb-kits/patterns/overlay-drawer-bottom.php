@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Overlay: Bottom Drawer
+ * Title: Overlay: Bottom drawer
  * Slug: wugweb-kits/overlay-drawer-bottom
- * Categories: featured
+ * Categories: wugweb-overlays
  * Description: Drawer overlay that slides up from the bottom.
  * Keywords: overlay,drawer,bottom
  */

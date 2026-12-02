@@ -103,5 +103,8 @@
   "style": "file:./style.css",
   "icon": "align-pull-left",
   "description": "Image and text card for features, strips and case study teasers.",
-  "textdomain": "wugweb-kits"
+  "textdomain": "wugweb-kits",
+  "selectors": {
+    "root": ".media-card"
+  }
 }

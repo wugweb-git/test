@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Form Shell
+ * Title: Contact: Form shell
  * Slug: wugweb-kits/form-shell
- * Categories: wugweb-kits
+ * Categories: contact
  * Description: Empty form container with heading and spacing for custom fields.
  * Keywords: form,contact,fields
  */

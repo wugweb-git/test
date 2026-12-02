@@ -2,7 +2,7 @@
 /**
  * Title: Chart: Donut
  * Slug: wugweb-kits/chart-donut
- * Categories: featured
+ * Categories: wugweb-charts
  * Description: Chart block preset: donut chart for numbers over time or across categories.
  * Keywords: chart,donut,data
  */

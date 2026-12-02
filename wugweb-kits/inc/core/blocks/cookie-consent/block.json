@@ -92,5 +92,8 @@
     "privacy",
     "banner",
     "gdpr"
-  ]
+  ],
+  "selectors": {
+    "root": ".cookie-banner-wrap"
+  }
 }

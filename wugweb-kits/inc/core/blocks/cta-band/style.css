@@ -8,7 +8,7 @@
     overflow: hidden;
     background: var(--color-yellow);
     border: var(--stroke-thin) solid transparent;
-    border-radius: var(--radius-2xl, 24px);
+    border-radius: var(--radius-2xl);
     margin-block: var(--space-section-xl);
     padding: var(--space-section-lg) var(--space-page-lg);
     /* Taller than the reference's 350px: the disc field takes the bottom

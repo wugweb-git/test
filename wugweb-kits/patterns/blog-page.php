@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Blog Page
+ * Title: Page: Blog
  * Slug: wugweb-kits/blog-page
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Full blog page: hero, then the blog index with topic filters, search, featured mosaic and article grid (Blog Card blocks).
  * Keywords: blog,page,archive,filter,search
  */

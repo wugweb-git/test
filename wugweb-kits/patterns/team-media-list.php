@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Team: Media Cards
+ * Title: Team: Media cards
  * Slug: wugweb-kits/team-media-list
- * Categories: wugweb-cards
+ * Categories: wugweb-cards, team
  * Description: Team members as media cards.
  * Keywords: team,people,cards
  */

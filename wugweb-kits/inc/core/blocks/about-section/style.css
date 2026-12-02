@@ -3,7 +3,7 @@
   .culture-head { display: flex; gap: var(--gap-8); align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
   .culture-head h2 { font-size: var(--t-h3); }
   .culture-head p { margin-top: var(--gap-5); max-width: 60ch; color: var(--fg-muted); }
-  .culture-visual { width: min(var(--culture-visual), 100%); aspect-ratio: 1/1.1; object-fit: cover; border-radius: var(--r-3); border: var(--stroke-thin) solid var(--line); }
+  .culture-visual { width: min(var(--culture-visual), 100%); aspect-ratio: 1/1.1; object-fit: cover; border-radius: var(--radius-md); border: var(--stroke-thin) solid var(--line); }
   .culture-grid { list-style: none; margin: var(--gap-12) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-3); }
   /* Light surface on a dark-theme site: --fg-muted (#bababa) measured 1.76:1
      against this #F4F4F4 background. Same --color-ash pairing used elsewhere
@@ -11,7 +11,7 @@
   .culture-grid li {
     background: var(--neutral-1);
     border: var(--stroke-thin) solid var(--line);
-    border-radius: var(--r-pill);
+    border-radius: var(--radius-sm);
     padding: var(--gap-3) var(--gap-6);
     font-family: var(--font-body);
     font-size: var(--fluid-label);
@@ -36,7 +36,7 @@
   .reviews-teaser h2 { font-size: var(--t-h3); max-width: 20ch; color: var(--fg); }
   .reviews-teaser p { margin-top: var(--gap-2); color: var(--fg-muted); max-width: 45ch; }
 
-.culture-visual.wugweb-ph{aspect-ratio:1/1.1;border-radius:var(--r-3)}
+.culture-visual.wugweb-ph{aspect-ratio:1/1.1;border-radius:var(--radius-md)}
 
 .wp-block-wugweb-about-section.stats,.wp-block-wugweb-about-section.values{padding-block:var(--space-section-xl);border-top:var(--stroke-thin) solid var(--line)}
 .stats ul,.values-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-6)}
@@ -57,3 +57,20 @@
 .value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:.06em}
 .value-card h3{font-size:var(--fluid-h4);font-weight:var(--font-weight-semibold);color:var(--fg)}
 .value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--core-line-height-relaxed)}
+/* wugweb.com About look: stat cards with label and 01–04 on top, big light number, short line at the bottom; slow light flip on hover. */
+.stat-card{justify-content:space-between;gap:var(--gap-6);min-height:16rem;transition-duration:var(--duration-ms-700)}
+.stat-top{display:flex;justify-content:space-between;align-items:baseline;gap:var(--gap-3)}
+.stats .stat-label{margin:0;padding:0;border:0;color:var(--fg);font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);line-height:1.3}
+.stat-index,.value-n{color:var(--fg-muted);font-size:var(--fluid-label);font-variant-numeric:tabular-nums;letter-spacing:0}
+.stat-n{font-size:var(--fluid-display);font-weight:var(--font-weight-regular);letter-spacing:-.02em}
+.stat-suffix{color:inherit;font-size:1em;font-weight:inherit}
+.stats .stat-copy{margin:0;max-width:24ch;font-size:var(--fluid-body-md)}
+/* Value cards: index top right, title and line at the bottom of a tall card. */
+.value-card{display:flex;flex-direction:column;justify-content:flex-end;min-height:20rem;transition-duration:var(--duration-ms-700)}
+.value-n{position:absolute;top:var(--gap-6);right:var(--gap-6);margin:0}
+.value-card p{font-size:var(--fluid-body-md)}
+@media (hover:hover){
+  .stats ul:hover .stat-card:hover,.values-list:hover .value-card:hover{background:var(--neutral-1);border-color:var(--neutral-1)}
+  .stat-card:hover :is(.stat-label,.stat-n,.stat-suffix,.stat-copy,.stat-index),.value-card:hover :is(h3,p,.value-n){color:var(--neutral-9)}
+}
+@media (prefers-reduced-motion:reduce){.stat-card,.value-card{transition:none}}

@@ -3,6 +3,7 @@
 if (!defined('ABSPATH')) { exit; }
 require_once __DIR__ . '/includes/service-data.php';
 require_once __DIR__ . '/includes/cards.php';
+require_once __DIR__ . '/includes/blog-card-blocks.php';
 require_once __DIR__ . '/includes/card-data.php';
 add_filter('block_categories_all', function ($cats) {
     $mine = array(
@@ -37,14 +38,14 @@ add_action('init', function () {
         'service-tags', 'intro-statement', 'hero-section', 'industries-served', 'clients-served', 'case-studies-grid', 'recent-thoughts', 'cta-band', 'page-hero', 
     );
     foreach ($blocks as $b) { register_block_type(__DIR__ . '/blocks/' . $b); }
-    register_block_pattern_category('wugweb-cards', array('label' => 'Wugweb Cards'));
+    register_block_pattern_category('wugweb-cards', array('label' => 'Cards'));
     foreach (array('blog','portfolio','industry','client','team','stat','testimonial') as $c) {
         register_block_pattern('wugweb-core/' . $c . '-card', array('title' => ucfirst($c) . ' Card', 'categories' => array('wugweb-cards'), 'content' => '<!-- wp:wugweb/' . $c . '-card /-->'));
     }
-    register_block_pattern_category('wugweb-sections', array('label' => 'Wugweb Sections'));
+    register_block_pattern_category('wugweb-sections', array('label' => 'Page sections'));
     register_block_pattern('wugweb-core/homepage-sections', array('title' => 'Wugweb Homepage Sections', 'categories' => array('wugweb-sections'), 'content' => '<!-- wp:wugweb/hero-section /--><!-- wp:wugweb/intro-statement /--><!-- wp:wugweb/service-tags /--><!-- wp:wugweb/case-studies-grid /--><!-- wp:wugweb/clients-served /--><!-- wp:wugweb/industries-served /--><!-- wp:wugweb/recent-thoughts /-->'));
     register_block_pattern('wugweb-core/service-sections', array('title' => 'Wugweb Service Sections', 'categories' => array('wugweb-sections'), 'content' => '<!-- wp:wugweb/hero-section /--><!-- wp:wugweb/industries-served /--><!-- wp:wugweb/clients-served /--><!-- wp:wugweb/cta-band /-->'));
-    register_block_pattern_category('wugweb-services', array('label' => 'Wugweb Services'));
+    register_block_pattern_category('wugweb-services', array('label' => 'Service pages'));
     foreach (array('strategy', 'brand', 'experience', 'engineering', 'growth', 'operations') as $p) {
         register_block_pattern('wugweb-core/service-page-' . $p, array(
             'title' => 'Service Page — ' . ucfirst($p), 'categories' => array('wugweb-services'),
@@ -67,4 +68,5 @@ require_once __DIR__ . '/includes/master-menu.php';
 require_once __DIR__ . '/includes/author-avatar.php';
 require_once __DIR__ . '/includes/contact-submit.php';
 require_once __DIR__ . '/includes/r2-media.php';
+require_once __DIR__ . '/includes/img-dimensions.php';
 require_once __DIR__ . '/blocks/case-study-post/layout-v2-helpers.php';

@@ -90,5 +90,8 @@
     "termId",
     "taxonomy"
   ],
-  "textdomain": "wugweb-kits"
+  "textdomain": "wugweb-kits",
+  "selectors": {
+    "root": ".sector-card"
+  }
 }

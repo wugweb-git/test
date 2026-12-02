@@ -84,7 +84,7 @@ function wugweb_cl2_collect($id) {
 
     // Parse the stored body (same rules as render.php).
     $short = array(); $long = array(); $media = array(); $mode = 'short'; $cur = null;
-    $push = function () use (&$cur, &$short, &$long, &$mode) { if ($cur && ($cur['paras'] || $cur['tiles'] || $cur['raw'])) { if ($mode === 'long') $long[] = $cur; elseif ($mode === 'short') $short[] = $cur; } $cur = null; };
+    $push = function () use (&$cur, &$short, &$long, &$mode) { if ($cur && ($cur['paras'] || $cur['tiles'] || $cur['raw'] || $cur['blocks'])) { if ($mode === 'long') $long[] = $cur; elseif ($mode === 'short') $short[] = $cur; } $cur = null; };
     $txt = function ($html) { return trim(preg_replace('/\s+/', ' ', wp_strip_all_tags(html_entity_decode((string) $html, ENT_QUOTES)))); };
     foreach (parse_blocks((string) get_post_field('post_content', $id)) as $b) {
         $n = $b['blockName'] ?? '';
@@ -94,7 +94,7 @@ function wugweb_cl2_collect($id) {
             if (preg_match('/^media$/i', $t)) { $mode = 'media'; continue; }
             if (preg_match('/site copy$/i', $t)) { $mode = 'long'; continue; }
             if (preg_match('/^gallery/i', $t)) { $mode = 'gallery'; continue; }
-            if ($mode === 'short' || $mode === 'long') { $cur = array('title' => trim(preg_replace('/\s*\(context\)\s*/i', '', $t)), 'paras' => array(), 'tiles' => array(), 'raw' => array()); }
+            if ($mode === 'short' || $mode === 'long') { $cur = array('title' => trim(preg_replace('/\s*\(context\)\s*/i', '', $t)), 'paras' => array(), 'tiles' => array(), 'raw' => array(), 'blocks' => array()); }
             continue;
         }
         if (($mode === 'short' || $mode === 'long') && $n === 'core/image' && preg_match('/<img[^>]*>/', $b['innerHTML'], $im)) { $alt = preg_match('/alt="([^"]*)"/', $im[0], $a) ? html_entity_decode($a[1]) : ''; $src = preg_match('/src="([^"]*)"/', $im[0], $s) ? $s[1] : ''; $media[] = array('alt' => $alt, 'src' => $src, 'video' => false, 'sec' => $cur ? $cur['title'] : ''); continue; }
@@ -106,6 +106,8 @@ function wugweb_cl2_collect($id) {
         if (!$cur) continue;
         if ($n === 'core/paragraph') { $t = $txt($b['innerHTML']); if ($t !== '' && !preg_match('/^The long-form copy as published/i', $t)) { $cur['paras'][] = $t; $cur['raw'][] = $t; } }
         elseif ($n === 'core/list') { foreach ($b['innerBlocks'] as $li) { $t = $txt($li['innerHTML']); if ($t === '') continue; $cur['raw'][] = $t; if (preg_match('/^([^:]{2,70}):\s+(.+)$/s', $t, $mm)) $cur['tiles'][] = array($mm[1], $mm[2]); else $cur['tiles'][] = array('', $t); } }
+        /* Any other block (table, quote, bento, CTA card...) placed under a heading is kept and shown in that chapter. */
+        elseif ($n !== '' && $n !== 'core/heading') { $h = trim(render_block($b)); if ($h !== '') { $cur['blocks'][] = $h; } }
     }
     $push();
     $secs = $long ?: $short;
@@ -200,6 +202,9 @@ function wugweb_cl2_resolve(array $d) {
         $cid = wugweb_cl2_unique_id(wugweb_cl2_slug($s['title'], $i), $used);
         $blocks[] = array('type' => 'chapter', 'id' => $cid, 'title' => $s['title'], 'lead' => $s['paras'][0] ?? '', 'paras' => array_slice($s['paras'], 1));
         if ($s['tiles']) { $blocks[] = array('type' => 'points', 'items' => $s['tiles'], 'chapterId' => $cid); }
+        foreach (($s['blocks'] ?? array()) as $h) { $blocks[] = array('type' => 'html', 'html' => $h, 'chapterId' => $cid); }
+        /* Site-wide insert: a synced pattern with the slug case-study-insert goes after the second chapter of every case study. */
+        if ($i === 1) { $ins = get_page_by_path('case-study-insert', OBJECT, 'wp_block'); if ($ins && $ins->post_status === 'publish') { $h = trim(do_blocks($ins->post_content)); if ($h !== '') { $blocks[] = array('type' => 'html', 'html' => $h, 'chapterId' => $cid); } } }
         $imgs = array(); $vids = array();
         foreach ($s['media'] as $md) { if ($md['video']) { $vids[] = $md; } else { $imgs[] = $md; } }
         // Videos first, then images (as in the resolver), then the styles pair.

@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Recent Thoughts (query)
+ * Title: Blog: Recent thoughts (query)
  * Slug: wugweb-kits/recent-thoughts-query
- * Categories: wugweb-kits
+ * Categories: query
  * Description: Query loop showing the latest blog posts.
  * Keywords: blog,recent,query
  */

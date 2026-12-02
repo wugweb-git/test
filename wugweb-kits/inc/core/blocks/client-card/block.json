@@ -90,5 +90,8 @@
     "postId",
     "postType"
   ],
-  "textdomain": "wugweb-kits"
+  "textdomain": "wugweb-kits",
+  "selectors": {
+    "root": ".logo-tile"
+  }
 }

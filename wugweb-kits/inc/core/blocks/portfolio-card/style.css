@@ -11,3 +11,6 @@
   .wp-block-wugweb-portfolio-card.is-style-row :is(img,video,.wugweb-ph){grid-column:1;width:100%;aspect-ratio:4/3;object-fit:cover}
   .wp-block-wugweb-portfolio-card.is-style-row :is(.work-content,.work-client,h3){grid-column:2}
 }
+
+/* Inside a Query Loop each card is its own one-item list: no extra top margin. */
+.wp-block-post-template .wp-block-wugweb-portfolio-card.work-grid{margin:0;padding:0;list-style:none}

@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Values: Numbered Media Cards
+ * Title: Values: Numbered media cards
  * Slug: wugweb-kits/values-list
- * Categories: wugweb-cards
+ * Categories: wugweb-cards, about
  * Description: Numbered list of company values as media cards.
  * Keywords: values,numbered,cards
  */

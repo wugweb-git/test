@@ -45,7 +45,7 @@
     max-width: min(26rem, calc(100% - var(--gap-4)));
     /* Fully round while collapsed — it reads as a tag. Squares off to a card
        radius once open, when it is holding media and copy. */
-    border-radius: var(--r-pill);
+    border-radius: var(--radius-sm);
     /* Children must clip to whatever radius is current — without this the
        media's square top corners poke outside the card's rounded ones. */
     overflow: hidden;
@@ -76,7 +76,7 @@
   /* Drag trail — a fading silhouette left behind the moving tag. */
   .tag-echo {
     position: absolute;
-    border-radius: var(--r-pill);
+    border-radius: var(--radius-sm);
     pointer-events: none;
     z-index: var(--layer-background);
     will-change: transform, opacity;
@@ -177,7 +177,7 @@
     display: inline-flex;
     margin-top: var(--gap-4);
     padding: var(--gap-2) var(--gap-5);
-    border-radius: var(--r-pill);
+    border-radius: var(--radius-sm);
     background: color-mix(in srgb, var(--neutral-0) 34%, transparent);
     color: var(--neutral-9);
     font-size: var(--fluid-label);

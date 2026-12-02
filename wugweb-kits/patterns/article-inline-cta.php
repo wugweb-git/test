@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Article: Inline CTA card
+ * Title: CTA: Inline card
  * Slug: wugweb-kits/article-inline-cta
  * Categories: call-to-action
  * Description: Promo card for inside a post: logo, chip, heading, text and one button.

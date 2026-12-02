@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Work Cards: 3-Column Grid
+ * Title: Work cards: 3-column grid
  * Slug: wugweb-kits/work-cards-grid
  * Categories: wugweb-cards
  * Description: Latest case studies as Portfolio Card blocks in a three-column grid (Query Loop).

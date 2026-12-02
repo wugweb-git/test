@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Case Study Post Layout
+ * Title: Page: Case study post
  * Slug: wugweb-kits/case-study-post
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Single case study layout: hero, cover, body chapters and more work.
  * Keywords: case study,work,single
  * Inserter: false

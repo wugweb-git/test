@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Featured Case Studies (query)
+ * Title: Portfolio: Featured case studies (query)
  * Slug: wugweb-kits/case-studies-query
- * Categories: wugweb-kits
+ * Categories: portfolio, query
  * Description: Query loop listing the latest case studies as cards.
  * Keywords: case studies,query,work
  */

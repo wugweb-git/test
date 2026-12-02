@@ -67,11 +67,9 @@ function wugweb_post_card_data($id) {
 function wugweb_topic_url($topic) { return add_query_arg('topic', sanitize_title((string) $topic), home_url('/blog/')); }
 /** Render a post card through the wugweb/blog-card block, so Styles > Blocks > Blog Card governs every card slot. $c carries the showcase data (date, author, tags) the block would not otherwise have. */
 function wugweb_blog_card_block(array $c, $row = false, $style = '') {
-    $c['_row'] = (bool) $row; // responsive row markup (card on desktop, stacked row on phones); not the forced Row block style
-    $GLOBALS['wugweb_card_override'] = $c;
-    $html = render_block(array('blockName' => 'wugweb/blog-card', 'attrs' => array('postId' => (int) ($c['pid'] ?? 0), 'className' => $style), 'innerBlocks' => array(), 'innerHTML' => '', 'innerContent' => array()));
-    unset($GLOBALS['wugweb_card_override']);
-    return $html;
+    $bc = wugweb_bc_style_from_class($style);
+    $extra = ($row && 'standard' === $bc) ? 'bc-row-sm' : ''; // full card from 768px, compact row on phones
+    return wugweb_bc_render((int) ($c['pid'] ?? 0), $bc, $extra, !empty($c['_anchor']) ? 'blog-featured' : '');
 }
 
 /** Large landscape/featured card markup: image with topic chip, then title, excerpt and date. Used by the Blog Card block styles Featured, Landscape and Landscape (image right). */
@@ -123,3 +121,4 @@ function wugweb_portfolio_card_block(array $c, $style = '') {
     unset($GLOBALS['wugweb_card_override']);
     return $html;
 }
+

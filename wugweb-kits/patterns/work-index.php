@@ -1,8 +1,8 @@
 <?php
 /**
- * Title: Work Index
+ * Title: Page: Work index
  * Slug: wugweb-kits/work-index
- * Categories: featured
+ * Categories: wugweb-pages
  * Description: Work page with filters and case-study grid.
  * Keywords: work,portfolio,filter
  */
