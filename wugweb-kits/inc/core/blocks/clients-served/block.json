@@ -1,7 +1,7 @@
 {
   "apiVersion": 3,
   "name": "wugweb/clients-served",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "title": "Client Logos",
   "category": "wugweb-content",
   "supports": {
@@ -47,6 +47,10 @@
     "headingAccent": {
       "type": "string",
       "default": "leading brands"
+    },
+    "pillar": {
+      "type": "string",
+      "default": ""
     }
   },
   "icon": "groups",

@@ -1,9 +1,11 @@
 <?php
 /** Yellow CTA Box: components/FooterCTA.astro (markup, copy, button; CSS in style.css; discs in view.js = lib/ball-field.ts). */
-$heading = $attributes['heading'] ?? "We speak your Industry's language.";
-$copy = $attributes['text'] ?? 'Partner with Wugweb for domain-driven design and development that delivers.';
-$label = $attributes['buttonLabel'] ?? 'Request Quote';
-$href = $attributes['buttonUrl'] ?? '/contact-us/';
+// On a service page (pillar set): the service's closing call to action from service-data.json (closingCta), unless edited in the block.
+$sd = !empty($attributes['pillar']) ? (wugweb_core_service_data($attributes['pillar'])['closingCta'] ?? array()) : array();
+$heading = wugweb_core_attr_or_pillar('wugweb/cta-band', $attributes, 'heading', $sd['heading'] ?? null);
+$copy = wugweb_core_attr_or_pillar('wugweb/cta-band', $attributes, 'text', $sd['text'] ?? null);
+$label = wugweb_core_attr_or_pillar('wugweb/cta-band', $attributes, 'buttonLabel', $sd['buttonLabel'] ?? null);
+$href = wugweb_core_attr_or_pillar('wugweb/cta-band', $attributes, 'buttonUrl', $sd['buttonUrl'] ?? null);
 $raw = array(
   'behance' => '<path d="M2.2 4.6h3.7a2 2 0 0 1 0 4H2.2zM2.2 8.6h4.2a2.2 2.2 0 0 1 0 4.4H2.2zM9.8 4h4.6M9.9 11.2a2.2 2.2 0 0 0 4.2.3M9.8 10.4h4.5a2.3 2.3 0 1 0-4.5 0z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>',
   'dribbble' => '<circle cx="9" cy="9" r="6.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4.4 4.1c3 1.2 6.3 4.5 8.2 9.2M2.5 8.2c3.6.2 7.8-.8 10.5-3.8M6.6 2.5c2.5 3.6 4.4 7.6 5.2 11.7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>'

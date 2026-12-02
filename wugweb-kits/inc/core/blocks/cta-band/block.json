@@ -102,6 +102,10 @@
     "mobileUrl": {
       "type": "string",
       "default": ""
+    },
+    "pillar": {
+      "type": "string",
+      "default": ""
     }
   },
   "keywords": [

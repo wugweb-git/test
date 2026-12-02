@@ -18,6 +18,10 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
 - Blog index and related-posts grids still use the older one-column rule up to 1023px. Bound them like the home teaser, or leave.
 - Mobile speed check: needs the PageSpeed quota back (Site Kit).
 
+- Tool stack (parked 2026-12-03): Notion Table 10 has 25 rows named "DELETE: …" and the stale Tool_tech stack database (Wugweb HQ / Services) for the owner to delete; Adobe and GTag stubs need a decision. Optional later: link each tool's Capability Area to Table 20 Service Sub-Group (one tool, many sub-services), and/or mirror Capability Areas as parent terms in the WordPress tool taxonomy. Pages group tools by Capability Area today; the service only decides which tools show.
+
+- Service page hero stats with no source on the page (from the 2026 services doc): Strategy 70%; Brand 306% and 71%; Experience $1→$100; Engineering 50ms; Growth 451% and 8%; Operations "0 unplanned downtime". Give a source for each, or take the stat off the page. Hero copy tidy (sentence-case tags, no Oxford commas, no dashes in related work and framework loop) done 2026-12-03.
+
 ## Deferred by the owner
 
 Services tree audit, offline page font (`system-ui`), admin bar font, contact form mail setup beyond Fluent Forms, work-block GSAP animation, social disc positions (code defaults), PWA offline page.

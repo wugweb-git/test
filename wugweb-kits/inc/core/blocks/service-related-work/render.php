@@ -3,21 +3,10 @@
 defined('ABSPATH') || exit;
 $pillar = sanitize_key($attributes['pillar'] ?? 'strategy');
 $limit = max(1, min(8, (int) ($attributes['limit'] ?? 4)));
-$map = array(
-  'strategy'=>array('strategy'),'consulting'=>array('strategy'),'leadership'=>array('strategy'),'content strategy'=>array('strategy','brand'),
-  'branding'=>array('brand'),'visual identity'=>array('brand'),'creative direction'=>array('brand'),'visual design'=>array('brand','experience'),
-  'ux design'=>array('experience'),'ui design'=>array('experience'),'ux/ui design'=>array('experience'),'ui/ux design'=>array('experience'),'product ui/ux'=>array('experience'),'product design'=>array('experience'),'interaction design'=>array('experience'),'dashboard design'=>array('experience'),'mobility ux'=>array('experience'),'erp design'=>array('experience','operations'),'data visualization'=>array('experience','growth'),
-  'web development'=>array('engineering'),'website development'=>array('engineering'),'frontend development'=>array('engineering'),'frontend engineering'=>array('engineering'),'backend development'=>array('engineering'),'full-stack development'=>array('engineering'),'e-commerce development'=>array('engineering','growth'),'creative technology'=>array('engineering','brand'),'cms architecture'=>array('engineering'),'content architecture'=>array('engineering','brand'),
-  'systems integration'=>array('operations','engineering'),'systems architecture'=>array('operations','engineering'),'system architecture'=>array('operations','engineering'),'systems design'=>array('operations','engineering'),
-);
-$posts = get_posts(array('post_type' => 'case_study', 'post_status' => 'publish', 'numberposts' => 200, 'orderby' => 'date', 'order' => 'DESC'));
+// Which case studies map to the service: wugweb_core_pillar_map() in includes/service-data.php (one rule for every service block).
 $seen = array(); $rows = array();
-foreach ($posts as $p) {
-  $m = function ($k) use ($p) { return (string) get_post_meta($p->ID, 'wugweb_cs_' . $k, true); };
-  $disc = array_values(array_filter(array_unique(array_map('trim', array_merge(explode(',', $m('primary_discipline')), explode(',', $m('additional_disciplines')))))));
-  $hit = false;
-  foreach ($disc as $d) { if (in_array($pillar, $map[strtolower($d)] ?? array(), true)) { $hit = true; break; } }
-  if (!$hit) { continue; }
+foreach (wugweb_core_pillar_case_studies($pillar) as $p) {
+  $disc = wugweb_core_cs_disciplines($p->ID);
   $key = strtolower(trim(get_the_title($p))); if ($key === '' || isset($seen[$key])) { continue; } $seen[$key] = 1;
   $rows[] = array('title' => get_the_title($p), 'client' => wugweb_cs_client($p->ID), 'disc' => $disc, 'url' => get_permalink($p));
 }
@@ -30,7 +19,7 @@ if (!$rows) { return; }
   </div>
   <ul class="svc-work-grid">
     <?php foreach ($rows as $cs) : ?>
-    <li data-reveal><a href="<?php echo esc_url($cs['url']); ?>" class="glass-panel svc-work-card"><div class="card-glow"></div><h3><?php echo esc_html($cs['title']); ?></h3><p><?php echo esc_html($cs['client'] . ($cs['disc'] ? ' — ' . implode(', ', $cs['disc']) : '')); ?></p></a></li>
+    <li data-reveal><a href="<?php echo esc_url($cs['url']); ?>" class="glass-panel svc-work-card"><div class="card-glow"></div><h3><?php echo esc_html($cs['title']); ?></h3><p><?php echo esc_html($cs['client'] . ($cs['disc'] ? ': ' . implode(', ', $cs['disc']) : '')); ?></p></a></li>
     <?php endforeach; ?>
   </ul>
 </section>

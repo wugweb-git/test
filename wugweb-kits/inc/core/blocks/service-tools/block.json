@@ -1,0 +1,43 @@
+{
+  "apiVersion": 3,
+  "name": "wugweb/service-tools",
+  "version": "1.0.0",
+  "title": "Service Tool Stack",
+  "category": "wugweb-service",
+  "description": "The tools for a service, grouped by capability: the tools ticked on the page (Tools box) plus tools tagged on that service's case studies. Each tool's group per service is set on the tool (wp-admin > Tools).",
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ]
+  },
+  "attributes": {
+    "pillar": {
+      "type": "string",
+      "enum": [
+        "strategy",
+        "brand",
+        "experience",
+        "engineering",
+        "growth",
+        "operations"
+      ],
+      "default": "strategy"
+    },
+    "heading": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "render": "file:./render.php",
+  "icon": "admin-tools",
+  "textdomain": "wugweb-kits",
+  "keywords": [
+    "tools",
+    "stack",
+    "toolkit",
+    "service"
+  ]
+}

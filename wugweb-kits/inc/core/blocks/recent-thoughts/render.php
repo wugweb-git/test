@@ -9,7 +9,7 @@ if ($svc_page && $svc_page->post_parent && get_post_field('post_name', $svc_page
 if (empty($args['tax_query']) && !empty($attributes['category'])) { $cats = get_terms(array('taxonomy' => 'category', 'name__like' => (string) $attributes['category'], 'fields' => 'ids', 'hide_empty' => true)); if (!$cats || is_wp_error($cats)) { return; } $args['category__in'] = $cats; }
 $q = new WP_Query($args);
 if (!$q->have_posts()) { return; }
-$heading = $attributes['heading'] ?? 'Thoughts on design, product, and strategy';
+$heading = $attributes['heading'] ?? 'Thoughts on design, product and strategy';
  // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?><section <?php echo get_block_wrapper_attributes(array('class' => 'wrap blog-teaser', 'id' => 'blog-teaser', 'aria-labelledby' => 'blog-teaser-title')); ?>>
 <div class="blog-teaser-head"><div class="btc-head-text"><h2 data-reveal id="blog-teaser-title"><?php echo esc_html($heading); ?></h2></div><a href="<?php echo esc_url($attributes['buttonUrl'] ?? '/blog/'); ?>" class="btn btn-block-mobile btc-cta"><?php echo esc_html($attributes['buttonLabel'] ?? 'View all articles'); ?></a></div>
 <ul class="blog-teaser-grid"><?php $i = 0; while ($q->have_posts()): $q->the_post(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- card helper escapes every value it prints ?><li data-reveal data-reveal-delay="<?php echo esc_attr((string) ($i * 0.12)); ?>"><?php echo wugweb_post_card_html(wugweb_post_card_data(get_the_ID()), $i > 0); ?></li><?php $i++; endwhile; wp_reset_postdata(); ?></ul></section>

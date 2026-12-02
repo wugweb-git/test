@@ -8,7 +8,7 @@
 ?>
 <!-- wp:group {"align":"wide","layout":{"type":"constrained","wideSize":"1200px"}} -->
 <div class="wp-block-group alignwide"><!-- wp:heading {"className":"wp-block-heading has-h2-font-size"} -->
-<h2 class="wp-block-heading has-h2-font-size">Thoughts on design, product, and strategy</h2>
+<h2 class="wp-block-heading has-h2-font-size">Thoughts on design, product and strategy</h2>
 <!-- /wp:heading -->
 
 <!-- wp:query {"queryId":12,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false}} -->

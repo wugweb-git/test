@@ -45,7 +45,7 @@
   "attributes": {
     "heading": {
       "type": "string",
-      "default": "Thoughts on design, product, and strategy"
+      "default": "Thoughts on design, product and strategy"
     },
     "buttonLabel": {
       "type": "string",

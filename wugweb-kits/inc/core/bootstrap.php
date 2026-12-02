@@ -2,6 +2,7 @@
 /** Wugweb Core, merged into the theme. Blocks, post types, schemas and DB tables. */
 if (!defined('ABSPATH')) { exit; }
 require_once __DIR__ . '/includes/service-data.php';
+require_once __DIR__ . '/includes/service-seo-sync.php';
 require_once __DIR__ . '/includes/cards.php';
 require_once __DIR__ . '/includes/blog-card-blocks.php';
 require_once __DIR__ . '/includes/card-data.php';
@@ -29,7 +30,7 @@ add_action('init', function () {
         // interactive / runtime
         'pillar-scope', 'copyright-year', 'marquee', 'taxonomy-filter',
         // service pages (data from includes/service-data.json)
-        'service-page', 'service-hero-metrics', 'capability-showcase', 'service-impact-bento',
+        'service-page', 'service-tools', 'service-hero-metrics', 'capability-showcase', 'service-impact-bento',
         'process-timeline', 'service-mid-cta', 'service-stack', 'subscription-page', 'impact-page', 'legal-hub', 'sitemap-index', 'reviews-page', 'about-section', 'work-index', 'industries-directory', 'article-post', 'case-study-post', 'blog-index', 'service-related-work', 'section-intro', 'framework-loop', 'toolkit-grid',
         // dynamic content
         'cookie-consent', 'overlay', 'chart', 'contact-form', 'form-status', 'editorial-card', 'case-study-card', 'article-meta-toc',
