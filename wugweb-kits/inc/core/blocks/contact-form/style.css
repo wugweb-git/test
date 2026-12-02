@@ -182,7 +182,7 @@
 .form-footer{display:flex;flex-direction:column;gap:var(--gap-4);margin-top:var(--gap-4)}
 @media (min-width:640px){.form-footer{flex-direction:row;align-items:center;justify-content:space-between}}
 .checkbox-optin{display:flex;align-items:flex-start;gap:var(--gap-2);font-size:var(--t-sm);color:var(--fg-muted);max-width:45ch}
-.checkbox-optin input{margin-top:0;width:24px;height:24px;flex:none}
+.checkbox-optin input[type=checkbox]{margin-top:0;width:24px;height:24px;flex:none}
 .checkbox-optin a{color:var(--accent-warm)}
 .submit-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--gap-2);padding:var(--gap-3) var(--gap-6);min-height:48px;border-radius:var(--radius-sm);background:var(--accent-warm);color:var(--neutral-9);font-weight:600;border:0;cursor:pointer;transition:var(--transition-fast)}
 .submit-btn:hover{transform:translateY(-2px);box-shadow:0 4px 16px color-mix(in srgb,var(--color-yellow) 30%,transparent)}

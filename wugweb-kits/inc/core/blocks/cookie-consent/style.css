@@ -1,5 +1,5 @@
-/* Port of BaseLayout.astro cookie styles. Layers from z-index.md: banner = --layer-toast; modal = --layer-overlay. No commas in this first comment: the RankWeb CSS optimiser splits at commas and dropped the position:fixed rule. */
 .cookie-banner-wrap{position:fixed;bottom:calc(var(--safe-bottom,0px) + var(--gap-3));left:calc(var(--safe-left,0px) + var(--gap-3));right:calc(var(--safe-right,0px) + var(--gap-3));z-index:var(--layer-toast,120);animation:cookieSlideUp var(--duration-slow) var(--easing-editorial) forwards}
+/* Port of BaseLayout.astro cookie styles. Layers from z-index.md: banner = --layer-toast; modal = --layer-overlay. This comment sits after the first rule on purpose: the RankWeb CSS optimiser drops a first rule that follows a comment. */
 .cookie-banner-wrap[hidden],.cookie-modal-overlay[hidden]{display:none}
 @keyframes cookieSlideUp{from{transform:translateY(120%)}to{transform:translateY(0)}}
 @media (min-width:768px){.cookie-banner-wrap{right:auto;left:var(--space-page-md);bottom:var(--space-page-md);width:380px;max-width:calc(100% - 2 * var(--space-page-md));padding:var(--gap-5)}}
