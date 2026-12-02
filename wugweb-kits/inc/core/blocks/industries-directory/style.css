@@ -37,7 +37,7 @@
     gap: var(--gap-3);
     aspect-ratio: 1 / 1;
     background-color: var(--color-surface-elevated);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     padding: var(--p-5);
   }
 
@@ -64,7 +64,7 @@
     gap: var(--gap-2);
     min-width: 0;
     padding: var(--p-2);
-    border-radius: var(--radius-3);
+    border-radius: var(--radius-md);
     background-color: var(--surface-2);
     color: var(--color-text-primary);
     text-align: center;
@@ -118,7 +118,7 @@
     display: grid;
     gap: var(--gap-6);
     padding: var(--p-6);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     scroll-margin-top: calc(var(--header-height) + var(--gap-4));
   }
 
@@ -161,7 +161,7 @@
   .dir-row-label {
     max-width: 100%;
     padding: var(--p-2) var(--p-4);
-    border-radius: var(--radius-full);
+    border-radius: var(--radius-sm);
     background-color: var(--surface-2);
     color: var(--color-text-primary);
     font-size: var(--fluid-body-sm);
@@ -267,7 +267,7 @@
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
     padding: var(--p-8);
-    border-radius: var(--radius-5);
+    border-radius: var(--radius-xl);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -286,7 +286,7 @@
     background-color: var(--color-surface-page);
     border: var(--stroke-thin) solid var(--color-border-subtle);
     padding: var(--p-3) var(--p-5);
-    border-radius: var(--radius-2);
+    border-radius: var(--radius-sm);
     font-family: var(--font-body);
     font-size: var(--fluid-caption);
     color: var(--color-text-primary);
@@ -324,7 +324,7 @@
     font-size: var(--fluid-body-sm);
     letter-spacing: var(--tracking-label);
     padding: var(--p-3) var(--p-6);
-    border-radius: var(--radius-2);
+    border-radius: var(--radius-sm);
     z-index: 2;
   }
 
@@ -337,9 +337,10 @@
   }
 
   .missing-inner {
-    background-color: var(--neutral-0);
-    color: var(--neutral-10);
-    border-radius: var(--radius-5);
+    background-color: var(--neutral-8);
+    border: var(--stroke-thin) solid var(--color-border-subtle);
+    color: var(--color-text-primary, var(--neutral-0));
+    border-radius: var(--radius-xl);
     padding: var(--p-8);
     text-align: center;
     max-width: 800px;
@@ -353,6 +354,7 @@
   }
 
   .missing-inner h2 {
+    color: inherit; /* the global heading colour is near-white; this card is light */
     font-size: var(--fluid-h2);
     font-weight: var(--font-weight-bold);
     letter-spacing: -0.02em;
@@ -362,16 +364,16 @@
   .missing-inner p {
     font-size: var(--fluid-body-lg);
     line-height: var(--lh-xl);
-    color: rgba(0, 0, 0, 0.7);
+    color: var(--color-text-secondary);
     margin-bottom: var(--gap-8);
     max-width: 55ch;
     margin-inline: auto;
   }
 
   .btn.btn-light {
-    background-color: var(--neutral-10);
-    color: var(--neutral-0);
-    border-color: var(--neutral-10);
+    background-color: var(--neutral-0);
+    color: var(--neutral-10);
+    border-color: var(--neutral-0);
   }
 
   .btn.btn-light:hover {
@@ -380,14 +382,19 @@
   }
 
   .missing-inner .btn-ghost {
-    color: var(--neutral-10);
-    border-color: var(--neutral-10);
+    color: var(--neutral-0);
+    border-color: var(--color-border-subtle);
   }
 
   .missing-actions {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: var(--gap-4);
+  }
+
+  .missing-actions .btn {
+    white-space: nowrap;
   }
 
   /* ─────────────────────────────────────────────────────────────────────
@@ -399,9 +406,9 @@
   }
 
   .final-inner {
-    background-color: var(--neutral-8);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-5);
+    background-color: var(--wp--preset--color--yellow);
+    color: var(--neutral-10);
+    border-radius: var(--radius-xl);
     padding: var(--p-8) var(--p-6);
     text-align: center;
     display: flex;
@@ -416,6 +423,7 @@
   }
 
   .final-inner h2 {
+    color: inherit;
     font-size: var(--fluid-h2);
     font-weight: var(--font-weight-bold);
     letter-spacing: -0.02em;
@@ -425,8 +433,14 @@
 
   .final-inner p {
     font-size: var(--fluid-body-lg);
-    color: var(--color-text-secondary);
+    color: rgba(0, 0, 0, 0.75);
     margin-bottom: var(--gap-8);
     max-width: 45ch;
     line-height: var(--lh-xl);
+  }
+
+  .final-inner .btn.btn-solid {
+    background-color: var(--neutral-10);
+    color: var(--neutral-0);
+    border-color: var(--neutral-10);
   }
