@@ -10,7 +10,7 @@
   "attributes": {
     "heading": {
       "type": "string",
-      "default": "Wugweb is a tight team of thoughtful creatives, engineers, and strategists"
+      "default": "Wugweb is a tight team of thoughtful creatives, engineers and strategists"
     },
     "paragraphs": {
       "type": "array",
