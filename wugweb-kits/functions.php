@@ -118,6 +118,7 @@ if (is_admin()) { require_once __DIR__ . '/inc/editor-metaboxes.php'; require_on
 require_once __DIR__ . '/inc/a11y-names.php';
 if (is_admin()) { require_once __DIR__ . '/inc/admin-registry.php'; }
 require_once __DIR__ . '/inc/seo-head.php';
+require_once __DIR__ . '/inc/insightweb-site.php';
 require_once __DIR__ . '/inc/core/includes/icons.php';
 require_once __DIR__ . '/inc/amplitude.php';
 require_once __DIR__ . '/inc/ab-testing.php';
