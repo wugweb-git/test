@@ -273,6 +273,7 @@
     inset: 0;
     z-index: var(--layer-popover);
     appearance: none;
+    font: inherit;
     background: none;
     border: 0;
     padding: 0;
