@@ -32,7 +32,7 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
 - SEO pass (3 Dec): titles, descriptions, focus keywords, sentence-case headings and taxonomy meta applied on test; report in `case-study-drafts/site-seo-pass-2026-12-03.md`. Still open:
   - Home leftover block group (second H1 "Where Vision Meets Velocity", Strategy-default sections, six blog loops): owner decision.
   - Term names in British spelling (3 Dec): Data Visualisation, Data Centralisation, Personalisation, Uncategorised. Slugs unchanged; "Google Merchant Center" kept as a product name.
-  - Server `acf-json` differs from the repo in 19 files: SCF saves them there, so deploys leave them alone. Old PHP includes with no repo copy are still on the server (`inc/faq-field.php`, `inc/core/includes/post-types.php`, `page-schema.php`, `blog-schema.php` and others): check whether anything loads them before removing.
+  - Server `acf-json` differs from the repo in 19 files: SCF saves them there, so deploys leave them alone.
   - Experience and Home body copy never says "UI/UX design services" or "UI/UX design agency" (keyphrase scores 68 and 67): content is the owner's.
 
 ## Deferred by the owner
