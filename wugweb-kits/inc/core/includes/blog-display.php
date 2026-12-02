@@ -5,7 +5,19 @@ defined('ABSPATH') || exit;
 
 /** Show the R2 cover where a post has no media-library featured image. */
 add_filter('render_block_core/post-featured-image', function ($html, $block) {
-    if (trim((string) $html) !== '') { return $html; }
+    if (trim((string) $html) !== '') {
+        /* A linked image whose file has no alt text is a link with no name.
+           Name it after the post, so screen readers announce where it goes. */
+        if (!empty($block->attributes['isLink']) && class_exists('WP_HTML_Tag_Processor')) {
+            $id = $block->context['postId'] ?? get_the_ID();
+            $tags = new WP_HTML_Tag_Processor($html);
+            if ($id && $tags->next_tag('a') && !$tags->get_attribute('aria-label')) {
+                $tags->set_attribute('aria-label', get_the_title($id));
+                $html = $tags->get_updated_html();
+            }
+        }
+        return $html;
+    }
     $id = $block->context['postId'] ?? get_the_ID();
     $url = $id ? get_post_meta($id, 'wugweb_cover_url', true) : '';
     if (!$url) { return $html; }

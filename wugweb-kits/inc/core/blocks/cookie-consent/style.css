@@ -1,4 +1,4 @@
-/* Port of BaseLayout.astro cookie styles. Layers from z-index.md: banner = --layer-toast, modal = --layer-overlay. */
+/* Port of BaseLayout.astro cookie styles. Layers from z-index.md: banner = --layer-toast; modal = --layer-overlay. No commas in this first comment: the RankWeb CSS optimiser splits at commas and dropped the position:fixed rule. */
 .cookie-banner-wrap{position:fixed;bottom:calc(var(--safe-bottom,0px) + var(--gap-3));left:calc(var(--safe-left,0px) + var(--gap-3));right:calc(var(--safe-right,0px) + var(--gap-3));z-index:var(--layer-toast,120);animation:cookieSlideUp var(--duration-slow) var(--easing-editorial) forwards}
 .cookie-banner-wrap[hidden],.cookie-modal-overlay[hidden]{display:none}
 @keyframes cookieSlideUp{from{transform:translateY(120%)}to{transform:translateY(0)}}
@@ -35,4 +35,6 @@
 .toggle-switch input:checked+.toggle-slider:before{transform:translateX(20px);background-color:var(--neutral-10)}
 .toggle-switch input:focus-visible+.toggle-slider{outline:var(--focus-primary);outline-offset:2px}
 .cookie-modal-actions{display:flex;flex-wrap:wrap;gap:var(--gap-2);justify-content:space-between}
+/* Phone: a smaller title and tighter stack so the panel covers less of the screen. */
+@media (max-width:767.98px){.cookie-banner-inner{gap:var(--gap-2)}.cookie-banner-text .cookie-title{font-size:var(--fluid-body-md);margin:0}}
 @media (prefers-reduced-motion:reduce){.cookie-banner-wrap{animation:none}.toggle-slider,.toggle-slider:before{transition:none}}

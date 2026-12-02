@@ -20,8 +20,8 @@
 <!-- /wp:heading -->
 
 <!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"neutral-0","textColor":"neutral-10","className":"is-style-fill","style":{"elements":{"link":{"color":{"text":"var:preset|color|neutral-10"}}},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002d2xl)"},"spacing":{"padding":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)","bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"}},"shadow":"var:preset|shadow|md","dimensions":{"width":"50%"}},"fontSize":"body-lg"} -->
-<div class="wp-block-button is-style-fill"><a class="wp-block-button__link has-neutral-10-color has-neutral-0-background-color has-text-color has-background has-link-color has-body-lg-font-size has-custom-font-size wp-element-button" href="#" style="border-radius:var(--wp--custom--radius--2xl);padding-top:var(--wp--preset--spacing--g-3);padding-bottom:var(--wp--preset--spacing--g-3);box-shadow:var(--wp--preset--shadow--md)">Shop Now</a></div>
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"neutral-0","textColor":"neutral-9","className":"is-style-fill","style":{"elements":{"link":{"color":{"text":"var:preset|color|neutral-9"}}},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002d2xl)"},"spacing":{"padding":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)","bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"}},"shadow":"var:preset|shadow|md","dimensions":{"width":"50%"}},"fontSize":"body-lg"} -->
+<div class="wp-block-button is-style-fill"><a class="wp-block-button__link has-neutral-9-color has-neutral-0-background-color has-text-color has-background has-link-color has-body-lg-font-size has-custom-font-size wp-element-button" href="#" style="border-radius:var(--wp--custom--radius--2xl);padding-top:var(--wp--preset--spacing--g-3);padding-bottom:var(--wp--preset--spacing--g-3);box-shadow:var(--wp--preset--shadow--md)">Shop Now</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column --></div>

@@ -249,7 +249,7 @@
 
   .banner-inner {
     background-color: var(--neutral-0);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
     border-radius: var(--radius-xl);
     padding: var(--p-8);
     display: grid;
@@ -282,7 +282,7 @@
 
   .btn.btn-light {
     background-color: var(--neutral-10);
-    color: var(--neutral-0);
+    color: var(--neutral-1);
     border-color: var(--neutral-10);
   }
 

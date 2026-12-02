@@ -151,7 +151,7 @@
   .approach-card.is-open .approach-toggle {
     transform: rotate(45deg);
     background: var(--neutral-2);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
   }
   .approach-card h3 {
     font-size: var(--fluid-body-md);

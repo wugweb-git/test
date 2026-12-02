@@ -8,8 +8,8 @@
  */
 ?>
 <!-- wp:group {"className":"is-style-swatches","layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-swatches"><!-- wp:group {"backgroundColor":"yellow","textColor":"neutral-10","layout":{"type":"default"}} -->
-<div class="wp-block-group has-neutral-10-color has-yellow-background-color has-text-color has-background"><!-- wp:paragraph -->
+<div class="wp-block-group is-style-swatches"><!-- wp:group {"backgroundColor":"yellow","textColor":"neutral-9","layout":{"type":"default"}} -->
+<div class="wp-block-group has-neutral-9-color has-yellow-background-color has-text-color has-background"><!-- wp:paragraph -->
 <p>Primary yellow</p>
 <!-- /wp:paragraph -->
 
@@ -18,8 +18,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"backgroundColor":"ash","textColor":"neutral-0","layout":{"type":"default"}} -->
-<div class="wp-block-group has-neutral-0-color has-ash-background-color has-text-color has-background"><!-- wp:paragraph -->
+<!-- wp:group {"backgroundColor":"ash","textColor":"neutral-1","layout":{"type":"default"}} -->
+<div class="wp-block-group has-neutral-1-color has-ash-background-color has-text-color has-background"><!-- wp:paragraph -->
 <p>Ash</p>
 <!-- /wp:paragraph -->
 
@@ -28,8 +28,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"backgroundColor":"grey","textColor":"neutral-10","layout":{"type":"default"}} -->
-<div class="wp-block-group has-neutral-10-color has-grey-background-color has-text-color has-background"><!-- wp:paragraph -->
+<!-- wp:group {"backgroundColor":"grey","textColor":"neutral-9","layout":{"type":"default"}} -->
+<div class="wp-block-group has-neutral-9-color has-grey-background-color has-text-color has-background"><!-- wp:paragraph -->
 <p>Grey</p>
 <!-- /wp:paragraph -->
 
@@ -38,8 +38,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"backgroundColor":"neutral-9","textColor":"neutral-0","layout":{"type":"default"}} -->
-<div class="wp-block-group has-neutral-0-color has-neutral-9-background-color has-text-color has-background"><!-- wp:paragraph -->
+<!-- wp:group {"backgroundColor":"neutral-9","textColor":"neutral-1","layout":{"type":"default"}} -->
+<div class="wp-block-group has-neutral-1-color has-neutral-9-background-color has-text-color has-background"><!-- wp:paragraph -->
 <p>Black</p>
 <!-- /wp:paragraph -->
 

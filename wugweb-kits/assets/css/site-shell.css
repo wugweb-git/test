@@ -724,7 +724,7 @@ section:not(section section) > .wrap{ padding-block: 0 !important; }
     place-items: center;
     border-radius: var(--radius-full);
     background: var(--neutral-0);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
     box-shadow: 0 8px 24px color-mix(in srgb, var(--neutral-10) 22%, transparent);
     cursor: grab;
     will-change: transform;
@@ -779,7 +779,7 @@ section:not(section section) > .wrap{ padding-block: 0 !important; }
     z-index: var(--layer-card);
     font-size: var(--fluid-h2);
     max-width: 20ch;
-    color: var(--neutral-10);
+    color: var(--neutral-9);
     font-weight: var(--font-weight-semibold);
     line-height: var(--core-line-height-tight);
     letter-spacing: -0.02em;
@@ -818,7 +818,8 @@ section:not(section section) > .wrap{ padding-block: 0 !important; }
 
 
 /* WordPress wraps template parts: stick the wrapper, not the inner div. */
-header.wp-block-template-part{position:sticky;top:0;z-index:var(--layer-nav,40)}
+/* Negative top by the announcement bar's height: the bar scrolls away, the nav stays pinned. */
+header.wp-block-template-part{position:sticky;top:calc(-1 * var(--ann-h, 0px));z-index:var(--layer-nav,40)}
 .site-header{position:static}
 /* Scroll entrances (global.css): visible by default; hidden only while the head gate .js-reveal is set. */
 [data-reveal]{ opacity: 1; }
@@ -1017,7 +1018,7 @@ header.wp-block-template-part{position:sticky;top:0;z-index:var(--layer-nav,40)}
 /* CTA band */
 /* Same 1200px column and side gutter as the other sections. */
 :is(.wp-site-blocks,.editor-styles-wrapper) .is-style-service-cta{padding-inline:max(var(--shell-gutter),calc((100% - 1200px) / 2))}
-.is-style-service-cta > .wp-block-group{display:flex;flex-direction:column;padding:var(--gap-6);border-radius:var(--radius-lg);background:var(--wp--preset--color--yellow);color:var(--wp--preset--color--neutral-10);position:relative;overflow:clip;isolation:isolate}
+.is-style-service-cta > .wp-block-group{display:flex;flex-direction:column;padding:var(--gap-6);border-radius:var(--radius-lg);background:var(--wp--preset--color--yellow);color:var(--wp--preset--color--neutral-9);position:relative;overflow:clip;isolation:isolate}
 .is-style-service-cta > .wp-block-group > *{margin-block:0}
 .is-style-service-cta > .wp-block-group > :not(.cta-sheen){position:relative;z-index:1}
 .is-style-service-cta > .wp-block-group:hover .cta-sheen{opacity:.75}
@@ -1028,7 +1029,7 @@ header.wp-block-template-part{position:sticky;top:0;z-index:var(--layer-nav,40)}
 .is-style-service-cta .wp-block-group > p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);line-height:var(--core-line-height-relaxed);color:inherit}
 .is-style-service-cta .wp-block-buttons{margin-top:var(--gap-6);display:flex;flex-direction:column;align-items:stretch;gap:var(--gap-4)}
 .is-style-service-cta .wp-block-button{max-width:28rem}
-.is-style-service-cta .wp-block-button:first-child .wp-block-button__link{display:flex;width:100%;padding:.7rem 1.15rem;border-radius:var(--radius-sm);background:var(--wp--preset--color--neutral-10);color:var(--wp--preset--color--neutral-0);font-size:var(--fluid-body-md);font-weight:var(--font-weight-medium);line-height:var(--core-line-height-normal);text-align:left;transition:background var(--duration-fast) var(--easing-out),transform var(--duration-instant) var(--easing-out)}
+.is-style-service-cta .wp-block-button:first-child .wp-block-button__link{display:flex;width:100%;padding:.7rem 1.15rem;border-radius:var(--radius-sm);background:var(--wp--preset--color--neutral-10);color:var(--wp--preset--color--neutral-1);font-size:var(--fluid-body-md);font-weight:var(--font-weight-medium);line-height:var(--core-line-height-normal);text-align:left;transition:background var(--duration-fast) var(--easing-out),transform var(--duration-instant) var(--easing-out)}
 .is-style-service-cta .wp-block-button:first-child .wp-block-button__link:hover{background:var(--neutral-8);transform:translateY(-1px)}
 .is-style-service-cta .wp-block-button + .wp-block-button{max-width:none;align-self:flex-start}
 .is-style-service-cta .wp-block-button + .wp-block-button .wp-block-button__link{display:block;padding:0;background:none;border-radius:0;color:inherit;font-size:var(--fluid-label);text-align:left;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;border:0}

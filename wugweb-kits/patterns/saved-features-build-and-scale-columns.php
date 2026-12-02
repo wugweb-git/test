@@ -15,8 +15,8 @@
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 
-<!-- wp:heading {"level":1,"style":{"typography":{"fontStyle":"normal","fontWeight":"700","textAlign":"left"}},"textColor":"neutral-10","fontSize":"h3"} -->
-<h1 class="wp-block-heading has-text-align-left has-neutral-10-color has-text-color has-h-3-font-size" style="font-style:normal;font-weight:700">Build and Scale With Confidence.</h1>
+<!-- wp:heading {"level":1,"style":{"typography":{"fontStyle":"normal","fontWeight":"700","textAlign":"left"}},"textColor":"neutral-9","fontSize":"h3"} -->
+<h1 class="wp-block-heading has-text-align-left has-neutral-9-color has-text-color has-h-3-font-size" style="font-style:normal;font-weight:700">Build and Scale With Confidence.</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"300","textAlign":"left"},"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-6)"}},"fontSize":"body-lg"} -->
@@ -24,8 +24,8 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"left"}} -->
-<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"neutral-10","textColor":"neutral-0","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dsm)"}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-neutral-0-color has-neutral-10-background-color has-text-color has-background wp-element-button" style="border-radius:var(--wp--custom--radius--sm)">Get Started for Free ↗</a></div>
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"neutral-10","textColor":"neutral-1","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dsm)"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-neutral-1-color has-neutral-10-background-color has-text-color has-background wp-element-button" style="border-radius:var(--wp--custom--radius--sm)">Get Started for Free ↗</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column -->

@@ -78,7 +78,7 @@
   .faq-card.is-open .faq-toggle {
     transform: rotate(45deg);
     background: var(--neutral-2);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
   }
 
   .faq-panel { padding: 0 var(--gap-6) var(--gap-5); }

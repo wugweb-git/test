@@ -9,8 +9,8 @@
 ?>
 <!-- wp:columns {"align":"wide"} -->
 <div class="wp-block-columns alignwide"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:group {"className":"is-style-cta-split","backgroundColor":"neutral-2","textColor":"neutral-10","layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-cta-split has-neutral-10-color has-neutral-2-background-color has-text-color has-background"><!-- wp:paragraph {"className":"is-style-chip"} -->
+<div class="wp-block-column"><!-- wp:group {"className":"is-style-cta-split","backgroundColor":"neutral-2","textColor":"neutral-9","layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-cta-split has-neutral-9-color has-neutral-2-background-color has-text-color has-background"><!-- wp:paragraph {"className":"is-style-chip"} -->
 <p class="is-style-chip">Digital Experience &amp; Platform Engineering</p>
 <!-- /wp:paragraph -->
 
@@ -19,7 +19,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Scalable UI/UX systems, digital products, and AI-enabled experiences.</p>
+<p>Scalable UI/UX systems, digital products and AI-enabled experiences.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

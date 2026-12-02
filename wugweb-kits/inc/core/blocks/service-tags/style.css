@@ -167,7 +167,10 @@
   }
   .tag.is-launching .tag-face { padding: var(--gap-10) var(--gap-8); }
   .tag.is-launching .tag-toggle { opacity: var(--opacity-0); }
-  .tag-desc {
+  /* .tag .tag-desc, not .tag-desc: the Styles paragraph colour
+     (:root :where(p)) has the same weight and prints later, so it painted
+     this text #BABABA on the pastel card (1.2:1). */
+  .tag .tag-desc {
     margin: 0;
     font-size: var(--fluid-body-md);
     line-height: var(--core-line-height-normal);

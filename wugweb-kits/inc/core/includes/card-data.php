@@ -6,7 +6,7 @@ if (!function_exists('wugweb_r2_url')) {
   function wugweb_team_photo($name) { static $m = array('vedanshu-srivastava'=>'jpg','praneet-verma'=>'jpg','vaibhav-shukla'=>'jpg','shreya-khot'=>'jpg','satish-kumar'=>'jpg','kartik-chaturvedi'=>'jpg','swarndeep-singh'=>'jpg','sunil-thapa'=>'jpg','divyanshu-pundir'=>'jpg','ojaswa-verma'=>'png'); $k = sanitize_title((string) $name); return isset($m[$k]) ? wugweb_r2_url('assets/site/about/team/team-' . $k . '.' . $m[$k]) : ''; }
 }
 /** Site-wide post date: published date only, "DD Month YY" (17 July 25). Never the modified date. */
-if (!function_exists('wugweb_post_date_label')) { function wugweb_post_date_label($id) { return get_the_date('j F y', $id); } }
+if (!function_exists('wugweb_post_date_label')) { function wugweb_post_date_label($id) { return get_the_date('j F Y', $id); } }
 /** Data schema -> card fields. One place that maps WordPress records (post, case_study, client, industry term, user) to what the card blocks show. */
 defined('ABSPATH') || exit;
 

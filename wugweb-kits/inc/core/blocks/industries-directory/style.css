@@ -301,7 +301,7 @@
 
   .diag-node.active {
     background-color: var(--color-accent-primary);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
     border-color: var(--color-accent-primary);
     font-weight: var(--font-weight-bold);
   }
@@ -318,7 +318,7 @@
 
   .diagram-center {
     background-color: var(--color-accent-primary);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
     font-family: var(--font-body);
     font-weight: var(--font-weight-bold);
     font-size: var(--fluid-body-sm);
@@ -372,7 +372,7 @@
 
   .btn.btn-light {
     background-color: var(--neutral-0);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
     border-color: var(--neutral-0);
   }
 
@@ -382,7 +382,7 @@
   }
 
   .missing-inner .btn-ghost {
-    color: var(--neutral-0);
+    color: var(--neutral-1);
     border-color: var(--color-border-subtle);
   }
 
@@ -407,7 +407,7 @@
 
   .final-inner {
     background-color: var(--wp--preset--color--yellow);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
     border-radius: var(--radius-xl);
     padding: var(--p-8) var(--p-6);
     text-align: center;
@@ -441,6 +441,6 @@
 
   .final-inner .btn.btn-solid {
     background-color: var(--neutral-10);
-    color: var(--neutral-0);
+    color: var(--neutral-1);
     border-color: var(--neutral-10);
   }

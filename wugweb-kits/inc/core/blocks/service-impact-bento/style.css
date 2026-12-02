@@ -106,7 +106,7 @@
     color: var(--fg-subtle, var(--fg-muted));
   }
   .bento-tile.is-light .bento-n { color: color-mix(in srgb, var(--color-ash) 55%, transparent); }
-  .bento-tile.is-accent .bento-n { color: var(--neutral-10); opacity: var(--opacity-soft); }
+  .bento-tile.is-accent .bento-n { color: var(--neutral-9); opacity: var(--opacity-soft); }
 
   /* A whisper of grain so flat tiles are not dead rectangles. */
   .bento-tile::before {
@@ -196,14 +196,14 @@
       transparent 100%
     );
   }
-  .bento-tile.is-accent { background: var(--color-accent-primary); color: var(--neutral-10); }
-  .bento-tile.is-accent h3, .bento-tile.is-accent p { color: var(--neutral-10); }
+  .bento-tile.is-accent { background: var(--color-accent-primary); color: var(--neutral-9); }
+  .bento-tile.is-accent h3, .bento-tile.is-accent p { color: var(--neutral-9); }
   .bento-tile.is-accent p { opacity: var(--opacity-soft); }
 
   /* ── kinds ── */
   .bento-stat { display: block; font-family: var(--font-body); font-size: var(--fluid-display); font-weight: var(--font-weight-extrabold); line-height: var(--core-line-height-none); }
   .bento-stat-label { display: block; margin-top: var(--gap-3); font-size: var(--fluid-body-md); color: var(--fg-muted); }
-  .bento-tile.is-accent .bento-stat-label { color: var(--neutral-10); opacity: var(--opacity-soft); }
+  .bento-tile.is-accent .bento-stat-label { color: var(--neutral-9); opacity: var(--opacity-soft); }
 
   .bento-stack { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-2); }
   .bento-stack li { font-family: var(--font-body); font-size: var(--fluid-caption); padding: var(--gap-2) var(--gap-3); border: var(--stroke-thin) solid var(--line-strong); border-radius: var(--radius-sm); color: var(--fg-muted); display: inline-flex; align-items: center; gap: var(--gap-2); }
@@ -239,7 +239,7 @@
     color: var(--fg-muted);
   }
   .bento-tile.is-light .bento-eyebrow { color: color-mix(in srgb, var(--color-ash) 65%, transparent); }
-  .bento-tile.is-accent .bento-eyebrow { color: var(--neutral-10); opacity: var(--opacity-soft); }
+  .bento-tile.is-accent .bento-eyebrow { color: var(--neutral-9); opacity: var(--opacity-soft); }
 
   .bento-mark {
     position: absolute;

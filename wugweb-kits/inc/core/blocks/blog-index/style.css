@@ -29,7 +29,7 @@
 .wugweb-blog-index .blog-filters{position:sticky;top:var(--header-height);z-index:var(--layer-sticky);background:var(--bg);padding-block:var(--gap-3);margin-bottom:var(--gap-6);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .wugweb-blog-index .blog-filters::-webkit-scrollbar{display:none}
 .wugweb-blog-index .filter-chip{flex:0 0 auto;font-family:var(--font-body);font-size:var(--t-sm);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-sm);white-space:nowrap;min-height:40px}
-.wugweb-blog-index .filter-chip.active{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.wugweb-blog-index .filter-chip.active{background:var(--fg);color:var(--bg);border-color:transparent}
 .wugweb-blog-index .blog-grid{gap:var(--gap-8) var(--grid-gap)}
 .wugweb-blog-index .blog-grid > li.is-later{display:none}
 .wugweb-blog-index .blog-grid .pc-thumb-wrap{aspect-ratio:16/10;border-radius:var(--radius-lg)}

@@ -381,7 +381,7 @@
 
   .btn-demo-trigger:hover {
     background-color: var(--color-accent-primary);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
   }
 
   .interactive-queue-box {
@@ -439,7 +439,7 @@
   }
   .iq-row.active .iq-status { color: var(--color-accent-primary); }
   .iq-row.active .iq-title { color: var(--color-text-primary); font-weight: var(--font-weight-medium); }
-  .iq-row.active .iq-tag { background-color: var(--color-accent-primary); color: var(--neutral-10); }
+  .iq-row.active .iq-tag { background-color: var(--color-accent-primary); color: var(--neutral-9); }
 
   /* ─────────────────────────────────────────────────────────────────────
      SECTION 4 — CAPABILITIES SELECTOR
@@ -576,7 +576,7 @@
 
   .filter-btn.active {
     background-color: var(--color-accent-primary);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
     border-color: var(--color-accent-primary);
   }
 
@@ -1068,7 +1068,7 @@
 
   .status-badge {
     background-color: var(--color-accent-primary);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
     padding: 3px var(--gap-2);
     border-radius: var(--radius-xs);
     font-weight: var(--font-weight-bold);
@@ -1332,7 +1332,7 @@
     width: 64px;
     height: 64px;
     background-color: var(--color-feedback-success);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
     border-radius: var(--r-full);
     display: flex;
     justify-content: center;

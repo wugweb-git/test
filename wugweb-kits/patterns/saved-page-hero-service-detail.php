@@ -6,4 +6,4 @@
  * Description: Moved from the saved patterns in the database (ID 653).
  */
 ?>
-<!-- wp:wugweb/page-hero {"variant":"service","eyebrow":"Strategy","title":"Service title","sub":"Service subtitle","lede":"Service hero text.","tags":"Tag one, Tag two","primaryLabel":"Get in Touch","primaryUrl":"/contact-us/"} /-->
+<!-- wp:wugweb/page-hero {"variant":"service","eyebrow":"Strategy","title":"Service title","sub":"Service subtitle","lede":"Service hero text.","tags":"Tag one, Tag two","primaryLabel":"Get in touch","primaryUrl":"/contact-us/"} /-->

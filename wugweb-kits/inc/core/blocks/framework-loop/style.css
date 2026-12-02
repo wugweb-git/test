@@ -233,7 +233,7 @@
     display: grid; place-items: center;
     border-radius: var(--radius-full);
     background: var(--fg);
-    color: var(--neutral-10);
+    color: var(--neutral-9);
     font-family: var(--font-body);
     font-size: var(--t-micro);
     font-weight: var(--font-weight-semibold);

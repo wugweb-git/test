@@ -39,7 +39,7 @@
 .is-style-card-team .card-team-photo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1);transform:scale(1.01);transition:transform var(--duration-xslow) var(--easing-smooth),filter var(--duration-normal) var(--easing-smooth)}
 .is-style-card-team::after{content:"";position:absolute;inset:auto 0 0 0;height:62%;background:linear-gradient(to top,color-mix(in srgb,var(--neutral-10) 88%,transparent),transparent);pointer-events:none}
 .is-style-card-team .card-team-meta{position:absolute;inset:auto 0 0 0;z-index:1;padding:var(--gap-4)}
-.is-style-card-team .card-team-name{color:var(--neutral-0);font-size:var(--fluid-body-md);font-weight:var(--font-weight-semibold);line-height:var(--core-line-height-tight)}
+.is-style-card-team .card-team-name{color:var(--neutral-1);font-size:var(--fluid-body-md);font-weight:var(--font-weight-semibold);line-height:var(--core-line-height-tight)}
 .is-style-card-team .card-team-role{margin-top:var(--gap-1);color:color-mix(in srgb,var(--neutral-0) 78%,transparent);font-size:var(--fluid-label);font-weight:var(--font-weight-semibold)}
 .is-style-card-team .card-team-suffix{font-size:var(--t-micro);color:color-mix(in srgb,var(--neutral-0) 52%,transparent)}
 .is-style-card-team:hover{box-shadow:var(--shadow-xl)}

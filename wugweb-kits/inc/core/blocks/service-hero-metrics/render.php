@@ -26,7 +26,7 @@ $wrap = get_block_wrapper_attributes(array('class' => 'wugweb-service-hero-metri
       <?php if ($sub !== '') : ?><p class="hero-sub" data-reveal><?php echo esc_html($sub); ?></p><?php endif; ?>
       <?php if ($text !== '') : ?><p class="hero-text" data-reveal><?php echo esc_html($text); ?></p><?php endif; ?>
       <?php if ($tags) : ?><ul class="service-tags" data-reveal><?php foreach ($tags as $t) : ?><li><?php echo esc_html($t); ?></li><?php endforeach; ?></ul><?php endif; ?>
-      <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid" data-reveal>Get in Touch</a>
+      <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid" data-reveal>Get in touch</a>
     </div>
   </section>
   <?php if ($body !== '') : ?>

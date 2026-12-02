@@ -28,8 +28,8 @@
 <!-- /wp:group -->
 
 <!-- wp:buttons {"backgroundColor":"neutral-6"} -->
-<div class="wp-block-buttons has-neutral-6-background-color has-background"><!-- wp:button {"textColor":"neutral-0","style":{"elements":{"link":{"color":{"text":"var:preset|color|neutral-0"}}}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-neutral-0-color has-text-color has-link-color wp-element-button">Buy a ticket</a></div>
+<div class="wp-block-buttons has-neutral-6-background-color has-background"><!-- wp:button {"textColor":"neutral-1","style":{"elements":{"link":{"color":{"text":"var:preset|color|neutral-1"}}}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-neutral-1-color has-text-color has-link-color wp-element-button">Buy a ticket</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

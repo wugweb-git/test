@@ -7,14 +7,14 @@
  */
 ?>
 <!-- wp:group {"align":"full","style":{"color":{"background":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dash)","text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"},"blockGap":"var:preset|spacing|50"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-text-color has-background" style="color:var(--wp--preset--color--neutral-0);background-color:var(--wp--preset--color--ash);padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-6)"}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:var(--wp--preset--color--neutral-1);background-color:var(--wp--preset--color--ash);padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-6)"}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
 <div class="wp-block-group alignwide"><!-- wp:group {"style":{"spacing":{"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-3)"},"typography":{"fontWeight":"700","letterSpacing":"0.12em"}},"fontSize":"body-sm"} -->
 <p class="has-text-color has-body-sm-font-size" style="color:var(--wp--preset--color--neutral-3);font-weight:700;letter-spacing:0.12em">SELECTED WORK</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"typography":{"lineHeight":"1.05","letterSpacing":"-0.02em","fontWeight":"700"}},"fontSize":"h1"} -->
-<h2 class="wp-block-heading has-text-color has-h-1-font-size" style="color:var(--wp--preset--color--neutral-0);font-weight:700;letter-spacing:-0.02em;line-height:1.05">Projects we are proud of</h2>
+<h2 class="wp-block-heading has-text-color has-h-1-font-size" style="color:var(--wp--preset--color--neutral-1);font-weight:700;letter-spacing:-0.02em;line-height:1.05">Projects we are proud of</h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
@@ -43,7 +43,7 @@
 <!-- /wp:group -->
 
 <!-- wp:heading {"level":3,"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"typography":{"lineHeight":"1.1","letterSpacing":"-0.02em","fontWeight":"700"}},"fontSize":"h2"} -->
-<h3 class="wp-block-heading has-text-color has-h-2-font-size" style="color:var(--wp--preset--color--neutral-0);font-weight:700;letter-spacing:-0.02em;line-height:1.1">A calmer home for a design studio</h3>
+<h3 class="wp-block-heading has-text-color has-h-2-font-size" style="color:var(--wp--preset--color--neutral-1);font-weight:700;letter-spacing:-0.02em;line-height:1.1">A calmer home for a design studio</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-2)"}}} -->
@@ -64,7 +64,7 @@
 <!-- /wp:group -->
 
 <!-- wp:heading {"level":3,"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"typography":{"lineHeight":"1.15","letterSpacing":"-0.01em","fontWeight":"700"}},"fontSize":"h5"} -->
-<h3 class="wp-block-heading has-text-color has-h-5-font-size" style="color:var(--wp--preset--color--neutral-0);font-weight:700;letter-spacing:-0.01em;line-height:1.15">Stories from the coast</h3>
+<h3 class="wp-block-heading has-text-color has-h-5-font-size" style="color:var(--wp--preset--color--neutral-1);font-weight:700;letter-spacing:-0.01em;line-height:1.15">Stories from the coast</h3>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover -->
 
@@ -78,7 +78,7 @@
 <!-- /wp:group -->
 
 <!-- wp:heading {"level":3,"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"typography":{"lineHeight":"1.15","letterSpacing":"-0.01em","fontWeight":"700"}},"fontSize":"h5"} -->
-<h3 class="wp-block-heading has-text-color has-h-5-font-size" style="color:var(--wp--preset--color--neutral-0);font-weight:700;letter-spacing:-0.01em;line-height:1.15">A field guide to quiet places</h3>
+<h3 class="wp-block-heading has-text-color has-h-5-font-size" style="color:var(--wp--preset--color--neutral-1);font-weight:700;letter-spacing:-0.01em;line-height:1.15">A field guide to quiet places</h3>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover -->
 
@@ -92,7 +92,7 @@
 <!-- /wp:group -->
 
 <!-- wp:heading {"level":3,"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"typography":{"lineHeight":"1.15","letterSpacing":"-0.01em","fontWeight":"700"}},"fontSize":"h5"} -->
-<h3 class="wp-block-heading has-text-color has-h-5-font-size" style="color:var(--wp--preset--color--neutral-0);font-weight:700;letter-spacing:-0.01em;line-height:1.15">Clean power, clearly explained</h3>
+<h3 class="wp-block-heading has-text-color has-h-5-font-size" style="color:var(--wp--preset--color--neutral-1);font-weight:700;letter-spacing:-0.01em;line-height:1.15">Clean power, clearly explained</h3>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover -->
 
@@ -106,7 +106,7 @@
 <!-- /wp:group -->
 
 <!-- wp:heading {"level":3,"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"typography":{"lineHeight":"1.15","letterSpacing":"-0.01em","fontWeight":"700"}},"fontSize":"h5"} -->
-<h3 class="wp-block-heading has-text-color has-h-5-font-size" style="color:var(--wp--preset--color--neutral-0);font-weight:700;letter-spacing:-0.01em;line-height:1.15">Planting a million trees</h3>
+<h3 class="wp-block-heading has-text-color has-h-5-font-size" style="color:var(--wp--preset--color--neutral-1);font-weight:700;letter-spacing:-0.01em;line-height:1.15">Planting a million trees</h3>
 <!-- /wp:heading --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:group --></div>

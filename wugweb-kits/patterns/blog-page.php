@@ -7,6 +7,6 @@
  * Keywords: blog,page,archive,filter,search
  */
 ?>
-<!-- wp:wugweb/page-hero {"variant":"blog","title":"Notes on design, product, and growth.","lede":"Field notes from Wugweb's design, engineering, and strategy work: what we're learning, testing, and shipping."} /-->
+<!-- wp:wugweb/page-hero {"variant":"blog","title":"Notes on design, product and growth.","lede":"Field notes from Wugweb's design, engineering, and strategy work: what we're learning, testing, and shipping."} /-->
 
 <!-- wp:wugweb/blog-index /-->

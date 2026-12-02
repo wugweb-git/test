@@ -49,7 +49,7 @@
   }
   .team-name {
     margin: 0;
-    color: var(--neutral-0);
+    color: var(--neutral-1);
     font-size: var(--fluid-body-md);
     font-weight: var(--font-weight-semibold);
     line-height: var(--core-line-height-tight);

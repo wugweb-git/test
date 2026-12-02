@@ -5,7 +5,7 @@
   "slug": "hero-service",
   "blockTypes": ["core/group"],
   "styles": {
-    "color": { "text": "var(--wp--preset--color--neutral-0)" },
+    "color": { "text": "var(--wp--preset--color--neutral-1)" },
     "spacing": { "padding": { "top": "var:preset|spacing|s-lg", "bottom": "var:preset|spacing|s-md" } }
   }
 }

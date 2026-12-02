@@ -39,7 +39,7 @@
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contact-us/">Get in Touch</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contact-us/">Get in touch</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></section>
 <!-- /wp:group -->

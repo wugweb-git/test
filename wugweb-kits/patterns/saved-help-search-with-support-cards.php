@@ -19,7 +19,7 @@
 <p class="has-text-align-center has-h-5-font-size">Search our guides, ask the community, or get in touch with our team.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:search {"label":"Search the help center","showLabel":false,"placeholder":"Search for help","width":640,"widthUnit":"px","buttonText":"Search","align":"center","style":{"color":{"background":"var:preset|color|ash","text":"var:preset|color|neutral-0"}}} /-->
+<!-- wp:search {"label":"Search the help center","showLabel":false,"placeholder":"Search for help","width":640,"widthUnit":"px","buttonText":"Search","align":"center","style":{"color":{"background":"var:preset|color|ash","text":"var:preset|color|neutral-1"}}} /-->
 
 <!-- wp:spacer {"height":"clamp(2rem, 5vw, 3.5rem)"} -->
 <div style="height:clamp(2rem, 5vw, 3.5rem)" aria-hidden="true" class="wp-block-spacer"></div>
@@ -58,9 +58,9 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"color":{"background":"var:preset|color|ash","text":"var:preset|color|neutral-0"},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dxl)","top":{"color":"var:preset|color|yellow","width":"4px"}},"spacing":{"padding":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-10)","bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-10)","left":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-10)","right":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-10)"},"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
-<div class="wp-block-group has-text-color has-background" style="border-radius:var(--wp--custom--radius--xl);border-top-color:var(--wp--preset--color--yellow);border-top-width:4px;color:var(--wp--preset--color--neutral-0);background-color:var(--wp--preset--color--ash);padding-top:var(--wp--preset--spacing--g-10);padding-right:var(--wp--preset--spacing--g-10);padding-bottom:var(--wp--preset--spacing--g-10);padding-left:var(--wp--preset--spacing--g-10)"><!-- wp:heading {"level":3,"style":{"color":{"text":"var:preset|color|neutral-0"},"typography":{"lineHeight":"1.25"}},"fontSize":"h4"} -->
-<h3 class="wp-block-heading has-text-color has-h-4-font-size" style="color:var(--wp--preset--color--neutral-0);line-height:1.25">Contact support</h3>
+<!-- wp:group {"style":{"color":{"background":"var:preset|color|ash","text":"var:preset|color|neutral-1"},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dxl)","top":{"color":"var:preset|color|yellow","width":"4px"}},"spacing":{"padding":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-10)","bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-10)","left":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-10)","right":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-10)"},"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:var(--wp--custom--radius--xl);border-top-color:var(--wp--preset--color--yellow);border-top-width:4px;color:var(--wp--preset--color--neutral-1);background-color:var(--wp--preset--color--ash);padding-top:var(--wp--preset--spacing--g-10);padding-right:var(--wp--preset--spacing--g-10);padding-bottom:var(--wp--preset--spacing--g-10);padding-left:var(--wp--preset--spacing--g-10)"><!-- wp:heading {"level":3,"style":{"color":{"text":"var:preset|color|neutral-1"},"typography":{"lineHeight":"1.25"}},"fontSize":"h4"} -->
+<h3 class="wp-block-heading has-text-color has-h-4-font-size" style="color:var(--wp--preset--color--neutral-1);line-height:1.25">Contact support</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"layout":{"selfStretch":"fill","flexSize":null}}} -->

@@ -30,7 +30,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Scalable UI/UX systems, digital products, and AI-enabled experiences.</p>
+<p>Scalable UI/UX systems, digital products and AI-enabled experiences.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

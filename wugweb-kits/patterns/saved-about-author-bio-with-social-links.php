@@ -68,7 +68,7 @@
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dsm)"},"spacing":{"padding":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)","right":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-6)","bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)","left":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-6)"}},"typography":{"fontWeight":"600"}},"fontSize":"label"} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-label-font-size has-custom-font-size wp-element-button" href="https://example.com/contact/" style="border-radius:var(--wp--custom--radius--sm);padding-top:var(--wp--preset--spacing--g-3);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-3);padding-left:var(--wp--preset--spacing--g-6);font-weight:600">Get in Touch</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link has-label-font-size has-custom-font-size wp-element-button" href="https://example.com/contact/" style="border-radius:var(--wp--custom--radius--sm);padding-top:var(--wp--preset--spacing--g-3);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-3);padding-left:var(--wp--preset--spacing--g-6);font-weight:600">Get in touch</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

@@ -11,7 +11,7 @@
 <div class="wp-block-columns alignwide are-vertically-aligned-bottom" style="margin-top:0;margin-bottom:0"><!-- wp:column {"width":"58%"} -->
 <div class="wp-block-column" style="flex-basis:58%"><!-- wp:group {"style":{"spacing":{"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)","margin":{"top":"0","bottom":"0"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"left"}} -->
 <div class="wp-block-group" style="margin-top:0;margin-bottom:0"><!-- wp:group {"style":{"color":{"background":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-8)","text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"spacing":{"padding":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-1)","bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-1)","left":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)","right":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"},"margin":{"top":"0","bottom":"0"}},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dpill)"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-<div class="wp-block-group has-text-color has-background" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-0);background-color:var(--wp--preset--color--neutral-8);margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--g-1);padding-right:var(--wp--preset--spacing--g-3);padding-bottom:var(--wp--preset--spacing--g-1);padding-left:var(--wp--preset--spacing--g-3)"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","lineHeight":"1.2"},"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"caption"} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-1);background-color:var(--wp--preset--color--neutral-8);margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--g-1);padding-right:var(--wp--preset--spacing--g-3);padding-bottom:var(--wp--preset--spacing--g-1);padding-left:var(--wp--preset--spacing--g-3)"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","lineHeight":"1.2"},"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"caption"} -->
 <p class="has-caption-font-size" style="margin-top:0;margin-bottom:0;font-weight:600;line-height:1.2">Careers</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
@@ -59,7 +59,7 @@
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-8)","text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dpill)"}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="#" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-0);background-color:var(--wp--preset--color--neutral-8)">Apply</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="#" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-1);background-color:var(--wp--preset--color--neutral-8)">Apply</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
@@ -93,7 +93,7 @@
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-8)","text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dpill)"}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="#" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-0);background-color:var(--wp--preset--color--neutral-8)">Apply</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="#" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-1);background-color:var(--wp--preset--color--neutral-8)">Apply</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
@@ -106,7 +106,7 @@
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)","margin":{"top":"0","bottom":"0"}}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"left","verticalAlignment":"center"}} -->
 <div class="wp-block-group" style="margin-top:0;margin-bottom:0"><!-- wp:group {"style":{"color":{"background":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-8)","text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"spacing":{"padding":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-1)","bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-1)","left":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)","right":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"},"margin":{"top":"0","bottom":"0"}},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dpill)"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-<div class="wp-block-group has-text-color has-background" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-0);background-color:var(--wp--preset--color--neutral-8);margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--g-1);padding-right:var(--wp--preset--spacing--g-3);padding-bottom:var(--wp--preset--spacing--g-1);padding-left:var(--wp--preset--spacing--g-3)"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","lineHeight":"1.2"},"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"caption"} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-1);background-color:var(--wp--preset--color--neutral-8);margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--g-1);padding-right:var(--wp--preset--spacing--g-3);padding-bottom:var(--wp--preset--spacing--g-1);padding-left:var(--wp--preset--spacing--g-3)"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"600","lineHeight":"1.2"},"spacing":{"margin":{"top":"0","bottom":"0"}}},"fontSize":"caption"} -->
 <p class="has-caption-font-size" style="margin-top:0;margin-bottom:0;font-weight:600;line-height:1.2">Support</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
@@ -127,7 +127,7 @@
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-8)","text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dpill)"}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="#" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-0);background-color:var(--wp--preset--color--neutral-8)">Apply</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="#" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-1);background-color:var(--wp--preset--color--neutral-8)">Apply</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
@@ -161,7 +161,7 @@
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-8)","text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dpill)"}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="#" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-0);background-color:var(--wp--preset--color--neutral-8)">Apply</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="#" style="border-radius:var(--wp--custom--radius--pill);color:var(--wp--preset--color--neutral-1);background-color:var(--wp--preset--color--neutral-8)">Apply</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

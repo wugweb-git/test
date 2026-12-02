@@ -1,4 +1,4 @@
-:where(.wp-block-quote),.is-style-wugweb-ash-quote{background:var(--wp--preset--color--ash);border-left:3px solid var(--wp--preset--color--yellow);border-radius:0 var(--radius-lg) var(--radius-lg) 0;padding:1.25rem 1.5rem;margin-block:1.75rem;color:var(--wp--preset--color--neutral-0)}
+:where(.wp-block-quote),.is-style-wugweb-ash-quote{background:var(--wp--preset--color--ash);border-left:3px solid var(--wp--preset--color--yellow);border-radius:0 var(--radius-lg) var(--radius-lg) 0;padding:1.25rem 1.5rem;margin-block:1.75rem;color:var(--wp--preset--color--neutral-1)}
 .wp-block-table,.is-style-wugweb-table{overflow-x:auto;border:1px solid var(--line-strong);border-radius:var(--radius-lg)}
 .wp-block-table table{width:100%;border-collapse:collapse}
 .wp-block-table th{background:var(--wp--preset--color--ash);color:var(--wp--preset--color--yellow);text-align:left;padding:.85rem 1rem}
@@ -10,10 +10,10 @@
 .wugweb-kpi-strip p{color:var(--wp--preset--color--neutral-2)}
 .wugweb-case-study-chapter{padding-block:var(--wp--preset--spacing--50)}
 .wugweb-case-study-chapter .wp-block-image img{border-radius:var(--radius-xl)}
-.wugweb-form-shell{max-width:760px;padding:var(--wp--preset--spacing--50);border:1px solid var(--line-strong);border-radius:var(--radius-2xl);background:var(--wp--preset--color--ash);color:var(--wp--preset--color--neutral-0)}
-.wugweb-form-shell .ff-el-form-control{background:var(--wp--preset--color--neutral-9)!important;color:var(--wp--preset--color--neutral-0)!important;border:1px solid var(--wp--preset--color--neutral-8)!important;border-radius:var(--radius-md)!important;min-height:48px}
+.wugweb-form-shell{max-width:760px;padding:var(--wp--preset--spacing--50);border:1px solid var(--line-strong);border-radius:var(--radius-2xl);background:var(--wp--preset--color--ash);color:var(--wp--preset--color--neutral-1)}
+.wugweb-form-shell .ff-el-form-control{background:var(--wp--preset--color--neutral-9)!important;color:var(--wp--preset--color--neutral-1)!important;border:1px solid var(--wp--preset--color--neutral-8)!important;border-radius:var(--radius-md)!important;min-height:48px}
 .wugweb-form-shell .ff-el-form-control:focus{border-color:var(--wp--preset--color--yellow)!important}
-.wugweb-form-shell .ff-btn-submit{background:var(--wp--preset--color--yellow)!important;color:var(--wp--preset--color--neutral-10)!important;border-radius:var(--radius-sm)!important;font-weight:600!important;padding:.85rem 1.75rem!important}
+.wugweb-form-shell .ff-btn-submit{background:var(--wp--preset--color--yellow)!important;color:var(--wp--preset--color--neutral-9)!important;border-radius:var(--radius-sm)!important;font-weight:600!important;padding:.85rem 1.75rem!important}
 .wp-block-gallery.has-nested-images figure.wp-block-image img{border-radius:var(--radius-lg)}
 :where(.wp-block-code,.wp-block-preformatted){border-radius:var(--radius-lg);background:var(--wp--preset--color--neutral-9);border:1px solid var(--line-strong)}
 @media(max-width:767.98px){.wugweb-kpi-strip .wp-block-columns{flex-direction:column}.wugweb-form-shell{margin-inline:var(--shell-gutter,16px)}}
@@ -185,7 +185,7 @@
 .wp-block-group.is-style-bento>.block-list-appender{grid-column:1/-1}
 /* Bento tile kinds: a photo (Cover, Rounded tile style) and the Yellow, Dark and Logo tile styles (--tile-*). */
 .wp-block-group.is-style-bento :is(.wp-block-heading,p).is-style-counter{color:var(--tile-counter-color,inherit)}
-.wp-block-group.is-style-bento>.wp-block-cover{--tile-min:10rem;min-height:var(--tile-min);height:100%;flex-direction:row;justify-content:flex-start;align-items:flex-end;color:var(--wp--preset--color--neutral-0)}
+.wp-block-group.is-style-bento>.wp-block-cover{--tile-min:10rem;min-height:var(--tile-min);height:100%;flex-direction:row;justify-content:flex-start;align-items:flex-end;color:var(--wp--preset--color--neutral-1)}
 .wp-block-group.is-style-bento>.wp-block-cover.is-position-bottom-right{justify-content:flex-end}
 .wp-block-group.is-style-bento>.wp-block-cover p:not(.is-style-counter){color:inherit}
 .wp-block-group.is-style-bento>.wp-block-cover .wp-block-cover__inner-container{width:100%;color:inherit}
