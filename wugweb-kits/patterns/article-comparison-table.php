@@ -8,5 +8,5 @@
  */
 ?>
 <!-- wp:table {"className":"is-style-comparison"} -->
-<figure class="wp-block-table is-style-comparison"><table class="has-fixed-layout"><thead><tr><th>Option</th><th>Best for</th><th>Cost</th></tr></thead><tbody><tr><td>Option A</td><td>Small projects</td><td>Low</td></tr><tr><td>Option B</td><td>Growing products</td><td>Medium</td></tr></tbody></table></figure>
+<figure class="wp-block-table is-style-comparison"><table class="has-fixed-layout"><thead><tr><th scope="col">Option</th><th scope="col">Best for</th><th scope="col">Cost</th></tr></thead><tbody><tr><th scope="row">Option A</th><td>Small projects</td><td>Low</td></tr><tr><th scope="row">Option B</th><td>Growing products</td><td>Medium</td></tr></tbody></table><figcaption class="wp-element-caption">How the options compare.</figcaption></figure>
 <!-- /wp:table -->

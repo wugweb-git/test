@@ -8,5 +8,5 @@
  */
 ?>
 <!-- wp:table {"hasFixedLayout":false,"className":"is-style-spec"} -->
-<figure class="wp-block-table is-style-spec"><table><tbody><tr><td>Client</td><td>Stayweb</td></tr><tr><td>Sector</td><td>Travel &amp; Hospitality</td></tr><tr><td>Platform</td><td>Web application</td></tr><tr><td>Services</td><td>Experience, Engineering, Growth, Operations</td></tr><tr><td>Primary discipline</td><td>Product Design</td></tr><tr><td>Result</td><td>50% faster frontend delivery with reusable Kits components</td></tr></tbody></table></figure>
+<figure class="wp-block-table is-style-spec"><table><tbody><tr><th scope="row">Client</th><td>Stayweb</td></tr><tr><th scope="row">Sector</th><td>Travel &amp; Hospitality</td></tr><tr><th scope="row">Platform</th><td>Web application</td></tr><tr><th scope="row">Services</th><td>Experience, Engineering, Growth, Operations</td></tr><tr><th scope="row">Primary discipline</th><td>Product Design</td></tr><tr><th scope="row">Result</th><td>50% faster frontend delivery with reusable Kits components</td></tr></tbody></table></figure>
 <!-- /wp:table -->

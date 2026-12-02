@@ -43,14 +43,17 @@ add_filter('rank_math/frontend/canonical', 'wugweb_seo_url');
 add_filter('rank_math/opengraph/url', 'wugweb_seo_url');
 // Version-independent: rewrite the finished <head> for canonical, og:url, og:image and JSON-LD bodies.
 /** Share image for the current page: Rank Math's per-page image, the post's own cover, Rank Math's global default, then the theme default. */
+function wugweb_seo_image_ok($u) { $u = trim((string) $u); return preg_match('#^https?://#i', $u) && !preg_match('/(framerusercontent|dribbble)\./i', $u) && !preg_match('/\.(mp4|webm|mov|m4v)(\?|$)/i', $u) ? $u : ''; }
+/** The current post's own share image (Rank Math per-page image, its cover, or featured image), or ''. */
+function wugweb_seo_own_image() {
+    if (!is_singular()) { return ''; }
+    $id = get_queried_object_id();
+    foreach (array('rank_math_facebook_image', 'wugweb_cover_url', 'wugweb_cs_cover_image') as $k) { $u = wugweb_seo_image_ok(get_post_meta($id, $k, true)); if ($u !== '') return $u; }
+    return has_post_thumbnail($id) ? wugweb_seo_image_ok(get_the_post_thumbnail_url($id, 'large')) : '';
+}
 function wugweb_seo_share_image() {
-    $ok = function ($u) { $u = trim((string) $u); return preg_match('#^https?://#i', $u) && !preg_match('/(framerusercontent|dribbble)\./i', $u) ? $u : ''; };
-    if (is_singular()) {
-        $id = get_queried_object_id();
-        foreach (array('rank_math_facebook_image', 'wugweb_cover_url', 'wugweb_cs_cover_image') as $k) { $u = $ok(get_post_meta($id, $k, true)); if ($u !== '') return $u; }
-        if (has_post_thumbnail($id)) { $u = $ok(get_the_post_thumbnail_url($id, 'large')); if ($u !== '') return $u; }
-    }
-    $o = get_option('rank-math-options-titles'); $u = is_array($o) ? $ok($o['open_graph_image'] ?? '') : '';
+    $u = wugweb_seo_own_image(); if ($u !== '') { return $u; }
+    $o = get_option('rank-math-options-titles'); $u = is_array($o) ? wugweb_seo_image_ok($o['open_graph_image'] ?? '') : '';
     return $u !== '' ? $u : get_theme_file_uri('assets/brand/og-default.png');
 }
 add_action('wp_head', function () { if (wugweb_seo_origin() !== '' || wugweb_rank_math_active()) ob_start(); }, 0);
@@ -60,6 +63,16 @@ add_action('wp_head', function () {
     // Rank Math prints no image tags for external (R2) URLs: add them once, only where missing.
     if (wugweb_rank_math_active()) {
         $img = wugweb_seo_share_image(); $add = '';
+        // Rank Math falls back to the site icon when a post has no image of its own in its fields. When the post has a
+        // cover (or Rank Math only found the icon), drop its image tags so the cover, or the global default, goes in below.
+        if (preg_match('#<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)#i', $h, $m)) {
+            $icon = preg_replace('/-\d+x\d+(?=\.\w+$)/', '', (string) wp_basename((string) get_site_icon_url()));
+            $cur  = preg_replace('/-\d+x\d+(?=\.\w+$)/', '', (string) wp_basename((string) wp_parse_url($m[1], PHP_URL_PATH)));
+            $is_icon = $icon !== '' && $cur === $icon;
+            if ($m[1] !== $img && ($is_icon || wugweb_seo_own_image() !== '')) {
+                $h = preg_replace('#<meta[^>]+(?:property|name)=["\'](?:og:image(?::[a-z_]+)?|twitter:image(?::alt)?)["\'][^>]*>\R?#i', '', $h);
+            }
+        }
         if (!preg_match('#<meta[^>]+property=["\']og:image["\']#i', $h)) {
             $ext = strtolower(pathinfo((string) wp_parse_url($img, PHP_URL_PATH), PATHINFO_EXTENSION)); $mime = array('png' => 'image/png', 'jpg' => 'image/jpeg', 'jpeg' => 'image/jpeg', 'webp' => 'image/webp', 'gif' => 'image/gif');
             $alt = is_singular() ? wp_strip_all_tags(get_the_title(get_queried_object_id())) : get_bloginfo('name');

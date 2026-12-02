@@ -9,6 +9,8 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode z-index.
 | `--layer-background` | `0` | Page background |
 | `--layer-base` | `1` | Base content |
 | `--layer-card` | `10` | Cards |
+| `--layer-sticky` | `20` | Sticky bars inside the page (blog filters and toolbar), above cards |
+| `--layer-nav` | `40` | Site header and its mobile menu, above cards and sticky bars |
 | `--layer-popover` | `50` | Popovers |
 | `--layer-dropdown` | `60` | Dropdowns / mega menu |
 | `--layer-modal` | `100` | Modals |
@@ -21,7 +23,7 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode z-index.
 ## Usage
 
 ```css
-.site-header  { z-index: var(--layer-nav); }        /* 10, layout-shell.md */
+.site-header  { z-index: var(--layer-nav); }        /* 40 */
 .hero-overlay { z-index: var(--layer-base); }
 .modal        { z-index: var(--layer-modal); }
 .skip-link    { z-index: var(--layer-skip-link); }
@@ -40,3 +42,10 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode z-index.
 > pulling them onto it would reorder them against other hardcoded values. The one
 > hazard — the two 9999s tying in different stylesheets — was measured: they do not
 > overlap (0–3px vs 769–935px), so it is latent, not live.
+
+> **2026-12-03.** `--layer-nav` was 10, the same as `--layer-card`, and was defined
+> in two files. A card later in the page could paint over the sticky header. It is
+> now 40 (one value in `site-shell.css` and `layout-shell.css`), with `--layer-sticky`
+> 20 between them. Moved onto the scale: blog filters and toolbar `5` to
+> `--layer-sticky`, the mobile sticky bar `900` to `--layer-toast`. Every element
+> that stacks over another takes a `--layer-*` token; never a raw number.

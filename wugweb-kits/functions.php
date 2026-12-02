@@ -84,7 +84,7 @@ add_action('init', function () {
     register_block_style('core/group', array('name' => 'pill-nav', 'label' => 'Morphing pill header'));
     /* Post and data block styles (CSS in assets/css/content-blocks.css). */
     foreach (array(
-        'core/table'     => array('data' => 'Data', 'matrix' => 'Feature matrix', 'spec' => 'Spec sheet', 'minimal' => 'Minimal'),
+        'core/table'     => array('data' => 'Data', 'matrix' => 'Feature matrix', 'spec' => 'Spec sheet', 'minimal' => 'Minimal', 'bordered' => 'Bordered', 'pricing' => 'Pricing'),
         'core/quote'     => array('statement' => 'Statement', 'testimonial' => 'Testimonial'),
         'core/pullquote' => array('editorial' => 'Editorial'),
         'core/code'      => array('terminal' => 'Terminal'),
