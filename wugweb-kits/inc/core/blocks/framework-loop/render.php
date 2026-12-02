@@ -11,7 +11,7 @@ if (!$d) { return; }
 
 $phases = array();
 foreach ((is_array($d['phases'] ?? null) ? $d['phases'] : array()) as $p) {
-  $phases[] = array('name' => $p['t'] ?? '', 'steps' => array_values(is_array($p['items'] ?? null) ? $p['items'] : array()));
+  $phases[] = array('name' => $p['t'] ?? '', 'outcome' => $p['outcome'] ?? '', 'steps' => array_values(is_array($p['items'] ?? null) ? $p['items'] : array()));
 }
 if (!$phases) { return; }
 
@@ -196,6 +196,9 @@ $wrap = get_block_wrapper_attributes($wrap_args);
                 <li><svg viewBox="0 0 16 16" class="pm-icon" aria-hidden="true"><path d="<?php echo esc_attr(wugweb_fl_icon_for($st)); ?>" /></svg><span><?php echo esc_html($st); ?></span></li>
               <?php endforeach; ?>
             </ul>
+            <?php if (!empty($h['outcome'])) : ?>
+              <p class="pm-run-outcome"><span class="pm-run-outcome-label">Outcome</span> <?php echo esc_html($h['outcome']); ?></p>
+            <?php endif; ?>
           </div>
         </li>
       <?php endforeach; ?>

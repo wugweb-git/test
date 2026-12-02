@@ -256,6 +256,21 @@
     line-height: var(--core-line-height-tight);
     color: var(--fg);
   }
+  .pm-run-outcome {
+    margin: var(--gap-3) 0 0;
+    font-size: var(--fluid-label);
+    line-height: var(--core-line-height-tight);
+    color: var(--fg-muted);
+  }
+  .pm-run-outcome-label {
+    display: inline-block;
+    margin-right: var(--gap-2);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-size: 0.78em;
+    color: var(--theme-base, var(--color-accent-primary));
+  }
   .pm-run-loop {
     display: flex; align-items: center; gap: var(--gap-3);
     margin-top: var(--gap-5);

@@ -16,6 +16,16 @@ $text = $d['heroText'] ?? ($c['heroText'] ?? '');
 $tags = $d['tags'] ?? ($c['tags'] ?? array());
 $body = $d['body'] ?? ($c['body'] ?? '');
 $style = '--theme-base: var(--color-accent-primary); --theme-dark: var(--color-ash); --theme-light: var(--color-surface-inverse); --theme-gradient: linear-gradient(135deg, var(--theme-base), var(--theme-light));';
+// Experience uses its own pillar accent (Digital Teal) for art direction; other pillars keep the shared accent.
+if ($p === 'experience') {
+  $hex = function ($v) { return (is_string($v) && preg_match('/^#[0-9a-fA-F]{3,8}$/', $v)) ? $v : ''; };
+  $tb = $hex($d['accent'] ?? '');
+  if ($tb !== '') {
+    $tdk = $hex($d['accentDark'] ?? '') ?: $tb;
+    $tlt = $hex($d['accentLight'] ?? '') ?: $tb;
+    $style = '--theme-base: ' . $tb . '; --theme-dark: ' . $tdk . '; --theme-light: ' . $tlt . '; --theme-gradient: linear-gradient(135deg, var(--theme-base), var(--theme-light));';
+  }
+}
 $wrap = get_block_wrapper_attributes(array('class' => 'wugweb-service-hero-metrics service-page-wrapper', 'style' => $style));
 ?>
 <div <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
