@@ -33,7 +33,11 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
   - Home leftover block group (second H1 "Where Vision Meets Velocity", Strategy-default sections, six blog loops): owner decision.
   - Term names in British spelling (3 Dec): Data Visualisation, Data Centralisation, Personalisation, Uncategorised. Slugs unchanged; "Google Merchant Center" kept as a product name.
   - Server `acf-json` differs from the repo in 19 files: SCF saves them there, so deploys leave them alone.
-  - Experience and Home body copy never says "UI/UX design services" or "UI/UX design agency" (keyphrase scores 68 and 67): content is the owner's.
+  - Done 3 Dec (ea9aef0 + page 22 content): Home intro names "UI/UX design agency"; Experience hero and capabilities heading name "UI/UX design services"; About "Why Wugweb?" cards cover all six services; FAQ sr-only H2 is "Questions and answers".
+  - Keyphrase scores after the pass (wugweb-seo score-page, 3 Dec): Blog 81, Experience 74 (was 68), FAQ 73, Subscription 68, Home 67, About 65, Contact 63, Impact 34, Reviews 24. Impact and Reviews: focus keyword does not match the page wording; propose new ones if the owner asks. Rank Math's stored score only updates when a page is saved in the editor.
+  - Skipped by the owner (3 Dec): Growth thin industries strip and work grid (owner adds content); unrelated related posts on Operations and Engineering; blog section B merges and 410s (proposals only).
+- InsightWeb on test (3 Dec): three site notes dated 3 Dec; nine Done recommendations (one per changed page, checked by the plugin 28 days later); five "Not now" items for the skipped findings. Google Trends RSS connection on, daily 06:45 UTC; market India through `inc/insightweb-site.php` (0d8900e), site language unchanged. The topic filter stays, so most days keep nothing. Backup: `~/postfix-20261203/insightweb-before.json`.
+- Open with the owner: InsightWeb's fixed 28-day check (owner questioned it, 3 Dec). Option: make the wait a setting (7, 14 or 28 days) with matching 7-day figures; a Kits change, not started.
 
 ## Deferred by the owner
 
