@@ -22,7 +22,7 @@
     var first = null;
     rules.forEach(function (r) { var el = document.getElementById(r[0]); if (!el) return; var m = r[1](el.value); show(el, m); if (m && !first) first = el; });
     if (first) { e.preventDefault(); first.focus(); return; }
-    /* One-time lead flag: the thank-you page pushes generate_lead only when this is set (no PII: pillars, budget, timeline). */
+    /* One-time lead flag: the thank-you page pushes wugweb_lead only when this is set (no PII: pillars, budget, timeline). */
     try {
       var pick = function (n) { var x = f.querySelector('input[name="' + n + '"]:checked'); return x ? x.value : ''; };
       var ints = Array.prototype.map.call(f.querySelectorAll('input[name="interests[]"]:checked'), function (x) { return x.value; }).join(',');
