@@ -138,6 +138,12 @@ add_filter('render_block_core/group', function ($html, $block) {
     return preg_replace('#^\s*<main\b[^>]*>#', addcslashes($new, '\\$'), $html, 1);
 }, 10, 2);
 
+/** Consent Mode default, before GTM or any Google tag loads: analytics denied until the visitor accepts (wugweb_cookie_consent_v1), ads always denied. The banner's view.js sends the update. */
+add_action('wp_head', function () {
+    if (is_admin() || is_feed() || is_embed()) return;
+    echo "<script id=\"wugweb-consent-default\">window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var a='denied';try{var c=JSON.parse(localStorage.getItem('wugweb_cookie_consent_v1')||'null');if(c&&c.analytics)a='granted';}catch(e){}gtag('consent','default',{analytics_storage:a,ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});})();</script>\n";
+}, -1000);
+
 /** Cookie consent: render the banner + modal in the footer; hold analytics scripts (Site Kit / gtag) until consent (view.js releases them). */
 add_action('wp_footer', function () {
     if (is_admin() || is_feed() || is_embed()) return;

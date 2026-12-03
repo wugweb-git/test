@@ -25,6 +25,14 @@
     });
     window.dispatchEvent(new CustomEvent('wugweb-analytics-allowed'));
   }
+  /* Consent Mode: the default (denied) is set in the head before GTM; a choice updates it here. */
+  function consent(c) {
+    window.dataLayer = window.dataLayer || [];
+    var g = c && c.analytics ? 'granted' : 'denied';
+    var gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    gtag('consent', 'update', { analytics_storage: g });
+    window.dataLayer.push({ event: 'wugweb_consent_update', analytics_consent: g });
+  }
   function apply(c) { if (c && c.analytics) release(); }
   var opener = null, scrollY = 0;
   var s0 = saved();
@@ -44,7 +52,7 @@
     opener = null;
   }
   window.openWugwebCookieSettings = open;
-  function store(c) { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {} apply(c); banner.hidden = true; close(); }
+  function store(c) { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {} consent(c); apply(c); banner.hidden = true; close(); }
   function acceptAll() { store({ necessary: true, functional: true, analytics: true }); }
   function rejectOptional() { store({ necessary: true, functional: false, analytics: false }); }
   function on(id, fn) { var el = $(id); if (el) el.addEventListener('click', fn); }
