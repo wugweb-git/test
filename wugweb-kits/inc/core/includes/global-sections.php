@@ -138,6 +138,12 @@ add_filter('render_block_core/group', function ($html, $block) {
     return preg_replace('#^\s*<main\b[^>]*>#', addcslashes($new, '\\$'), $html, 1);
 }, 10, 2);
 
+/** Site ownership tags read from the raw HTML by crawlers (they do not run GTM). Pinterest domain claim. */
+add_action('wp_head', function () {
+    if (is_admin() || is_feed() || is_embed()) return;
+    echo '<meta name="p:domain_verify" content="fca21866221876212abe76a0433230d7">' . "\n";
+}, 1);
+
 /** Consent Mode default, before GTM or any Google tag loads: analytics denied until the visitor accepts (wugweb_cookie_consent_v1), ads always denied. The banner's view.js sends the update. */
 add_action('wp_head', function () {
     if (is_admin() || is_feed() || is_embed()) return;
