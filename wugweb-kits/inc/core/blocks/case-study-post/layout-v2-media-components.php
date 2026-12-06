@@ -8,6 +8,7 @@ defined('ABSPATH') || exit;
 
 /** <img> for a media item with width/height from img-dims.json, else the manifest. Always lazy: only the hero is eager. */
 function wugweb_cl3_img(array $it, $class) {
+    if ((string) $it['src'] === '') { return '<span class="wugweb-ph" style="--ph-ar:16/10" aria-hidden="true"></span>'; } // deliberate grey frame
     $dims = wugweb_cl3_dims_attr($it['src']);
     if ($dims === '' && !empty($it['w']) && !empty($it['h'])) { $dims = ' width="' . (int) $it['w'] . '" height="' . (int) $it['h'] . '"'; }
     return '<img class="' . esc_attr($class) . '" src="' . esc_url($it['src']) . '" alt="' . esc_attr($it['alt']) . '"' . $dims . ' loading="lazy" decoding="async">';
@@ -102,6 +103,7 @@ function wugweb_cl3_screens($b) {
             . '<h3 class="case-screens-set-head" id="' . esc_attr($s['id']) . '-head"><span>' . esc_html($s['label']) . '</span><span class="case-screens-set-count">' . (int) $c . '</span></h3><ul class="case-screens-grid">';
         foreach ($s['items'] as $i => $it) {
             $pos = ($i + 1) . ' of ' . $c . ', ' . $s['label'];
+            if ((string) $it['src'] === '') { $o .= '<li class="case-screens-item"><figure class="case-screens-figure">' . wugweb_cl3_img($it, 'case-screens-media') . '</figure></li>'; continue; } // grey frame: nothing to open
             $o .= '<li class="case-screens-item"><figure class="case-screens-figure"><a class="case-screens-link" id="' . esc_attr($s['id'] . '-' . ($i + 1)) . '" href="' . esc_url($it['src']) . '" aria-label="' . esc_attr('View ' . $it['alt'] . ': ' . $pos) . '"'
                 . wugweb_cl3_lb_attrs($it['src'], $it['alt'], $s['label'], $s['id']) . '>' . wugweb_cl3_img($it, 'case-screens-media') . '</a></figure></li>';
         }

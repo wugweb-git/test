@@ -7,6 +7,7 @@ defined('ABSPATH') || exit;
 
 /** <img> with the file's own width/height (inc/core/img-dims.json, R2 files) so the browser reserves the space. Returns escaped HTML. */
 function wugweb_cl2_img($src, $alt, $class, $eager = false) {
+    if ((string) $src === '') { return '<span class="wugweb-ph" style="--ph-ar:16/10" aria-hidden="true"></span>'; } // deliberate grey frame
     $dims = '';
     if (function_exists('wugweb_r2_img_dims') && function_exists('wugweb_r2_key_from_url')) {
         $k = wugweb_r2_key_from_url($src); $dm = wugweb_r2_img_dims();

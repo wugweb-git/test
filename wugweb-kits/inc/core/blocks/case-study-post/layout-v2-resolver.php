@@ -120,9 +120,11 @@ function wugweb_cl2_collect($id) {
     $seenSrc = array();
     foreach ($media as $md) {
         if (preg_match('/logo/i', $md['alt']) || preg_match('/^cover/i', $md['alt'])) continue;
-        if (!$ok($md['src'])) continue; // missing stays missing: no grey box in v2
-        if (function_exists('wugweb_cl3_active') && wugweb_cl3_active() && wugweb_cl3_skipped((string) get_post_field('post_name', $id), $md['src'])) continue; // manifest: dead link or duplicate
-        if (isset($seenSrc[$md['src']])) continue; $seenSrc[$md['src']] = 1;
+        // An image block with an empty src is a deliberate grey frame (owner, 7 Dec: media from another case study's folder); any other missing file stays missing.
+        $frame = $md['src'] === '' && empty($md['video']);
+        if (!$frame && !$ok($md['src'])) continue; // missing stays missing: no grey box in v2
+        if (!$frame && function_exists('wugweb_cl3_active') && wugweb_cl3_active() && wugweb_cl3_skipped((string) get_post_field('post_name', $id), $md['src'])) continue; // manifest: dead link or duplicate
+        if (!$frame) { if (isset($seenSrc[$md['src']])) continue; $seenSrc[$md['src']] = 1; }
         if (!empty($md['sec'])) { $hs = -1; foreach ($secs as $i => $sec) { if ($sec['title'] === $md['sec']) { $hs = $i; break; } } if ($hs >= 0) { $by[$hs][] = $md; continue; } }
         $k = $key($md['alt']);
         $hit = -1; foreach ($secs as $i => $sec) { if ($key($sec['title']) === $k) { $hit = $i; break; } }
