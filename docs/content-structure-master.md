@@ -34,6 +34,8 @@ Platform is about where an article or case study appears. Tools are never platfo
 
 Also published on (7 Dec 2026): the link to the same piece elsewhere lives in URL fields, and the Platform term is ticked to match. Posts: `wugweb_pub_medium` (group `group_wugweb_published_post`). Case studies: `wugweb_pub_behance`, `wugweb_pub_dribbble`, `wugweb_pub_medium` (group `group_wugweb_published_case`). Block `wugweb/published-at` (B-58) shows one logo tile per filled link after the body; no link, no strip.
 
+Case study body images (7 Dec 2026): an image's alt text in the body is written "Section label | description". The label before " | " (Solutions Image, Gallery, Styles Image and so on) places the image in its section; the description after it is what the page prints as alt. An alt with no " | " keeps the old behaviour: the page prints a generic alt built from the project name.
+
 ## 3. Admin menu
 
 One top-level **Taxonomy** group (slug `wugweb-taxonomy`) lists every taxonomy once. Individual taxonomies have no entry under Posts or Case Studies.

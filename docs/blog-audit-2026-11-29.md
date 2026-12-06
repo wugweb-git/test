@@ -3,6 +3,7 @@
 Date: 29 November 2026. Site: test.wugweb.com, 103 published posts (IDs 110 to 214).
 Method: every post read in full by Claude, plus a wording-overlap scan and a metadata scan.
 Status: findings only. Nothing on the site was changed, and on 7 December all 103 posts were still published as audited.
+Since then (7 December, evening): 104 posts are published; the extra one is 3375, the Philips tablet assisted selling app research post, which is not part of this audit. 27 posts in this audit also show en or em dashes in their text (list in `docs/pending.md`).
 Source: recovered on 7 December from the 29 November session reply; the report was never saved to a file at the time.
 Metadata scores per post: the table at the end, from `GitHub/blog_audit.csv`.
 
