@@ -55,4 +55,10 @@ None of these is on production.
 
 ## Open
 
-- Site pages: production images not used on any matching test page: home 29, about 36, services 32, blog index 10, work 3, contact 0. Not yet reviewed by eye; many may belong to production's old layout.
+- Site pages (home, about, services, work, blog, contact), checked against production and UAT (uat.wugweb.com). The first count (home 29, about 36, services 32, blog 10, work 3) was wrong: the check could not read SVG files and missed images test loads as backgrounds or lazily. Corrected:
+  - Client logos: test shows the same brands as production, from the R2 logo set UAT also uses. Nothing missing.
+  - Industry icons: 12 on production, 12 on test.
+  - Blog cards: test uses its own covers. Work page: the 3 production images are the blog cards.
+  - About: team photos, culture, Why Wugweb tool logos all on test, same files as UAT.
+  - Home, "UI/UX design and brand systems" section: UAT plays 6 service videos with posters from R2 (digital-transformation-and-innovation, brand-strategy, experience-design, web-app-development, martech-genai, seo). Test shows no media there.
+  - Case-study cards on home, services and work: UAT plays each project's thumb video; test shows the still cover.
