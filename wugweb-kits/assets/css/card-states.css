@@ -111,6 +111,7 @@
 :is(.is-style-card-impact,.is-style-card-impact-expanded):has(:focus-visible){outline:2px solid var(--color-accent-primary);outline-offset:3px}
 /* Figures: inside media slots only, bottom left, never larger than the card heading. In body text they are bold. */
 .impact-slot--stat .wp-block-cover__inner-container{display:flex;flex-direction:column;gap:var(--gap-1)}
-.impact-slot--stat .is-style-counter{line-height:1.1}
+.impact-slot--stat .wp-block-cover__inner-container>*{text-align:left;margin-inline:0;align-self:flex-start}
+.impact-slot--stat .is-style-counter{line-height:1.1;display:block}
 .impact-slot--stat .impact-stat-label{max-width:28ch;margin:0;opacity:.88}
 :is(.is-style-card-impact,.is-style-card-impact-expanded) p strong{font-weight:var(--font-weight-semibold,600);color:var(--color-text-primary,inherit)}
