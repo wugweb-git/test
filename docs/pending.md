@@ -49,7 +49,7 @@ Blog posts (audit 29 Nov, all 103 read in full; nothing changed since; full repo
 - Your call: keep, merge, rewrite or delete for each; Claude can propose one per post on request. Metadata scores in the report table (source `GitHub/blog_audit.csv`).
 
 Audit reports (findings only, recovered 7 Dec from the session replies)
-- Case studies, 29 Nov, rechecked 7 Dec: `docs/case-study-audit-2026-11-29.md`. Open: 476 Cartier text, 470 timeline against year, 464 fields, 483 and 485 "Sensei" (owner to say which product has it). R2 media: 3 broken links (486, 479) and 35 mapped files not on test; add on a yes. The 56 Framer links were swapped to R2 on 7 Dec. Settled by the owner, 7 Dec: client permissions are on record; missing sections and outcomes without numbers are not findings. 479 typo fixed.
+- Case studies, 29 Nov, rechecked 7 Dec: `docs/case-study-audit-2026-11-29.md`. Open: 470 timeline "June 2021" against Year 2024 (owner to say which); 483 and 485 "Sensei" (owner to say which product); 479 "learer" still in Notion CS-011; media from other case studies' folders shown on 470 to 490. Done 7 Dec: 479 typo, 476 Cartier sentence, 464 fields cleared, 56 Framer links to R2, 35 missing R2 files added to bodies, 3 broken links repointed.
 - Service pages, 2 Dec: rechecked 7 Dec and removed. Fixed: duplicate CTA, tool headings, dashes, US spelling, /services counts and title, trailing slashes, share image alt, image sizes. Still open: the unsourced stat tiles (Parked list) and, skipped by you on 3 Dec, Growth's case studies and the off-topic related posts. In git at 18e031c.
 
 Tool stack (Notion, parked 3 Dec)
