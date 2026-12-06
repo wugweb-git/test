@@ -60,5 +60,5 @@ None of these is on production.
   - Industry icons: 12 on production, 12 on test.
   - Blog cards: test uses its own covers. Work page: the 3 production images are the blog cards.
   - About: team photos, culture, Why Wugweb tool logos all on test, same files as UAT.
-  - Home, "UI/UX design and brand systems" section: UAT plays 6 service videos with posters from R2 (digital-transformation-and-innovation, brand-strategy, experience-design, web-app-development, martech-genai, seo). Test shows no media there.
-  - Case-study cards on home, services and work: UAT plays each project's thumb video; test shows the still cover.
+  - Home, "UI/UX design and brand systems" section: UAT does not play these videos. Its 6 video tags (digital-transformation-and-innovation, brand-strategy, experience-design, web-app-development, martech-genai, seo) have preload none and never load; visitors see only the coloured service pills. The same 6 files are already on test: in R2, in the media library, and in the service-tags block data (`service-tags-data.json`). The block shows the pills only, as UAT does. Nothing missing.
+  - Case-study cards on home (checked in the browser, 7 Dec): UAT loads and plays each project's thumb video; test shows the still cover.
