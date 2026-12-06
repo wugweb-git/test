@@ -120,3 +120,23 @@ Most are the same sentence reworded or extended on test. Listed for the 10 full 
 **ux-meets-cx-seamless-experiences** (1)
 - UX, CX, Product Strategy
 
+
+## Synced to test, 7 Dec 2026
+
+Images: all 15 production-only images are in R2 under each post's blog folder (md5 checked against the production files) and placed in the post. Backups of the six posts' content before the change: /home/u544169507/aw-backups/blog-2026-12-07/.
+
+| Post | New R2 files | Placed under |
+|---|---|---|
+| 128 agile | 03-ibm-design-thinking-and-agile.png, 04-tribes-squads-chapters-guilds.png | IBM Design Thinking; Current Trends in Agile Working |
+| 195 AI in UX | 03-personalised-experiences.png, 04-predictive-analytics.png, 05-emotion-and-sentiment.png, 06-ai-and-ux.png, 07-analytics-dashboard.png | Personalised, Predictive, Emotion, Automated design sections; end of Continuous Learning |
+| 163 balancing | 04-business-goals-and-user-needs.png, 05-understanding-the-user.png, 06-design-thinking-cycle.png | end of intro; Understanding the User; b) User-Centric Design Thinking |
+| 199 design work | 03-reputation-and-trust.png, 04-competition-and-oversaturation.png, 05-marketing-and-self-promotion.png | sections of the same names |
+| 153 remote | 04-flexibility.png, 05-remote-work-problems.png | Flexibility; Distractions |
+
+Placement follows production, except where test already had an image in that section; those went to the nearest free section that fits.
+
+Text: of the production lines not on test word for word, three are real content gaps. The rest are page chrome (author, read time, date, category, tags) or the same sentence reworded on test.
+
+- 210 html sitemaps: "b) New Websites" section added from production; the old b) is now "c) Website Restructuring". Done.
+- 191 AI-powered CX: the only difference is three percentages (49%, 51%, 36%) with no source. Test removed them on purpose. Not imported.
+- 163 balancing: production has an "Automated Design Processes" heading and paragraph. It is a word-for-word copy of the AI in UX post's section, pasted in by mistake. Not imported. Its design thinking image is placed under b) User-Centric Design Thinking.
