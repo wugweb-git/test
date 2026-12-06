@@ -36,6 +36,20 @@ case 'contact':
   foreach ((array) ($a['chips'] ?? array()) as $c) { if (empty($c['label'])) continue; $ext = !empty($c['href']) && strpos($c['href'], 'http') === 0; echo !empty($c['href']) ? '<a href="' . esc_url($c['href']) . '" class="quick-chip"' . ($ext ? ' target="_blank" rel="noopener noreferrer"' : '') . '>' . esc_html($c['label']) . '</a>' : '<span class="quick-sla">' . esc_html($c['label']) . '</span>'; }
   echo '</div></header></div>'; break;
 case 'notfound':
+  /* 404 (owner, 6 Dec 2026: the UAT 404 is the 404; design and functions enhanced). Game: view.js. */
+  $nf_path = is_404() && isset($_SERVER['REQUEST_URI']) ? wp_parse_url(esc_url_raw(wp_unslash($_SERVER['REQUEST_URI'])), PHP_URL_PATH) : '';
+  $nf_game = '';
+  if (!empty($a['showGame'])) {
+    $nf_cells = '';
+    for ($i = 0; $i < 9; $i++) { $nf_cells .= '<button type="button" class="cell" data-cell="' . $i . '" aria-label="' . esc_attr(sprintf('Row %d, column %d, empty', intdiv($i, 3) + 1, $i % 3 + 1)) . '"></button>'; }
+    $nf_game = '<div class="nf-game" data-nf-game><p class="nf-status" role="status" aria-live="polite" data-nf-status>Your move. You are X.</p><div class="game" id="game" role="group" aria-label="Noughts and crosses, you are X">' . $nf_cells . '</div><div class="nf-score" aria-label="Score"><span>You <b data-nf-score="x">0</b></span><span>Wugweb <b data-nf-score="o">0</b></span><span>Draws <b data-nf-score="d">0</b></span></div><button type="button" class="btn btn-ghost nf-again" data-nf-again>New game</button></div>';
+  }
+  $nf_links = array('Services' => '/services/', 'Work' => '/work/', 'Blog' => '/blog/', 'Contact' => '/contact-us/');
+  $nf_nav = '<nav class="nf-links" aria-label="Popular pages">';
+  foreach ($nf_links as $nf_l => $nf_u) { $nf_nav .= '<a href="' . esc_url(home_url($nf_u)) . '">' . esc_html($nf_l) . '</a>'; }
+  $nf_nav .= '</nav>';
+  $nf_search = '<form role="search" method="get" class="nf-search" action="' . esc_url(home_url('/')) . '"><label class="screen-reader-text" for="nf-s">Search the site</label><input id="nf-s" type="search" name="s" placeholder="Search the site" autocomplete="off"><button type="submit" class="btn btn-ghost">Search</button></form>';
+  echo '<section class="wrap not-found" id="not-found" aria-labelledby="page-hero-title"><p class="nf-code" aria-hidden="true">404</p><h1 id="page-hero-title">' . esc_html($title) . '</h1>' . ($lede !== '' ? '<p class="nf-lede">' . esc_html($lede) . '</p>' : '') . ($nf_path ? '<p class="nf-path">Nothing lives at <code>' . esc_html($nf_path) . '</code>.</p>' : '') . $nf_game . '<div class="nf-actions">' . $b1 . $nf_search . '</div>' . $nf_nav . '</section>'; break; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url()/esc_attr() above
   echo '<section class="wrap not-found" id="not-found" aria-labelledby="page-hero-title"><h1 id="page-hero-title">' . esc_html($title) . '</h1>' . ($lede !== '' ? '<p>' . esc_html($lede) . '</p>' : '') . (!empty($a['showGame']) ? '<div class="game" id="game"><span class="cell" data-cell></span><span class="cell" data-cell></span><span class="cell" data-cell></span><span class="cell" data-cell></span><span class="cell" data-cell></span><span class="cell" data-cell></span><span class="cell" data-cell></span><span class="cell" data-cell></span><span class="cell" data-cell></span></div>' : '') . $b1 . '</section>'; break; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
 case 'thanks':
   echo '<section class="wrap thank-you" id="thank-you" aria-labelledby="page-hero-title"><h1 id="page-hero-title">' . esc_html($title) . '</h1>' . ($lede !== '' ? '<p>' . esc_html($lede) . '</p>' : '') . '<div class="thank-you-actions">' . $b1 . $b2 . '</div></section>'; break; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
