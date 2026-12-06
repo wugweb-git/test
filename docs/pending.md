@@ -41,6 +41,10 @@ Voice samples (2 Dec, `wugweb_site/.claude/skills/wugweb-voice/`, uncommitted; f
 - For each sample: unedited, edited by others, or AI-assisted? Until you say, none can support a voice rule.
 - Commit these four files to wugweb_site? That repo is the live Astro site, so nothing is committed there without your yes.
 
+Blog posts (audit 29 Nov, all 103 read in full; nothing changed since, report kept only in the session transcript)
+- 54 complete, 27 minor fixes (for example 110 title backslashes, 123 literal `$0`, 192 missing agency name), 22 major: 15 to rewrite or remove (124, 200, 185, 168, 160, 162, 143, 159, 186, 164, 135, 166, 191, 182, 196; 166 is a reputational risk), 7 off-topic or stale to keep or cut (188, 189, 190, 194, 193, 197, 208). Topic overlaps: 198, 202 and 203 share template text.
+- Your call: keep, merge, rewrite or delete for each; Claude can propose one per post on request. Metadata scores in `GitHub/blog_audit.csv`.
+
 Tool stack (Notion, parked 3 Dec)
 - Table 10 has 25 rows named "DELETE: …" and the stale Tool_tech stack database (Wugweb HQ / Services) to delete; Adobe and GTag stubs need a decision. Optional: link Capability Area to Table 20 Service Sub-Group.
 
@@ -68,7 +72,7 @@ Tool stack (Notion, parked 3 Dec)
 
 ## Done 6 Dec (for reference)
 
-- FAQs on one block (`wugweb/faq-list`, the service pages' design) on: six services, FAQ, Subscription, Refund, Contact, Industries, Impact, Reviews, About, Privacy, Cookie, Terms. Every page's questions are in RankWeb's FAQ box; the page shows only the theme section (RankWeb's accordion off via `rankweb_faq_show_here`); FAQPage goes into Rank Math's graph from the theme (`inc/seo-engine.php`). Home: 5 questions in RankWeb and Rank Math's FAQPage, nothing on the page (owner's call; filter `wugweb_faq_schema_only`). No FAQs on blog posts or case studies. Drafts and sources `docs/faq-drafts-2026-12-06.md`; backups `~/aw-backups/test-pages-faq-20261206/`, `~/aw-backups/test-rankweb-faq-sync-*-20261206.json`. RankWeb flaw (no questions-only mode) noted in Kits `plugins/rankweb/PENDING.md`.
+- FAQs on one block (`wugweb/faq-list`, the service pages' design) on: six services, FAQ, Subscription, Refund, Contact, Industries, Impact, Reviews, About, Privacy, Cookie, Terms. Every page's questions are in RankWeb's FAQ box; the page shows only the theme section (RankWeb's accordion off via `rankweb_faq_show_here`); FAQPage goes into Rank Math's graph from the theme (`inc/seo-engine.php`). Home: 5 questions in RankWeb and Rank Math's FAQPage, nothing on the page (owner's call; filter `wugweb_faq_schema_only`). No FAQs on blog posts or case studies. Drafts and sources were in `docs/faq-drafts-2026-12-06.md` (removed 7 Dec; in git at 90ac655); backups `~/aw-backups/test-pages-faq-20261206/`, `~/aw-backups/test-rankweb-faq-sync-*-20261206.json`. RankWeb flaw (no questions-only mode) noted in Kits `plugins/rankweb/PENDING.md`.
 - Privacy, Cookie and Terms dated "Updated 30 November 2026"; Refund keeps 3 December.
 - 404: the UAT 404 is the 404 (`templates/404.html`, theme 0.9.262 and 0.9.263); title "Page not found | Wugweb", noindex, HTTP 404. One 404 only, the one with the game (owner, 6 Dec 2026): pages 49 and 64 in the bin, saved block 651 deleted; copies in ~/postfix-20261203/post-*.20261206-pre-delete.html.
 - Trends lists (`inc/insightweb-site.php`): anchor "ux design", 12 interest terms, 10 related seeds (plugin reads 5). InsightWeb check window 14 days (Kits e6d9914).
