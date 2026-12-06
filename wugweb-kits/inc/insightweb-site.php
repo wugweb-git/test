@@ -39,3 +39,26 @@ add_filter('insightweb_si_rising_lists', function ($lists) {
     $lists['topics'] = array_values(array_unique(array_merge((array) ($lists['topics'] ?? array()), $words)));
     return $lists;
 });
+
+/*
+ * Google Trends lists (6 Dec 2026, owner: "up to you"). Picked from Wugweb's keyword data: the six service phrases
+ * (service-data.json), the hiring phrases with Semrush India volume, and the queries Search Console already shows.
+ * - anchor (= 100 in the monthly interest read): "ux design", 5,400 a month in India, mid-range, so smaller phrases do
+ *   not all round to 0 and bigger ones do not flatten the rest.
+ * - interest: compared with the anchor once a month, four per search.
+ * - trends_related: rising related searches once a week. The plugin reads the first 5 (INSIGHTWEB_SI_SERPAPI_RELATED);
+ *   the rest are next in line if that cap is raised.
+ */
+add_filter('insightweb_si_rising_lists', function ($lists) {
+    $lists['anchor']   = 'ux design';
+    $lists['interest'] = array(
+        'web development', 'digital marketing agency', 'app development company', 'brand strategy',
+        'product strategy', 'marketing automation', 'application support', 'ui ux design agency',
+        'design systems', 'ui ux design company', 'web design agency', 'ux agency',
+    );
+    $lists['trends_related'] = array(
+        'ui ux design agency', 'ux design', 'design systems', 'app development company', 'digital marketing agency',
+        'web development company', 'brand strategy', 'product design', 'marketing automation', 'ai design tools',
+    );
+    return $lists;
+}, 20);
