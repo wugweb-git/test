@@ -106,12 +106,13 @@
 :is(.is-style-card-impact,.is-style-card-impact-expanded) .impact-slot .wp-block-cover__image-background{transition:transform var(--card-media-dur) var(--card-ease)}
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
   :is(.is-style-card-impact,.is-style-card-impact-expanded):hover{background-color:color-mix(in srgb,var(--wp--preset--color--neutral-8) 92%,var(--wp--preset--color--neutral-0))}
-  :is(.is-style-card-impact,.is-style-card-impact-expanded):hover .impact-slot .wp-block-cover__image-background{transform:scale(1.03)}
+  :is(.is-style-card-impact,.is-style-card-impact-expanded):hover .impact-slot .wp-block-cover__image-background{transform:scale(var(--card-zoom))}
 }
 :is(.is-style-card-impact,.is-style-card-impact-expanded):has(:focus-visible){outline:2px solid var(--color-accent-primary);outline-offset:3px}
 /* Figures: inside media slots only, bottom left, never larger than the card heading. In body text they are bold. */
 .impact-slot--stat .wp-block-cover__inner-container{display:flex;flex-direction:column;gap:var(--gap-1)}
 .impact-slot--stat .wp-block-cover__inner-container>*{text-align:left;margin-left:0!important;margin-right:auto!important;align-self:flex-start}
-.impact-slot--stat .is-style-counter{line-height:1.1;display:block}
-.impact-slot--stat .impact-stat-label{max-width:28ch;margin:0;opacity:.88}
+.impact-slot--stat .is-style-counter{line-height:var(--core-line-height-tight);display:block}
+.impact-slot--stat .impact-stat-label{max-width:var(--measure-min);margin:0;opacity:var(--opacity-90)}
 :is(.is-style-card-impact,.is-style-card-impact-expanded) p strong{font-weight:var(--font-weight-semibold,600);color:var(--color-text-primary,inherit)}
+@media (prefers-reduced-motion:reduce){:is(.is-style-card-impact,.is-style-card-impact-expanded),:is(.is-style-card-impact,.is-style-card-impact-expanded) .impact-slot .wp-block-cover__image-background{transition:none;transform:none!important}}

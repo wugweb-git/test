@@ -13,7 +13,7 @@ All cards sit in the inserter category **Wugweb Cards** and share the title pref
 | Card · Client logo | `wugweb/client-card` | client | Card | logo bands |
 | Card · Industry | `wugweb/industry-card` | industry term | Card | Industries |
 | Card · Testimonial | `wugweb/testimonial-card` | manual | Card | quotes |
-| Card · Impact | `core/group` + style `card-impact` / `card-impact-expanded` (patterns `card-impact` P-53, `card-impact-expanded` P-54) | manual | Normal (text + one media slot), Expanded (text + large and two square media slots, figures inside the slots) | Impact page: Nawabi Tails and Robin Hood Army normal; community dogs campaign and Animal Writes expanded |
+| Card · Impact | `core/group` + style `card-impact` / `card-impact-expanded` (patterns `card-impact` P-53, `card-impact-expanded` P-54) | manual | Normal (text + one media slot), Expanded (text + large and two square media slots, figures inside the slots) | Impact page: Nawabi Tails and Robin Hood Army normal; community dogs campaign and Animal Writes expanded. Spec: `docs/kits_design_system/blocks/impact-card.md` |
 | Card · Stat | `wugweb/stat-card` | manual | Card, Dark | numbers |
 
 Only variants that have CSS are listed in the editor. Compact and Row were removed from Team, Client, Industry and Testimonial (they had no styles behind them) and Value from Stat.
