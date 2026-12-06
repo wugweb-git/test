@@ -31,29 +31,39 @@ function wugweb_kits_tenant_tokens() {
     );
 }
 
-/** Make SCF tenant values override the shared theme token layer. */
+/**
+ * SCF Design System overrides (6 Dec 2026): only values actually saved on that page are printed. Nothing saved, nothing
+ * printed, so theme.json and Appearance > Editor > Styles stay the one source for colours, font and button corners.
+ * (Before: hard-coded fallbacks were always printed and beat Styles; the blue fallback #2167e9 never matched theme.json.)
+ */
 function wugweb_kits_tenant_css() {
-    $t = wugweb_kits_tenant_tokens();
-    return ':root{' .
-        '--wugweb-tenant:' . esc_attr($t['tenant']) . ';' .
-        '--wugweb-tenant-primary:' . esc_attr($t['primary']) . ';' .
-        '--wugweb-tenant-secondary:' . esc_attr($t['secondary']) . ';' .
-        '--wugweb-tenant-accent:' . esc_attr($t['accent']) . ';' .
-        '--wugweb-tenant-radius:' . esc_attr($t['radius']) . ';' .
-        '--wp--preset--color--yellow:' . esc_attr($t['primary']) . ';' .
-        '--wp--preset--color--blue:' . esc_attr($t['secondary']) . ';' .
-        '--wp--preset--color--aqua:' . esc_attr($t['accent']) . ';' .
-        '--wp--preset--font-family--body:' . esc_attr($t['body_font']) . ';' .
-        '} .wp-block-button__link,.wugweb-scope-cta{border-radius:var(--wugweb-tenant-radius);}' .
-        '.wugweb-tenant-name{content:"' . esc_attr($t['tenant']) . '";}';
+    $set = static function ($name) {
+        if (!function_exists('get_field')) return '';
+        $v = get_field($name, 'option');
+        return ($v === null || $v === false) ? '' : trim((string) $v);
+    };
+    $root = '';
+    foreach (array('primary_color' => array('--wugweb-tenant-primary', '--wp--preset--color--yellow'), 'secondary_color' => array('--wugweb-tenant-secondary', '--wp--preset--color--blue'), 'accent_color' => array('--wugweb-tenant-accent', '--wp--preset--color--aqua')) as $field => $vars) {
+        $hex = sanitize_hex_color($set($field));
+        if ($hex) foreach ($vars as $var) $root .= $var . ':' . esc_attr($hex) . ';';
+    }
+    $font = sanitize_text_field($set('body_font'));
+    if ($font !== '') $root .= '--wp--preset--font-family--body:' . esc_attr($font) . ';';
+    $css = $root !== '' ? ':root{' . $root . '}' : '';
+    $radius = $set('corner_radius');
+    if ($radius !== '' && preg_match('/^[0-9.]+(px|rem|em|%)$/', $radius)) $css .= '.wp-block-button__link,.wugweb-scope-cta{border-radius:' . esc_attr($radius) . ';}';
+    return $css;
 }
+
 add_action('wp_head', function () {
-    if (!is_admin()) echo '<style id="wugweb-tenant-design-system">' . wugweb_kits_tenant_css() . '</style>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- every value passes through esc_attr inside the function 
+    $css = wugweb_kits_tenant_css();
+    if (!is_admin() && $css !== '') echo '<style id="wugweb-tenant-design-system">' . $css . '</style>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- every value passes through esc_attr inside the function 
 }, 20);
 add_action('enqueue_block_editor_assets', function () {
     wp_register_style('wugweb-tenant-editor', false, array(), wp_get_theme()->get('Version'));
     wp_enqueue_style('wugweb-tenant-editor');
-    wp_add_inline_style('wugweb-tenant-editor', wugweb_kits_tenant_css());
+    $css = wugweb_kits_tenant_css();
+    if ($css !== '') wp_add_inline_style('wugweb-tenant-editor', $css);
 });
 add_filter('body_class', function ($classes) {
     $classes[] = 'wugweb-tenant-' . sanitize_html_class(strtolower(wugweb_kits_tenant_tokens()['tenant']));

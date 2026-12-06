@@ -75,6 +75,8 @@ Tool stack (Notion, parked 3 Dec)
 - Speed (6 Dec): PageSpeed quota still 429; this connection too slow for timings. Facts only: LiteSpeed cache hit and gzip on (home 209 KB to 41 KB); logged in, home 81 requests (41 scripts), Experience 83, Work 73.
 - FAQ single source: on a page, the FAQ List block and the FAQPage now read the page's RankWeb, FAQ rows (own, approved); the block's saved items are the fallback (`wugweb_faq_rankweb_pairs()` in `inc/seo-engine.php`, `faq-list/render.php`). Edit questions in RankWeb, FAQ only. 18 pages checked before and after: markup and schema identical. Backup `~/postfix-20261203/theme-pre-faqsource-20261206.tgz`.
 
+- Design tokens, one source (6 Dec): the SCF Design System override used to print hard-coded fallbacks on every page and in the editor, beating Styles (blue #2167e9 against theme.json #2368D7, button corners fixed at 8px). It now prints only values actually saved on that page; the page is Inactive and empty, so theme.json and Appearance > Editor > Styles control colours, font and button corners. Blue on the site is now #2368D7. Backup `~/postfix-20261203/theme-pre-tenantcss-20261206.tgz`.
+
 ## Deferred by the owner
 
 Services tree audit, offline page font (`system-ui`), admin bar font, contact form mail setup beyond Fluent Forms, work-block GSAP animation, social disc positions (code defaults), PWA offline page.
