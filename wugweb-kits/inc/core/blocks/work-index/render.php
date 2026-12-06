@@ -14,6 +14,7 @@ $posts = get_posts(array('post_type' => 'case_study', 'post_status' => 'publish'
 $items = array(); $counts = array();
 foreach ($posts as $p) {
   $f = wugweb_fields_case_study($p->ID);
+  $card = wugweb_work_card_data($p->ID); // thumbnail clip with its poster, else the cover, as every other case study card
   $disc = array_values(array_filter(array_unique(array_map('trim', array_merge(explode(',', (string) get_post_meta($p->ID, 'wugweb_cs_primary_discipline', true)), explode(',', (string) get_post_meta($p->ID, 'wugweb_cs_additional_disciplines', true)))))));
   // Every pillar the case study touches (all its disciplines and services), so each chip finds its work.
   $hay = strtolower(implode(' ', array_merge($disc, wugweb_term_names($p->ID, 'discipline'), wugweb_term_names($p->ID, 'services'))));
@@ -21,7 +22,7 @@ foreach ($posts as $p) {
   foreach ($pillars as $pl) { foreach ($kw[$pl] as $k) { if (preg_match('/\b' . preg_quote($k, '/') . '/', $hay)) { $match[] = $pl; break; } } }
   if (!$match) { $match = array('Experience'); }
   foreach ($match as $pl) { $counts[$pl] = ($counts[$pl] ?? 0) + 1; }
-  $items[] = array('client' => $f['client'], 'category' => $disc ? implode(', ', $disc) : 'UX Design', 'pillar' => implode(',', $match), 'title' => $f['title'], 'url' => $f['url'], 'media' => $f['image']);
+  $items[] = array('client' => $f['client'], 'category' => $disc ? implode(', ', $disc) : 'UX Design', 'pillar' => implode(',', $match), 'title' => $f['title'], 'url' => $f['url'], 'media' => $card['media'], 'poster' => $card['poster']);
 }
 $pillars = array_values(array_filter($pillars, function ($pl) use ($counts) { return !empty($counts[$pl]); })); // no chip that would show nothing
 if (!$items) { return; }
