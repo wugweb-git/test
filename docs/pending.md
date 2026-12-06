@@ -1,6 +1,6 @@
 # test.wugweb.com — pending
 
-Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the cache purge is the owner's).
+Updated 2026-12-06, theme 0.9.258 (deployed to test over SSH on 2026-12-06; see Kits `docs/operations/installs.md`).
 
 ## Open, needs the owner
 
@@ -26,7 +26,8 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
 - From the 29 Nov page audit, owner decisions (3 Dec): Subscription FAQ says requests go "through your Wugweb workspace/client portal": does the portal exist? FAQ timelines "4 to 8 weeks" (brand) and "8 to 16 weeks" (web) need a yes. Contact budget is in dollars only: add INR? 404 (viewed 6 Dec): page 49 has the noughts-and-crosses board but the computer never answers; page 64 has no board, unstyled text; the theme 404 (what visitors get) is a plain left-aligned heading. Owner to pick. Tobacco industry term deleted 6 Dec (was on client 426 and case study 479; backup ~/postfix-20261203/term-140-tobacco.json). Share images: already the 1200 by 630 brand image (checked 6 Dec). Terms contents list: not added, Privacy and Cookie have none.
 - SEO check (wugweb-seo, 3 Dec): Home has one H1 (checked 6 Dec). Home description is 127 characters (house range 140 to 160). twitter:image:alt missing on every page. /work/ has 8 of 35 images without width and height. Canonical www.wugweb.com and noindex are expected on staging.
 
-- Impact page (owner, 6 Dec): split into two studies. (1) December 2025 community dogs letter campaign, NOT Animal Writes; figures from Google, December 2025. (2) The current Animal Writes platform, separate; cover image the draft animal testing one. Directory figure 10,000+ is settled. Nawabi Tails hosting question dropped. Proposed copy waits for the owner yes.
+- Impact page (page 55, 6 Dec): rebuilt to the UAT order in core blocks; the four impacts are cards with all their content inside. Two variants, mapped in the theme: "Card: Impact" (normal: Nawabi Tails, Robin Hood Army) and "Card: Impact, expanded" (community dogs campaign, Animal Writes); Group styles in `styles/cards/card-impact*.json`, patterns P-53 and P-54, states in `assets/css/card-states.css`, row in `wugweb-kits/docs/card-map.md`. Figures sit inside the media slots; in body text they are bold. The campaign (December 2025, figures from Google) is NOT Animal Writes. Directory figure 10,000+ is settled; Nawabi Tails hosting question dropped. Waiting on the owner: all images (campaign banner, poster, social post; Animal Writes cover is the draft animal testing one; Nawabi Tails; Robin Hood Army); "You can help too" card headings, old or current form.
+- Wugweb Registry stays open (owner, 6 Dec): new blocks and patterns take the next number (P-55, B-57 onward) as work goes on; numbers are never reused.
 
 - SEO pass (3 Dec): titles, descriptions, focus keywords, sentence-case headings and taxonomy meta applied on test; report in `case-study-drafts/site-seo-pass-2026-12-03.md`. Still open:
   - Term names in British spelling: done (Data Visualisation, Data Centralisation, Personalisation, Uncategorised; Performance Optimisation renamed 6 Dec). Slugs unchanged; product names (Google Merchant Center, Optimizely, Uizard) kept.
