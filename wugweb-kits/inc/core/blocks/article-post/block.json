@@ -47,10 +47,20 @@
     "postId": {
       "type": "integer",
       "default": 0
+    },
+    "part": {
+      "type": "string",
+      "enum": [
+        "all",
+        "hero",
+        "body",
+        "more"
+      ],
+      "default": "all"
     }
   },
   "icon": "media-document",
-  "description": "Blog post layout: hero, cover, contents, body, author, share/newsletter, previous/next (blog/[slug].astro).",
+  "description": "Blog post layout in three parts: hero, body (contents rail aside, article text, author, share) and more (next and previous articles).",
   "usesContext": [
     "postId",
     "postType"
@@ -62,5 +72,66 @@
     "post",
     "blog",
     "single"
+  ],
+  "variations": [
+    {
+      "name": "hero",
+      "title": "Article hero",
+      "description": "Breadcrumb, title, intro, byline, AI summary and cover.",
+      "attributes": {
+        "part": "hero"
+      },
+      "isActive": [
+        "part"
+      ],
+      "scope": [
+        "inserter",
+        "transform"
+      ],
+      "icon": "cover-image"
+    },
+    {
+      "name": "body",
+      "title": "Article body",
+      "description": "Contents rail, share, article text, tags, author, newsletter and next article.",
+      "attributes": {
+        "part": "body"
+      },
+      "isActive": [
+        "part"
+      ],
+      "scope": [
+        "inserter",
+        "transform"
+      ],
+      "icon": "text-page"
+    },
+    {
+      "name": "more",
+      "title": "Article more",
+      "description": "Next article and previous link, below the article.",
+      "attributes": {
+        "part": "more"
+      },
+      "isActive": [
+        "part"
+      ],
+      "scope": [
+        "inserter",
+        "transform"
+      ],
+      "icon": "excerpt-view"
+    }
+  ],
+  "styles": [
+    {
+      "name": "default",
+      "label": "Default",
+      "isDefault": true
+    },
+    {
+      "name": "resources",
+      "label": "Resources"
+    }
   ]
 }

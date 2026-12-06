@@ -3,6 +3,8 @@
 defined('ABSPATH') || exit;
 $id = wugweb_block_post_id($block ?? null, $attributes, array('post'));
 if (!$id) { return; }
+// Part: 'hero' (breadcrumb, title, intro, byline, cover), 'body' (rail and article text onwards), 'more' (next and previous articles) or 'all'. Templates place the hero and the body as two blocks.
+$part = in_array($attributes['part'] ?? 'all', array('hero', 'body', 'more'), true) ? $attributes['part'] : 'all';
 static $wugweb_article_busy = false;
 if ($wugweb_article_busy) { return; }
 $wugweb_article_busy = true;
@@ -86,7 +88,7 @@ $cover = $f['image'];
 $excerpt = get_the_excerpt($id);
 $prev = get_adjacent_post(false, '', true);
 $next = get_adjacent_post(false, '', false);
-$wrap = get_block_wrapper_attributes(array('class' => 'wugweb-article-post'));
+$wrap = get_block_wrapper_attributes(array('class' => 'wugweb-article-post is-part-' . $part));
 ?>
 <?php
 $share_news = do_blocks('<!-- wp:wugweb/article-share-newsletter /-->');
@@ -99,10 +101,30 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
       <div class="byline-card byline-date"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('calendar'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><time datetime="<?php echo esc_attr(get_the_date('c', $id)); ?>"><?php echo esc_html(wugweb_post_date_label($id)); ?></time><span class="byline-read"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('clock'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><?php echo esc_html($read_min . ' min read'); ?></span></div>
     </div>
 <?php $byline_tpl = ob_get_clean(); ?>
+<?php ob_start(); ?>
+    <?php if ($prev || $next) : ?>
+    <nav class="article-prevnext" aria-label="Previous and next articles">
+      <?php if ($next) :
+        $nc = wugweb_post_card_data($next->ID);
+        echo '<p class="pn-kicker">Next article</p>';
+        echo do_blocks('<!-- wp:wugweb/media-card ' . wp_json_encode(array('className' => 'is-style-wide', 'title' => get_the_title($next), 'text' => wp_trim_words(get_the_excerpt($next), 24), 'url' => get_permalink($next), 'imageUrl' => (string) ($nc['cover'] ?? ''), 'imageAlt' => (string) ($nc['alt'] ?? ''), 'cta' => 'Read next')) . ' /-->'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup; every block escapes its own output 
+      endif; ?>
+      <?php if ($prev) : ?><a href="<?php echo esc_url(get_permalink($prev)); ?>" class="pn-prev-link"><span aria-hidden="true">&larr;</span> Previous: <?php echo esc_html(get_the_title($prev)); ?></a><?php endif; ?>
+    </nav>
+    <?php endif; ?>
+<?php $pn_html = ob_get_clean(); ?>
+<?php if ($part === 'more') : if (trim($pn_html) === '') { return; } ?>
 <div <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
-<div id="reading-progress" class="reading-progress-bar" style="--bar-accent: <?php echo esc_attr($accent); ?>" aria-hidden="true"></div>
+<section class="wrap post-more" style="--accent: <?php echo esc_attr($accent); ?>" aria-label="More to read">
+<?php echo $pn_html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>
+</section>
+</div>
+<?php return; endif; ?>
+<div <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
+<?php if ($part === 'all' || $part === 'hero') : ?><div id="reading-progress" class="reading-progress-bar" style="--bar-accent: <?php echo esc_attr($accent); ?>" aria-hidden="true"></div><?php endif; ?>
 <article class="post-article">
-<section class="wrap post-layout" id="article" style="--accent: <?php echo esc_attr($accent); ?>" aria-labelledby="article-hero-title">
+<section class="wrap post-layout" id="<?php echo $part === 'body' ? 'article-content' : 'article'; ?>" style="--accent: <?php echo esc_attr($accent); ?>" aria-labelledby="article-hero-title">
+  <?php if ($part !== 'body') : ?>
   <header class="post-hero" id="article-hero">
     <nav class="article-crumbs" aria-label="Breadcrumb"><a href="<?php echo esc_url(home_url('/blog/')); ?>"><span aria-hidden="true">&lsaquo;</span> Blog</a><?php if ($cats) : ?><span class="crumb-sep" aria-hidden="true">/</span><?php echo $cats[0][1] !== '' ? '<a class="crumb-chip" href="' . esc_url($cats[0][1]) . '">' . esc_html($cats[0][0]) . '</a>' : '<span class="crumb-chip">' . esc_html($cats[0][0]) . '</span>'; ?><?php endif; ?></nav>
     <h1 id="article-hero-title" data-reveal><?php echo esc_html(get_the_title($id)); ?></h1>
@@ -114,6 +136,8 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
   <?php if ($cover) : ?>
   <figure class="post-cover" id="article-cover" data-reveal><img src="<?php echo esc_url($cover); ?>" alt="<?php echo esc_attr(get_the_title($id)); ?>" loading="eager" fetchpriority="high" decoding="async"></figure>
   <?php endif; ?>
+  <?php endif; // hero ?>
+  <?php if ($part !== 'hero') : ?>
   <div class="post-grid">
     <aside class="post-rail" aria-label="Article tools">
       <?php echo str_replace('%CLS%', 'is-rail', $byline_tpl); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>
@@ -145,18 +169,10 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
     </aside>
     <?php endif; ?>
     <?php echo $share_news; // phpcs:ignore WordPress.Security.EscapeOutput ?>
-    <?php if ($prev || $next) : ?>
-    <nav class="article-prevnext" aria-label="Previous and next articles">
-      <?php if ($next) :
-        $nc = wugweb_post_card_data($next->ID);
-        echo '<p class="pn-kicker">Next article</p>';
-        echo do_blocks('<!-- wp:wugweb/media-card ' . wp_json_encode(array('className' => 'is-style-wide', 'title' => get_the_title($next), 'text' => wp_trim_words(get_the_excerpt($next), 24), 'url' => get_permalink($next), 'imageUrl' => (string) ($nc['cover'] ?? ''), 'imageAlt' => (string) ($nc['alt'] ?? ''), 'cta' => 'Read next')) . ' /-->'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup; every block escapes its own output 
-      endif; ?>
-      <?php if ($prev) : ?><a href="<?php echo esc_url(get_permalink($prev)); ?>" class="pn-prev-link"><span aria-hidden="true">&larr;</span> Previous: <?php echo esc_html(get_the_title($prev)); ?></a><?php endif; ?>
-    </nav>
-    <?php endif; ?>
+    <?php if ($part === 'all') { echo $pn_html; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>
   </div>
   </div>
+  <?php endif; // body ?>
 </section>
 </article>
 </div>

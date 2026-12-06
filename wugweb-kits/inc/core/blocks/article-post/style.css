@@ -473,3 +473,23 @@
 .rail-share .share-links{gap:var(--gap-2)}
 .rail-share .share-native{flex:1 0 100%;justify-content:center}
 .rail-share .share-link{width:38px;height:38px;border-radius:var(--radius-md)}
+
+/* Hero and body as two blocks (part "hero" / "body"): together they space exactly like the single block. */
+.wugweb-article-post.is-part-hero .post-layout.wrap{padding-bottom:0}
+.wugweb-article-post.is-part-body .post-layout.wrap{padding-top:0}
+
+/* More part: next and previous articles in their own section below the article */
+.post-more { padding-block: 0 var(--space-section-md); }
+.post-more .article-prevnext { margin-top: 0; }
+
+/* Resources style for blog template 2: each list in the article becomes a set of resource cards */
+.is-style-resources .article-body > :is(ul, ol) { list-style: none; margin-inline: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap-4); }
+.is-style-resources .article-body > :is(ul, ol) > li { margin: 0; padding: var(--gap-6); background: var(--color-surface-elevated); border: var(--stroke-thin) solid var(--line); border-radius: var(--radius-lg); font-size: var(--fluid-body-md); line-height: var(--core-line-height-normal); color: var(--fg-muted); }
+.is-style-resources .article-body > :is(ul, ol) > li > :is(a, strong):first-child { display: block; margin-block-end: var(--gap-2); font-size: var(--fluid-h5); font-weight: var(--font-weight-semibold); line-height: var(--core-line-height-snug); color: var(--fg); }
+.is-style-resources .article-body > :is(ul, ol) > li > a:first-child:hover { text-decoration: underline; text-underline-offset: .2em; }
+.is-style-resources .article-body > :is(ul, ol) > li > a:first-child:focus-visible { outline: var(--stroke-focus) solid var(--focus-primary, currentColor); outline-offset: var(--gap-1); }
+.is-style-resources .article-body > h2 { padding-block-start: var(--gap-8); border-block-start: var(--stroke-thin) solid var(--line-strong); }
+/* --breakpoint-md */
+@media (min-width: 768px) {
+  .is-style-resources .article-body > :is(ul, ol) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

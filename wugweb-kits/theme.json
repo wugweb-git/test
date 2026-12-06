@@ -7,9 +7,78 @@
       "postTypes": [
         "page"
       ]
+    },
+    {
+      "name": "case-study-split",
+      "title": "Case study 1: Split hero",
+      "postTypes": [
+        "case_study",
+        "post"
+      ]
+    },
+    {
+      "name": "case-study-stacked",
+      "title": "Case study 2: Stacked hero, panel body",
+      "postTypes": [
+        "case_study",
+        "post"
+      ]
+    },
+    {
+      "name": "case-study-cover-first",
+      "title": "Case study 3: Bento",
+      "postTypes": [
+        "case_study",
+        "post"
+      ]
+    },
+    {
+      "name": "case-study-centred",
+      "title": "Case study 4: Editorial",
+      "postTypes": [
+        "case_study",
+        "post"
+      ]
+    },
+    {
+      "name": "case-study-reverse",
+      "title": "Case study 5: Showcase",
+      "postTypes": [
+        "case_study",
+        "post"
+      ]
+    },
+    {
+      "name": "single-resources",
+      "title": "Blog 2: Resources",
+      "postTypes": [
+        "post"
+      ]
+    },
+    {
+      "name": "single-research",
+      "title": "Blog 3: Research",
+      "postTypes": [
+        "post"
+      ]
+    },
+    {
+      "name": "single-blog-4",
+      "title": "Blog 4",
+      "postTypes": [
+        "post"
+      ]
+    },
+    {
+      "name": "single-blog-5",
+      "title": "Blog 5",
+      "postTypes": [
+        "post"
+      ]
     }
   ],
   "settings": {
+    "viewport": { "mobile": "767px", "tablet": "1199px" },
     "appearanceTools": true,
     "layout": {
       "contentSize": "1200px",
@@ -4142,12 +4211,13 @@
         "shadow": "var(--wp--preset--shadow--xl)",
         "spacing": {
           "padding": {
-            "top": "var:preset|spacing|g-4",
-            "bottom": "var:preset|spacing|g-4",
-            "left": "var:preset|spacing|g-4",
-            "right": "var:preset|spacing|g-4"
+            "top": "var:preset|spacing|g-5",
+            "bottom": "var:preset|spacing|g-5",
+            "left": "var:preset|spacing|g-5",
+            "right": "var:preset|spacing|g-5"
           }
-        }
+        },
+        "@mobile": { "spacing": { "padding": { "top": "var:preset|spacing|g-4", "right": "var:preset|spacing|g-4", "bottom": "var:preset|spacing|g-4", "left": "var:preset|spacing|g-4" } } }
       },
       "rankweb/breadcrumbs": {
         "typography": {

@@ -5,7 +5,7 @@
    its own hover, focus, active and reduced-motion states in its Additional CSS.
    This file keeps only what a variation cannot hold: shared custom properties, keyframes, the request pop-up
    (a <dialog> built by assets/js/landing-ui.js) and an editor-only reveal.
-   Selectors for parts the script builds are wrapped in :is() so RankWeb's CSS pruning keeps them (it drops rules whose
+   Selectors for parts the script builds are wrapped in :is() so RankWebs CSS pruning keeps them (it drops rules whose
    class names are not in the page HTML, and keeps any selector with :is()). Borders are translucent only. */
 
 :root{
@@ -21,10 +21,10 @@
 /* Hero heading: keep the two-line measure of the reference */
 :is(.wp-site-blocks,.editor-styles-wrapper) .is-style-hero-service h1.page-title{max-width:16ch}
 
-/* Editor: show each request card's pop-up content so it can be edited in place */
+/* Editor: show each request cards pop-up content so it can be edited in place */
 .editor-styles-wrapper .is-style-filter-grid .request-detail{display:block;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--wp--custom--line)}
 
-/* Request pop-up: a native <dialog> filled from the card's hidden .request-detail group */
+/* Request pop-up: a native <dialog> filled from the cards hidden .request-detail group */
 :is(dialog.lp-dialog){width:min(560px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);margin:auto;padding:0;border:1px solid var(--wp--custom--line-strong);border-radius:var(--wp--custom--radius--xl);background:var(--wp--preset--color--neutral-8);color:var(--wp--preset--color--neutral-1);box-shadow:var(--wp--preset--shadow--xl);overflow:auto}
 :is(dialog.lp-dialog)::backdrop{background:color-mix(in srgb,var(--wp--preset--color--neutral-9) 72%,transparent);backdrop-filter:blur(6px)}
 :is(dialog.lp-dialog)[open]{animation:lp-rise var(--wp--custom--motion--normal,300ms) var(--lp-ease) both}
@@ -47,7 +47,7 @@
 }
 
 /* Breakpoints and reduced motion for the landing block styles. WordPress drops @media blocks from a
-   variation's Additional CSS, so these sit here, scoped to each style's class; everything else stays in the variation. */
+   variations Additional CSS, so these sit here, scoped to each styles class; everything else stays in the variation. */
 @media (max-width:1023px){
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-filter-grid .filter-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
