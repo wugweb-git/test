@@ -1,0 +1,104 @@
+/* Landing UI (theme 0.9.272, 6 Dec 2026).
+   The look of each landing block lives in its block style variation, styles/landing/*.json (Window card, Price box,
+   Step cards, Chip strip, Filter grid, Price card, Call-to-action panel, Display word, Tick list, Timeline,
+   Underline tabs, Lines accordion, Light button). Each one shows under Styles > Blocks in the Site Editor and carries
+   its own hover, focus, active and reduced-motion states in its Additional CSS.
+   This file keeps only what a variation cannot hold: shared custom properties, keyframes, the request pop-up
+   (a <dialog> built by assets/js/landing-ui.js) and an editor-only reveal.
+   Selectors for parts the script builds are wrapped in :is() so RankWeb's CSS pruning keeps them (it drops rules whose
+   class names are not in the page HTML, and keeps any selector with :is()). Borders are translucent only. */
+
+:root{
+	--lp-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E");
+	--lp-ease:cubic-bezier(.22,1,.36,1);
+}
+
+@keyframes lp-pulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,currentColor 50%,transparent)}50%{box-shadow:0 0 0 4px transparent}}
+@keyframes lp-rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes lp-marquee{to{transform:translateX(calc(-50% - var(--wp--preset--spacing--g-1,4px)))}}
+@keyframes lp-fade{from{opacity:0}to{opacity:1}}
+
+/* Hero heading: keep the two-line measure of the reference */
+:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-hero-service h1.page-title{max-width:16ch}
+
+/* Editor: show each request card's pop-up content so it can be edited in place */
+.editor-styles-wrapper .is-style-filter-grid .request-detail{display:block;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--wp--custom--line)}
+
+/* Request pop-up: a native <dialog> filled from the card's hidden .request-detail group */
+:is(dialog.lp-dialog){width:min(560px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);margin:auto;padding:0;border:1px solid var(--wp--custom--line-strong);border-radius:var(--wp--custom--radius--xl);background:var(--wp--preset--color--neutral-8);color:var(--wp--preset--color--neutral-1);box-shadow:var(--wp--preset--shadow--xl);overflow:auto}
+:is(dialog.lp-dialog)::backdrop{background:color-mix(in srgb,var(--wp--preset--color--neutral-9) 72%,transparent);backdrop-filter:blur(6px)}
+:is(dialog.lp-dialog)[open]{animation:lp-rise var(--wp--custom--motion--normal,300ms) var(--lp-ease) both}
+:is(dialog.lp-dialog)[open]::backdrop{animation:lp-fade var(--wp--custom--motion--normal,300ms) var(--lp-ease) both}
+:is(dialog.lp-dialog) .lp-dialog-body{display:grid;gap:1rem;padding:2rem}
+:is(dialog.lp-dialog) .lp-dialog-body > *{margin:0}
+:is(dialog.lp-dialog) h3{padding-right:2.5rem;font-size:var(--wp--preset--font-size--h-4,1.5rem);letter-spacing:-.01em}
+:is(dialog.lp-dialog) .request-facts{display:grid;gap:.75rem;padding:1rem 0;border-top:1px solid var(--wp--custom--line);border-bottom:1px solid var(--wp--custom--line)}
+:is(dialog.lp-dialog) .request-facts > *{margin:0}
+:is(dialog.lp-dialog) .request-facts strong{display:block;margin-bottom:.25rem;font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--wp--preset--color--neutral-4)}
+:is(dialog.lp-dialog) .request-note{font-size:var(--wp--preset--font-size--body-sm,.875rem);color:var(--wp--preset--color--neutral-4)}
+:is(dialog.lp-dialog) .wp-block-buttons{display:flex;flex-wrap:wrap;gap:.75rem}
+:is(dialog.lp-dialog) .lp-dialog-close{position:absolute;top:1rem;right:1rem;display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:color-mix(in srgb,var(--wp--preset--color--neutral-0) 8%,transparent);color:var(--wp--preset--color--neutral-1);font:inherit;font-size:1.25rem;line-height:1;cursor:pointer;transition:background var(--wp--custom--motion--fast,200ms) var(--lp-ease),transform var(--wp--custom--motion--fast,200ms) var(--lp-ease)}
+:is(dialog.lp-dialog) .lp-dialog-close:hover{background:color-mix(in srgb,var(--wp--preset--color--neutral-0) 16%,transparent)}
+:is(dialog.lp-dialog) .lp-dialog-close:active{transform:scale(.94)}
+:is(dialog.lp-dialog) .lp-dialog-close:focus-visible{outline:2px solid var(--wp--preset--color--neutral-1);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){
+	:is(dialog.lp-dialog)[open],:is(dialog.lp-dialog)[open]::backdrop{animation:none}
+	:is(dialog.lp-dialog) .lp-dialog-close{transition:none}
+}
+
+/* Breakpoints and reduced motion for the landing block styles. WordPress drops @media blocks from a
+   variation's Additional CSS, so these sit here, scoped to each style's class; everything else stays in the variation. */
+@media (max-width:1023px){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-filter-grid .filter-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:599px){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-filter-grid .filter-cards{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-filter-grid .filter-card,:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-filter-grid .lp-filter{transition:none}
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-filter-grid .filter-card.is-entering{animation:none}
+}
+@media (prefers-reduced-motion:reduce){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-lines .wp-block-accordion-heading__toggle-icon{transition:none}
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-lines .wp-block-accordion-panel{animation:none!important}
+}
+@media (prefers-reduced-motion:reduce){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-marquee{flex-wrap:wrap;-webkit-mask-image:none;mask-image:none}
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-marquee .marquee-track{animation:none}
+}
+@media (max-width:781px){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-price-card{padding:2rem 1.25rem}
+}
+@media (max-width:781px){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-steps{flex-direction:column;min-height:0}
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-steps>.step-card{flex:none;min-height:200px}
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-steps .step-card>:is(p:not(.step-num),.step-visual){opacity:1;transform:none;min-width:0}
+}
+@media (prefers-reduced-motion:reduce){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-steps>.step-card,:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-steps .step-card>*{transition:none!important}
+}
+@media (max-width:599px){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-ticks.is-two-col{grid-template-columns:1fr}
+}
+@media (max-width:599px){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline{grid-auto-flow:row;gap:1.25rem;justify-items:start}
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline::before,:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline::after{display:none}
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline li{flex-direction:row}
+}
+@media (prefers-reduced-motion:reduce){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline::after,:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline li::before{transition:none}
+}
+@media (max-width:781px){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-underline .wp-block-tab-list{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-underline .wp-block-tab-panel{animation:none!important}
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-underline .wp-block-tab-list button{transition:none}
+}
+@media (prefers-reduced-motion:reduce){
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-window .window-row{transition:none;animation:none!important}
+	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-window .wr-status::before{animation:none!important}
+}
+
+/* Screen-reader-only live regions added by the script */
+:is(.lp-live){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

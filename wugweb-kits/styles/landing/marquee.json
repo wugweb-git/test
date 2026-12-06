@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Chip strip",
+  "slug": "marquee",
+  "blockTypes": [
+    "core/group"
+  ],
+  "styles": {
+    "spacing": {
+      "blockGap": "var:preset|spacing|g-2"
+    },
+    "css": "&{display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}&:not(.is-ready){flex-wrap:wrap}& .marquee-track{display:flex;gap:.5rem;flex:none;animation:lp-marquee 28s linear infinite}&:hover .marquee-track{animation-play-state:paused}& p{flex:none;white-space:nowrap;margin:0}"
+  }
+}

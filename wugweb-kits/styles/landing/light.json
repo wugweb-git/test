@@ -1,0 +1,34 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Light",
+  "slug": "light",
+  "blockTypes": [
+    "core/button"
+  ],
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--neutral-2)",
+      "text": "var(--wp--preset--color--neutral-9)"
+    },
+    ":hover": {
+      "color": {
+        "background": "var(--wp--preset--color--neutral-0)",
+        "text": "var(--wp--preset--color--neutral-9)"
+      }
+    },
+    ":focus": {
+      "color": {
+        "background": "var(--wp--preset--color--neutral-0)",
+        "text": "var(--wp--preset--color--neutral-9)"
+      }
+    },
+    ":active": {
+      "color": {
+        "background": "var(--wp--preset--color--neutral-3)",
+        "text": "var(--wp--preset--color--neutral-9)"
+      }
+    },
+    "css": "&{transition:background var(--wp--custom--motion--fast,200ms) cubic-bezier(.22,1,.36,1),transform var(--wp--custom--motion--fast,200ms) cubic-bezier(.22,1,.36,1)}&:active{transform:scale(.97)}&:focus-visible{outline:2px solid var(--wp--preset--color--neutral-1);outline-offset:3px}&[aria-disabled=true]{opacity:.4;pointer-events:none}"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Display word",
+  "slug": "display-word",
+  "blockTypes": [
+    "core/paragraph"
+  ],
+  "styles": {
+    "typography": {
+      "fontSize": "clamp(4rem,9vw,6.5rem)",
+      "fontWeight": "800",
+      "letterSpacing": "-0.05em",
+      "lineHeight": "0.9"
+    },
+    "color": {
+      "text": "var(--wp--preset--color--neutral-2)"
+    },
+    "spacing": {
+      "margin": {
+        "top": "var:preset|spacing|g-8"
+      }
+    },
+    "css": "&+p{margin-top:.5rem;color:var(--wp--preset--color--neutral-3)}"
+  }
+}

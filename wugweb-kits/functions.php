@@ -122,6 +122,7 @@ require_once __DIR__ . '/inc/insightweb-site.php';
 require_once __DIR__ . '/inc/core/includes/icons.php';
 require_once __DIR__ . '/inc/amplitude.php';
 require_once __DIR__ . '/inc/ab-testing.php';
+require_once __DIR__ . '/inc/landing-ui.php';
 require_once __DIR__ . '/inc/admin-comments-hidden.php';
 
 /* Motion: GSAP (self-hosted) + the site's scroll-animations / draggable-tags / lazy-video, bundled from wugweb_site. */

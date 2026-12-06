@@ -112,6 +112,16 @@
   "wugweb-kits/values-list": "P-51",
   "wugweb-kits/work-index": "P-52",
   "wugweb-kits/card-impact": "P-53",
-  "wugweb-kits/card-impact-expanded": "P-54"
+  "wugweb-kits/card-impact-expanded": "P-54",
+  "wugweb-kits/landing-hero-queue": "P-56",
+  "wugweb-kits/landing-steps": "P-57",
+  "wugweb-kits/landing-pipeline": "P-58",
+  "wugweb-kits/landing-capability-tabs": "P-59",
+  "wugweb-kits/landing-request-types": "P-60",
+  "wugweb-kits/landing-timeline": "P-61",
+  "wugweb-kits/landing-checklist": "P-62",
+  "wugweb-kits/landing-scope-accordion": "P-63",
+  "wugweb-kits/landing-price-card": "P-64",
+  "wugweb-kits/landing-closing-cta": "P-65"
  }
 }
