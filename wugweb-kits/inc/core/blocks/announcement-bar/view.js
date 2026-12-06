@@ -1,12 +1,17 @@
-/* Announcement strip: fixed to the bottom, shown once the reader scrolls past SHOW_AFTER px.
-   Moved to <body> so no sticky or filtered header ancestor can trap the fixed position. */
+/* Announcement bar, mobile variant: moved to <body> (so no sticky header ancestor traps position:fixed),
+   fixed to the bottom, shown once the reader scrolls past SHOW_AFTER px. When the sticky CTA bar is also
+   showing (posts), the bar sits on top of it instead of underneath. */
 (function () {
-  var bar = document.querySelector('.wugweb-announcement.is-strip');
+  var bar = document.querySelector('.wugweb-announcement');
   if (!bar) return;
   var SHOW_AFTER = 400;
   document.body.appendChild(bar);
+  var sticky = document.querySelector('.wugweb-sticky-bar');
   function tick() {
     if (bar.hidden) return;
+    var below = 0;
+    if (sticky && sticky.classList.contains('is-visible') && getComputedStyle(sticky).display !== 'none') below = Math.round(sticky.getBoundingClientRect().height);
+    bar.style.setProperty('--ann-bottom', below + 'px');
     bar.classList.toggle('is-shown', window.scrollY > SHOW_AFTER);
   }
   var close = bar.querySelector('.ann-close');
@@ -16,13 +21,6 @@
     try { localStorage.setItem(bar.getAttribute('data-key'), '1'); } catch (e) {}
   });
   window.addEventListener('scroll', tick, { passive: true });
+  window.addEventListener('resize', tick, { passive: true });
   tick();
 })();
-/* Inline announcements: dismiss only hides that one line. */
-document.querySelectorAll('.wugweb-announcement.is-inline .ann-close').forEach(function (b) {
-  b.addEventListener('click', function () {
-    var bar = b.closest('.wugweb-announcement');
-    bar.hidden = true;
-    try { localStorage.setItem(bar.getAttribute('data-key'), '1'); } catch (e) {}
-  });
-});
