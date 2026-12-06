@@ -11,6 +11,11 @@ if ($start !== '' && strtotime($start) && $now < strtotime($start)) { return; }
 if ($end !== '' && strtotime($end) && $now > strtotime($end)) { return; }
 $label = trim((string) ($attributes['linkLabel'] ?? ''));
 $href = trim((string) ($attributes['linkUrl'] ?? ''));
+// Not on the page the strip links to, or below it (no "Read the blog" on the blog).
+$link_path = $href !== '' ? untrailingslashit((string) wp_parse_url($href, PHP_URL_PATH)) : '';
+$req_path = untrailingslashit((string) wp_parse_url(isset($_SERVER['REQUEST_URI']) ? wp_unslash($_SERVER['REQUEST_URI']) : '', PHP_URL_PATH)); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- path only compared, never output
+if ($link_path !== '' && ($req_path === $link_path || strpos($req_path . '/', $link_path . '/') === 0)) { return; }
+if (is_singular('post') || is_home() || is_category() || is_tag()) { return; }
 $key = 'wugwebAnn:' . substr(md5($msg . $label . $href), 0, 10);
 $wrap = get_block_wrapper_attributes(array('class' => 'wugweb-announcement', 'role' => 'region', 'aria-label' => 'Announcement', 'data-key' => $key));
 ?>
