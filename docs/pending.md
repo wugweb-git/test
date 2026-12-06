@@ -101,6 +101,8 @@ Tool stack (Notion, parked 3 Dec)
 
 ## Go-live
 
+- Date (owner, 7 Dec): production move on the night of 7 Dec or midday 8 Dec 2026.
+- Before the move: R2 media serves from r2.dev, which Cloudflare rate-limits; put a custom domain on the bucket. 16 case studies still show grey cards (media from the owner). Dashes list under "Claude can do next".
 - Canonical stays www.wugweb.com (already); test.wugweb.com noindex was lifted 7 Dec (see Done).
 - OpenAI pixel debug true to false in GTM.
 - Site Kit reconnect on the live domain.
