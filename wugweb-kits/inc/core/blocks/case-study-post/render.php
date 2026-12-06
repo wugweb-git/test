@@ -1,6 +1,11 @@
 <?php
 /** Case Study Post — port of work/[slug].astro (hero, cover, bento body, more cases). Body comes from post_content blocks. */
 defined('ABSPATH') || exit;
+// Image alt text: a body image's alt is "Section label | description". The label before " | " routes the image to its section; the description is what the page prints as alt.
+if (!function_exists('wugweb_cs_alt_split')) {
+  function wugweb_cs_alt_split($alt, $src) { $p = strpos($alt, ' | '); if ($p === false) { return $alt; } $d = trim(substr($alt, $p + 3)); if ($d !== '' && (string) $src !== '') { $GLOBALS['wugweb_cs_alt_desc'][(string) $src] = $d; } return trim(substr($alt, 0, $p)); }
+  function wugweb_cs_alt($src, $fallback) { $d = $GLOBALS['wugweb_cs_alt_desc'][(string) $src] ?? ''; return ($d !== '' && (string) $fallback !== '') ? $d : $fallback; }
+}
 $id = wugweb_block_post_id($block ?? null, $attributes, array('case_study', 'post'));
 // A post renders here only when it carries a case study template (the case study fallback moves case studies into posts when the case_study type is gone).
 if ($id && get_post_type($id) === 'post' && strpos((string) get_page_template_slug($id), 'case-study-') !== 0) { return; }
@@ -44,11 +49,11 @@ foreach (parse_blocks((string) get_post_field('post_content', $id)) as $b) {
     if ($mode === 'short' || $mode === 'long') { $cur = array('title' => trim(preg_replace('/\s*\(context\)\s*/i', '', $t)), 'paras' => array(), 'tiles' => array(), 'media' => 0); }
     continue;
   }
-  if (($mode === 'short' || $mode === 'long') && $n === 'core/image' && preg_match('/<img[^>]*>/', $b['innerHTML'], $im)) { $alt = preg_match('/alt="([^"]*)"/', $im[0], $a) ? html_entity_decode($a[1]) : ''; $src = preg_match('/src="([^"]*)"/', $im[0], $s) ? $s[1] : ''; $media[] = array('alt' => $alt, 'src' => $src, 'video' => false, 'sec' => $cur ? $cur['title'] : ''); continue; }
+  if (($mode === 'short' || $mode === 'long') && $n === 'core/image' && preg_match('/<img[^>]*>/', $b['innerHTML'], $im)) { $alt = preg_match('/alt="([^"]*)"/', $im[0], $a) ? html_entity_decode($a[1]) : ''; $src = preg_match('/src="([^"]*)"/', $im[0], $s) ? $s[1] : ''; $media[] = array('alt' => wugweb_cs_alt_split($alt, $src), 'src' => $src, 'video' => false, 'sec' => $cur ? $cur['title'] : ''); continue; }
   // A video placed inside a copy section belongs to that section (no alt text to route it by).
   if (($mode === 'short' || $mode === 'long') && $n === 'core/video' && preg_match('/src="([^"]*)"/', $b['innerHTML'], $s)) { $media[] = array('alt' => '', 'src' => $s[1], 'video' => true, 'sec' => $cur ? $cur['title'] : ''); continue; }
   if ($mode === 'media' || $mode === 'gallery') {
-    if ($n === 'core/image' && preg_match('/<img[^>]*>/', $b['innerHTML'], $im)) { $alt = preg_match('/alt="([^"]*)"/', $im[0], $a) ? html_entity_decode($a[1]) : ''; $src = preg_match('/src="([^"]*)"/', $im[0], $s) ? $s[1] : ''; $media[] = array('alt' => $alt, 'src' => $src, 'video' => false); }
+    if ($n === 'core/image' && preg_match('/<img[^>]*>/', $b['innerHTML'], $im)) { $alt = preg_match('/alt="([^"]*)"/', $im[0], $a) ? html_entity_decode($a[1]) : ''; $src = preg_match('/src="([^"]*)"/', $im[0], $s) ? $s[1] : ''; $media[] = array('alt' => wugweb_cs_alt_split($alt, $src), 'src' => $src, 'video' => false); }
     elseif ($n === 'core/video' && preg_match('/src="([^"]*)"/', $b['innerHTML'], $s)) { $media[] = array('alt' => '', 'src' => $s[1], 'video' => true); }
     continue;
   }
@@ -77,7 +82,7 @@ foreach ($media as $md) {
 $ph = function ($ar = '16/10') { return '<span class="wugweb-ph" style="--ph-ar:' . esc_attr($ar) . '" aria-hidden="true"></span>'; };
 $fig = function ($md, $label) use ($ok, $ph) {
   if ($md['video']) return '<figure class="b-media b-video"><video aria-hidden="true" data-src="' . esc_url($md['src']) . '" muted loop playsinline preload="none"></video></figure>';
-  if ($ok($md['src'])) return '<figure class="b-media" data-shape="landscape"><img src="' . esc_url($md['src']) . '" alt="' . esc_attr($label) . '" loading="lazy" decoding="async"></figure>';
+  if ($ok($md['src'])) return '<figure class="b-media" data-shape="landscape"><img src="' . esc_url($md['src']) . '" alt="' . esc_attr(wugweb_cs_alt($md['src'], $label)) . '" loading="lazy" decoding="async"></figure>';
   return '<figure class="b-media" data-shape="landscape">' . $ph() . '</figure>';
 };
 // Other case studies (two, distinct titles).

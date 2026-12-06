@@ -15,7 +15,7 @@ function wugweb_cl2_img($src, $alt, $class, $eager = false) {
     }
     // Media blocks on: a file missing from img-dims.json takes its measured size from the manifest (nothing changes with the switch off).
     if ($dims === '' && function_exists('wugweb_cl3_active') && wugweb_cl3_active()) { $dims = wugweb_cl3_dims_attr($src); }
-    return '<img class="' . esc_attr($class) . '" src="' . esc_url($src) . '" alt="' . esc_attr($alt) . '"' . $dims . ($eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"') . ' decoding="async">';
+    return '<img class="' . esc_attr($class) . '" src="' . esc_url($src) . '" alt="' . esc_attr(function_exists('wugweb_cs_alt') ? wugweb_cs_alt($src, $alt) : $alt) . '"' . $dims . ($eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"') . ' decoding="async">';
 }
 
 /** figure.case-video: muted, no autoplay, one play/pause button (CaseVideo.astro). Returns escaped HTML. */

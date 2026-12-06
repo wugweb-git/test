@@ -39,7 +39,7 @@ $alt_img = function ($md, $label, $cls = '') use ($ok, $ph) {
     if (!empty($md['video'])) {
         return $ok($md['src']) ? '<video aria-hidden="true" data-src="' . esc_url($md['src']) . '" muted loop playsinline preload="none"' . ($cls ? ' class="' . esc_attr($cls) . '"' : '') . '></video>' : $ph('16/9');
     }
-    return $ok($md['src']) ? '<img src="' . esc_url($md['src']) . '" alt="' . esc_attr($label) . '" loading="lazy" decoding="async"' . ($cls ? ' class="' . esc_attr($cls) . '"' : '') . '>' : $ph('16/10');
+    return $ok($md['src']) ? '<img src="' . esc_url($md['src']) . '" alt="' . esc_attr(function_exists('wugweb_cs_alt') ? wugweb_cs_alt($md['src'], $label) : $label) . '" loading="lazy" decoding="async"' . ($cls ? ' class="' . esc_attr($cls) . '"' : '') . '>' : $ph('16/10');
 };
 
 // Per section: copy, points, images, videos and the styles row, in one shape for every layout.

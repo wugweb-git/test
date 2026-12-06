@@ -11,12 +11,12 @@ function wugweb_cl3_img(array $it, $class) {
     if ((string) $it['src'] === '') { return '<span class="wugweb-ph" style="--ph-ar:16/10" aria-hidden="true"></span>'; } // deliberate grey frame
     $dims = wugweb_cl3_dims_attr($it['src']);
     if ($dims === '' && !empty($it['w']) && !empty($it['h'])) { $dims = ' width="' . (int) $it['w'] . '" height="' . (int) $it['h'] . '"'; }
-    return '<img class="' . esc_attr($class) . '" src="' . esc_url($it['src']) . '" alt="' . esc_attr($it['alt']) . '"' . $dims . ' loading="lazy" decoding="async">';
+    return '<img class="' . esc_attr($class) . '" src="' . esc_url($it['src']) . '" alt="' . esc_attr(function_exists('wugweb_cs_alt') ? wugweb_cs_alt($it['src'], $it['alt']) : $it['alt']) . '"' . $dims . ' loading="lazy" decoding="async">';
 }
 
 /** Lightbox data attributes for a link around an image. $group keeps one set per viewer sequence; $set is the name read out in "3 of 8, Member". */
 function wugweb_cl3_lb_attrs($src, $alt, $set, $group) {
-    return ' data-case-lightbox-src="' . esc_url($src) . '" data-case-lightbox-caption="" data-case-lightbox-alt="' . esc_attr($alt) . '" data-case-lightbox-set="' . esc_attr($set) . '" data-case-lightbox-group="' . esc_attr($group) . '"';
+    return ' data-case-lightbox-src="' . esc_url($src) . '" data-case-lightbox-caption="" data-case-lightbox-alt="' . esc_attr(function_exists('wugweb_cs_alt') ? wugweb_cs_alt($src, $alt) : $alt) . '" data-case-lightbox-set="' . esc_attr($set) . '" data-case-lightbox-group="' . esc_attr($group) . '"';
 }
 
 function wugweb_cl3_split($b) {
