@@ -156,3 +156,20 @@ Still different (owner to decide):
 - Slugs: 7 test posts sit at a different address from production: 118 (googles vs google-s), 128 agile, 153 remote, 163 balancing, 195 AI in UX, 199 design work, 210 html sitemaps. Their production addresses are agile-working-in-ux, remote-design-work-pros-cons, balancing-user-needs-and-business-goals, ai-in-ux-design, design-work-concentration, html-sitemaps-for-seo-ux and 10-key-takeaways-from-google-s-material-design-guidelines.
 - Tags: production tags are missing on test for 16 posts (for example Framer, Figma, Product Design, Career, Accessibility, Growth, CX, Product Strategy, Design Systems, Design Ops). Adding them needs term creation, which waits for a yes.
 - Date: 118 is 21 Sept 2020 on production and 20 Feb 2021 on test. Other dates match, except the 9 posts that carry the template date on production.
+
+## Second pass, sentence by sentence (7 Dec 2026)
+
+Production pages were rendered in a browser and every sentence of the body, in any element, was checked against test. The rendered text matches the server HTML, so nothing loads later. No further body content is missing on test. The only production sentences not on test are the ones already ruled out above (the three unsourced percentages in 191, the pasted AI section in 163), the one-line summaries on the 11 short posts (test has the full posts), and page chrome.
+
+Case study media, same day: all 47 published case studies load every image and video from R2 (503 files, all return 200). None loads from wugweb.online, and none holds a wugweb.online address in content or fields.
+
+Subtitles that differ (production, then test). Test's were rewritten earlier; left as they are:
+- 118: "UI & UX best practices from Google's design system documentation." / "Core principles behind Google's design language"
+- 128: "Balancing speed, creativity, and collaboration in modern teams" / "How sprints and iteration help UX teams adapt and deliver"
+- 195: "Opportunities, risks, and realities of AI-powered UX" / "How AI is changing the way designers shape experiences"
+- 163: "Designing products that serve users without sabotaging the business" / "Designing products that serve people and the organization alike"
+- 199: "A closer look at how design work is distributed across teams" / "Why a few designers end up with most of the work"
+- 210: "Best practices for usability, crawlability, and discoverability" / "Helping search engines and visitors find their way around a site"
+- 153: "What really works, what breaks, and what no one tells you" / "What remote work changes for designers, for better and worse"
+- 159: "Boost Your Design Workflow with These Top 10 Design Systems for Improved User Experience" / "Learning better UX from the systems leading companies publish"
+- 211: "How aligning product and customer journeys drives better outcomes" / "Where user experience and customer experience work best together"
