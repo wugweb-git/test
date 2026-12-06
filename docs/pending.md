@@ -6,6 +6,12 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 ## Needs the owner
 
 Decisions
+- En and em dashes in visible text (crawl of all 176 published items on test, 7 Dec; your rule: none in visible copy). Fix each with words or a comma, " to " for ranges, backup first; or leave the blog posts until your per-post call from the blog audit:
+  - Posts (28, count in brackets): 113 (2), 118 (1), 121 (1), 122 (2), 135 (4), 140 (3), 143 (4), 153 (6), 159 (15), 160 (7), 161 (1), 162 (18), 166 (8), 168 (1), 174 (6), 182 (9), 189 (5), 190 (5), 193 (13), 194 (11), 196 (5), 197 (12), 198 (16), 202 (2), 203 (1), 208 (13), 210 (1), 3375 Philips (12; WordPress turns the doc's " - " into "–").
+  - Case studies (14): 444 (2), 448 (1), 452 (1), 456 (2), 461 (2), 463 (4), 465 (1), 470 (2), 471 (3), 476 (1), 482 (2), 484 (1), 485 (1), 489 (2).
+  - Pages (1): 61 (1).
+  - Separately, 4 browser tab titles use "–" as the Rank Math title separator.
+- `wugweb_site` (live site repo): `backups/_unsorted-remaining.json` is deleted in the working copy, not committed (found 7 Dec; not by this session). Restore it or commit the deletion?
 - Philips post 3375 (published 7 Dec on test, https://test.wugweb.com/blog/phillips-tablet-assisted-selling-app/, imported exactly as the owner's doc): the brand is spelled "Phillips" in the title and text (brand: Philips); 15 of its 17 images are other studios' work (Nectar, KitchenAid, Closca, Cole Haan, Kvitka, Dribbble shots by Ali Zafar Iqbal, a demo by Oleg Frolov) and one is a univassist.com SEO audit, none credited; no cover, SEO title or description; category left at the default.
 - Contact-submit change (from `main`, on test since 1 Dec): keep or drop.
 - Contact budget is in dollars only: add INR? Owner, 7 Dec: not yet.
@@ -98,6 +104,7 @@ Tool stack (Notion, parked 3 Dec)
 - RankWeb "Let trackers wait" stays off unless the fbq fix ships.
 
 ## Done 7 Dec (for reference)
+- Validation of the last 10 hours (7 Dec, about 05:15): 108 commits in `test`, all pushed; all 715 theme files on test match the repo (theme 0.9.272). All 176 published items (104 posts, 47 case studies, 25 pages) return 200, no PHP messages, no Framer links, one h1 each; all 1,144 media files load. Checked true on test: skip link gone, index on, canonical and sitemap to www.wugweb.com, twitter:image:alt, GTM with all four consent types denied by default, home global sections, /blog/industry/ 301 to /industry/, zz-error-preview 404, 404 page, Subscription 200, FAQPage on /faq/, announcement bar placed nowhere, post 182 Also published on, post 118 date 20 Feb 2021, Wugweb PHP error page, tobacco term gone, body-v2 drafts gone. Noindex by design: 460, 464, 466, 468, 475 (no body), Contact Error (63), Thank you (692), Offline (693). Fluent Forms entry 3 (TEST) still there, to delete after your check.
 - 463 (MusicLinkd) and 467 (TheBizGift) now indexed (owner, 7 Dec): Rank Math robots noindex to index; pages send index, follow. Backup `~/aw-backups/cs-drafts-2026-12-07/robots-463-467-before.json`.
 - Checked 7 Dec (end of day): all 715 theme files on test match the repo. Home and /work/ case study cards play their thumbnail clips. Pages 443, 445, 463, 467, 489 and 3375 return 200 with every media file 200 and no PHP errors. The nine new templates are committed (fdf88c6, 5941777).
 - Case study image alt: renderer reads "Section label | description" (commit 78c5a7f, deployed, backup `~/aw-backups/cs-alt-2026-12-07/before.tgz`). No descriptions written yet, so pages still print the generic alt.
