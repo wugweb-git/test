@@ -1,5 +1,12 @@
 <!-- wp:template-part {"slug":"header","tagName":"header"} /-->
-<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
-<main class="wp-block-group"><!-- wp:query-title /--><!-- wp:template-part {"slug":"post-loop"} /--></main>
+<!-- wp:group {"tagName":"main","layout":{"type":"default"}} -->
+<main class="wp-block-group"><!-- wp:wugweb/page-hero {"variant":"blog"} /-->
+<!-- wp:group {"tagName":"section","className":"wrap archive-body","layout":{"type":"default"}} -->
+<section class="wp-block-group wrap archive-body"><!-- wp:heading {"className":"sr-only"} -->
+<h2 class="wp-block-heading sr-only">Articles</h2>
+<!-- /wp:heading -->
+<!-- wp:template-part {"slug":"post-loop"} /--></section>
+<!-- /wp:group --></main>
 <!-- /wp:group -->
-<!-- wp:template-part {"slug":"global-sections","tagName":"div"} /--><!-- wp:template-part {"slug":"footer","tagName":"div"} /-->
+<!-- wp:template-part {"slug":"global-sections","tagName":"div"} /-->
+<!-- wp:template-part {"slug":"footer","tagName":"div"} /-->

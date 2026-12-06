@@ -47,6 +47,8 @@
       "default": "discipline",
       "enum": [
         "discipline",
+        "industry",
+        "sector",
         "category",
         "post_tag"
       ]

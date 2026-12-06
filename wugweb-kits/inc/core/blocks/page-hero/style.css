@@ -133,3 +133,5 @@
   .nf-search input{flex:1;width:auto;max-width:none}
   .nf-links{margin-top:var(--gap-3)}
 }
+/* Archive, search and taxonomy pages: the results section under the page hero (section rhythm at the bottom; the hero carries the top). */
+.archive-body{padding-bottom:var(--space-section-md)}

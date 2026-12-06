@@ -2,6 +2,15 @@
 /** Page Hero: heroes of wugweb_site/src/pages/*.astro, one variant per source hero. */
 $a = $attributes; $v = sanitize_key((string) ($a['variant'] ?? 'standard'));
 $pid = wugweb_block_post_id($block ?? null, $a, array());
+// Archive, search and blog-list pages: the title is the term, archive or search (no "Category:" prefix), the lede the term description.
+if (empty($a['title']) && !is_singular() && (is_archive() || is_search() || is_home())) {
+  $pid = 0;
+  if (is_search()) { $a['title'] = sprintf(__('Search results for “%s”', 'wugweb-kits'), get_search_query()); }
+  elseif (is_category() || is_tag() || is_tax()) { $a['title'] = single_term_title('', false); if (empty($a['lede'])) { $a['lede'] = trim(wp_strip_all_tags(term_description())); } }
+  elseif (is_post_type_archive()) { $a['title'] = post_type_archive_title('', false); }
+  elseif (is_author()) { $a['title'] = get_the_author_meta('display_name', (int) get_queried_object_id()); }
+  else { $a['title'] = wp_strip_all_tags(get_the_archive_title()); }
+}
 $title = (string) ($a['title'] ?? ''); $lede = (string) ($a['lede'] ?? ''); $sub = (string) ($a['sub'] ?? ''); $eyebrow = (string) ($a['eyebrow'] ?? '');
 $tags = array_filter(array_map('trim', explode(',', (string) ($a['tags'] ?? ''))));
 if ($title === '' && $pid) { $title = get_the_title($pid); }
