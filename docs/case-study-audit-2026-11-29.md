@@ -49,7 +49,7 @@ No two case studies share a title or the same project. There is overlap in templ
 - **480 and 482:** both are Airtel work with Dentsu Webchutney. They share near-verbatim sentences ("in strategic collaboration with Dentsu Webchutney… unwavering focus on clarity…").
 - **474, 488 and 490:** the Adneto product cluster. 474 and 488 share the same opening sentence pattern, "The development and deployment of X highlighted critical strategic insights…".
 - **471 and 477:** both are loyalty projects with the same partner, EasyRewardz.
-- **483 and 485:** the shared "Sensei" AI, which looks like cross-contamination.
+- **483 and 485:** the shared "Sensei" AI. Resolved 7 December: Sensei is Valyu's (485) and was removed from 483.
 - **Short-format studies (442 to 469):** they all use the same About / Challenges / Solutions / Impact / Insights template, so their wording is formulaic but not duplicated.
 
 ## 3. Content is bad or weak
@@ -60,7 +60,6 @@ Nothing is copied or garbled like the worst blog posts. The problems are structu
 - **Metadata gaps:** the Engagement field in Credits is empty on almost all 44.
 - **Placeholder dates:** the dates are bulk-import dates (2023-06-15 and 2024-06-15), not the real project dates (2019 to 2026).
 - **Missing images and alt text:** none has a WordPress featured image set, even though the pages show covers. Image alt text is generic ("Metcred case study image").
-- **Client permission:** 457 (LinkedIn), 471 (Axis Bank), 477 (Kia), 478 (Cartier) and 479 (Philip Morris, a tobacco company) name large clients. It's worth confirming you have permission to publish them.
 - **Tone:** the long studies lean on filler words ("meticulously", "unwavering", "profound") and read like generated text.
 
 ## Next step
