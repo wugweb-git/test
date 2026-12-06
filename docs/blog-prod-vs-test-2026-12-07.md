@@ -1,0 +1,122 @@
+# Blog: wugweb.com against test.wugweb.com, 7 Dec 2026
+
+Source: https://www.wugweb.com/sitemap.xml lists 21 posts under /blog/. All 21 map to a published post on test. Production is read only; nothing was changed on either site.
+
+Method: body text is taken between the title and "Some of our recent thoughts" on production, and from post_content on test. "Same" is the share of production text blocks found word for word on test. Images are compared by a 16 by 8 average hash (distance 20 or less counts as the same image), then checked by eye. The author photo on production is left out.
+
+## Summary
+
+- 11 production posts are a short summary only (22 to 241 words). Test has the full post for each (635 to 945 words). Test is the fuller copy. The summary lines are reworded or extended on test, not lost.
+- 10 production posts are full posts. Test keeps 50 to 92% of their text word for word and adds headings and sections.
+- 15 body images on production are not on test, in 5 posts. Each was checked by eye: none is a crop of a test image.
+- 4 test images have no production twin: 02-ai-continuous-learning-cycle.png, 01-business-goals.png, 01-ui-ux-specialists.png, 05-moz-html-sitemap.png. Every test post also has og.png.
+- The design systems post says 2026 on production and 2023 on test (slug and title).
+
+## Post map
+
+| Production /blog/ | Test post | Words prod / test | Same text | Headings prod / test | Body images prod / test | Images missing on test |
+|---|---|---|---|---|---|---|
+| 10-a-hole-design-patterns | 110 10-a-hole-design-patterns | 241 / 653 | 43% | 10 / 11 | 0 / 0 | 0 |
+| 10-confessions-of-a-product-designer | 111 10-confessions-of-a-product-designer | 28 / 858 | 0% | 0 / 14 | 0 / 0 | 0 |
+| 10-essential-skills-for-the-modern-ui-ux-designer | 112 10-essential-skills-for-the-modern-ui-ux-designer | 82 / 895 | 58% | 7 / 14 | 0 / 0 | 0 |
+| 10-features-i-m-loving-in-framer-right-now | 113 10-features-i-m-loving-in-framer-right-now | 206 / 892 | 40% | 10 / 13 | 0 / 0 | 0 |
+| 10-figma-tricks-i-wish-i-knew-earlier | 116 10-figma-tricks-i-wish-i-knew-earlier | 22 / 888 | 0% | 0 / 13 | 0 / 0 | 0 |
+| 10-hacks-for-illustrating-and-drawing-in-figma | 117 10-hacks-for-illustrating-and-drawing-in-figma | 175 / 896 | 40% | 10 / 14 | 0 / 0 | 0 |
+| 10-key-takeaways-from-google-s-material-design-guidelines | 118 10-key-takeaways-from-googles-material-design-guidelines | 89 / 635 | 67% | 10 / 16 | 0 / 0 | 0 |
+| 10-principles-for-typography-in-ui-design | 119 10-principles-for-typography-in-ui-design | 29 / 933 | 0% | 0 / 15 | 0 / 0 | 0 |
+| 10-rules-of-thumb-in-ui-design | 120 10-rules-of-thumb-in-ui-design | 176 / 945 | 44% | 10 / 13 | 0 / 0 | 0 |
+| 10-ways-to-design-more-inclusive-products | 121 10-ways-to-design-more-inclusive-products | 218 / 870 | 40% | 10 / 13 | 0 / 0 | 0 |
+| 6-strategies-that-got-my-side-project-its-first-1-000-users | 123 6-strategies-that-got-my-side-project-its-first-1-000-users | 118 / 853 | 38% | 6 / 11 | 0 / 0 | 0 |
+| agile-working-in-ux | 128 agile-working-in-ux-unleashing-creativity-collaboration-and-flexibility | 812 / 809 | 91% | 6 / 15 | 4 / 2 | 2 |
+| ai-in-ux-design | 195 the-future-of-ux-design-enhancing-user-experiences-with-ai | 790 / 806 | 82% | 8 / 8 | 6 / 2 | 5 |
+| balancing-user-needs-and-business-goals | 163 how-to-strike-a-balance-between-user-needs-and-your-business-goals | 623 / 907 | 57% | 6 / 12 | 5 / 3 | 3 |
+| design-work-concentration | 199 unlocking-the-design-puzzle-decoding-the-concentration-of-work-in-the-design-field | 621 / 658 | 89% | 7 / 7 | 4 / 2 | 3 |
+| html-sitemaps-for-seo-ux | 210 when-and-how-to-use-html-sitemaps-for-seo-and-ux-unleashing-the-power-of-navigational-maps | 731 / 703 | 74% | 6 / 13 | 4 / 5 | 0 |
+| is-augmented-reality-the-future-of-ux | 167 is-augmented-reality-the-future-of-ux | 117 / 873 | 33% | 3 / 7 | 0 / 0 | 0 |
+| remote-design-work-pros-cons | 153 embracing-the-design-journey-remote-working-culture-the-challenges-and-perks | 493 / 968 | 90% | 6 / 11 | 5 / 3 | 2 |
+| the-ai-powered-cx-singularity | 191 the-ai-powered-cx-singularity | 609 / 638 | 50% | 7 / 5 | 2 / 2 | 0 |
+| top-10-design-systems-ux-ui-2026 | 159 future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023 | 1324 / 1352 | 90% | 3 / 11 | 10 / 10 | 0 |
+| ux-meets-cx-seamless-experiences | 211 when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers | 554 / 882 | 92% | 5 / 17 | 3 / 3 | 0 |
+
+## Images on production that test lacks
+
+**agile-working-in-ux** (2): a "Design Thinking and Agile" diagram; a tribe, chapter and guild chart.  
+Files: https://framerusercontent.com/images/H2ngZZ3GVBce5HI4hE4fUjRh3M.png, https://framerusercontent.com/images/fQLlSZ2CbEFZ5FI2c4EJv8P4oKQ.png
+
+**ai-in-ux-design** (5): a robot and developer illustration; a hand on a laptop with floating icons; a photo of a girl with a service robot; an "AI UX" robot banner; a photo of a tablet with charts.  
+Files: https://framerusercontent.com/images/GNSDhhZl94zld22rr0B9Adhjwk.png, https://framerusercontent.com/images/STi3ZjdV0hCqIeBPFhObp812GI.png, https://framerusercontent.com/images/LnwbuPeobNSpmnWMuIdV0D8iaA.png, https://framerusercontent.com/images/Z4TsTjU2IFxVbdcIjn9a7QqACPM.png, https://framerusercontent.com/images/i6nr6k4KRF42l29u8JN6KFiU6XQ.png
+
+**balancing-user-needs-and-business-goals** (3): a network of profile cards illustration; a "How to balance business goals and user needs" banner; a design thinking infinity diagram.  
+Files: https://framerusercontent.com/images/hudOgPAcrjI2NrRPPEXhhMQ8Y.png, https://framerusercontent.com/images/vRt49mtUdeO37tVlNTUIP5a5A.png, https://framerusercontent.com/images/c5NvC4xZgzCb0fj42E1QVeeYy8.png
+
+**design-work-concentration** (3): a "reputation" word cloud; a crowd illustration in orange; a woman with a tablet and icons illustration.  
+Files: https://framerusercontent.com/images/JdoibQCd0qh6WhdytOOFPYDI.png, https://framerusercontent.com/images/uWqm3ZJ38M4UNJSfHUyAf999s0.png, https://framerusercontent.com/images/wfyiwAe1it8cbW9udue2doOQUh4.png
+
+**remote-design-work-pros-cons** (2): a woman in an armchair with a laptop illustration; a "Remote work problems" illustration.  
+Files: https://framerusercontent.com/images/wGsUoEK2EudBVqwgKvf7AflDxEw.png, https://framerusercontent.com/images/teJO0rzyPpJjUch5lwYNjL9TpeY.png
+
+Matched in full: top-10 design systems (10 of 10), ux meets cx (3 of 3), the AI powered CX singularity (2 of 2), html sitemaps (4 of 4).
+
+## Production lines not on test word for word
+
+Most are the same sentence reworded or extended on test. Listed for the 10 full posts only; the 11 summary posts are covered by the longer test bodies.
+
+**agile-working-in-ux** (2)
+- GV, the venture capital arm of Alphabet Inc. (Google's parent company), utilizes Agile methodologies in their 
+- Agile, UX, Collaboration
+
+**ai-in-ux-design** (3)
+- The talk of the hour on AI has got us all busy discussing its life changing possibilities, pros and cons and t
+- The field of User Experience (UX) design is no such exception, where with the capabilities of AI has got all t
+- AI, UX
+
+**balancing-user-needs-and-business-goals** (9)
+- In the vibrant realm of product design, a dynamic and sometimes funky dance takes place between fulfilling use
+- In this blog, we'll explore the art of harmonizing user-centric design and business objectives to create produ
+- Once you've understood your users and defined your business goals, it's time to choreograph a design that blen
+- Encourage cross-functional collaboration between designers, developers, marketers, and stakeholders. By mainta
+-  Automated Design Processes
+- AI can automate repetitive and time-consuming design tasks, enabling UX designers to focus on higher-level cre
+- Designing products that strike the perfect balance between user needs and business goals is a thrilling dance 
+- So, put on your best moves, embrace the funky rhythm of design, and let your product design become a dancefloo
+- UX, Business Goals, Product Design
+
+**design-work-concentration** (1)
+- Design Ops, Team Workflow, UX
+
+**html-sitemaps-for-seo-ux** (6)
+-  Large Websites HTML sitemaps are particularly useful for websites with a large number of pages, complex naviga
+-  New Websites When launching a new website, HTML sitemaps provide a quick way to inform search engines about yo
+-  Website Restructuring If you are making significant changes to your website's structure, such as merging or sp
+- HTML sitemaps serve as valuable tools for both SEO and UX, offering benefits to search engines and users alike
+- By utilizing HTML sitemaps strategically, particularly for large websites, new launches, or site restructuring
+- SEO, Sitemaps, UX
+
+**remote-design-work-pros-cons** (1)
+- Remote Work, Design Teams, UX
+
+**the-ai-powered-cx-singularity** (14)
+- 3 mins read
+- 17 Jul 2025
+- The tectonic plates of customer experience are shifting, and the epicenter? Artificial Intelligence. This isn'
+-  The Customer: A Digital Nomad with
+-  Exquisite Demands.
+-  Preemptive Service: They crave solutions before they even articulate the problem, demanding a level of anticip
+-  Hyper-Personalization: They expect experiences tailored to their unique digital fingerprint, a symphony of per
+-  Emotional Resonance: They seek brands that understand their unspoken emotions, forging connections that resona
+-  Omnichannel Orchestration: They demand a consistent, fluid experience across every touchpoint, a seamless jour
+-  Beyond the Algorithm: The Soul
+-  of CX.
+-  The Call to Action: Crafting Your
+-  AI Legacy.
+- AI, CX, UX
+
+**top-10-design-systems-ux-ui-2026** (4)
+- The scale and speed of interface design have grown tremendously over the past few years. There are millions of
+- Many organizations have what they consider to be a design system, but these collections typically amount to no
+- In conclusion, design systems have become a crucial tool for UX/UI designers in 2026. Companies like Airbnb, U
+- Design Systems, UI, UX
+
+**ux-meets-cx-seamless-experiences** (1)
+- UX, CX, Product Strategy
+
