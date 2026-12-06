@@ -7,6 +7,10 @@ if ($svc_page && $svc_page->post_parent && get_post_field('post_name', $svc_page
 }
 /* The service filter replaces the old category setting on service pages. */
 if (empty($args['tax_query']) && !empty($attributes['category'])) { $cats = get_terms(array('taxonomy' => 'category', 'name__like' => (string) $attributes['category'], 'fields' => 'ids', 'hide_empty' => true)); if (!$cats || is_wp_error($cats)) { return; } $args['category__in'] = $cats; }
+/* Content panel (section-query.php): picked or page terms replace the default query; its count applies either way. */
+$sq = wugweb_sq_post_ids($attributes, 'post', (int) $args['posts_per_page']);
+if ($sq) { $args = array('post_type' => 'post', 'post_status' => 'publish', 'post__in' => $sq, 'orderby' => 'post__in', 'posts_per_page' => count($sq), 'ignore_sticky_posts' => true); }
+else { $args['posts_per_page'] = wugweb_sq_count($attributes, $args['posts_per_page']); }
 $q = new WP_Query($args);
 if (!$q->have_posts()) { return; }
 $heading = $attributes['heading'] ?? 'Thoughts on design, product and strategy';

@@ -4,6 +4,9 @@ $items = array();
 $pillar = sanitize_key($attributes['pillar'] ?? '');
 $used_sec = $pillar ? wugweb_core_service_terms($pillar, 'sector') : array(); // ticked on the page, else from the service's case studies
 $used_ind = $pillar ? wugweb_core_service_terms($pillar, 'industry') : array();
+// Content panel (section-query.php): picked or page terms choose the sectors; industries under each follow the same filter, or the card setting when filtering by sector.
+$sq = wugweb_sq_section_terms($attributes, 'sector');
+if ($sq) { $pillar = 'query'; $used_sec = $sq; $used_ind = wugweb_sq_get($attributes)['taxonomy'] === 'sector' ? null : (wugweb_sq_section_terms($attributes, 'industry') ?: null); }
 if ($pillar && !$used_sec) { $pillar = ''; } // no mapped case studies yet: show the full showcase
 $sectors = array();
 foreach ((array) get_terms(array('taxonomy' => 'sector', 'hide_empty' => false)) as $t) {
@@ -15,7 +18,7 @@ $inds = (array) get_terms(array('taxonomy' => 'industry', 'hide_empty' => false,
 foreach ($sectors as $s) {
     $names = array();
     foreach ($inds as $in) {
-        if (($pillar ? isset($used_ind[$in->term_id]) : get_term_meta($in->term_id, 'wugweb_on_sector_card', true)) && (int) get_term_meta($in->term_id, 'wugweb_sector', true) === (int) $s['t']->term_id) $names[] = html_entity_decode($in->name, ENT_QUOTES);
+        if (($pillar && $used_ind !== null ? isset($used_ind[$in->term_id]) : get_term_meta($in->term_id, 'wugweb_on_sector_card', true)) && (int) get_term_meta($in->term_id, 'wugweb_sector', true) === (int) $s['t']->term_id) $names[] = html_entity_decode($in->name, ENT_QUOTES);
     }
     $items[] = array(html_entity_decode($s['t']->name, ENT_QUOTES), $s['t']->slug, implode(' · ', array_slice($names, 0, 2)), wugweb_sector_icon($s['icon']));
 };

@@ -6,6 +6,7 @@ require_once __DIR__ . '/includes/service-seo-sync.php';
 require_once __DIR__ . '/includes/cards.php';
 require_once __DIR__ . '/includes/blog-card-blocks.php';
 require_once __DIR__ . '/includes/card-data.php';
+require_once __DIR__ . '/includes/section-query.php';
 add_filter('block_categories_all', function ($cats) {
     $mine = array(
         array('slug' => 'wugweb-layout', 'title' => 'Wugweb: Layout'),
