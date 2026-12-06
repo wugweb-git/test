@@ -1,0 +1,582 @@
+{
+    "key": "group_wugweb_tax_platform",
+    "title": "Platform",
+    "fields": [
+        {
+            "key": "field_wugweb_platform_wugweb_website",
+            "label": "Website",
+            "name": "wugweb_website",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_sub_category",
+            "label": "Sub category",
+            "name": "wugweb_sub_category",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shown under the parent category. The parent category is set with Parent above.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_icon_path",
+            "label": "Icon or logo",
+            "name": "wugweb_icon_path",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Theme path or full URL to the SVG or image.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_platform_id",
+            "label": "Platform ID",
+            "name": "wugweb_platform_id",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_active",
+            "label": "Active",
+            "name": "wugweb_active",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "ui": 1,
+            "default_value": 1,
+            "allow_in_bindings": false,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_authority_score",
+            "label": "Authority score",
+            "name": "wugweb_authority_score",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "min": 0,
+            "max": 100,
+            "allow_in_bindings": false,
+            "default_value": "",
+            "step": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_backlink_type",
+            "label": "Backlink type",
+            "name": "wugweb_backlink_type",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "Follow": "Follow",
+                "NoFollow": "NoFollow",
+                "N\/A": "N\/A"
+            },
+            "allow_null": 1,
+            "allow_in_bindings": false,
+            "multiple": 0,
+            "default_value": false,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "return_format": "value",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_seo_value",
+            "label": "SEO value",
+            "name": "wugweb_seo_value",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "High": "High",
+                "Medium": "Medium"
+            },
+            "allow_null": 1,
+            "allow_in_bindings": false,
+            "multiple": 0,
+            "default_value": false,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "return_format": "value",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_traffic_potential",
+            "label": "Traffic potential",
+            "name": "wugweb_traffic_potential",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "High": "High",
+                "Medium": "Medium",
+                "Paid Account": "Paid Account",
+                "Verification Code Required": "Verification Code Required"
+            },
+            "allow_null": 1,
+            "allow_in_bindings": false,
+            "multiple": 0,
+            "default_value": false,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "return_format": "value",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_posting_frequency",
+            "label": "Posting frequency",
+            "name": "wugweb_posting_frequency",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_business_objective",
+            "label": "Business objective",
+            "name": "wugweb_business_objective",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_content_types",
+            "label": "Supported content types",
+            "name": "wugweb_content_types",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_domain_authority",
+            "label": "Domain authority",
+            "name": "wugweb_domain_authority",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_automation",
+            "label": "Automation",
+            "name": "wugweb_automation",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "Native API": "Native API",
+                "API": "API",
+                "Manual": "Manual"
+            },
+            "allow_null": 1,
+            "ui": 0,
+            "return_format": "value",
+            "allow_in_bindings": false,
+            "multiple": 0,
+            "default_value": false,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_supports_api",
+            "label": "Supports API",
+            "name": "wugweb_supports_api",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "Yes": "Yes",
+                "Limited": "Limited",
+                "No": "No",
+                "Admin": "Admin"
+            },
+            "allow_null": 1,
+            "ui": 0,
+            "return_format": "value",
+            "allow_in_bindings": false,
+            "multiple": 0,
+            "default_value": false,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_supports_media_upload",
+            "label": "Supports media upload",
+            "name": "wugweb_supports_media_upload",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "Yes": "Yes",
+                "Limited": "Limited"
+            },
+            "allow_null": 1,
+            "ui": 0,
+            "return_format": "value",
+            "allow_in_bindings": false,
+            "multiple": 0,
+            "default_value": false,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_asset_types",
+            "label": "Supported asset types",
+            "name": "wugweb_asset_types",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_asset_sizes",
+            "label": "Default asset sizes",
+            "name": "wugweb_asset_sizes",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_requires_login",
+            "label": "Requires login",
+            "name": "wugweb_requires_login",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "ui": 1,
+            "default_value": 0,
+            "allow_in_bindings": false,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_supports_oauth",
+            "label": "Supports OAuth login",
+            "name": "wugweb_supports_oauth",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "ui": 1,
+            "default_value": 0,
+            "allow_in_bindings": false,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_supports_rss",
+            "label": "Supports RSS",
+            "name": "wugweb_supports_rss",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "ui": 1,
+            "default_value": 0,
+            "allow_in_bindings": false,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_supports_webhooks",
+            "label": "Supports webhooks",
+            "name": "wugweb_supports_webhooks",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "ui": 1,
+            "default_value": 0,
+            "allow_in_bindings": false,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_notes",
+            "label": "Notes",
+            "name": "wugweb_notes",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "allow_in_bindings": false,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_wugweb_platform_wugweb_notion_url",
+            "label": "Notion page",
+            "name": "wugweb_notion_url",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "taxonomy",
+                "operator": "==",
+                "value": "platform"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [],
+    "active": true,
+    "description": "",
+    "show_in_rest": false,
+    "display_title": "",
+    "enable_acf_abilities": true,
+    "ai_description": "",
+    "modified": 1796587148
+}

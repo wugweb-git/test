@@ -1,15 +1,17 @@
 {
     "key": "taxonomy_discipline",
     "title": "Disciplines",
-    "taxonomy": "discipline",
     "menu_order": 0,
     "active": true,
-    "advanced_configuration": true,
+    "taxonomy": "discipline",
     "object_type": [
         "post",
         "case_study",
         "page"
     ],
+    "advanced_configuration": true,
+    "import_source": "",
+    "import_date": "",
     "labels": {
         "name": "Disciplines",
         "singular_name": "Discipline",
@@ -36,29 +38,42 @@
         "parent_item": "Parent Discipline",
         "parent_item_colon": "Parent Discipline:"
     },
+    "description": "The kind of design or strategy work: brand, UX, engineering and so on.",
+    "capabilities": {
+        "manage_terms": "manage_categories",
+        "edit_terms": "manage_categories",
+        "delete_terms": "manage_categories",
+        "assign_terms": "edit_posts"
+    },
     "public": true,
     "publicly_queryable": true,
     "hierarchical": true,
     "show_ui": true,
     "show_in_menu": false,
     "show_in_nav_menus": false,
+    "show_in_rest": true,
+    "rest_base": "discipline",
+    "rest_namespace": "wp\/v2",
+    "rest_controller_class": "WP_REST_Terms_Controller",
     "show_tagcloud": false,
     "show_in_quick_edit": true,
     "show_admin_column": true,
-    "show_in_rest": true,
-    "query_var": "taxonomy_key",
-    "sort": false,
-    "meta_box": "default",
     "rewrite": {
         "permalink_rewrite": "custom_permalink",
         "slug": "discipline",
         "with_front": "1",
         "rewrite_hierarchical": "0"
     },
-    "description": "The kind of design or strategy work: brand, UX, engineering and so on.",
-    "rest_base": "discipline",
-    "rest_controller_class": "WP_REST_Terms_Controller",
+    "query_var": "taxonomy_key",
+    "query_var_name": "",
     "default_term": {
         "default_term_enabled": "0"
-    }
+    },
+    "sort": false,
+    "meta_box": "default",
+    "meta_box_cb": "",
+    "meta_box_sanitize_cb": "",
+    "enable_acf_abilities": true,
+    "ai_description": "",
+    "modified": 1796112876
 }

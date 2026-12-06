@@ -1,6 +1,6 @@
 name: Deploy theme to test.wugweb.com
 
-# Publishes wugweb-kits/ to the WordPress theme folder over SSH (rsync, no --delete). acf-json/ is seed-only: SCF owns it after the first copy.
+# Publishes wugweb-kits/ to the WordPress theme folder over SSH (rsync, no --delete). acf-json/ is sent too, except files SCF has edited more recently on the server.
 # Runs on every push to main that touches the theme, on demand, and once a day
 # (the scheduled run re-syncs the server so it never drifts from main).
 on:
@@ -54,9 +54,26 @@ jobs:
           SSH="ssh -p $PORT -i ~/.ssh/deploy_key -o IdentitiesOnly=yes"
           # Theme code: always synced from main.
           rsync -rci --exclude '.git' --exclude 'acf-json/' -e "$SSH" wugweb-kits/ "$USER_@$HOST:$DEST/"
-          # SCF definitions (post types, taxonomies, field groups, options pages): seed only. New files are added; a file that
-          # already exists on the server is never overwritten, so edits made in the SCF screens survive every deploy and the daily run.
-          rsync -rci --ignore-existing -e "$SSH" wugweb-kits/acf-json/ "$USER_@$HOST:$DEST/acf-json/"
+          # SCF definitions (post types, taxonomies, field groups, options pages) are deployed too. SCF saves its own edits to the
+          # server copies, so a file whose server "modified" is newer than the repo's is skipped with a warning, never overwritten:
+          # copy it back into the repo first. Every other file is sent.
+          $SSH "$USER_@$HOST" "cd '$DEST/acf-json' 2>/dev/null && for f in *.json; do printf '%s ' \"\$f\"; grep -o '\"modified\": *[0-9]*' \"\$f\" | grep -o '[0-9]*\$' || echo 0; done" > server-modified.txt || true
+          python3 - <<'PY'
+          import json, os
+          srv = {}
+          for line in open('server-modified.txt'):
+              p = line.split()
+              if len(p) == 2: srv[p[0]] = int(p[1])
+          skip = []
+          for f in sorted(os.listdir('wugweb-kits/acf-json')):
+              if not f.endswith('.json'): continue
+              mine = int(json.load(open('wugweb-kits/acf-json/' + f)).get('modified', 0) or 0)
+              if srv.get(f, 0) > mine:
+                  skip.append(f)
+                  print(f'::warning::acf-json/{f} not sent: the server copy is newer (edited in SCF). Copy it into the repo.')
+          open('acf-skip.txt', 'w').write(''.join(s + '\n' for s in skip))
+          PY
+          rsync -rci --exclude-from=acf-skip.txt -e "$SSH" wugweb-kits/acf-json/ "$USER_@$HOST:$DEST/acf-json/"
 
       - name: Smoke test
         if: steps.chk.outputs.have == 'true'

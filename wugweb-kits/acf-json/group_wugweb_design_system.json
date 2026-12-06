@@ -8,7 +8,7 @@
             "name": "tenant_name",
             "aria-label": "",
             "type": "text",
-            "instructions": "Short site name, lowercase. Added to the body as a class (wugweb-tenant-<name>).",
+            "instructions": "Short site name, lowercase. Added to the body as a class (wugweb-tenant-).",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -40,7 +40,10 @@
             "default_value": "#ffbe1a",
             "enable_opacity": 0,
             "return_format": "string",
-            "allow_in_bindings": 0
+            "allow_in_bindings": 0,
+            "custom_palette_source": "",
+            "palette_colors": "",
+            "show_color_wheel": true
         },
         {
             "key": "field_wugweb_ds_secondary",
@@ -59,7 +62,10 @@
             "default_value": "#2167e9",
             "enable_opacity": 0,
             "return_format": "string",
-            "allow_in_bindings": 0
+            "allow_in_bindings": 0,
+            "custom_palette_source": "",
+            "palette_colors": "",
+            "show_color_wheel": true
         },
         {
             "key": "field_wugweb_ds_accent",
@@ -78,7 +84,10 @@
             "default_value": "#09e2c0",
             "enable_opacity": 0,
             "return_format": "string",
-            "allow_in_bindings": 0
+            "allow_in_bindings": 0,
+            "custom_palette_source": "",
+            "palette_colors": "",
+            "show_color_wheel": true
         },
         {
             "key": "field_wugweb_ds_font",
@@ -140,5 +149,9 @@
     "hide_on_screen": "",
     "active": true,
     "description": "Read by wugweb_kits_tenant_tokens() in functions.php.",
-    "show_in_rest": 0
+    "show_in_rest": 0,
+    "display_title": "",
+    "enable_acf_abilities": true,
+    "ai_description": "",
+    "modified": 1796112876
 }

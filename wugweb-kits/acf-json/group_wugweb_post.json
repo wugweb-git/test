@@ -17,7 +17,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "https://",
+            "placeholder": "https:\/\/",
             "allow_in_bindings": 1
         },
         {
@@ -53,11 +53,15 @@
     ],
     "menu_order": 0,
     "position": "side",
-    "style": "default",
+    "style": "seamless",
     "label_placement": "top",
     "instruction_placement": "label",
     "hide_on_screen": "",
     "active": true,
     "description": "Byline, cover and display options for blog posts.",
-    "show_in_rest": 1
+    "show_in_rest": 1,
+    "display_title": "",
+    "enable_acf_abilities": 1,
+    "ai_description": "",
+    "modified": 1796168557
 }

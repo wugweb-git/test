@@ -122,4 +122,4 @@ Services tree audit, offline page font (`system-ui`), admin bar font, contact fo
 - One taxonomy structure for every content type (see `docs/content-structure-master.md`).
 - One font family: Inter Tight.
 - Every FAQ uses `wugweb/faq-list`; FAQ schema comes from the theme into Rank Math's graph.
-- Server `acf-json` is SCF's: deploys leave it alone (19 files differ from the repo).
+- `acf-json`: repo and server level since 7 Dec (27 files). Deploys send it, skipping files SCF has edited more recently on the server.

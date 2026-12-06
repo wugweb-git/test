@@ -8,7 +8,7 @@
             "name": "wugweb_page_hero_path",
             "aria-label": "",
             "type": "text",
-            "instructions": "R2 path of the page hero image (assets/...) or a full URL.",
+            "instructions": "R2 path of the page hero image (assets\/...) or a full URL.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -35,11 +35,15 @@
     ],
     "menu_order": 1,
     "position": "side",
-    "style": "default",
+    "style": "seamless",
     "label_placement": "top",
     "instruction_placement": "label",
     "hide_on_screen": "",
-    "active": true,
+    "active": false,
     "description": "Page-level display options.",
-    "show_in_rest": 1
+    "show_in_rest": 1,
+    "display_title": "",
+    "enable_acf_abilities": 1,
+    "ai_description": "",
+    "modified": 1796287270
 }

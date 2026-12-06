@@ -1,14 +1,16 @@
 {
     "key": "taxonomy_client",
     "title": "Clients",
-    "taxonomy": "client",
     "menu_order": 0,
     "active": true,
-    "advanced_configuration": true,
+    "taxonomy": "client",
     "object_type": [
         "case_study",
         "page"
     ],
+    "advanced_configuration": true,
+    "import_source": "",
+    "import_date": "",
     "labels": {
         "name": "Clients",
         "singular_name": "Client",
@@ -35,26 +37,39 @@
         "parent_item": "Parent Client",
         "parent_item_colon": "Parent Client:"
     },
+    "description": "Who the work was for. Holds the logo and the order on the home logo wall.",
+    "capabilities": {
+        "manage_terms": "manage_categories",
+        "edit_terms": "manage_categories",
+        "delete_terms": "manage_categories",
+        "assign_terms": "edit_posts"
+    },
     "public": true,
     "publicly_queryable": false,
     "hierarchical": true,
     "show_ui": true,
     "show_in_menu": false,
     "show_in_nav_menus": false,
+    "show_in_rest": true,
+    "rest_base": "clients",
+    "rest_namespace": "wp\/v2",
+    "rest_controller_class": "WP_REST_Terms_Controller",
     "show_tagcloud": false,
     "show_in_quick_edit": true,
     "show_admin_column": true,
-    "show_in_rest": true,
-    "query_var": false,
-    "sort": false,
-    "meta_box": "default",
     "rewrite": {
         "permalink_rewrite": "no_permalink"
     },
-    "rest_base": "clients",
-    "description": "Who the work was for. Holds the logo and the order on the home logo wall.",
-    "rest_controller_class": "WP_REST_Terms_Controller",
+    "query_var": false,
+    "query_var_name": "",
     "default_term": {
         "default_term_enabled": "0"
-    }
+    },
+    "sort": false,
+    "meta_box": "default",
+    "meta_box_cb": "",
+    "meta_box_sanitize_cb": "",
+    "enable_acf_abilities": true,
+    "ai_description": "",
+    "modified": 1796163431
 }

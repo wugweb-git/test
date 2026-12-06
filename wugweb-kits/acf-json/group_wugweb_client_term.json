@@ -17,7 +17,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "https://",
+            "placeholder": "https:\/\/",
             "allow_in_bindings": 1
         },
         {
@@ -48,7 +48,7 @@
             "label": "Status",
             "name": "status",
             "aria-label": "",
-            "type": "text",
+            "type": "select",
             "instructions": "Active, past or paused.",
             "required": 0,
             "conditional_logic": 0,
@@ -57,19 +57,31 @@
                 "class": "",
                 "id": ""
             },
-            "default_value": "",
+            "default_value": false,
             "placeholder": "",
             "allow_in_bindings": 1,
             "maxlength": "",
             "prepend": "",
-            "append": ""
+            "append": "",
+            "choices": {
+                "Active": "Active",
+                "Legacy \/ Completed": "Legacy \/ Completed",
+                "Prospect": "Prospect"
+            },
+            "allow_null": 1,
+            "ui": 0,
+            "return_format": "value",
+            "multiple": 0,
+            "ajax": 0,
+            "create_options": 0,
+            "save_options": 0
         },
         {
             "key": "field_wugweb_client_entity_type",
             "label": "Entity type",
             "name": "entity_type",
             "aria-label": "",
-            "type": "text",
+            "type": "select",
             "instructions": "Company, nonprofit, government, individual.",
             "required": 0,
             "conditional_logic": 0,
@@ -78,12 +90,25 @@
                 "class": "",
                 "id": ""
             },
-            "default_value": "",
+            "default_value": false,
             "placeholder": "",
             "allow_in_bindings": 1,
             "maxlength": "",
             "prepend": "",
-            "append": ""
+            "append": "",
+            "choices": {
+                "Organization": "Organization",
+                "Brand": "Brand",
+                "Internal Product": "Internal Product",
+                "Individual": "Individual"
+            },
+            "allow_null": 1,
+            "ui": 0,
+            "return_format": "value",
+            "multiple": 0,
+            "ajax": 0,
+            "create_options": 0,
+            "save_options": 0
         },
         {
             "key": "field_wugweb_client_partnered_by",
@@ -121,7 +146,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "https://",
+            "placeholder": "https:\/\/",
             "allow_in_bindings": 1
         },
         {
@@ -167,6 +192,238 @@
             "prepend": "",
             "append": "",
             "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_client_wugweb_icon_path",
+            "label": "Logo",
+            "name": "wugweb_icon_path",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Theme path or full URL to the SVG or image.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "maxlength": "",
+            "prepend": "",
+            "append": "",
+            "allow_in_bindings": false
+        },
+        {
+            "key": "field_wugweb_client_wugweb_notion_url",
+            "label": "Notion page",
+            "name": "wugweb_notion_url",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": false
+        },
+        {
+            "key": "field_wugweb_client_wugweb_client_id",
+            "label": "Client ID",
+            "name": "wugweb_client_id",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_client_wugweb_engagement",
+            "label": "Engagement",
+            "name": "wugweb_engagement",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "Full-time": "Full-time",
+                "Direct": "Direct",
+                "Partner": "Partner",
+                "Wugweb X": "Wugweb X"
+            },
+            "allow_null": 1,
+            "ui": 0,
+            "return_format": "value",
+            "allow_in_bindings": false,
+            "multiple": 0,
+            "default_value": false,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_wugweb_client_wugweb_nda",
+            "label": "NDA",
+            "name": "wugweb_nda",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "ui": 1,
+            "default_value": 0,
+            "allow_in_bindings": false,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_wugweb_client_wugweb_portfolio_visibility",
+            "label": "Portfolio visibility",
+            "name": "wugweb_portfolio_visibility",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "Vedanshu": "Vedanshu",
+                "Both": "Both"
+            },
+            "allow_null": 1,
+            "ui": 0,
+            "return_format": "value",
+            "allow_in_bindings": false,
+            "multiple": 0,
+            "default_value": false,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_wugweb_client_wugweb_country",
+            "label": "Country",
+            "name": "wugweb_country",
+            "aria-label": "",
+            "type": "taxonomy",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "taxonomy": "country",
+            "field_type": "multi_select",
+            "allow_null": 1,
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0,
+            "return_format": "id",
+            "multiple": 1,
+            "allow_in_bindings": false,
+            "bidirectional_target": []
+        },
+        {
+            "key": "field_wugweb_client_wugweb_industry",
+            "label": "Industry",
+            "name": "wugweb_industry",
+            "aria-label": "",
+            "type": "taxonomy",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "taxonomy": "industry",
+            "field_type": "multi_select",
+            "allow_null": 1,
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0,
+            "return_format": "id",
+            "multiple": 1,
+            "allow_in_bindings": false,
+            "bidirectional_target": []
+        },
+        {
+            "key": "field_wugweb_client_wugweb_date",
+            "label": "Date",
+            "name": "wugweb_date",
+            "aria-label": "",
+            "type": "date_picker",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "display_format": "d\/m\/Y",
+            "return_format": "Y-m-d",
+            "first_day": 1,
+            "allow_in_bindings": false,
+            "default_to_current_date": 0
+        },
+        {
+            "key": "field_wugweb_client_wugweb_notes",
+            "label": "Notes",
+            "name": "wugweb_notes",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "allow_in_bindings": false,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
         }
     ],
     "location": [
@@ -178,7 +435,7 @@
             }
         ]
     ],
-    "menu_order": 1,
+    "menu_order": 0,
     "position": "normal",
     "style": "seamless",
     "label_placement": "top",
@@ -188,7 +445,7 @@
     "description": "Client facts and the Trusted by logo wall settings.",
     "show_in_rest": 1,
     "display_title": "",
-    "enable_acf_abilities": 1,
+    "enable_acf_abilities": true,
     "ai_description": "",
-    "modified": 1796581550
+    "modified": 1796587147
 }
