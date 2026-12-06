@@ -45,11 +45,11 @@
     },
     "limit": {
       "type": "integer",
-      "default": 4
+      "default": 6
     }
   },
   "render": "file:./render.php",
-  "style": "file:./style.css",
+  "style": ["wugweb-work-card", "file:./style.css"],
   "icon": "portfolio",
   "description": "Related case studies for a pillar (services/[slug].astro #svc-work).",
   "textdomain": "wugweb-kits",

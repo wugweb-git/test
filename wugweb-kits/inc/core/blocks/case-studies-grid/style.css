@@ -1,17 +1,1 @@
-.work{
-    
-    
-  }
-.work-head{
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--gap-6);
-  }
-.work-head h2{
-    font-size: var(--t-h3);
-    max-width: 22ch;
-  }
-.work-grid video{ width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: var(--radius-sm); }
-.work-grid video{background:var(--neutral-5)}
+/* The section head and the cards: assets/css/work-card.css. */

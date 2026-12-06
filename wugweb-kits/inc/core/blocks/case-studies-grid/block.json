@@ -57,7 +57,7 @@
     },
     "count": {
       "type": "integer",
-      "default": 8
+      "default": 6
     }
   },
   "icon": "portfolio",

@@ -1,14 +1,22 @@
-/* Shared home work-card CSS (pages/index.astro #work) used by portfolio-card and case-studies-grid */
-.work-grid{
-    list-style: none;
-    margin: var(--gap-12) 0 0;
-    padding: 0;
-    display: grid;
-    gap: var(--gap-8);
-  }
-.work-grid a{ text-decoration: none; display: block; }
-.work-grid video{ width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: var(--radius-sm); }
-.work-client{ font-family: var(--font-body); font-size: var(--t-micro); color: var(--fg-muted); margin-top: var(--gap-4); }
-.work-grid h3{ font-size: var(--t-h5); font-weight: var(--font-weight-semibold); margin-top: var(--gap-1); }
-@media (min-width: 768px){ .work-grid { grid-template-columns: repeat(2, 1fr); } }
+/* Case study card (the Portfolio card) and its grid: one sheet for /work/, the home work grid and the service pages.
+   Hover lift, image zoom, press and focus come from card-states.css. Variants (Compact, Row) are in the Portfolio card block. */
+
+/* Grid: the blog grid rule. One column, two from 768px, three from 1200px. */
+.work-grid{list-style:none;margin:0;padding:0;display:grid;gap:var(--grid-gap,var(--gap-6));grid-template-columns:minmax(0,1fr)}
+@media (min-width:768px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1200px){.work-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Card */
+.work-grid a{text-decoration:none;display:block;height:100%;position:relative;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-sm);background:var(--color-surface-elevated);transition:box-shadow var(--duration-normal) ease}
+.work-grid a:hover{box-shadow:var(--shadow-lg)}
+.work-grid :is(img,video){width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
 .work-grid video{background:var(--neutral-5)}
+.work-content{padding:var(--gap-4) var(--gap-6) var(--gap-6);background:var(--color-surface-elevated)}
+.work-client{margin:0;font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);text-transform:uppercase;letter-spacing:.04em}
+.work-grid h3{font-size:var(--t-h5);font-weight:var(--font-weight-semibold);margin-top:var(--gap-2);line-height:var(--lh-h5);color:var(--fg)}
+.work-category{font-family:var(--font-body);font-size:var(--t-micro);color:var(--color-accent-primary);display:inline-block;margin-top:var(--gap-3);padding:var(--gap-1) var(--gap-3);border:var(--stroke-thin) solid color-mix(in srgb,var(--color-accent-primary) 40%,transparent);border-radius:var(--radius-sm)}
+.work-grid li.hidden{display:none}
+
+/* Section head above a card grid (home and service pages): title left, button right. */
+:is(.work-head,.svc-work-head){display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--gap-6);margin-bottom:var(--gap-12)}
+:is(.work-head,.svc-work-head) h2{font-size:var(--t-h3);max-width:22ch}

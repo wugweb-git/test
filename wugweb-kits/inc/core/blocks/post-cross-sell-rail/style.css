@@ -3,17 +3,6 @@
 .related-grid{ list-style: none; margin: 0; padding: 0; display: grid; gap: var(--grid-gap); grid-template-columns: 1fr; }
 @media (min-width: 1200px){.related-grid.is-posts{ grid-template-columns: repeat(3, 1fr); }}
 .related-grid.is-posts > li{ display: flex; min-width: 0; }
-.related-grid.is-posts > li > .post-card{ flex: 1; }
-.related-card{ text-decoration: none; display: flex; flex-direction: column; height: 100%; border-radius: var(--radius-xl); overflow: hidden; background: var(--color-surface-elevated); box-shadow: var(--shadow-sm); transition: box-shadow var(--duration-normal) ease, transform var(--duration-normal) ease; }
-.related-card:hover{ transform: translateY(-4px); box-shadow: var(--shadow-lg); }
-.related-visual{ width: 100%; aspect-ratio: 16 / 10; overflow: hidden; position: relative; background: color-mix(in srgb, var(--neutral-10) 20%, transparent); }
-.related-visual img, .related-visual video{ width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
-.related-visual-empty{ position: absolute; inset: 0; background: radial-gradient(120% 80% at 100% 0%, color-mix(in srgb, var(--color-yellow) 18%, transparent), transparent 55%), linear-gradient(160deg, var(--color-surface-elevated) 0%, var(--color-surface-page) 100%); }
-.related-card:hover .related-visual img, .related-card:hover .related-visual video{ transform: scale(1.04); }
-.related-content{ padding: var(--gap-5) var(--gap-6) var(--gap-6); display: flex; flex-direction: column; gap: var(--gap-2); }
-.related-kicker{ font-family: var(--font-body); font-size: var(--t-micro); text-transform: uppercase; letter-spacing:var(--tracking-label); color: var(--accent, var(--fg-muted)); }
-.related-card h3{ font-size: var(--t-h5); font-weight: var(--font-weight-semibold); color: var(--fg); margin: 0; line-height: var(--lh-h5); }
-.related-sub{ font-size: var(--fluid-body-sm); color: var(--fg-muted); }
+.related-grid.is-posts > li > .wugweb-bc{ flex: 1; }
 @media (min-width: 640px){.article-prevnext{ grid-template-columns: 1fr 1fr; }}
 @media (min-width: 1200px){.related-grid.is-posts{ grid-template-columns: repeat(3, 1fr); }}
-.related-visual video{background:var(--neutral-5)}

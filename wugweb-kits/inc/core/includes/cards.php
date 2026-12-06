@@ -95,22 +95,25 @@ function wugweb_post_card_html(array $c, $row = false, $wrapper = '') {
 <?php return ob_get_clean();
 }
 
-/** Home work card (pages/index.astro #work li): shared by portfolio-card and case-studies-grid. $c: url, client (line), title, media. */
+/** Case study card (the Portfolio card): media, then client, title and discipline. One card for /work/, the home work grid and the service pages. $c: url, client, title, category, media. */
 function wugweb_work_card_html(array $c, $li_attrs = 'data-reveal') {
     $media = (string) ($c['media'] ?? '');
     $is_video = (bool) preg_match('/\.(mp4|webm)(\?|$)/i', $media);
-    ob_start();
-    if (!empty($c['index'])) : /* /work/ index card: media, then client, title and discipline in .work-content */ ?>
+    $cat = (string) ($c['category'] ?? '');
+    ob_start(); ?>
 <li <?php echo $li_attrs; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>><a href="<?php echo esc_url($c['url']); ?>">
       <?php if ($is_video) : ?><video aria-hidden="true" muted loop playsinline preload="none" data-src="<?php echo esc_url($media); ?>"></video>
       <?php elseif ($media) : $mk = function_exists('wugweb_r2_key_from_url') ? wugweb_r2_key_from_url($media) : ''; if ($mk === '') { $mk = ltrim(rawurldecode((string) wp_parse_url(strtok($media, '?#'), PHP_URL_PATH)), '/'); } $md = function_exists('wugweb_r2_img_dims') ? wugweb_r2_img_dims() : array(); ?><img src="<?php echo esc_url($media); ?>" alt="<?php echo esc_attr($c['title']); ?>"<?php if (!empty($md[$mk][0]) && !empty($md[$mk][1])) { echo ' width="' . (int) $md[$mk][0] . '" height="' . (int) $md[$mk][1] . '"'; } ?> loading="lazy" decoding="async">
       <?php else : ?><span class="wugweb-ph" style="--ph-ar:16/10;border-radius:0" aria-hidden="true"></span><?php endif; ?>
-      <div class="work-content"><p class="work-client"><?php echo esc_html($c['client']); ?></p><h3><?php echo esc_html($c['title']); ?></h3><span class="work-category"><?php echo esc_html($c['category'] ?? ''); ?></span></div>
+      <div class="work-content"><p class="work-client"><?php echo esc_html($c['client']); ?></p><h3><?php echo esc_html($c['title']); ?></h3><?php if ($cat !== '') : ?><span class="work-category"><?php echo esc_html($cat); ?></span><?php endif; ?></div>
     </a></li>
-<?php else : ?>
-<li <?php echo $li_attrs; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>><a href="<?php echo esc_url($c['url']); ?>"><?php if ($is_video): ?><video aria-hidden="true" muted loop playsinline preload="none" data-src="<?php echo esc_url($media); ?>"></video><?php elseif ($media): ?><img src="<?php echo esc_url($media); ?>" alt="<?php echo esc_attr($c['title']); ?>" loading="lazy" decoding="async" style="width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r-2)"><?php else: ?><span class="wugweb-ph" style="--ph-ar:16/10" aria-hidden="true"></span><?php endif; ?><p class="work-client"><?php echo esc_html($c['client']); ?></p><h3><?php echo esc_html($c['title']); ?></h3></a></li>
-<?php endif;
-    return ob_get_clean();
+<?php return ob_get_clean();
+}
+
+/** Card data for one case study, the same in every list. */
+function wugweb_work_card_data($id, $pillar = '') {
+    $f = wugweb_fields_case_study($id);
+    return array('client' => $f['client'], 'title' => $f['title'], 'url' => $f['url'], 'media' => $f['image'], 'category' => $f['discipline'], 'pillar' => $pillar);
 }
 
 /** Render a case-study card for a list through the wugweb/portfolio-card block (as the <li> of an existing <ul class="work-grid">). */
