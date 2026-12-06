@@ -173,3 +173,10 @@ Subtitles that differ (production, then test). Test's were rewritten earlier; le
 - 153: "What really works, what breaks, and what no one tells you" / "What remote work changes for designers, for better and worse"
 - 159: "Boost Your Design Workflow with These Top 10 Design Systems for Improved User Experience" / "Learning better UX from the systems leading companies publish"
 - 211: "How aligning product and customer journeys drives better outcomes" / "Where user experience and customer experience work best together"
+
+## Ingested on owner's word, 7 Dec 2026
+
+- 191: the three production figures are back in the list headings (49%, 51%, 36%).
+- 163: "Automated Design Processes" section added from production, before "Spotting When the Balance Tips" ("colour" in British spelling).
+- All 21 posts: the excerpt (the line under the title on test) and the subtitle field now hold production's short subtitle. Backups in aw-backups/blog-2026-12-07/.
+- Slugs and tags: owner said no; left as they are.
