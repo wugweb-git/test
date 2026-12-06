@@ -52,6 +52,18 @@ Audit reports (findings only, recovered 7 Dec from the session replies)
 - Case studies, 29 Nov, rechecked 7 Dec: `docs/case-study-audit-2026-11-29.md`. Open: 470 timeline "June 2021" against Year 2024 (owner to say which); 483 and 485 "Sensei" (owner to say which product); 479 "learer" still in Notion CS-011; media from other case studies' folders shown on 470 to 490. Done 7 Dec: 479 typo, 476 Cartier sentence, 464 fields cleared, 56 Framer links to R2, 35 missing R2 files added to bodies, 3 broken links repointed.
 - Service pages, 2 Dec: rechecked 7 Dec and removed. Fixed: duplicate CTA, tool headings, dashes, US spelling, /services counts and title, trailing slashes, share image alt, image sizes. Still open: the unsourced stat tiles (Parked list) and, skipped by you on 3 Dec, Growth's case studies and the off-topic related posts. In git at 18e031c.
 
+Taxonomies (Notion import of 7 Dec; backup `~/wugweb-test-backups/taxonomy-import-before-20261206-195907.json`)
+- Clients in Notion with no client on test: ITC Citadel (CLI-0051), Kits by Wugweb (CLI-0079; test has "Wugweb Kits"), Stayweb (CLI-0091; test has "Stayweb PMS"). Rename, merge or add: your call; no slugs changed.
+- Clients on test with no Notion row (16): AG&P, Airtel, Airtel Xstream Play, Gratify, Hyatt Restaurants, iMedia, ITC, ITC Dark Fantasy, LinkedIn Sales Navigator, MDA, NSL, NTUC U Care Fund, Stayweb PMS, Surya, Wugweb HRMS, Wugweb Kits.
+- Client Notes not imported (internal details such as "Employer"): import, or keep the field empty.
+- Philip Morris International: its Notion industry has no term on test, so no industry is set.
+- Uncategorised has no Category ID.
+- 14 tools with no category in Notion stay at the top level: Appsheet, Bitbucket, C#, Cloudwatch, DigitalOcean, ES6, Heroku, Jitter, Keep, Redux, Serverless, SQL, UIPath, Wix.
+- Pillar descriptions on the six services were empty and are now Claude's wording: check them.
+- Sector persona ("TBD" on 3 in Notion) and platform Domain authority (no values in Notion) left empty.
+- Platform tree: move Wix Partner to Partner Program and Influencer Marketing Hub to Marketing Platform? (suggested, not done)
+- Atomic services (90 in Notion) not imported: undecided.
+
 Tool stack (Notion, parked 3 Dec)
 - Table 10 has 25 rows named "DELETE: …" and the stale Tool_tech stack database (Wugweb HQ / Services) to delete; Adobe and GTag stubs need a decision. Optional: link Capability Area to Table 20 Service Sub-Group.
 
@@ -59,6 +71,7 @@ Tool stack (Notion, parked 3 Dec)
 
 - Fluent Forms test enquiry and one newsletter sign-up (form 3 notifies hello@wugweb.com; confirm the entry keeps the visitor's real IP, and that `wugweb_lead` reaches GA4 as generate_lead). Needs your yes: both submit forms.
 - Share image alt text is the page name ("Home", "About", "Wugweb"): write real alt text after looking at each og image.
+- Service pages: use the agreed discipline to sub service map as keywords (read the service page build first; shown to you before deploying).
 - Mobile speed check, once the PageSpeed quota is back (still 429 on 6 Dec; Rank Math 6 Dec: good on all key metrics).
 
 ## Parked by the owner (content and numbers)
