@@ -30,6 +30,12 @@ SEO
 Service pages (not case studies, blog or counters)
 - Growth: industries strip shows one sector (Consumer & Retail, Fashion & Lifestyle), and the "Trusted by leading brands" logo strip is missing. Both read the Sectors, Industries and Clients ticked on the page, else Growth's case studies; only one case study maps to Growth (447, EekenLife, Consumer & Retail). Fix: tick them on the Growth page (needs the owner's list and a yes for the taxonomy ticks). Operations shows 11 sectors, Engineering 15.
 
+Case study body proposals (29 Nov, `case-study-drafts/*-body-v2.md`; nothing written to Notion or the site)
+- TheBizGift (CS-021): what "intelligent" in the title refers to (else may it change); is the restrained luxury direction live; who did what; media folder; permission to name the client; timeline stays empty.
+- MusicLinkd (CS-024): confirm "37 persona types (26 talent roles, 11 business types)" or cut; which build the page describes and what Wugweb takes credit for; wait for the publish or describe only what is live; media folder; Android on the Play Store or not.
+- iKan (CS-010): timeline 2024 or 2023; "second generation" wording; may the organisation portal be described; media folder.
+- RAK SME (CS-048): Timeline meta key still 2024 in the row; yours to change to 2023.
+
 Tool stack (Notion, parked 3 Dec)
 - Table 10 has 25 rows named "DELETE: …" and the stale Tool_tech stack database (Wugweb HQ / Services) to delete; Adobe and GTag stubs need a decision. Optional: link Capability Area to Table 20 Service Sub-Group.
 
@@ -44,7 +50,7 @@ Tool stack (Notion, parked 3 Dec)
 - Case studies: clients for 14 names with no client term, 32 project types, tool source on most (`taxonomy-move-list-4_case_studies.csv`, `taxonomy-move-list-2_platform.csv`).
 - Posts: missing taxonomy assignments (`taxonomy-move-list-3_posts.csv`).
 - Service hero stats with no source: Strategy 70%; Brand 306% and 71%; Experience $1→$100; Engineering 50ms; Growth 451% and 8%; Operations "0 unplanned downtime".
-- About and /services counts disagree: "112+ brands", "45+ industries", "Forty-four industries", "6+ years" (verified: 44 case studies; 12 sector groups on Industries).
+- About and /services counts disagree: "112+ brands", "45+ industries", "Forty-four industries", "6+ years" (7 Dec: 47 published case studies on test, up from 44 on 3 Dec and 45 on 2 Dec; 12 sector groups on Industries).
 - Cookie policy: lists only Google Tag Manager, Google Analytics and Razorpay; update after all integrations are in (owner, 6 Dec).
 - Skipped 3 Dec: Growth thin industries strip and work grid; unrelated related posts on Operations and Engineering; blog section B merges and 410s.
 
