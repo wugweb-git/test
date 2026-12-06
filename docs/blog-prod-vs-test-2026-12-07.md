@@ -180,3 +180,10 @@ Subtitles that differ (production, then test). Test's were rewritten earlier; le
 - 163: "Automated Design Processes" section added from production, before "Spotting When the Balance Tips" ("colour" in British spelling).
 - All 21 posts: the excerpt (the line under the title on test) and the subtitle field now hold production's short subtitle. Backups in aw-backups/blog-2026-12-07/.
 - Slugs and tags: owner said no; left as they are.
+
+## Image re-check, all 21 posts (7 Dec 2026, evening)
+
+Every production body image was matched by hash (distance 12 or less) against all test media for the post, cover fields included.
+
+- Body images: none missing. The 15 images synced earlier all match.
+- Covers: 6 posts use a different cover on test from production's: agile-working-in-ux, design-work-concentration, 6-strategies-that-got-my-side-project-its-first-1-000-users, is-augmented-reality-the-future-of-ux, 10-features-i-m-loving-in-framer-right-now, top-10-design-systems-ux-ui-2026. Test keeps its own covers; test is the newer site.
