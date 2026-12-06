@@ -20,7 +20,9 @@ $btns = is_array($cta['btn'] ?? null) ? $cta['btn'] : array();
 $cta_btn  = $btns[0] ?? 'Start a project';
 $cta_link = $btns[1] ?? 'See the work first';
 $show_cta = !isset($attributes['showCta']) || (bool) $attributes['showCta'];
-$ad_image = isset($attributes['adImage']) ? esc_url($attributes['adImage']) : '';
+$ad_image = !empty($attributes['adImage']) ? esc_url($attributes['adImage']) : '';
+// As services/[slug].astro AD_IMAGE: Brand has its own, every other pillar the shared services hero.
+if ($ad_image === '') { $ad_image = esc_url(wugweb_r2_url('assets/site/services/reference/' . ($pillar === 'brand' ? 'brand-hero.jpg' : 'services-hero.jpg'))); }
 $mark_rel = file_exists(get_theme_file_path('assets/brand/logo-small.svg')) ? 'assets/brand/logo-small.svg' : 'assets/brand/favicon.svg';
 
 if (!function_exists('wugweb_pt_icon_for')) {

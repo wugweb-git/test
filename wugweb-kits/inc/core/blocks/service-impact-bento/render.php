@@ -36,6 +36,7 @@ if ($variant === 'about') {
   for ($i = 0; $i < 4; $i++) { if (empty($r[$i]['t'])) { $r[$i] = $defaults[$i]; } }
   $media = array('col'=>0,'span'=>'slim','kind'=>'media','fit'=>'cover');
   if ($media_image) { $media['image'] = $media_image; $media['w'] = $media_w; $media['h'] = $media_h; }
+  else { $media['image'] = wugweb_r2_url('assets/site/services/service_benefit_6.webp'); } // as services/index.astro
   $tiles = array(
     $media,
     array('col'=>0,'span'=>'tall','title'=>$r[0]['t'],'body'=>$r[0]['p'] ?? '','tone'=>'light'),
@@ -67,6 +68,13 @@ if ($variant === 'about') {
   
   $hero_index = -1;
   foreach ($layout as $i => $slot) { if ($slot[1] === 'tall') { $hero_index = $i; break; } }
+  // As services/[slug].astro: capability clips go to the hero, mid and media slots in layout order; the media slot plays its share.
+  $clips = array_values(array_filter(array_map(function ($c) { return $c['media'] ?? null; }, is_array($d['caps'] ?? null) ? $d['caps'] : array())));
+  $clip_slots = array();
+  if ($hero_index >= 0) { $clip_slots[] = $hero_index; }
+  foreach ($layout as $i => $slot) { if ($slot[1] === 'mid' && $slot[2] !== 'cta' && $slot[2] !== 'media') { $clip_slots[] = $i; break; } }
+  foreach ($layout as $i => $slot) { if ($slot[2] === 'media') { $clip_slots[] = $i; break; } }
+  $clip_slots = array_values(array_unique($clip_slots)); sort($clip_slots);
   
   $tiles = array();
   foreach ($layout as $i => $slot) {
@@ -76,6 +84,12 @@ if ($variant === 'about') {
     } elseif ($role === 'media') {
       $t = array('col'=>$col,'span'=>$span,'kind'=>'media','fit'=>'cover');
       if ($media_image) { $t['image'] = $media_image; $t['w'] = $media_w; $t['h'] = $media_h; }
+      else {
+        $n = array_search($i, $clip_slots, true);
+        $clip = ($n !== false && !empty($clips[$n]['video'])) ? $clips[$n] : null;
+        if ($clip) { $t['video'] = $clip['video']; $t['poster'] = $clip['poster'] ?? ''; }
+        else { $t['image'] = wugweb_r2_url('assets/site/services/service_benefit_6.webp'); }
+      }
       $tiles[] = $t;
     } else {
       $r = $why[(int) $role] ?? null;
