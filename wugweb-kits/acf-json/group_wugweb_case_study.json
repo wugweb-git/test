@@ -184,6 +184,42 @@
             "default_value": "",
             "placeholder": "https:\/\/",
             "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_thumb_video",
+            "label": "Thumbnail video URL",
+            "name": "wugweb_cs_thumb_video",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "R2 URL of the short clip that plays on the case study card. The cover image stays in the hero.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "https:\/\/",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_thumb_poster",
+            "label": "Thumbnail poster URL",
+            "name": "wugweb_cs_thumb_poster",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "Still frame shown on the card before the clip plays. Falls back to the cover image.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "https:\/\/",
+            "allow_in_bindings": 1
         }
     ],
     "location": [
@@ -209,5 +245,5 @@
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1796168995
+    "modified": 1796597029
 }
