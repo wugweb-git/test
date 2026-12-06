@@ -198,9 +198,11 @@
 <!-- /wp:group -->
 
 </div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->
 
-<!-- wp:columns {"verticalAlignment":"center","align":"wide"} -->
+<!-- wp:group {"tagName":"section","align":"full","className":"wrap"} -->
+<section class="wp-block-group alignfull wrap"><!-- wp:columns {"verticalAlignment":"center","align":"wide"} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"55%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%"><!-- wp:cover {"dimRatio":100,"overlayColor":"neutral-5","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"3/2"}},"className":"impact-slot","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover impact-slot has-aspect-ratio"><span aria-hidden="true" class="wp-block-cover__background has-neutral-5-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"align":"center","fontSize":"small"} -->

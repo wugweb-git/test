@@ -29,7 +29,7 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
 - Impact page (owner, 6 Dec): split into two studies. (1) December 2025 community dogs letter campaign, NOT Animal Writes; figures from Google, December 2025. (2) The current Animal Writes platform, separate; cover image the draft animal testing one. Directory figure 10,000+ is settled. Nawabi Tails hosting question dropped. Proposed copy waits for the owner yes.
 
 - SEO pass (3 Dec): titles, descriptions, focus keywords, sentence-case headings and taxonomy meta applied on test; report in `case-study-drafts/site-seo-pass-2026-12-03.md`. Still open:
-  - Term names in British spelling (3 Dec): Data Visualisation, Data Centralisation, Personalisation, Uncategorised. Slugs unchanged; "Google Merchant Center" kept as a product name.
+  - Term names in British spelling: done (Data Visualisation, Data Centralisation, Personalisation, Uncategorised; Performance Optimisation renamed 6 Dec). Slugs unchanged; product names (Google Merchant Center, Optimizely, Uizard) kept.
   - Server `acf-json` differs from the repo in 19 files: SCF saves them there, so deploys leave them alone.
   - Done 3 Dec (ea9aef0 + page 22 content): Home intro names "UI/UX design agency"; Experience hero and capabilities heading name "UI/UX design services"; About "Why Wugweb?" cards cover all six services; FAQ sr-only H2 is "Questions and answers".
   - Keyphrase scores after the pass (wugweb-seo score-page, 3 Dec): Blog 81, Experience 74 (was 68), FAQ 73, Subscription 68, Home 67, About 65, Contact 63, Impact 34, Reviews 24. Impact and Reviews: focus keyword does not match the page wording; propose new ones if the owner asks. Rank Math's stored score only updates when a page is saved in the editor.
