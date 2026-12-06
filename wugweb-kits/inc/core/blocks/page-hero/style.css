@@ -113,3 +113,23 @@
 .not-found .nf-search button[type="submit"]{background:color-mix(in srgb,var(--neutral-0) 14%,transparent);color:var(--fg);border:0;border-radius:var(--radius-sm);padding-inline:var(--gap-4)}
 .not-found .nf-search button[type="submit"]:hover{background:color-mix(in srgb,var(--neutral-0) 22%,transparent)}
 .not-found .nf-search button[type="submit"]:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
+/* Phone: success, failure and 404 messages fit one screen (owner, 6 Dec 2026). */
+@media (max-width:767px){
+  .thank-you{padding-block:var(--gap-6) var(--gap-4)}
+  .thank-you h1{margin-top:0;font-size:var(--fluid-h3)}
+  .page-hero--thanks:has(~ .form-status) .thank-you > p{display:none}
+  .not-found{padding-block:var(--gap-6) var(--gap-8)}
+  .not-found h1{font-size:var(--fluid-h3);margin-block:0 var(--gap-2)}
+  .not-found .nf-lede{font-size:var(--t-sm)}
+  .not-found .nf-path{margin-bottom:var(--gap-3)}
+  .nf-game{margin:var(--gap-2) 0 var(--gap-5);gap:var(--gap-2);display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:var(--gap-4)}
+  .nf-game .nf-status{grid-column:1/-1;text-align:center}
+  .nf-game .game{grid-row:2/4;--control-size:2.75rem}
+  .nf-game .nf-score{flex-direction:column;gap:var(--gap-1);text-align:left}
+  .nf-game .nf-again{align-self:start}
+  .nf-actions{width:100%;gap:var(--gap-2)}
+  .nf-actions > .btn{flex:1 1 100%;justify-content:center}
+  .nf-search{flex:1 1 100%}
+  .nf-search input{flex:1;width:auto;max-width:none}
+  .nf-links{margin-top:var(--gap-3)}
+}
