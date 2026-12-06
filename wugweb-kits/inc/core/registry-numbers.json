@@ -109,6 +109,8 @@
   "wugweb-kits/subscription-page": "P-49",
   "wugweb-kits/team-media-list": "P-50",
   "wugweb-kits/values-list": "P-51",
-  "wugweb-kits/work-index": "P-52"
+  "wugweb-kits/work-index": "P-52",
+  "wugweb-kits/card-impact": "P-53",
+  "wugweb-kits/card-impact-expanded": "P-54"
  }
 }

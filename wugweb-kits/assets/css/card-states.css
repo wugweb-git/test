@@ -95,3 +95,22 @@
 .is-style-card-case-study:not(:has(img))::before{content:"";display:block;aspect-ratio:16/10;border-radius:var(--radius-md);background:color-mix(in srgb,var(--neutral-0) 6%,transparent)}
 /* Text inside a card follows the card's own text colour (Styles > Group > Card style), not the site paragraph colour. */
 :is(.is-style-card-stat,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study,.is-style-card-testimonial) :is(p,h2,h3,h4){color:inherit}
+
+/* Impact card, two variants (owner, 6 Dec 2026). Normal: text and one media slot (Nawabi Tails, Robin Hood Army).
+   Expanded: text, one large and two square media slots, figures inside the slots (campaign, Animal Writes).
+   Colour, radius and padding: styles/cards/card-impact*.json (Styles > Blocks > Group). Patterns P-53, P-54.
+   The card is not a link: no lift. States: hover tint, image zoom, focus ring when a link inside has keyboard focus. */
+:is(.is-style-card-impact,.is-style-card-impact-expanded){position:relative;min-width:0;margin-block:0;transition:background-color var(--duration-normal) var(--easing-smooth)}
+:is(.is-style-card-impact,.is-style-card-impact-expanded)>.wp-block-columns{margin-block:0}
+:is(.is-style-card-impact,.is-style-card-impact-expanded) .impact-slot{overflow:hidden}
+:is(.is-style-card-impact,.is-style-card-impact-expanded) .impact-slot .wp-block-cover__image-background{transition:transform var(--card-media-dur) var(--card-ease)}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  :is(.is-style-card-impact,.is-style-card-impact-expanded):hover{background-color:color-mix(in srgb,var(--wp--preset--color--neutral-8) 92%,var(--wp--preset--color--neutral-0))}
+  :is(.is-style-card-impact,.is-style-card-impact-expanded):hover .impact-slot .wp-block-cover__image-background{transform:scale(1.03)}
+}
+:is(.is-style-card-impact,.is-style-card-impact-expanded):has(:focus-visible){outline:2px solid var(--color-accent-primary);outline-offset:3px}
+/* Figures: inside media slots only, bottom left, never larger than the card heading. In body text they are bold. */
+.impact-slot--stat .wp-block-cover__inner-container{display:flex;flex-direction:column;gap:var(--gap-1)}
+.impact-slot--stat .is-style-counter{line-height:1.1}
+.impact-slot--stat .impact-stat-label{max-width:28ch;margin:0;opacity:.88}
+:is(.is-style-card-impact,.is-style-card-impact-expanded) p strong{font-weight:var(--font-weight-semibold,600);color:var(--color-text-primary,inherit)}

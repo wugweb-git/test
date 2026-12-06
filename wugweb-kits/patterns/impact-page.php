@@ -149,8 +149,8 @@
 <!-- /wp:heading -->
 
 <!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|g4"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
-<div class="wp-block-group alignwide"><!-- wp:group {"className":"impact-card impact-card--expanded","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dlg)"},"spacing":{"padding":{"top":"var:preset|spacing|g6","right":"var:preset|spacing|g6","bottom":"var:preset|spacing|g6","left":"var:preset|spacing|g6"}}},"backgroundColor":"neutral-8","layout":{"type":"default"}} -->
-<div class="wp-block-group impact-card impact-card--expanded has-neutral-8-background-color has-background" style="border-radius:var(--wp--custom--radius--lg);padding-top:var(--wp--preset--spacing--g-6);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-6);padding-left:var(--wp--preset--spacing--g-6)"><!-- wp:columns {"verticalAlignment":"center"} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"className":"is-style-card-impact-expanded","layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-card-impact-expanded"><!-- wp:columns {"verticalAlignment":"center"} -->
 <div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"55%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%"><!-- wp:paragraph {"className":"is-style-chip"} -->
 <p class="is-style-chip">Campaign · Digital platform</p>
@@ -161,7 +161,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>In December 2025 the India Writes for Its Community Dogs campaign brought 2.5 lakh letters, from more than 10,000 citizens across more than 100 cities, with more than 100 coordinators. Wugweb helped create and run the digital platform behind it.</p>
+<p>In December 2025 the India Writes for Its Community Dogs campaign brought <strong>2.5 lakh letters</strong>, from more than <strong>10,000 citizens</strong> across more than <strong>100 cities</strong>, with more than <strong>100 coordinators</strong>. Wugweb helped create and run the digital platform behind it.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"fontSize":"small"} -->
@@ -170,77 +170,55 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","width":"45%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:45%"><!-- wp:cover {"dimRatio":100,"overlayColor":"neutral-5","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"16/9"}},"className":"impact-slot","layout":{"type":"constrained"}} -->
-<div class="wp-block-cover impact-slot has-aspect-ratio"><span aria-hidden="true" class="wp-block-cover__background has-neutral-5-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"align":"center","fontSize":"small"} -->
-<p class="has-text-align-center has-small-font-size">Campaign banner, 16:9</p>
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:45%"><!-- wp:cover {"dimRatio":100,"overlayColor":"neutral-5","isUserOverlayColor":true,"contentPosition":"bottom left","style":{"dimensions":{"aspectRatio":"16/9"}},"className":"impact-slot impact-slot--stat","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover has-custom-content-position is-position-bottom-left impact-slot impact-slot--stat has-aspect-ratio"><span aria-hidden="true" class="wp-block-cover__background has-neutral-5-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"className":"is-style-counter","fontSize":"h4"} -->
+<p class="is-style-counter has-h4-font-size">2.5 lakh</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"impact-stat-label","fontSize":"small"} -->
+<p class="impact-stat-label has-small-font-size">letters written for community dogs</p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover -->
 
 <!-- wp:columns {"verticalAlignment":"center","isStackedOnMobile":false} -->
 <div class="wp-block-columns are-vertically-aligned-center is-not-stacked-on-mobile"><!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><!-- wp:cover {"dimRatio":100,"overlayColor":"neutral-5","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"1/1"}},"className":"impact-slot","layout":{"type":"constrained"}} -->
-<div class="wp-block-cover impact-slot has-aspect-ratio"><span aria-hidden="true" class="wp-block-cover__background has-neutral-5-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"align":"center","fontSize":"small"} -->
-<p class="has-text-align-center has-small-font-size">Campaign poster, 1:1</p>
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:cover {"dimRatio":100,"overlayColor":"neutral-5","isUserOverlayColor":true,"contentPosition":"bottom left","style":{"dimensions":{"aspectRatio":"1/1"}},"className":"impact-slot impact-slot--stat","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover has-custom-content-position is-position-bottom-left impact-slot impact-slot--stat has-aspect-ratio"><span aria-hidden="true" class="wp-block-cover__background has-neutral-5-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"className":"is-style-counter","fontSize":"h4"} -->
+<p class="is-style-counter has-h4-font-size">10,000+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"impact-stat-label","fontSize":"small"} -->
+<p class="impact-stat-label has-small-font-size">citizens took part</p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><!-- wp:cover {"dimRatio":100,"overlayColor":"neutral-5","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"1/1"}},"className":"impact-slot","layout":{"type":"constrained"}} -->
-<div class="wp-block-cover impact-slot has-aspect-ratio"><span aria-hidden="true" class="wp-block-cover__background has-neutral-5-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"align":"center","fontSize":"small"} -->
-<p class="has-text-align-center has-small-font-size">Social post, 1:1</p>
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:cover {"dimRatio":100,"overlayColor":"neutral-5","isUserOverlayColor":true,"contentPosition":"bottom left","style":{"dimensions":{"aspectRatio":"1/1"}},"className":"impact-slot impact-slot--stat","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover has-custom-content-position is-position-bottom-left impact-slot impact-slot--stat has-aspect-ratio"><span aria-hidden="true" class="wp-block-cover__background has-neutral-5-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"className":"is-style-counter","fontSize":"h4"} -->
+<p class="is-style-counter has-h4-font-size">100+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"impact-stat-label","fontSize":"small"} -->
+<p class="impact-stat-label has-small-font-size">cities</p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns -->
-
-<!-- wp:columns {"verticalAlignment":"center"} -->
-<div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><!-- wp:group {"style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dmd)"},"spacing":{"padding":{"top":"var:preset|spacing|g4","right":"var:preset|spacing|g4","bottom":"var:preset|spacing|g4","left":"var:preset|spacing|g4"}}},"backgroundColor":"neutral-10","layout":{"type":"default"}} -->
-<div class="wp-block-group has-neutral-10-background-color has-background" style="border-radius:var(--wp--custom--radius--md);padding-top:var(--wp--preset--spacing--g-4);padding-right:var(--wp--preset--spacing--g-4);padding-bottom:var(--wp--preset--spacing--g-4);padding-left:var(--wp--preset--spacing--g-4)"><!-- wp:paragraph {"className":"is-style-counter","fontSize":"h4"} -->
-<p class="is-style-counter has-h4-font-size">2.5 lakh</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>letters written for community dogs</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><!-- wp:group {"style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dmd)"},"spacing":{"padding":{"top":"var:preset|spacing|g4","right":"var:preset|spacing|g4","bottom":"var:preset|spacing|g4","left":"var:preset|spacing|g4"}}},"backgroundColor":"neutral-10","layout":{"type":"default"}} -->
-<div class="wp-block-group has-neutral-10-background-color has-background" style="border-radius:var(--wp--custom--radius--md);padding-top:var(--wp--preset--spacing--g-4);padding-right:var(--wp--preset--spacing--g-4);padding-bottom:var(--wp--preset--spacing--g-4);padding-left:var(--wp--preset--spacing--g-4)"><!-- wp:paragraph {"className":"is-style-counter","fontSize":"h4"} -->
-<p class="is-style-counter has-h4-font-size">10,000+</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>citizens took part</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><!-- wp:group {"style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dmd)"},"spacing":{"padding":{"top":"var:preset|spacing|g4","right":"var:preset|spacing|g4","bottom":"var:preset|spacing|g4","left":"var:preset|spacing|g4"}}},"backgroundColor":"neutral-10","layout":{"type":"default"}} -->
-<div class="wp-block-group has-neutral-10-background-color has-background" style="border-radius:var(--wp--custom--radius--md);padding-top:var(--wp--preset--spacing--g-4);padding-right:var(--wp--preset--spacing--g-4);padding-bottom:var(--wp--preset--spacing--g-4);padding-left:var(--wp--preset--spacing--g-4)"><!-- wp:paragraph {"className":"is-style-counter","fontSize":"h4"} -->
-<p class="is-style-counter has-h4-font-size">100+</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>cities</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"impact-card impact-card--expanded","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dlg)"},"spacing":{"padding":{"top":"var:preset|spacing|g6","right":"var:preset|spacing|g6","bottom":"var:preset|spacing|g6","left":"var:preset|spacing|g6"}}},"backgroundColor":"neutral-8","layout":{"type":"default"}} -->
-<div class="wp-block-group impact-card impact-card--expanded has-neutral-8-background-color has-background" style="border-radius:var(--wp--custom--radius--lg);padding-top:var(--wp--preset--spacing--g-6);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-6);padding-left:var(--wp--preset--spacing--g-6)"><!-- wp:columns {"verticalAlignment":"center"} -->
+<!-- wp:group {"className":"is-style-card-impact-expanded","layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-card-impact-expanded"><!-- wp:columns {"verticalAlignment":"center"} -->
 <div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"55%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%"><!-- wp:cover {"dimRatio":100,"overlayColor":"neutral-5","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"3/2"}},"className":"impact-slot","layout":{"type":"constrained"}} -->
-<div class="wp-block-cover impact-slot has-aspect-ratio"><span aria-hidden="true" class="wp-block-cover__background has-neutral-5-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"align":"center","fontSize":"small"} -->
-<p class="has-text-align-center has-small-font-size">Animal Writes platform, 3:2</p>
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%"><!-- wp:cover {"dimRatio":100,"overlayColor":"neutral-5","isUserOverlayColor":true,"contentPosition":"bottom left","style":{"dimensions":{"aspectRatio":"3/2"}},"className":"impact-slot impact-slot--stat","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover has-custom-content-position is-position-bottom-left impact-slot impact-slot--stat has-aspect-ratio"><span aria-hidden="true" class="wp-block-cover__background has-neutral-5-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"className":"is-style-counter","fontSize":"h4"} -->
+<p class="is-style-counter has-h4-font-size">10,000+</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"impact-stat-label","fontSize":"small"} -->
+<p class="impact-stat-label has-small-font-size">vets, shelters and rescue groups across India in the new platform</p>
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover -->
 
@@ -276,14 +254,6 @@
 <p>Animal Writes is a separate platform we are building at a larger scale. It is one place to find help near you, animal welfare news with every source linked, the law and court orders in plain words, and campaigns people can join. We are adding email and social marketing so that more people find it.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"className":"is-style-counter","fontSize":"h4"} -->
-<p class="is-style-counter has-h4-font-size">10,000+</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>vets, shelters and rescue groups across India in the new platform</p>
-<!-- /wp:paragraph -->
-
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"linkTarget":"_blank","rel":"noreferrer noopener"} -->
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://animalwrites.in/" target="_blank" rel="noreferrer noopener">Visit Animal Writes</a></div>
@@ -293,8 +263,8 @@
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"impact-card impact-card--normal","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dlg)"},"spacing":{"padding":{"top":"var:preset|spacing|g6","right":"var:preset|spacing|g6","bottom":"var:preset|spacing|g6","left":"var:preset|spacing|g6"}}},"backgroundColor":"neutral-8","layout":{"type":"default"}} -->
-<div class="wp-block-group impact-card impact-card--normal has-neutral-8-background-color has-background" style="border-radius:var(--wp--custom--radius--lg);padding-top:var(--wp--preset--spacing--g-6);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-6);padding-left:var(--wp--preset--spacing--g-6)"><!-- wp:columns {"verticalAlignment":"center"} -->
+<!-- wp:group {"className":"is-style-card-impact","layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-card-impact"><!-- wp:columns {"verticalAlignment":"center"} -->
 <div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"60%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:60%"><!-- wp:paragraph {"className":"is-style-chip"} -->
 <p class="is-style-chip">Digital sponsorship · Animal welfare</p>
@@ -305,7 +275,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>A registered animal shelter in Lucknow that does emergency rescue, veterinary care, sterilisation and lifelong refuge. By its own count it has rescued more than 7,000 animals and helps about 1,000 a month through its free outpatient clinic. We provide digital sponsorship and support.</p>
+<p>A registered animal shelter in Lucknow that does emergency rescue, veterinary care, sterilisation and lifelong refuge. By its own count it has rescued more than <strong>7,000 animals</strong> and helps about <strong>1,000 a month</strong> through its free outpatient clinic. We provide digital sponsorship and support.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
@@ -325,8 +295,8 @@
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"impact-card impact-card--normal","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dlg)"},"spacing":{"padding":{"top":"var:preset|spacing|g6","right":"var:preset|spacing|g6","bottom":"var:preset|spacing|g6","left":"var:preset|spacing|g6"}}},"backgroundColor":"neutral-8","layout":{"type":"default"}} -->
-<div class="wp-block-group impact-card impact-card--normal has-neutral-8-background-color has-background" style="border-radius:var(--wp--custom--radius--lg);padding-top:var(--wp--preset--spacing--g-6);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-6);padding-left:var(--wp--preset--spacing--g-6)"><!-- wp:columns {"verticalAlignment":"center"} -->
+<!-- wp:group {"className":"is-style-card-impact","layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-card-impact"><!-- wp:columns {"verticalAlignment":"center"} -->
 <div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"40%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:40%"><!-- wp:cover {"dimRatio":100,"overlayColor":"neutral-5","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"4/3"}},"className":"impact-slot","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover impact-slot has-aspect-ratio"><span aria-hidden="true" class="wp-block-cover__background has-neutral-5-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"align":"center","fontSize":"small"} -->
@@ -355,7 +325,8 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
-<!-- /wp:group --></div>
+<!-- /wp:group -->
+</div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
 
