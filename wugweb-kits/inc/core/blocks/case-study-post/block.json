@@ -22,6 +22,27 @@
     "postId": {
       "type": "integer",
       "default": 0
+    },
+    "part": {
+      "type": "string",
+      "enum": [
+        "all",
+        "hero",
+        "body",
+        "more"
+      ],
+      "default": "all"
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "bento",
+        "panels",
+        "editorial",
+        "showcase"
+      ],
+      "default": "auto"
     }
   },
   "icon": "portfolio",
@@ -36,5 +57,55 @@
     "work",
     "project",
     "single"
+  ],
+  "variations": [
+    {
+      "name": "hero",
+      "title": "Case study hero",
+      "description": "Client, title, subtitle, tags, project facts and cover.",
+      "attributes": {
+        "part": "hero"
+      },
+      "isActive": [
+        "part"
+      ],
+      "scope": [
+        "inserter",
+        "transform"
+      ],
+      "icon": "cover-image"
+    },
+    {
+      "name": "body",
+      "title": "Case study body",
+      "description": "Chapters, results, gallery and credits.",
+      "attributes": {
+        "part": "body"
+      },
+      "isActive": [
+        "part"
+      ],
+      "scope": [
+        "inserter",
+        "transform"
+      ],
+      "icon": "text-page"
+    },
+    {
+      "name": "more",
+      "title": "Case study more",
+      "description": "Related and next case studies.",
+      "attributes": {
+        "part": "more"
+      },
+      "isActive": [
+        "part"
+      ],
+      "scope": [
+        "inserter",
+        "transform"
+      ],
+      "icon": "grid-view"
+    }
   ]
 }

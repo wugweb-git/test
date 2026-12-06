@@ -1,7 +1,7 @@
 (function () {
   // Case-study layout v2: video play/pause toggle (port of CaseVideo.astro) and removal of files that fail to load.
   // No autoplay, no sound. Loaded only when layout v2 is active.
-  var root = document.querySelector('.case-page');
+  var root = document.querySelector('.case-page:not(.case-page--hero)');
   if (!root) return;
 
   root.querySelectorAll('[data-case-video]').forEach(function (fig) {

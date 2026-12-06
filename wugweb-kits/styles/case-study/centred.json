@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Hero: Centred",
+  "slug": "centred",
+  "blockTypes": [
+    "wugweb/case-study-post"
+  ],
+  "styles": {
+    "css": "/* Centred title block, facts in one row, cover below. Layout rules sit in inc/core/blocks/case-study-post/layout-v2.css (they need breakpoints). */"
+  }
+}

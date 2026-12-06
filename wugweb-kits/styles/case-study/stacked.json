@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Hero: Stacked",
+  "slug": "stacked",
+  "blockTypes": [
+    "wugweb/case-study-post"
+  ],
+  "styles": {
+    "css": "/* Text across the full width, facts in one row, cover below. Layout rules sit in inc/core/blocks/case-study-post/layout-v2.css (they need breakpoints). */"
+  }
+}

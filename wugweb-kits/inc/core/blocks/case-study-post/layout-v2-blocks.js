@@ -1,7 +1,7 @@
 (function () {
   // Case-study layout v2, media blocks. Ports of src/lib/case-rail.ts, src/lib/case-lightbox.ts and the chips script in CaseScreens.astro.
   // Vanilla JS, no autoplay offscreen, no sound, no auto-advance. Loaded only on a page that has a rail, All screens, a wall, a loop or a scrollshot.
-  var root = document.querySelector('.case-page');
+  var root = document.querySelector('.case-page:not(.case-page--hero)');
   if (!root) return;
   var reduce = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
 

@@ -1,10 +1,16 @@
 <?php
 /** Case Study Post — port of work/[slug].astro (hero, cover, bento body, more cases). Body comes from post_content blocks. */
 defined('ABSPATH') || exit;
-$id = wugweb_block_post_id($block ?? null, $attributes, array('case_study'));
+$id = wugweb_block_post_id($block ?? null, $attributes, array('case_study', 'post'));
+// A post renders here only when it carries a case study template (the case study fallback moves case studies into posts when the case_study type is gone).
+if ($id && get_post_type($id) === 'post' && strpos((string) get_page_template_slug($id), 'case-study-') !== 0) { return; }
 if (!$id) { return; }
+// Part: 'hero' (client, title, facts, cover), 'body' (everything after the hero) or 'all'. Templates place the hero and the body as two blocks.
+$part = in_array($attributes['part'] ?? 'all', array('hero', 'body', 'more'), true) ? $attributes['part'] : 'all';
 // Layout v2 (off unless the option wugweb_case_layout_v2 is on or the URL has ?cl=2): separate files, this legacy path below is unchanged.
-if (function_exists('wugweb_case_layout_v2_active') && wugweb_case_layout_v2_active()) { require __DIR__ . '/layout-v2.php'; return; }
+// Layout per template: auto (v2 when switched on, else the legacy page below), or bento, panels, editorial, showcase (layout-alt.php).
+$layout = in_array($attributes['layout'] ?? 'auto', array('bento', 'panels', 'editorial', 'showcase'), true) ? $attributes['layout'] : 'auto';
+if ($layout === 'auto' && function_exists('wugweb_case_layout_v2_active') && wugweb_case_layout_v2_active()) { require __DIR__ . '/layout-v2.php'; return; }
 $m = function ($k) use ($id) { return trim((string) get_post_meta($id, 'wugweb_cs_' . $k, true)); };
 // Media is linked only where the file exists on our own storage; Framer / Dribbble CDN links stay grey boxes.
 $ok = function ($u) { $u = (string) $u; if (!preg_match('#^https?://#i', $u)) return false; $h = strtolower((string) wp_parse_url($u, PHP_URL_HOST)); return !preg_match('/(framerusercontent|dribbble)\./', $h); };
@@ -39,6 +45,8 @@ foreach (parse_blocks((string) get_post_field('post_content', $id)) as $b) {
     continue;
   }
   if (($mode === 'short' || $mode === 'long') && $n === 'core/image' && preg_match('/<img[^>]*>/', $b['innerHTML'], $im)) { $alt = preg_match('/alt="([^"]*)"/', $im[0], $a) ? html_entity_decode($a[1]) : ''; $src = preg_match('/src="([^"]*)"/', $im[0], $s) ? $s[1] : ''; $media[] = array('alt' => $alt, 'src' => $src, 'video' => false, 'sec' => $cur ? $cur['title'] : ''); continue; }
+  // A video placed inside a copy section belongs to that section (no alt text to route it by).
+  if (($mode === 'short' || $mode === 'long') && $n === 'core/video' && preg_match('/src="([^"]*)"/', $b['innerHTML'], $s)) { $media[] = array('alt' => '', 'src' => $s[1], 'video' => true, 'sec' => $cur ? $cur['title'] : ''); continue; }
   if ($mode === 'media' || $mode === 'gallery') {
     if ($n === 'core/image' && preg_match('/<img[^>]*>/', $b['innerHTML'], $im)) { $alt = preg_match('/alt="([^"]*)"/', $im[0], $a) ? html_entity_decode($a[1]) : ''; $src = preg_match('/src="([^"]*)"/', $im[0], $s) ? $s[1] : ''; $media[] = array('alt' => $alt, 'src' => $src, 'video' => false); }
     elseif ($n === 'core/video' && preg_match('/src="([^"]*)"/', $b['innerHTML'], $s)) { $media[] = array('alt' => '', 'src' => $s[1], 'video' => true); }
@@ -58,7 +66,7 @@ $by = array(); $closing = array();
 foreach ($media as $md) {
   if (preg_match('/logo/i', $md['alt']) || preg_match('/^cover/i', $md['alt'])) continue;
   if ($md['video'] && !$ok($md['src'])) continue;
-  $k = $key($md['alt']);
+  $k = $key($md['alt'] !== '' ? $md['alt'] : ($md['sec'] ?? ''));
   $hit = -1; foreach ($secs as $i => $sec) { if ($key($sec['title']) === $k) { $hit = $i; break; } }
   if ($hit < 0 && $k === 'outcome' && $secs) $hit = count($secs) - 1;
   if ($hit < 0) { $closing[] = $md; continue; }
@@ -78,8 +86,10 @@ foreach (get_posts(array('post_type' => 'case_study', 'post_status' => 'publish'
   $others[] = array('url' => $f['url'], 'client' => $f['client'], 'title' => $f['title'], 'disc' => $f['discipline'], 'img' => $ok($f['image']) ? $f['image'] : '');
   if (count($others) >= 2) break;
 }
+if ($layout !== 'auto') { require __DIR__ . '/layout-alt.php'; return; }
 ?>
-<div <?php echo get_block_wrapper_attributes(array('class' => 'wugweb-case-study')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
+<div <?php echo get_block_wrapper_attributes(array('class' => 'wugweb-case-study is-part-' . $part)); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
+<?php if ($part === 'all' || $part === 'hero') : ?>
 <section class="work-detail-hero" id="work-detail-hero" aria-labelledby="work-detail-hero-title"><div class="wrap">
   <?php if ($brand !== '') : ?><p class="eyebrow"><?php echo esc_html($brand); ?></p><?php endif; ?>
   <h1 id="work-detail-hero-title"><?php echo esc_html($title); ?></h1>
@@ -89,6 +99,7 @@ foreach (get_posts(array('post_type' => 'case_study', 'post_status' => 'publish'
 <section class="wrap section work-cover" data-reveal id="work-cover" aria-label="Work cover">
   <?php if ($cover_ok) : // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- closure builds its markup with esc_attr/esc_url/esc_html ?><img src="<?php echo esc_url($cover); ?>" alt="<?php echo esc_attr(($brand ?: $title) . ' case study cover'); ?>" loading="eager" decoding="async" class="work-cover-media"><?php else : echo $ph('16/9'); endif; ?>
 </section>
+<?php endif; if ($part === 'all' || $part === 'body') : ?>
 <?php if ($secs) : ?>
 <div class="bento-body wrap" id="case-study">
 <?php foreach ($secs as $si => $s) :
@@ -145,6 +156,7 @@ if ($closing) : ?><section class="bento" id="b-closing" aria-label="More from th
   ?></section><?php endif; ?>
 </div>
 <?php endif; ?>
+<?php endif; if ($part === 'all' || $part === 'more') : ?>
 <?php if ($others) : ?>
 <section class="wrap section more-cases-section" id="more-cases-section" aria-labelledby="more-cases-section-title">
   <div class="more-cases-head"><h2 id="more-cases-section-title">More Case Studies</h2><a href="<?php echo esc_url(home_url('/work/')); ?>" class="btn btn-ghost">View all work</a></div>
@@ -153,4 +165,5 @@ if ($closing) : ?><section class="bento" id="b-closing" aria-label="More from th
   <?php endforeach; ?></div>
 </section>
 <?php endif; ?>
+<?php endif; // part ?>
 </div>

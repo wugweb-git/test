@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Hero: Cover first",
+  "slug": "cover-first",
+  "blockTypes": [
+    "wugweb/case-study-post"
+  ],
+  "styles": {
+    "css": "/* Cover on top; title on the left and facts on the right below it. Layout rules sit in inc/core/blocks/case-study-post/layout-v2.css (they need breakpoints). */"
+  }
+}

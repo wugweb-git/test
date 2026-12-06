@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Hero: Cover left",
+  "slug": "reverse",
+  "blockTypes": [
+    "wugweb/case-study-post"
+  ],
+  "styles": {
+    "css": "/* Cover on the left and text on the right from 1024px. Layout rules sit in the block layout stylesheet */"
+  }
+}

@@ -1,7 +1,7 @@
 (function(){
   // Media that is not on storage yet 404s: swap the broken <img> for the grey placeholder box instead of showing a broken-image icon.
-  const root = document.querySelector('.wugweb-case-study');
-  if (!root) return;
+  // The page may hold the hero part and the body part as two blocks: work across every .wugweb-case-study and every .cs-alt layout.
+  if (!document.querySelector('.wugweb-case-study, .cs-alt')) return;
   function swap(img) {
     if (img.dataset.swapped) return;
     img.dataset.swapped = '1';
@@ -11,11 +11,11 @@
     ph.style.setProperty('--ph-ar', img.classList.contains('work-cover-media') ? '16/9' : '16/10');
     img.replaceWith(ph);
   }
-  root.querySelectorAll('img').forEach((img) => { if (img.complete && img.naturalWidth === 0 && img.src) swap(img); });
-  root.addEventListener('error', (e) => { if (e.target && e.target.tagName === 'IMG') swap(e.target); }, true);
+  document.querySelectorAll(':is(.wugweb-case-study, .cs-alt) img').forEach((img) => { if (img.complete && img.naturalWidth === 0 && img.src) swap(img); });
+  document.addEventListener('error', (e) => { if (e.target && e.target.tagName === 'IMG' && e.target.closest('.wugweb-case-study, .cs-alt')) swap(e.target); }, true);
   // Lazy videos (data-src): load when near the viewport, muted loop; reduced-motion = no autoplay; a failed file becomes the grey box.
   var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var vids = root.querySelectorAll('video[data-src]');
+  var vids = document.querySelectorAll(':is(.wugweb-case-study, .cs-alt) video[data-src]');
   function fail(v) { if (v.dataset.swapped) return; v.dataset.swapped = '1'; var f = v.closest('figure'); var ph = document.createElement('span'); ph.className = 'wugweb-ph'; ph.setAttribute('aria-hidden', 'true'); ph.style.setProperty('--ph-ar', '16/9'); v.replaceWith(ph); if (f) f.classList.remove('b-video'); }
   function load(v) {
     if (v.dataset.loaded) return; v.dataset.loaded = '1';

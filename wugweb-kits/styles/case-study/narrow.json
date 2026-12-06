@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Body: Reading width",
+  "slug": "narrow",
+  "blockTypes": [
+    "wugweb/case-study-post"
+  ],
+  "styles": {
+    "css": "/* Chapters and media in an 880px column. Layout rules sit in inc/core/blocks/case-study-post/layout-v2.css (they need breakpoints). */"
+  }
+}

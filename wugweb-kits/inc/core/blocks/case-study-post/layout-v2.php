@@ -15,8 +15,14 @@ $wugweb_cl2 = wugweb_cl2_resolve(wugweb_cl2_collect($id));
 if (wugweb_cl3_active() && wugweb_cl3_has_script_blocks($wugweb_cl2)) { wugweb_cl3_enqueue_script(); } // rail, chips, viewer and loops need the small script
 
 // Group like CaseBlocks.astro: a chapter owns the blocks that carry its chapterId; everything else sits beside it.
+// Part: the hero alone, the body (no hero, no related or next), the More part (related and next only), or the whole page ($part comes from render.php).
+$wugweb_cl2_part = isset($part) ? $part : 'all';
 $wugweb_cl2_groups = array(); $wugweb_cl2_cur = null;
 foreach ($wugweb_cl2 as $b) {
+    if ($wugweb_cl2_part === 'hero' && $b['type'] !== 'hero') { continue; }
+    $wugweb_cl2_is_more = in_array($b['type'], array('related', 'next'), true); // the More part: related and next case studies
+    if ($wugweb_cl2_part === 'body' && ($b['type'] === 'hero' || $wugweb_cl2_is_more)) { continue; }
+    if ($wugweb_cl2_part === 'more' && !$wugweb_cl2_is_more) { continue; }
     if ($b['type'] === 'chapter') { if ($wugweb_cl2_cur) { $wugweb_cl2_groups[] = $wugweb_cl2_cur; } $wugweb_cl2_cur = array('chapter' => $b, 'items' => array()); continue; }
     if (!empty($b['chapterId']) && $wugweb_cl2_cur && $wugweb_cl2_cur['chapter']['id'] === $b['chapterId']) { $wugweb_cl2_cur['items'][] = $b; continue; }
     if ($wugweb_cl2_cur) { $wugweb_cl2_groups[] = $wugweb_cl2_cur; $wugweb_cl2_cur = null; }
@@ -24,8 +30,8 @@ foreach ($wugweb_cl2 as $b) {
 }
 if ($wugweb_cl2_cur) { $wugweb_cl2_groups[] = $wugweb_cl2_cur; }
 ?>
-<div <?php echo get_block_wrapper_attributes(array('class' => 'wugweb-case-study-v2')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core escapes ?>>
-<section class="case-page" aria-label="Case study">
+<div <?php echo get_block_wrapper_attributes(array('class' => 'wugweb-case-study-v2 is-part-' . $wugweb_cl2_part)); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core escapes ?>>
+<section class="case-page<?php echo $wugweb_cl2_part === 'all' ? '' : ' case-page--' . esc_attr($wugweb_cl2_part); ?>" aria-label="<?php echo $wugweb_cl2_part === 'hero' ? 'Case study introduction' : ($wugweb_cl2_part === 'more' ? 'More case studies' : 'Case study'); ?>">
 <?php foreach ($wugweb_cl2_groups as $g) :
     if (isset($g['solo'])) { echo wugweb_cl2_block($g['solo']); continue; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- every value is escaped inside wugweb_cl2_block()
     $c = $g['chapter']; ?>
