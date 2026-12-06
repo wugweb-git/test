@@ -10,15 +10,24 @@ Decisions
 - Contact budget is in dollars only: add INR?
 - SCF FAQ field group (blog posts and case studies, no FAQs there by owner's call): remove on a yes. `inc/faq-field.php` on the server is not loaded and not in the repo.
 - Blog index and related-posts grids use the older one-column rule up to 1023px: bound them like the home teaser, or leave.
-- Optional: alt-text fields for icons and logos (not in SCF; the theme does not print them).
+- SCF Design System options page (Inactive, empty, no longer printed since 6 Dec): remove its field group and options page, or keep it off.
+- Delete `wp-content/uploads/zz-error-preview.html` on test (a static preview of the PHP error page; Claude's delete is blocked).
 
 Impact page (55)
 - Images: campaign banner, poster, social post; Animal Writes cover (the draft animal testing one); Nawabi Tails; Robin Hood Army.
-- "You can help too" card headings: old or current form.
+- "You can help too" cards (wugweb-work, 6 Dec): keep the current form. The heading is the card's only link, so it must say what clicking does; the old form named the organisation and had a separate button. Make the two parallel and stop the body repeating the heading. Needs your yes on the exact text:
+  - Animal Writes heading: "Help Animal Writes grow" → "Support Animal Writes"; text: "Support animal-welfare advocacy and help the platform grow." → "Help the platform's animal welfare advocacy grow."
+  - Nawabi Tails heading: "Support Nawabi Tails" (unchanged); text: "Support rescue, rehabilitation and animal welfare." → "Help with its rescue, rehabilitation and animal welfare work."
 
 SEO
 - `www.test` DNS record in hPanel (Rank Math WWW canonicalisation).
-- Impact and Reviews focus keyphrases do not match the page wording: new ones on request ("wugweb reviews" is not in the Reviews SEO title).
+- From the 3 Dec SEO drafts (`case-study-drafts/site-seo-pass-2026-12-03.md`, `service-keyword-map-2026-12-03.md`), still open:
+  - "wugweb": Home or About keeps it.
+  - Growth phrases (you ruled out "digital marketing agency"): A, no copy change (marketing automation, martech consulting, ai-powered growth, crm) or B, Notion sub-services (marketing automation, martech, ai marketing, crm implementation; needs the words in the copy).
+  - One owner page per shared phrase across the six services (AI, research, accessibility, performance, optimisation, change; list in the keyword map, section 9.3), and the RankWeb change so pillar pages win shared phrases over blog posts.
+  - Spam links: disavow file once the referring-domain list is exported.
+  - Keyword data: OpenSEO and OpenRush out of credits (OpenRush 402 again 6 Dec), Ahrefs plan too small, SE Ranking needs sign-in through /mcp. Any one unlocks volumes, Search Console by query and a keyword gap.
+  - /work/ case study titles in US spelling (Modernizing, Digitizing, Optimizing, Democratizing): case study data, for the case study step.
 - Rank Math analyser 6 Dec (74/100), left as they are: noindex (test by design), www canonicalisation (the DNS record above), plugin auto-updates off, links ratio on home (8 external links: the 7 social profiles and WhatsApp), 23 requests (20 scripts, each a block's own file), "12 page titles without the focus keyword" (Rank Math reads the WordPress title, e.g. "Strategy"; every rendered SEO title carries its keyphrase except Reviews).
 
 Service pages (not case studies, blog or counters)
@@ -76,6 +85,9 @@ Tool stack (Notion, parked 3 Dec)
 - FAQ single source: on a page, the FAQ List block and the FAQPage now read the page's RankWeb, FAQ rows (own, approved); the block's saved items are the fallback (`wugweb_faq_rankweb_pairs()` in `inc/seo-engine.php`, `faq-list/render.php`). Edit questions in RankWeb, FAQ only. 18 pages checked before and after: markup and schema identical. Backup `~/postfix-20261203/theme-pre-faqsource-20261206.tgz`.
 
 - Design tokens, one source (6 Dec): the SCF Design System override used to print hard-coded fallbacks on every page and in the editor, beating Styles (blue #2167e9 against theme.json #2368D7, button corners fixed at 8px). It now prints only values actually saved on that page; the page is Inactive and empty, so theme.json and Appearance > Editor > Styles control colours, font and button corners. Blue on the site is now #2368D7. Backup `~/postfix-20261203/theme-pre-tenantcss-20261206.tgz`.
+
+- Focus keyphrases (wugweb-seo, 6 Dec; Search Console unavailable, OpenRush 402): Impact "impact" → "our work for society" (page wording; Impact is a by-name page, not a search target; score 35 → 72); Reviews "wugweb reviews" → "reviews of wugweb" (by-name intent, already in the title; 24 → 68). InsightWeb synced (owner rows for pages 55 and 56). Old values `~/postfix-20261203/focus-kw-55-56.20261206-pre.txt`.
+- Alt text for icons and logos (wugweb-kits, 6 Dec): audit found every image correct already (logo wall "Name logo"; client logo in the case study brief, tool and platform chips alt="" because the name sits beside; sector icons aria-hidden). Only the logo wall earns a field: Client details > "Logo alt text" (`wugweb_wall_logo_alt`), empty keeps "Name logo". Decorative icons get no field, so nothing is read twice. Backup `~/postfix-20261203/theme-pre-logoalt-20261206.tgz`.
 
 ## Deferred by the owner
 
