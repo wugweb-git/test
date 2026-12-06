@@ -6,9 +6,9 @@
   "title": "Announcement bar",
   "category": "wugweb-layout",
   "icon": "megaphone",
-  "description": "A thin strip fixed to the bottom on phones and tablets, shown after scrolling; hidden on desktop and blog pages. For a launch, event or offer. Off until switched on; can be dismissed; optional start and end date.",
+  "description": "One-line promo with a link. Layout strip: thin bar fixed to the bottom on phones and tablets after scrolling, hidden on desktop and blog pages. Layout inline: the same line in the content, for use between blog sections.",
   "keywords": ["announcement", "banner", "top bar", "sale", "notice"],
-  "supports": { "html": false, "autoRegister": true, "anchor": true },
+  "supports": { "html": false, "autoRegister": true, "anchor": true, "spacing": { "margin": true } },
   "attributes": {
     "enabled": { "type": "boolean", "default": false },
     "message": { "type": "string", "default": "" },
@@ -16,7 +16,8 @@
     "linkUrl": { "type": "string", "default": "" },
     "startDate": { "type": "string", "default": "" },
     "endDate": { "type": "string", "default": "" },
-    "dismissible": { "type": "boolean", "default": true }
+    "dismissible": { "type": "boolean", "default": true },
+    "layout": { "type": "string", "enum": ["strip", "inline"], "default": "strip" }
   },
   "render": "file:./render.php",
   "style": "file:./style.css",

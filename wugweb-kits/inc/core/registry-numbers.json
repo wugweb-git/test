@@ -55,7 +55,8 @@
   "wugweb/service-related-work": "B-53",
   "wugweb/service-stack": "B-54",
   "wugweb/service-tags": "B-55",
-  "wugweb/toolkit-grid": "B-56"
+  "wugweb/toolkit-grid": "B-56",
+  "wugweb/announcement-bar": "B-57"
  },
  "patterns": {
   "wugweb-kits/about-culture": "P-01",
@@ -111,6 +112,7 @@
   "wugweb-kits/values-list": "P-51",
   "wugweb-kits/work-index": "P-52",
   "wugweb-kits/card-impact": "P-53",
-  "wugweb-kits/card-impact-expanded": "P-54"
+  "wugweb-kits/card-impact-expanded": "P-54",
+  "wugweb-kits/announcement-inline": "P-55"
  }
 }
