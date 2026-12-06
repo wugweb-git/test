@@ -69,6 +69,8 @@ foreach ($media as $md) {
   $k = $key($md['alt'] !== '' ? $md['alt'] : ($md['sec'] ?? ''));
   $hit = -1; foreach ($secs as $i => $sec) { if ($key($sec['title']) === $k) { $hit = $i; break; } }
   if ($hit < 0 && $k === 'outcome' && $secs) $hit = count($secs) - 1;
+  // An image placed under a claim heading (no section keyword) stays in that chapter, as in layout v2.
+  if ($hit < 0 && !empty($md['sec']) && $key($md['sec']) === strtolower($md['sec'])) { foreach ($secs as $i => $sec) { if ($sec['title'] === $md['sec']) { $hit = $i; break; } } }
   if ($hit < 0) { $closing[] = $md; continue; }
   $by[$hit][] = $md;
 }
