@@ -196,6 +196,10 @@ function wugweb_r2_img_dims() {
         $f = dirname(__DIR__) . '/img-dims.json';
         $m = is_readable($f) ? json_decode((string) file_get_contents($f), true) : array();
         if (!is_array($m)) { $m = array(); }
+        // img-dims.json is generated and not edited; sizes measured by hand (sips, 6 Dec 2026) live in img-dims-extra.json.
+        $x = dirname(__DIR__) . '/img-dims-extra.json';
+        $e = is_readable($x) ? json_decode((string) file_get_contents($x), true) : null;
+        if (is_array($e)) { $m += $e; }
     }
     return $m;
 }

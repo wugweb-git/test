@@ -84,6 +84,11 @@ add_action('wp_head', function () {
         if (!preg_match('#<meta[^>]+name=["\']twitter:image["\']#i', $h)) { $add .= '<meta name="twitter:image" content="' . esc_url($img) . '" />' . "\n"; }
         if (!preg_match('#<meta[^>]+name=["\']twitter:card["\']#i', $h)) { $add .= '<meta name="twitter:card" content="summary_large_image" />' . "\n"; }
         $h .= $add;
+        // X (Twitter) gets the same alt text as the share image: copy og:image:alt to twitter:image:alt where missing.
+        if (preg_match('#<meta[^>]+name=["\']twitter:image["\']#i', $h) && !preg_match('#<meta[^>]+name=["\']twitter:image:alt["\']#i', $h)
+            && preg_match('#<meta[^>]+property=["\']og:image:alt["\'][^>]+content=["\']([^"\']*)["\']#i', $h, $ia) && $ia[1] !== '') {
+            $h .= '<meta name="twitter:image:alt" content="' . $ia[1] . '" />' . "\n"; // already escaped in the og:image:alt tag
+        }
     }
     if (wugweb_seo_origin() === '') { echo $h; return; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- head markup already built and escaped by Rank Math / this file
     // Rank Math drops the canonical on noindex pages (the whole test host): emit the production one so each page has exactly one.

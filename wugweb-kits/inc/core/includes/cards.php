@@ -103,7 +103,7 @@ function wugweb_work_card_html(array $c, $li_attrs = 'data-reveal') {
     if (!empty($c['index'])) : /* /work/ index card: media, then client, title and discipline in .work-content */ ?>
 <li <?php echo $li_attrs; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>><a href="<?php echo esc_url($c['url']); ?>">
       <?php if ($is_video) : ?><video aria-hidden="true" muted loop playsinline preload="none" data-src="<?php echo esc_url($media); ?>"></video>
-      <?php elseif ($media) : ?><img src="<?php echo esc_url($media); ?>" alt="<?php echo esc_attr($c['title']); ?>" loading="lazy" decoding="async">
+      <?php elseif ($media) : $mk = function_exists('wugweb_r2_key_from_url') ? wugweb_r2_key_from_url($media) : ''; if ($mk === '') { $mk = ltrim(rawurldecode((string) wp_parse_url(strtok($media, '?#'), PHP_URL_PATH)), '/'); } $md = function_exists('wugweb_r2_img_dims') ? wugweb_r2_img_dims() : array(); ?><img src="<?php echo esc_url($media); ?>" alt="<?php echo esc_attr($c['title']); ?>"<?php if (!empty($md[$mk][0]) && !empty($md[$mk][1])) { echo ' width="' . (int) $md[$mk][0] . '" height="' . (int) $md[$mk][1] . '"'; } ?> loading="lazy" decoding="async">
       <?php else : ?><span class="wugweb-ph" style="--ph-ar:16/10;border-radius:0" aria-hidden="true"></span><?php endif; ?>
       <div class="work-content"><p class="work-client"><?php echo esc_html($c['client']); ?></p><h3><?php echo esc_html($c['title']); ?></h3><span class="work-category"><?php echo esc_html($c['category'] ?? ''); ?></span></div>
     </a></li>
