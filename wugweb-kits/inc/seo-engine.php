@@ -157,8 +157,24 @@ function wugweb_seo_faq_items($post) {
     if (function_exists('wugweb_faq_field_items') && in_array($post->post_type, array('post', 'case_study'), true) && false === strpos((string) $post->post_content, 'wugweb/faq-list')) {
         $o = array_merge($o, wugweb_faq_field_items($post->ID));
     }
+    // No FAQ block or service data on the page (Subscription, Refund: core Details): the questions kept in RankWeb's FAQ
+    // box, which hold the same text the page shows (copied 6 Dec 2026).
+    if (!$o && function_exists('rankweb_faq_items')) {
+        foreach (rankweb_faq_items('post', $post->ID) as $r) {
+            if (($r['auto'] ?? '') !== '' || ($r['status'] ?? '') !== 'approved') continue;
+            $q = trim(wp_strip_all_tags((string) ($r['q'] ?? ''))); $a = trim(wp_strip_all_tags((string) ($r['a'] ?? '')));
+            if ($q !== '' && $a !== '') $o[] = array($q, $a);
+        }
+    }
     return $o;
 }
+
+/*
+ * FAQs (owner, 6 Dec 2026): RankWeb's FAQ box keeps every page's questions, Rank Math's graph carries the FAQPage
+ * (through rank_math/json_ld above), and the page shows only the theme's own FAQ section. RankWeb's own accordion stays
+ * off; it has no "keep the questions, print nothing" mode, so this filter is how a theme turns it off.
+ */
+add_filter('rankweb_faq_show_here', '__return_false');
 /** Main image as ImageObject with Wugweb credit (no license URLs). */
 function wugweb_seo_image($url) { return array('@type' => 'ImageObject', 'url' => $url, 'creator' => array('@type' => 'Organization', 'name' => 'Wugweb'), 'creditText' => 'Wugweb', 'copyrightNotice' => '© Wugweb'); }
 /** R2 mp4 videos in a case study body. VideoObject needs a thumbnail: only videos with a real poster file (post meta wugweb_cs_video_poster, one per video in order) qualify. */
