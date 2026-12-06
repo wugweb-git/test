@@ -9,7 +9,9 @@ Since then (7 December):
 - 47 case studies are published now, up from 44.
 - Eight have no body at all: 449, 450, 460, 464, 466, 468, 473, 475. Bodyshop (460) and PVR (450) are on template 5, Showcase, and show only the hero and related studies (left as it is, owner 7 December).
 - Body drafts for TheBizGift, MusicLinkd, iKan and RAK SME wait on owner answers (`case-study-drafts/*-body-v2.md`, questions in `docs/pending.md`).
-- Everything else below has not been rechecked.
+- Rechecked on the live pages, 7 December: still open on 476 (Cartier text), 479 ("learer"), 483 and 485 ("Sensei"), 470 ("June 2021" against Year 2024) and 464 (garbled Team and Timeline fields). Fixed: the stray markdown link in 485. TheBizGift (467) now has an About section (592 words). 454, 455 and 457 still have no About section; 455 and 457 have no Results; 463 has no Impact.
+- Still true: no case study has a featured image set (0 of 47), and dates are import dates (2023-01-01, 2023-06-15, 2024-06-15).
+- Not rechecked: outcomes, tone, client permissions and duplicated template text.
 
 ## 1. Complete or pending
 
