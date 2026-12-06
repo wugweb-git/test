@@ -1,13 +1,22 @@
-/* Announcement bar (owner, 6 Dec 2026): the same yellow bar as before, moved from the top to the very bottom,
-   text left aligned. Mobile variant: fixed to the bottom below 1200px, slides in when the reader scrolls.
-   Hidden at 1200px and up. Shows on any page that carries it, blog and case studies included. */
-.wugweb-announcement{position:fixed;left:0;right:0;bottom:var(--ann-bottom,0px);z-index:var(--layer-toast,60);display:flex;align-items:center;justify-content:flex-start;gap:var(--gap-3);min-height:44px;padding:var(--gap-2) var(--gap-10) calc(var(--gap-2) + env(safe-area-inset-bottom,0px)) var(--gap-4);line-height:1.35;text-align:left;transform:translateY(calc(100% + var(--ann-bottom,0px)));visibility:hidden;transition:transform var(--duration-normal,.3s) var(--easing-out,ease-out),visibility 0s linear var(--duration-normal,.3s)}
-.wugweb-announcement.is-shown{transform:none;visibility:visible;transition:transform var(--duration-normal,.3s) var(--easing-out,ease-out),visibility 0s}
+/* Announcement bar (owner, 6 Dec 2026). Single posts and case studies only; never on listing pages.
+   Desktop (1200px and up): the yellow bar sits in its place in the content.
+   Below 1200px: the same bar rides the very bottom of the screen while the reader is in its part of the page:
+   it slides up when its place comes into view and slides away once its section has scrolled out. Left aligned. */
+.wugweb-announcement-slot[hidden]{display:none}
+.wugweb-announcement{display:flex;align-items:center;justify-content:flex-start;gap:var(--gap-3);min-height:44px;padding:var(--gap-2) var(--gap-10) var(--gap-2) var(--gap-4);line-height:1.35;text-align:left;position:relative}
 .wugweb-announcement[hidden]{display:none}
 .wugweb-announcement .ann-text{margin:0;color:inherit}
 .wugweb-announcement .ann-link{color:inherit;font-weight:var(--font-weight-semibold);text-decoration:underline;text-underline-offset:3px}
 .wugweb-announcement .ann-close{position:absolute;right:var(--gap-2);top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:var(--radius-full);background:transparent;color:inherit;cursor:pointer}
 .wugweb-announcement .ann-close:hover{background:color-mix(in srgb,var(--neutral-10) 10%,transparent)}
 .wugweb-announcement :is(.ann-close,.ann-link):focus-visible{outline:2px solid var(--neutral-10);outline-offset:2px}
-@media (min-width:1200px){.wugweb-announcement{display:none}}
-@media (prefers-reduced-motion:reduce){.wugweb-announcement,.wugweb-announcement.is-shown{transition:none}}
+
+/* Desktop: in place. */
+@media (min-width:1200px){
+  .wugweb-announcement-slot{margin-block:var(--gap-6)}
+  .wugweb-announcement{border-radius:var(--radius-sm)}
+}
+/* Mobile and tablet: the bar is moved to <body> by view.js and rides the bottom. The slot keeps no space. */
+.wugweb-announcement.is-floating{position:fixed;left:0;right:0;bottom:var(--ann-bottom,0px);z-index:var(--layer-toast,60);padding-bottom:calc(var(--gap-2) + env(safe-area-inset-bottom,0px));transform:translateY(calc(100% + var(--ann-bottom,0px)));visibility:hidden;transition:transform var(--duration-normal,.3s) var(--easing-out,ease-out),visibility 0s linear var(--duration-normal,.3s)}
+.wugweb-announcement.is-floating.is-shown{transform:none;visibility:visible;transition:transform var(--duration-normal,.3s) var(--easing-out,ease-out),visibility 0s}
+@media (prefers-reduced-motion:reduce){.wugweb-announcement.is-floating,.wugweb-announcement.is-floating.is-shown{transition:none}}

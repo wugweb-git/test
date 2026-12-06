@@ -6,7 +6,7 @@
   "title": "Announcement bar",
   "category": "wugweb-layout",
   "icon": "megaphone",
-  "description": "The yellow bar: one line of text and a link. Mobile variant: fixed to the bottom, appears when the reader scrolls. Hidden on desktop. Off until switched on; can be dismissed; optional start and end date.",
+  "description": "The yellow bar: one line of text and a link, placed in a post or case study. Desktop: sits in its place. Mobile and tablet: rides the bottom of the screen while the reader is in its part of the page. Single entries only, never listing pages. Off until switched on; can be dismissed; optional start and end date.",
   "keywords": ["announcement", "banner", "top bar", "sale", "notice"],
   "supports": { "html": false, "autoRegister": true, "anchor": true },
   "attributes": {
