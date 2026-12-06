@@ -17,7 +17,8 @@ function wugweb_master_taxonomies() {
 		'country'       => 'Countries',
 		'discipline'    => 'Discipline',
 		'tool'          => 'Tool Stack',
-		'service_group' => 'Service Sub-Groups',
+		'services'      => 'Services',
+		'atomic_service' => 'Atomic services',
 		'platform'      => 'Platforms',
 		'project_type'  => 'Project Types',
 	);

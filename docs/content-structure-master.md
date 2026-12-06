@@ -49,7 +49,7 @@ See `docs/pending.md`.
 
 ## 6. SCF holds the structure (audited 2026-12-01)
 
-- `acf-json/` defines the `case_study` type, nine taxonomies and six field groups plus FAQ and Page groups. Every type, taxonomy and field has a description or instruction text, and every taxonomy carries the full label set.
+- `acf-json/` defines the `case_study` type, ten taxonomies (Atomic services added 7 Dec: 23 service groups with 90 atomic services under them) and a field group per taxonomy plus FAQ and Page groups. Every type, taxonomy and field has a description or instruction text, and every taxonomy carries the full label set.
 - Each custom taxonomy lists `post`, `case_study` and `page` in `object_type`, so SCF alone attaches them. `master-menu.php` no longer registers, labels or attaches custom taxonomies; it keeps only the grouped Taxonomy menu and attaches the two core taxonomies (`category`, `post_tag`) to case studies and pages. Each taxonomy JSON has `show_in_menu: false`.
 - FAQ: field `wugweb_faq` (repeater, rows `q` and `a`, max 12) on posts and case studies. `inc/faq-field.php` renders it with the FAQ block after the content, and `wugweb_seo_faq_items()` feeds the same rows into FAQPage schema. Skipped when the content already holds an FAQ block. Pages keep using the FAQ block.
 - Field groups also cover the meta the theme already reads (cover, disciplines, related cases, video posters, author, read time, hero path). Meta key names are unchanged.
