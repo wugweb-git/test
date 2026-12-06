@@ -127,6 +127,7 @@
 
 /* Mosaic layout owned by the theme (it used to come from GenerateBlocks' generated CSS, so it vanished whenever that plugin was off). Featured: card left, list right. Picks: ruled rows left, big card right. One column below 1100px. */
 .wugweb-blog-index :is(.featured-grid,.picks-grid){display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap-10);align-items:start}
+.wugweb-blog-index :is(.featured-grid,.picks-grid)>*{margin-block:0} /* core Group's flow spacing would push the second column down */
 @media (min-width:1024px){
   .wugweb-blog-index .featured-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
   .wugweb-blog-index .picks-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}

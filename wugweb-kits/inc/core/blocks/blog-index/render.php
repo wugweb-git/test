@@ -1,5 +1,5 @@
 <?php
-/** Blog Index — toolbar (chips + search), the GenerateBlocks mosaic of card variants, then the main grid with Load more. */
+/** Blog Index — toolbar (chips + search), the mosaic of card variants, then the main grid with Load more. */
 defined('ABSPATH') || exit;
 require_once dirname(__DIR__) . '/blog-cards/data.php';
 $D = wugweb_blog_showcase(); if (!$D) { return; }

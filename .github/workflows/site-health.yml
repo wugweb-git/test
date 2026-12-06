@@ -19,7 +19,7 @@ jobs:
       - name: Pages return 200
         run: |
           fail=0
-          for p in / /about/ /services/ /services/strategy/ /services/brand/ /services/experience/ /services/engineering/ /services/growth/ /services/operations/ /our-work/ /blog/ /faq/ /contact-us/ /industries/ /impact/ /reviews/ /subscription/ /sitemap/ /privacy-policy/ /terms-of-use/ /refund-policy/ /cookie-policy/; do
+          for p in / /about/ /services/ /services/strategy/ /services/brand/ /services/experience/ /services/engineering/ /services/growth/ /services/operations/ /work/ /blog/ /faq/ /contact-us/ /industries/ /impact/ /reviews/ /subscription/ /sitemap/ /privacy-policy/ /terms-of-use/ /refund-policy/ /cookie-policy/; do
             code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE$p")
             echo "$code $p"; [ "$code" = 200 ] || fail=1
           done
@@ -31,7 +31,7 @@ jobs:
           fail=0
           h1() { curl -s "$BASE$1" | grep -o '<h1[ >]' | wc -l; }
           h2() { curl -s "$BASE$1" | grep -o '<h2[ >]' | wc -l; }
-          for p in / /about/ /services/ /our-work/ /blog/ /faq/ /contact-us/ /industries/ /impact/ /reviews/ /subscription/; do
+          for p in / /about/ /services/ /work/ /blog/ /faq/ /contact-us/ /industries/ /impact/ /reviews/ /subscription/; do
             n=$(h1 $p); echo "h1=$n $p"; [ "$n" = 1 ] || fail=1
           done
           # minimum h2 counts from Sanity: privacy 8, refund 7, terms 31, cookie 10
@@ -51,7 +51,7 @@ jobs:
         continue-on-error: true
         run: |
           fail=0
-          for p in / /about/ /services/ /our-work/ /blog/; do
+          for p in / /about/ /services/ /work/ /blog/; do
             curl -s "$BASE$p" | grep -oE '(src|poster)="https?://[^"]+\.(jpg|jpeg|png|webp|svg|mp4|webm)"' | sed -E 's/^[a-z]+="//; s/"$//' | sort -u
           done | sort -u | while read -r u; do
             code=$(curl -s -o /dev/null -I -w '%{http_code}' "$u"); [ "$code" = 200 ] || echo "BROKEN $code $u"

@@ -1,5 +1,5 @@
 <?php
-/** Blog Cards slot: renders one piece of the blog mosaic. Layout (columns per breakpoint) lives in the GenerateBlocks wrappers of patterns/blog-mosaic.php. */
+/** Blog Cards slot: renders one piece of the blog mosaic. Layout (columns per breakpoint) is the Group grids of patterns/blog-mosaic.php, styled in blog-index/style.css. */
 defined('ABSPATH') || exit;
 require_once __DIR__ . '/data.php';
 $D = wugweb_blog_showcase(); if (!$D) { return; }
