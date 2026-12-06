@@ -90,7 +90,7 @@ Tool stack (Notion, parked 3 Dec)
 - Impact page rebuilt to the UAT order with impact cards (P-53, P-54; `styles/cards/card-impact*.json`, `assets/css/card-states.css`). The December 2025 community dogs campaign is NOT Animal Writes; directory 10,000+ settled.
 - British spelling on term names (Performance Optimisation renamed 6 Dec; slugs unchanged). Tobacco industry term deleted (backup `~/postfix-20261203/term-140-tobacco.json`).
 - Amplitude stays in the theme, not GTM: sends with consent, nothing without.
-- Wugweb Registry stays open: new blocks and patterns take the next number, never reused. B-57 is the announcement bar; P-55 was used briefly and retired; landing patterns take P-56 to P-65 (Subscription, commit 09c5ae3). Next free: B-58, P-66.
+- Wugweb Registry stays open: new blocks and patterns take the next number, never reused. B-57 is the announcement bar; P-55 was used briefly and retired; landing patterns take P-56 to P-65 (Subscription, commit 09c5ae3). Next free: B-59, P-66 (B-58 is the Also published on strip, 7 Dec).
 - Tracking: Tag Manager reconnected in Site Kit (account wugweb, container GTM-KV9JWXZ); gtm.js loads on test. GA4 (wugweb.com property) key events: generate_lead, contact_whatsapp, contact_email starred. RankWeb "Let trackers wait" stays off (`RANKWEB_YIELD_TRACKERS` 0); fbq fix logged in Kits `plugins/rankweb/PENDING.md`.
 - PHP error page on test replaced with a Wugweb one (source `dropins/php-error.php`; old copy `~/postfix-20261203/php-error.20261206-pre-wugweb.php`).
 - Subscription FAQ "client portal": it exists (a custom URL the team uses for subscription tickets); line stays as it is (owner, 6 Dec).

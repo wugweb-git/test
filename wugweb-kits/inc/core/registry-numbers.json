@@ -56,7 +56,8 @@
   "wugweb/service-stack": "B-54",
   "wugweb/service-tags": "B-55",
   "wugweb/toolkit-grid": "B-56",
-  "wugweb/announcement-bar": "B-57"
+  "wugweb/announcement-bar": "B-57",
+  "wugweb/published-at": "B-58"
  },
  "patterns": {
   "wugweb-kits/about-culture": "P-01",

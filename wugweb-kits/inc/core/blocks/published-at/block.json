@@ -1,0 +1,34 @@
+{
+  "apiVersion": 3,
+  "name": "wugweb/published-at",
+  "version": "1.0.0",
+  "title": "Also Published On",
+  "category": "wugweb-blog-work",
+  "supports": {
+    "html": false,
+    "autoRegister": true,
+    "anchor": true,
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "render": "file:./render.php",
+  "style": "file:./style.css",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "Also published on"
+    }
+  },
+  "icon": "share-alt2",
+  "description": "Links to the same article or case study on Medium, Behance and Dribbble, from the post's Also published on fields. Shows nothing when no link is set.",
+  "textdomain": "wugweb-kits",
+  "keywords": [
+    "medium",
+    "behance",
+    "dribbble",
+    "published",
+    "syndication"
+  ]
+}

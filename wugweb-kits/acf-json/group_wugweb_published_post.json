@@ -1,0 +1,46 @@
+{
+    "key": "group_wugweb_published_post",
+    "title": "Also published on",
+    "fields": [
+        {
+            "key": "field_wugweb_pub_medium_post",
+            "label": "Medium URL",
+            "name": "wugweb_pub_medium",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placeholder": "https:\/\/medium.com\/@vedanshu\/...",
+            "allow_in_bindings": false,
+            "default_value": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "post"
+            }
+        ]
+    ],
+    "menu_order": 20,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [],
+    "active": true,
+    "description": "Links to the same piece on other platforms. Each filled link shows as a tile in the \"Also published on\" strip after the content.",
+    "show_in_rest": 0,
+    "display_title": "",
+    "enable_acf_abilities": true,
+    "ai_description": "",
+    "modified": 1796591718
+}
