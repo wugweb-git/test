@@ -45,6 +45,10 @@ Blog posts (audit 29 Nov, all 103 read in full; nothing changed since; full repo
 - 54 complete, 27 minor fixes (for example 110 title backslashes, 123 literal `$0`, 192 missing agency name), 22 major: 15 to rewrite or remove (124, 200, 185, 168, 160, 162, 143, 159, 186, 164, 135, 166, 191, 182, 196; 166 is a reputational risk), 7 off-topic or stale to keep or cut (188, 189, 190, 194, 193, 197, 208). Topic overlaps: 198, 202 and 203 share template text.
 - Your call: keep, merge, rewrite or delete for each; Claude can propose one per post on request. Metadata scores in `GitHub/blog_audit.csv`.
 
+Audit reports (findings only, recovered 7 Dec from the session replies)
+- Case studies, 29 Nov: `docs/case-study-audit-2026-11-29.md` (26 complete, 8 small fixes, 4 partial, 6 stubs; client permission for LinkedIn, Axis Bank, Kia, Cartier and Philip Morris to confirm).
+- Service pages, 2 Dec: `docs/service-pages-audit-2026-12-02.md` (duplicate CTA, Growth with 2 case studies, off-topic blog teasers and /services clean-up not rechecked since).
+
 Tool stack (Notion, parked 3 Dec)
 - Table 10 has 25 rows named "DELETE: …" and the stale Tool_tech stack database (Wugweb HQ / Services) to delete; Adobe and GTag stubs need a decision. Optional: link Capability Area to Table 20 Service Sub-Group.
 
