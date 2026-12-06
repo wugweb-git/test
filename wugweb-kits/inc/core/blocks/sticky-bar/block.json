@@ -7,17 +7,71 @@
   "category": "wugweb-layout",
   "icon": "megaphone",
   "description": "A one-line message and button pinned to the bottom of the screen on phones. Slides away while scrolling down, returns when scrolling up, and the reader can close it. Off until switched on.",
-  "keywords": ["sticky", "bottom bar", "mobile", "cta", "sale"],
-  "supports": { "html": false, "autoRegister": true, "anchor": true },
+  "keywords": [
+    "sticky",
+    "bottom bar",
+    "mobile",
+    "cta",
+    "sale"
+  ],
+  "supports": {
+    "html": false,
+    "autoRegister": true,
+    "anchor": true,
+    "color": {
+      "background": true,
+      "text": true,
+      "link": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontFamily": true
+    },
+    "spacing": {
+      "padding": true
+    },
+    "__experimentalBorder": {
+      "radius": true,
+      "color": true,
+      "style": true,
+      "width": true
+    },
+    "shadow": true
+  },
   "attributes": {
-    "enabled": { "type": "boolean", "default": false },
-    "postsOnly": { "type": "boolean", "default": true },
-    "message": { "type": "string", "default": "" },
-    "buttonLabel": { "type": "string", "default": "" },
-    "buttonUrl": { "type": "string", "default": "" },
-    "startDate": { "type": "string", "default": "" },
-    "endDate": { "type": "string", "default": "" },
-    "showAfter": { "type": "integer", "default": 400 }
+    "enabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "postsOnly": {
+      "type": "boolean",
+      "default": true
+    },
+    "message": {
+      "type": "string",
+      "default": ""
+    },
+    "buttonLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "buttonUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "startDate": {
+      "type": "string",
+      "default": ""
+    },
+    "endDate": {
+      "type": "string",
+      "default": ""
+    },
+    "showAfter": {
+      "type": "integer",
+      "default": 400
+    }
   },
   "render": "file:./render.php",
   "style": "file:./style.css",

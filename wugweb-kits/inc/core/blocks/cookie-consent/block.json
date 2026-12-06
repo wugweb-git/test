@@ -9,7 +9,28 @@
   "supports": {
     "html": false,
     "multiple": false,
-    "inserter": true
+    "inserter": true,
+    "color": {
+      "background": true,
+      "text": true,
+      "link": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontFamily": true
+    },
+    "spacing": {
+      "padding": true
+    },
+    "__experimentalBorder": {
+      "radius": true,
+      "color": true,
+      "style": true,
+      "width": true
+    },
+    "shadow": true,
+    "autoRegister": true
   },
   "render": "file:./render.php",
   "style": "file:./style.css",
