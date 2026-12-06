@@ -8,11 +8,9 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 Decisions
 - Contact-submit change (from `main`, on test since 1 Dec): keep or drop.
 - Contact pages: Request quote plus Contact, or one page (UAT contact-v2 redirects to contact-us since 11 Aug 2026).
-- Subscription FAQ "How do we submit requests?" answers "Through your Wugweb workspace/client portal." (`subscription-page/render.php` line 749). Copied from the Astro site (`wugweb_site` `src/pages/footer/subscription.astro`, July 2026), where "client portal" is the name of an animated request-queue mock in the hero, not a product. No portal found in any repo. Owner: name the real channel (email, Notion, Slack...) or confirm a portal.
 - Contact budget is in dollars only: add INR?
 - SCF FAQ field group (blog posts and case studies, no FAQs there by owner's call): remove on a yes. `inc/faq-field.php` on the server is not loaded and not in the repo.
 - Blog index and related-posts grids use the older one-column rule up to 1023px: bound them like the home teaser, or leave.
-- Sanity case study field `platform` ("Platforms the work ships on (iOS, Android, web, desktop)", synced from Notion) has no home on test: test's Platform taxonomy means where an article appears (Medium, Substack, LinkedIn). Skip it, or add a case-study taxonomy such as "Delivery format" (Web, iOS, Android, Desktop).
 - Optional: alt-text fields for icons and logos (not in SCF; the theme does not print them).
 
 Impact page (55)
@@ -25,7 +23,7 @@ SEO
 - Rank Math analyser 6 Dec (74/100), left as they are: noindex (test by design), www canonicalisation (the DNS record above), plugin auto-updates off, links ratio on home (8 external links: the 7 social profiles and WhatsApp), 23 requests (20 scripts, each a block's own file), "12 page titles without the focus keyword" (Rank Math reads the WordPress title, e.g. "Strategy"; every rendered SEO title carries its keyphrase except Reviews).
 
 Service pages (not case studies, blog or counters)
-- Growth: industries strip shows one sector (Consumer & Retail, Fashion & Lifestyle), and the "Trusted by leading brands" logo strip is missing. Both read the Sectors, Industries and Clients ticked on the page, else Growth's case studies. Fix: tick them on the Growth page (needs the owner's list and a yes for the taxonomy ticks). Operations shows 11 sectors, Engineering 15.
+- Growth: industries strip shows one sector (Consumer & Retail, Fashion & Lifestyle), and the "Trusted by leading brands" logo strip is missing. Both read the Sectors, Industries and Clients ticked on the page, else Growth's case studies; only one case study maps to Growth (447, EekenLife, Consumer & Retail). Fix: tick them on the Growth page (needs the owner's list and a yes for the taxonomy ticks). Operations shows 11 sectors, Engineering 15.
 
 Tool stack (Notion, parked 3 Dec)
 - Table 10 has 25 rows named "DELETE: …" and the stale Tool_tech stack database (Wugweb HQ / Services) to delete; Adobe and GTag stubs need a decision. Optional: link Capability Area to Table 20 Service Sub-Group.
@@ -66,6 +64,8 @@ Tool stack (Notion, parked 3 Dec)
 - Wugweb Registry stays open: new blocks and patterns take the next number, never reused. B-57 is the announcement bar; P-55 was used briefly and retired; landing patterns from another session take P-56 to P-65 (uncommitted in this checkout on 6 Dec). Next free: B-58, P-66.
 - Tracking: Tag Manager reconnected in Site Kit (account wugweb, container GTM-KV9JWXZ); gtm.js loads on test. GA4 (wugweb.com property) key events: generate_lead, contact_whatsapp, contact_email starred. RankWeb "Let trackers wait" stays off (`RANKWEB_YIELD_TRACKERS` 0); fbq fix logged in Kits `plugins/rankweb/PENDING.md`.
 - PHP error page on test replaced with a Wugweb one (source `dropins/php-error.php`; old copy `~/postfix-20261203/php-error.20261206-pre-wugweb.php`).
+- Subscription FAQ "client portal": it exists (a custom URL the team uses for subscription tickets); line stays as it is (owner, 6 Dec).
+- Sanity case study `platform` field: skipped (owner, 6 Dec).
 - FAQ page timelines kept: "4 to 8 weeks" (brand) and "8 to 16 weeks" (web) are the live wugweb.com FAQ wording (`wugweb_site` `src/pages/faq.astro`); Claude's call on the owner's word, 6 Dec.
 - SEO: home description 146 characters; `twitter:image:alt` on every page (copied from `og:image:alt`, `inc/seo-engine.php`); /work/ cards all carry width and height (measured sizes in `inc/core/img-dims-extra.json`); LiteSpeed CSS and JS minify on (combine off).
 - Phone messages on one screen (375 x 812): thank-you, contact error and 404 each end inside the screen (`form-status/style.css`, `page-hero/style.css`, 0.9.264).
