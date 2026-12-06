@@ -3,7 +3,9 @@
    Below 1200px: the same bar rides the very bottom of the screen while the reader is in its part of the page:
    it slides up when its place comes into view and slides away once its section has scrolled out. Left aligned. */
 .wugweb-announcement-slot[hidden]{display:none}
-.wugweb-announcement{display:flex;align-items:center;justify-content:flex-start;gap:var(--gap-3);min-height:44px;padding:var(--gap-2) var(--gap-10) var(--gap-2) var(--gap-4);line-height:1.35;text-align:left;position:relative}
+/* Looks (padding, line height, corners) sit in :where() so values set in Appearance > Editor > Styles win. Behaviour states stay here. */
+.wugweb-announcement{display:flex;align-items:center;justify-content:flex-start;gap:var(--gap-3);min-height:44px;text-align:left;position:relative}
+:where(.wugweb-announcement){padding:var(--gap-2) var(--gap-10) var(--gap-2) var(--gap-4);line-height:1.35}
 .wugweb-announcement[hidden]{display:none}
 .wugweb-announcement .ann-text{margin:0;color:inherit}
 .wugweb-announcement .ann-link{color:inherit;font-weight:var(--font-weight-semibold);text-decoration:underline;text-underline-offset:3px}
@@ -14,7 +16,7 @@
 /* Desktop: in place. */
 @media (min-width:1200px){
   .wugweb-announcement-slot{margin-block:var(--gap-6)}
-  .wugweb-announcement{border-radius:var(--radius-sm)}
+  :where(.wugweb-announcement){border-radius:var(--radius-sm)}
 }
 /* Mobile and tablet: the bar is moved to <body> by view.js and rides the bottom. The slot keeps no space. */
 .wugweb-announcement.is-floating{position:fixed;left:0;right:0;bottom:var(--ann-bottom,0px);z-index:var(--layer-toast,60);padding-bottom:calc(var(--gap-2) + env(safe-area-inset-bottom,0px));transform:translateY(calc(100% + var(--ann-bottom,0px)));visibility:hidden;transition:transform var(--duration-normal,.3s) var(--easing-out,ease-out),visibility 0s linear var(--duration-normal,.3s)}

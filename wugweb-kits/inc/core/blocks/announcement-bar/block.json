@@ -7,16 +7,67 @@
   "category": "wugweb-layout",
   "icon": "megaphone",
   "description": "The yellow bar: one line of text and a link, placed in a post or case study. Desktop: sits in its place. Mobile and tablet: rides the bottom of the screen while the reader is in its part of the page. Single entries only, never listing pages. Off until switched on; can be dismissed; optional start and end date.",
-  "keywords": ["announcement", "banner", "top bar", "sale", "notice"],
-  "supports": { "html": false, "autoRegister": true, "anchor": true },
+  "keywords": [
+    "announcement",
+    "banner",
+    "top bar",
+    "sale",
+    "notice"
+  ],
+  "supports": {
+    "html": false,
+    "autoRegister": true,
+    "anchor": true,
+    "color": {
+      "background": true,
+      "text": true,
+      "link": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontFamily": true
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true
+    },
+    "__experimentalBorder": {
+      "radius": true,
+      "color": true,
+      "style": true,
+      "width": true
+    }
+  },
   "attributes": {
-    "enabled": { "type": "boolean", "default": false },
-    "message": { "type": "string", "default": "" },
-    "linkLabel": { "type": "string", "default": "" },
-    "linkUrl": { "type": "string", "default": "" },
-    "startDate": { "type": "string", "default": "" },
-    "endDate": { "type": "string", "default": "" },
-    "dismissible": { "type": "boolean", "default": true }
+    "enabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "message": {
+      "type": "string",
+      "default": ""
+    },
+    "linkLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "linkUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "startDate": {
+      "type": "string",
+      "default": ""
+    },
+    "endDate": {
+      "type": "string",
+      "default": ""
+    },
+    "dismissible": {
+      "type": "boolean",
+      "default": true
+    }
   },
   "render": "file:./render.php",
   "style": "file:./style.css",
