@@ -159,11 +159,14 @@ function wugweb_seo_faq_items($post) {
     }
     // No FAQ block or service data on the page (Subscription, Refund: core Details): the questions kept in RankWeb's FAQ
     // box, which hold the same text the page shows (copied 6 Dec 2026).
+    // Only questions the page itself shows: a page whose questions are kept in RankWeb but not shown (Home, owner 6 Dec)
+    // gets no FAQPage, because FAQ schema must match visible text.
     if (!$o && function_exists('rankweb_faq_items')) {
+        $shown = html_entity_decode(wp_strip_all_tags((string) $post->post_content), ENT_QUOTES, 'UTF-8');
         foreach (rankweb_faq_items('post', $post->ID) as $r) {
             if (($r['auto'] ?? '') !== '' || ($r['status'] ?? '') !== 'approved') continue;
             $q = trim(wp_strip_all_tags((string) ($r['q'] ?? ''))); $a = trim(wp_strip_all_tags((string) ($r['a'] ?? '')));
-            if ($q !== '' && $a !== '') $o[] = array($q, $a);
+            if ($q !== '' && $a !== '' && false !== stripos($shown, $q)) $o[] = array($q, $a);
         }
     }
     return $o;

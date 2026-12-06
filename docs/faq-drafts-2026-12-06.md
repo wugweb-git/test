@@ -2,7 +2,7 @@
 
 Every answer is taken from text already on that page (or the page named in brackets). Nothing new is claimed. Each set
 goes in as the theme's FAQ block (heading "Frequently asked questions"), copied to RankWeb, with FAQPage in Rank Math's
-graph. Live on test 6 Dec: Contact, Industries, Impact, Reviews, Privacy, Cookie, Terms. Home and About: drafts only.
+graph. Live on test 6 Dec: Contact, Industries, Impact, Reviews, Privacy, Cookie, Terms. About live 6 Dec. Home: kept in RankWeb only, not on the page and not in the schema.
 
 ## Home (5)
 
