@@ -61,7 +61,7 @@
     "rewrite": {
         "permalink_rewrite": "custom_permalink",
         "slug": "discipline",
-        "with_front": "1",
+        "with_front": "0",
         "rewrite_hierarchical": "0"
     },
     "query_var": "taxonomy_key",
@@ -75,5 +75,5 @@
     "meta_box_sanitize_cb": "",
     "enable_acf_abilities": true,
     "ai_description": "",
-    "modified": 1796112876
+    "modified": 1796595807
 }
