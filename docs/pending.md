@@ -12,7 +12,6 @@ Decisions
 - SCF FAQ field group (blog posts and case studies, no FAQs there by owner's call): remove on a yes. `inc/faq-field.php` on the server is not loaded and not in the repo.
 - Blog index and related-posts grids use the older one-column rule up to 1023px: bound them like the home teaser, or leave.
 - SCF Design System options page (Inactive, empty, no longer printed since 6 Dec): remove its field group and options page, or keep it off.
-- Delete `wp-content/uploads/zz-error-preview.html` on test (a static preview of the PHP error page; Claude's delete is blocked).
 - Career Health Assessment Platform (case study 449): no client is named in its title, text or fields. Name the client and Claude ticks it.
 
 Impact page (55)
@@ -97,6 +96,7 @@ Tool stack (Notion, parked 3 Dec)
 - Also published on strip (`wugweb/published-at`, B-58): logo-only tiles inside the container after the article or case study body; no link, no strip. SCF groups `group_wugweb_published_post` (Medium) and `group_wugweb_published_case` (Behance, Dribbble, Medium); marks from Simple Icons (CC0) in `assets/icons/publish/`. Links filled from the live profiles (medium.com/@vedanshu, behance.net/Wugweb and /vedanshu, dribbble.com/wugweb): 13 posts on Medium; 9 case studies on Behance (TOT Bridal, Metcred, Kia, Bankco, Axis Bank, Adneto website, Gratify, BodyShop, PVR); 4 on Dribbble (IndusNinja, Airtel Xsafe, Airtel Xstream Play, ad:tech and iMedia with the ad:tech 2022 Event Guide shot). Not linked: Lenskart Gold (no post on test), the iMedia Retail Event Guide shot (one link per case study), UI Explorations 2024 and an Instagram post (no case study), older Behance projects with no case study. Commits fe885e5, 15588cc.
 - Platform terms ticked from those links (Medium 255, Behance 173, Dribbble 175) on the same 26 posts and case studies, added to existing terms. Backup `~/wugweb-test-backups/platform-terms-before-20261207.json`.
 - Clients: already mapped on 46 of 47 case studies, grouped under parent companies (for example Airtel above Airtel Xstream Play and Airtel XSafe). 449 has no named client (Needs the owner).
+- `wp-content/uploads/zz-error-preview.html` deleted from test over SSH (owner, 7 Dec); copy in `~/wugweb-test-backups/zz-error-preview.20261207.html`.
 - Server backups this day: `~/wugweb-test-backups/` (templates-parts-20261207b.tgz, global-sections.php.20261207 and .20261207b, section-query-before-20261207.tgz, section-query-default-before-20261207.tgz, published-at-before-20261207.tgz).
 
 ## Done 6 Dec (for reference)
