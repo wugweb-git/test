@@ -1,13 +1,12 @@
 # test.wugweb.com — pending
 
-Updated 2026-12-06, theme 0.9.271 (deployed to test over SSH on 2026-12-06; see Kits `docs/operations/installs.md`).
+Updated 2026-12-06, theme 0.9.272 (deployed to test over SSH on 2026-12-06; see Kits `docs/operations/installs.md`).
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 ## Needs the owner
 
 Decisions
 - Contact-submit change (from `main`, on test since 1 Dec): keep or drop.
-- Contact pages: Request quote plus Contact, or one page (UAT contact-v2 redirects to contact-us since 11 Aug 2026).
 - Contact budget is in dollars only: add INR?
 - SCF FAQ field group (blog posts and case studies, no FAQs there by owner's call): remove on a yes. `inc/faq-field.php` on the server is not loaded and not in the repo.
 - Blog index and related-posts grids use the older one-column rule up to 1023px: bound them like the home teaser, or leave.
@@ -61,7 +60,7 @@ Tool stack (Notion, parked 3 Dec)
 - Impact page rebuilt to the UAT order with impact cards (P-53, P-54; `styles/cards/card-impact*.json`, `assets/css/card-states.css`). The December 2025 community dogs campaign is NOT Animal Writes; directory 10,000+ settled.
 - British spelling on term names (Performance Optimisation renamed 6 Dec; slugs unchanged). Tobacco industry term deleted (backup `~/postfix-20261203/term-140-tobacco.json`).
 - Amplitude stays in the theme, not GTM: sends with consent, nothing without.
-- Wugweb Registry stays open: new blocks and patterns take the next number, never reused. B-57 is the announcement bar; P-55 was used briefly and retired; landing patterns from another session take P-56 to P-65 (uncommitted in this checkout on 6 Dec). Next free: B-58, P-66.
+- Wugweb Registry stays open: new blocks and patterns take the next number, never reused. B-57 is the announcement bar; P-55 was used briefly and retired; landing patterns take P-56 to P-65 (Subscription, commit 09c5ae3). Next free: B-58, P-66.
 - Tracking: Tag Manager reconnected in Site Kit (account wugweb, container GTM-KV9JWXZ); gtm.js loads on test. GA4 (wugweb.com property) key events: generate_lead, contact_whatsapp, contact_email starred. RankWeb "Let trackers wait" stays off (`RANKWEB_YIELD_TRACKERS` 0); fbq fix logged in Kits `plugins/rankweb/PENDING.md`.
 - PHP error page on test replaced with a Wugweb one (source `dropins/php-error.php`; old copy `~/postfix-20261203/php-error.20261206-pre-wugweb.php`).
 - Subscription FAQ "client portal": it exists (a custom URL the team uses for subscription tickets); line stays as it is (owner, 6 Dec).
@@ -70,6 +69,8 @@ Tool stack (Notion, parked 3 Dec)
 - SEO: home description 146 characters; `twitter:image:alt` on every page (copied from `og:image:alt`, `inc/seo-engine.php`); /work/ cards all carry width and height (measured sizes in `inc/core/img-dims-extra.json`); LiteSpeed CSS and JS minify on (combine off).
 - Phone messages on one screen (375 x 812): thank-you, contact error and 404 each end inside the screen (`form-status/style.css`, `page-hero/style.css`, 0.9.264).
 - Announcement bar (B-57, 0.9.265 to 0.9.271): never above the header; out of the header part. Placed inside a single post or case study only, never on pages or listings. Desktop: in its place. Below 1200px: the same yellow bar, left aligned, rides the bottom while the reader is in its section, on top of the sticky CTA bar on posts. Spec `docs/kits_design_system/blocks/announcement.md`. Not placed in any post yet.
+- Contact: one page only. There is no Request quote design: UAT contact-v2 has redirected to contact-us since 11 Aug 2026, and test has one Contact page (53). Item closed 6 Dec.
+- Subscription (57) rebuilt as a landing page to the UAT layout (theme 0.9.272, commit 09c5ae3). Ten section patterns `patterns/landing-*.php` (P-56 to P-65, category "Landing sections"); 13 block styles in `styles/landing/` (Styles > Blocks, states in each one's Additional CSS); capability tabs on core Tabs, scope list on core Accordion. Request queue, work pipeline, filter pills, request pop-up per card (copy approved by the owner 6 Dec), subscription controls preview (labelled preview only), timeline. No industries grid on Subscription (`global-sections.php`). Breakpoints and reduced motion sit in `assets/css/landing-ui.css` because WordPress drops @media from a variation's CSS; script-built selectors wrapped in :is() so RankWeb pruning keeps them. All 486 blocks valid in the editor. Backups `~/aw-backups/test-subscription-ui-20261206/`.
 
 ## Deferred by the owner
 
