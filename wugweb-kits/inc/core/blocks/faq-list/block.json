@@ -54,7 +54,7 @@
     }
   },
   "icon": "editor-help",
-  "description": "Accordion of questions and answers.",
+  "description": "Accordion of questions and answers. On a page, the questions come from RankWeb, FAQ, when that page has any; the items here are the fallback.",
   "viewScript": "file:./view.js",
   "textdomain": "wugweb-kits",
   "keywords": [

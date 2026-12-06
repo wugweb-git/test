@@ -29,11 +29,9 @@ Tool stack (Notion, parked 3 Dec)
 
 ## Claude can do next (say go)
 
-- Tracker check (GTM reconnected 6 Dec): tracker check on test (consent and no consent, thank-you lead, Meta PageView and Lead), then one Fluent Forms test enquiry and one newsletter sign-up (form 3 notifies hello@wugweb.com; confirm the entry keeps the visitor's real IP).
-- SCF read-only checks: open Appearance > Design System once; taxonomy edit screens open from the Taxonomy menu.
+- Fluent Forms test enquiry and one newsletter sign-up (form 3 notifies hello@wugweb.com; confirm the entry keeps the visitor's real IP, and that `wugweb_lead` reaches GA4 as generate_lead). Needs your yes: both submit forms.
 - Share image alt text is the page name ("Home", "About", "Wugweb"): write real alt text after looking at each og image.
-- Mobile speed check, once the PageSpeed quota is back (Rank Math 6 Dec: good on all key metrics).
-- FAQ text: the service pages and the FAQ page still draw their questions from the theme (service data, blocks) while RankWeb holds a copy; make the theme's FAQ block read RankWeb's rows so there is one place to edit.
+- Mobile speed check, once the PageSpeed quota is back (still 429 on 6 Dec; Rank Math 6 Dec: good on all key metrics).
 
 ## Parked by the owner (content and numbers)
 
@@ -71,6 +69,11 @@ Tool stack (Notion, parked 3 Dec)
 - Announcement bar (B-57, 0.9.265 to 0.9.271): never above the header; out of the header part. Placed inside a single post or case study only, never on pages or listings. Desktop: in its place. Below 1200px: the same yellow bar, left aligned, rides the bottom while the reader is in its section, on top of the sticky CTA bar on posts. Spec `docs/kits_design_system/blocks/announcement.md`. Not placed in any post yet.
 - Contact: one page only. There is no Request quote design: UAT contact-v2 has redirected to contact-us since 11 Aug 2026, and test has one Contact page (53). Item closed 6 Dec.
 - Subscription (57) rebuilt as a landing page to the UAT layout (theme 0.9.272, commit 09c5ae3). Ten section patterns `patterns/landing-*.php` (P-56 to P-65, category "Landing sections"); 13 block styles in `styles/landing/` (Styles > Blocks, states in each one's Additional CSS); capability tabs on core Tabs, scope list on core Accordion. Request queue, work pipeline, filter pills, request pop-up per card (copy approved by the owner 6 Dec), subscription controls preview (labelled preview only), timeline. No industries grid on Subscription (`global-sections.php`). Breakpoints and reduced motion sit in `assets/css/landing-ui.css` because WordPress drops @media from a variation's CSS; script-built selectors wrapped in :is() so RankWeb pruning keeps them. All 486 blocks valid in the editor. Backups `~/aw-backups/test-subscription-ui-20261206/`.
+
+- Tracker check (test, 6 Dec, admin logged in): before consent only GTM loads, consent default all denied, no Meta, Clarity, Hotjar or Pinterest. After Accept all: analytics_storage granted, `wugweb_consent_update` sent; after a reload Meta (fbevents, `_fbp`), GA4 (`_ga`), Clarity, Hotjar and Pinterest all load. Thank-you page sends no lead on a direct visit (by design: only after a real send). Found: Meta and Pinterest load while ad_storage stays denied (Accept all grants analytics only). Your call whether Accept all should also grant ad_storage, or the ad tags should wait for it.
+- SCF checks (read-only, 6 Dec): all 10 taxonomy screens and the SCF lists (8 field groups, 1 post type, 9 taxonomies, 1 options page) open with 200 and no PHP notices. "Appearance > Design System" is missing because that SCF options page is Inactive; left as it is (SCF write needs your yes).
+- Speed (6 Dec): PageSpeed quota still 429; this connection too slow for timings. Facts only: LiteSpeed cache hit and gzip on (home 209 KB to 41 KB); logged in, home 81 requests (41 scripts), Experience 83, Work 73.
+- FAQ single source: on a page, the FAQ List block and the FAQPage now read the page's RankWeb, FAQ rows (own, approved); the block's saved items are the fallback (`wugweb_faq_rankweb_pairs()` in `inc/seo-engine.php`, `faq-list/render.php`). Edit questions in RankWeb, FAQ only. 18 pages checked before and after: markup and schema identical. Backup `~/postfix-20261203/theme-pre-faqsource-20261206.tgz`.
 
 ## Deferred by the owner
 

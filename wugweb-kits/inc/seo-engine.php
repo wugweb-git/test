@@ -145,15 +145,32 @@ add_filter('rank_math/frontend/robots', function ($r) {
 }, 99);
 
 /* ── 3. JSON-LD by template ────────────────────────────────────────── */
+/*
+ * One place to edit FAQs (6 Dec 2026): on a page, RankWeb → FAQ holds the questions. The FAQ List block shows them and
+ * the FAQPage below carries them; the block's own saved items are the fallback when the page has no RankWeb rows.
+ * Own, approved rows only; plain text, as the block always printed it.
+ */
+function wugweb_faq_rankweb_pairs($post_id) {
+    $post_id = (int) $post_id;
+    if (!$post_id || !function_exists('rankweb_faq_items') || get_post_type($post_id) !== 'page') return array();
+    $o = array();
+    foreach (rankweb_faq_items('post', $post_id) as $r) {
+        if (($r['auto'] ?? '') !== '' || ($r['status'] ?? '') !== 'approved') continue;
+        $q = trim(wp_strip_all_tags((string) ($r['q'] ?? ''))); $a = trim(wp_strip_all_tags((string) ($r['a'] ?? '')));
+        if ($q !== '' && $a !== '') $o[] = array('q' => $q, 'a' => $a);
+    }
+    return $o;
+}
+
 function wugweb_seo_faq_items($post) {
     $o = array();
-    $walk = function ($blocks) use (&$walk, &$o) {
+    $walk = function ($blocks) use (&$walk, &$o, $post) {
         foreach ($blocks as $b) {
             if (($b['blockName'] ?? '') === 'wugweb/service-page' && function_exists('wugweb_core_service_data')) {
                 $d = wugweb_core_service_data(sanitize_key($b['attrs']['pillar'] ?? 'brand'));
                 foreach ((array) ($d['faqs'] ?? array()) as $f) { $q = trim(wp_strip_all_tags((string) ($f['q'] ?? ''))); $a = trim(wp_strip_all_tags((string) ($f['a'] ?? ''))); if ($q !== '' && $a !== '') $o[] = array($q, $a); }
             }
-            if (($b['blockName'] ?? '') === 'wugweb/faq-list') { foreach ((array) ($b['attrs']['items'] ?? array()) as $it) { $q = trim(wp_strip_all_tags((string) ($it['q'] ?? ''))); $a = trim(wp_strip_all_tags((string) ($it['a'] ?? ''))); if ($q !== '' && $a !== '') $o[] = array($q, $a); } }
+            if (($b['blockName'] ?? '') === 'wugweb/faq-list') { $rw = $o ? array() : wugweb_faq_rankweb_pairs($post->ID); foreach ($rw ? $rw : (array) ($b['attrs']['items'] ?? array()) as $it) { $q = trim(wp_strip_all_tags((string) ($it['q'] ?? ''))); $a = trim(wp_strip_all_tags((string) ($it['a'] ?? ''))); if ($q !== '' && $a !== '') $o[] = array($q, $a); } }
             if (!empty($b['innerBlocks'])) $walk($b['innerBlocks']);
         }
     };

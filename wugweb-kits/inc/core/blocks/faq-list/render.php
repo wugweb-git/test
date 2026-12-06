@@ -1,5 +1,8 @@
 <?php
 $items = !empty($attributes['items']) ? $attributes['items'] : array(array('q' => 'What does a typical engagement look like?', 'a' => 'We begin with context, align on the opportunity, then move through strategy, design and delivery.'), array('q' => 'How do you work with internal teams?', 'a' => 'We make the system legible, collaborative and useful for the people who will carry it forward.'), array('q' => 'Can you support delivery after launch?', 'a' => 'Yes. Stewardship, measurement and iteration can be part of the engagement.'));
+// One place to edit (6 Dec 2026): on a page, the first FAQ List shows the page's RankWeb → FAQ rows; saved items are the fallback.
+static $wugweb_faq_rw_used = array(); $pid = (int) get_the_ID();
+if ($pid && empty($wugweb_faq_rw_used[$pid]) && function_exists('wugweb_faq_rankweb_pairs') && ($rw = wugweb_faq_rankweb_pairs($pid))) { $items = $rw; $wugweb_faq_rw_used[$pid] = true; }
 $heading = $attributes['heading'] ?? ''; $lede = $attributes['lede'] ?? ''; $framed = $heading || $lede; $uid = 'faq-' . wp_unique_id();
  // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?><div <?php echo get_block_wrapper_attributes(array('class' => $framed ? 'wrap faq-block' : '')); ?>>
 <?php if ($framed): ?><div class="faq-head"><?php if ($heading): ?><h2 data-reveal><?php echo esc_html($heading); ?></h2><?php endif; ?><?php if ($lede): ?><p class="faq-lede" data-reveal><?php echo esc_html($lede); ?></p><?php endif; ?></div><?php endif; ?>
