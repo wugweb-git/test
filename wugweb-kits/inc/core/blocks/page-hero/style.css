@@ -110,6 +110,6 @@
 .nf-links a:hover{background:var(--line)}
 .nf-links a:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
 .not-found .screen-reader-text{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.nf-search button{background:color-mix(in srgb,var(--neutral-0) 14%,transparent);color:var(--fg);border:0;border-radius:var(--radius-sm);padding-inline:var(--gap-4)}
-.nf-search button:hover{background:color-mix(in srgb,var(--neutral-0) 22%,transparent)}
-.nf-search button:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
+.not-found .nf-search button[type="submit"]{background:color-mix(in srgb,var(--neutral-0) 14%,transparent);color:var(--fg);border:0;border-radius:var(--radius-sm);padding-inline:var(--gap-4)}
+.not-found .nf-search button[type="submit"]:hover{background:color-mix(in srgb,var(--neutral-0) 22%,transparent)}
+.not-found .nf-search button[type="submit"]:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
