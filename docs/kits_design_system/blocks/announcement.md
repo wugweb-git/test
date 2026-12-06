@@ -30,6 +30,6 @@ When the sticky CTA bar is showing (posts on phones), the announcement sits dire
 
 ## Where each state lives (settled 7 Dec 2026)
 
-- **Styles** (Appearance > Editor > Styles > Blocks > Announcement bar): colour, link colour, type, padding, margin, border and corners, with Default, Tablet and Mobile under States. The block declares these supports, and its own CSS for them sits in `:where()`, so a value set in Styles wins.
+- **Styles** (Appearance > Editor > Styles > Blocks > Announcement bar): colour, link colour, type, padding, margin, border and corners, with Default, Tablet and Mobile under States (theme.json `settings.viewport`: Mobile up to 767px, Tablet 768 to 1199px, Default 1200px and up, matching the layout shell and the bar's float switch). The block declares these supports, and its own CSS for them sits in `:where()`, so a value set in Styles wins.
 - **Block code** (`style.css`, `view.js`, `render.php`): Rest, Shown, Dismissed, Focus and Reduced motion from the table above. Styles has no control for behaviour states, so they stay in the block.
 - One block, never one block per state.
