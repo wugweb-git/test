@@ -148,9 +148,9 @@
 <h2 class="wp-block-heading">Where we've put our capabilities to work.</h2>
 <!-- /wp:heading -->
 
-<!-- wp:group {"align":"wide","className":"is-style-bento","layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide is-style-bento"><!-- wp:group {"layout":{"type":"default"}} -->
-<div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-chip"} -->
+<!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|g4"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"className":"impact-card","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dlg)"},"spacing":{"padding":{"top":"var:preset|spacing|g6","right":"var:preset|spacing|g6","bottom":"var:preset|spacing|g6","left":"var:preset|spacing|g6"}}},"backgroundColor":"neutral-8","layout":{"type":"default"}} -->
+<div class="wp-block-group impact-card has-neutral-8-background-color has-background" style="border-radius:var(--wp--custom--radius--lg);padding-top:var(--wp--preset--spacing--g-6);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-6);padding-left:var(--wp--preset--spacing--g-6)"><!-- wp:paragraph {"className":"is-style-chip"} -->
 <p class="is-style-chip">Campaign · Digital platform</p>
 <!-- /wp:paragraph -->
 
@@ -164,46 +164,50 @@
 
 <!-- wp:paragraph {"fontSize":"small"} -->
 <p class="has-small-font-size">Figures: Google, December 2025.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
+<!-- /wp:paragraph -->
 
-<!-- wp:group {"className":"is-style-tile-dark","layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-tile-dark"><!-- wp:paragraph {"className":"is-style-counter"} -->
+<!-- wp:columns {"verticalAlignment":"center"} -->
+<div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center"} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:group {"style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dmd)"},"spacing":{"padding":{"top":"var:preset|spacing|g4","right":"var:preset|spacing|g4","bottom":"var:preset|spacing|g4","left":"var:preset|spacing|g4"}}},"backgroundColor":"neutral-10","layout":{"type":"default"}} -->
+<div class="wp-block-group has-neutral-10-background-color has-background" style="border-radius:var(--wp--custom--radius--md);padding-top:var(--wp--preset--spacing--g-4);padding-right:var(--wp--preset--spacing--g-4);padding-bottom:var(--wp--preset--spacing--g-4);padding-left:var(--wp--preset--spacing--g-4)"><!-- wp:paragraph {"className":"is-style-counter"} -->
 <p class="is-style-counter">2.5 lakh</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 <p>letters written for community dogs</p>
 <!-- /wp:paragraph --></div>
-<!-- /wp:group -->
+<!-- /wp:group --></div>
+<!-- /wp:column -->
 
-<!-- wp:group {"layout":{"type":"default"}} -->
-<div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-counter"} -->
+<!-- wp:column {"verticalAlignment":"center"} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:group {"style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dmd)"},"spacing":{"padding":{"top":"var:preset|spacing|g4","right":"var:preset|spacing|g4","bottom":"var:preset|spacing|g4","left":"var:preset|spacing|g4"}}},"backgroundColor":"neutral-10","layout":{"type":"default"}} -->
+<div class="wp-block-group has-neutral-10-background-color has-background" style="border-radius:var(--wp--custom--radius--md);padding-top:var(--wp--preset--spacing--g-4);padding-right:var(--wp--preset--spacing--g-4);padding-bottom:var(--wp--preset--spacing--g-4);padding-left:var(--wp--preset--spacing--g-4)"><!-- wp:paragraph {"className":"is-style-counter"} -->
 <p class="is-style-counter">10,000+</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 <p>citizens took part</p>
 <!-- /wp:paragraph --></div>
-<!-- /wp:group -->
+<!-- /wp:group --></div>
+<!-- /wp:column -->
 
-<!-- wp:group {"className":"is-style-tile-dark","layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-tile-dark"><!-- wp:paragraph {"className":"is-style-counter"} -->
+<!-- wp:column {"verticalAlignment":"center"} -->
+<div class="wp-block-column is-vertically-aligned-center"><!-- wp:group {"style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dmd)"},"spacing":{"padding":{"top":"var:preset|spacing|g4","right":"var:preset|spacing|g4","bottom":"var:preset|spacing|g4","left":"var:preset|spacing|g4"}}},"backgroundColor":"neutral-10","layout":{"type":"default"}} -->
+<div class="wp-block-group has-neutral-10-background-color has-background" style="border-radius:var(--wp--custom--radius--md);padding-top:var(--wp--preset--spacing--g-4);padding-right:var(--wp--preset--spacing--g-4);padding-bottom:var(--wp--preset--spacing--g-4);padding-left:var(--wp--preset--spacing--g-4)"><!-- wp:paragraph {"className":"is-style-counter"} -->
 <p class="is-style-counter">100+</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 <p>cities</p>
 <!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
 <!-- /wp:group -->
 
-</div>
-<!-- /wp:group --></section>
-<!-- /wp:group -->
-
-<!-- wp:group {"tagName":"section","align":"full","className":"wrap"} -->
-<section class="wp-block-group alignfull wrap"><!-- wp:columns {"verticalAlignment":"center","align":"wide"} -->
-<div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"55%"} -->
+<!-- wp:group {"className":"impact-card","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dlg)"},"spacing":{"padding":{"top":"var:preset|spacing|g6","right":"var:preset|spacing|g6","bottom":"var:preset|spacing|g6","left":"var:preset|spacing|g6"}}},"backgroundColor":"neutral-8","layout":{"type":"default"}} -->
+<div class="wp-block-group impact-card has-neutral-8-background-color has-background" style="border-radius:var(--wp--custom--radius--lg);padding-top:var(--wp--preset--spacing--g-6);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-6);padding-left:var(--wp--preset--spacing--g-6)"><!-- wp:columns {"verticalAlignment":"center"} -->
+<div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"55%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%"><!-- wp:cover {"dimRatio":100,"overlayColor":"neutral-5","isUserOverlayColor":true,"style":{"dimensions":{"aspectRatio":"3/2"}},"className":"impact-slot","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover impact-slot has-aspect-ratio"><span aria-hidden="true" class="wp-block-cover__background has-neutral-5-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"align":"center","fontSize":"small"} -->
 <p class="has-text-align-center has-small-font-size">Animal Writes platform, 3:2</p>
@@ -256,17 +260,12 @@
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column --></div>
-<!-- /wp:columns -->
-</section>
+<!-- /wp:columns --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"tagName":"section","align":"full","className":"wrap"} -->
-<section class="wp-block-group alignfull wrap"><!-- wp:heading -->
-<h2 class="wp-block-heading">More work we support</h2>
-<!-- /wp:heading -->
-
-<!-- wp:columns {"verticalAlignment":"center","align":"wide"} -->
-<div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"60%"} -->
+<!-- wp:group {"className":"impact-card","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dlg)"},"spacing":{"padding":{"top":"var:preset|spacing|g6","right":"var:preset|spacing|g6","bottom":"var:preset|spacing|g6","left":"var:preset|spacing|g6"}}},"backgroundColor":"neutral-8","layout":{"type":"default"}} -->
+<div class="wp-block-group impact-card has-neutral-8-background-color has-background" style="border-radius:var(--wp--custom--radius--lg);padding-top:var(--wp--preset--spacing--g-6);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-6);padding-left:var(--wp--preset--spacing--g-6)"><!-- wp:columns {"verticalAlignment":"center"} -->
+<div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"60%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:60%"><!-- wp:paragraph {"className":"is-style-chip"} -->
 <p class="is-style-chip">Digital sponsorship · Animal welfare</p>
 <!-- /wp:paragraph -->
@@ -293,10 +292,12 @@
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column --></div>
-<!-- /wp:columns -->
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
 
-<!-- wp:columns {"verticalAlignment":"center","align":"wide"} -->
-<div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"60%"} -->
+<!-- wp:group {"className":"impact-card","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dlg)"},"spacing":{"padding":{"top":"var:preset|spacing|g6","right":"var:preset|spacing|g6","bottom":"var:preset|spacing|g6","left":"var:preset|spacing|g6"}}},"backgroundColor":"neutral-8","layout":{"type":"default"}} -->
+<div class="wp-block-group impact-card has-neutral-8-background-color has-background" style="border-radius:var(--wp--custom--radius--lg);padding-top:var(--wp--preset--spacing--g-6);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-6);padding-left:var(--wp--preset--spacing--g-6)"><!-- wp:columns {"verticalAlignment":"center"} -->
+<div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"60%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:60%"><!-- wp:paragraph {"className":"is-style-chip"} -->
 <p class="is-style-chip">#ExtendedGuestList · Technology partner</p>
 <!-- /wp:paragraph -->
@@ -323,7 +324,9 @@
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover --></div>
 <!-- /wp:column --></div>
-<!-- /wp:columns --></section>
+<!-- /wp:columns --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->
 
 <!-- wp:group {"tagName":"section","align":"full","className":"wrap"} -->
