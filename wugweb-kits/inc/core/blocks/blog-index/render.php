@@ -15,7 +15,7 @@ extract($D);
   </div>
 
   <p class="blog-status" id="blog-status" role="status" aria-live="polite"></p>
-  <div class="blog-extra"><?php ob_start(); include get_theme_file_path('patterns/blog-mosaic.php'); echo do_blocks(ob_get_clean()); // phpcs:ignore ?></div>
+  <div class="blog-extra"><?php ob_start(); include get_theme_file_path('patterns/pages/blog-mosaic.php'); echo do_blocks(ob_get_clean()); // phpcs:ignore ?></div>
 
   <ul class="blog-grid">
     <?php foreach ($cards as $i => $c) : // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- card helper escapes every value it prints ?><li data-reveal data-reveal-delay="<?php echo esc_attr(number_format(min($i % 6, 5) * 0.05, 2)); ?>" data-topic="<?php echo esc_attr($c['slug_topic']); ?>"<?php echo isset($used[$c['pid']]) ? ' data-dup="1"' : ''; ?>><?php echo wugweb_blog_card_block($c, true); ?></li><?php endforeach; ?>

@@ -4,7 +4,7 @@
  *
  * Styles: block style variations in styles/landing/*.json, registered by WordPress from the theme and editable
  * under Styles > Blocks (each carries its own states in its Additional CSS).
- * Sections: patterns/landing-*.php (P-56 to P-65), in the "Landing sections" pattern category.
+ * Sections: patterns/landing/*.php (P-56 to P-65), in the "Landing sections" pattern category.
  * Tabs and fold-outs: core Tabs and core Accordion. Behaviour the core blocks lack (filter pills, request pop-up,
  * request queue, pipeline, subscription controls preview, chip strip, timeline) is in assets/js/landing-ui.js.
  * First used on Subscription (page 57).
