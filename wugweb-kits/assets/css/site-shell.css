@@ -818,7 +818,7 @@ section:not(section section) > .wrap{ padding-block: 0 !important; }
 
 
 /* WordPress wraps template parts: stick the wrapper, not the inner div. */
-/* Negative top by the announcement bar's height: the bar scrolls away, the nav stays pinned. */
+/* The announcement is a bottom strip now (announcement-bar/style.css); --ann-h stays 0. */
 header.wp-block-template-part{position:sticky;top:calc(-1 * var(--ann-h, 0px));z-index:var(--layer-nav,40)}
 .site-header{position:static}
 /* Scroll entrances (global.css): visible by default; hidden only while the head gate .js-reveal is set. */

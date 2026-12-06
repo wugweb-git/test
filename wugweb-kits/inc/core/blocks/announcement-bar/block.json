@@ -6,7 +6,7 @@
   "title": "Announcement bar",
   "category": "wugweb-layout",
   "icon": "megaphone",
-  "description": "A slim strip above the header for a launch, event or offer. Off until switched on; can be dismissed; optional start and end date.",
+  "description": "A thin strip fixed to the bottom on phones and tablets, shown after scrolling; hidden on desktop and blog pages. For a launch, event or offer. Off until switched on; can be dismissed; optional start and end date.",
   "keywords": ["announcement", "banner", "top bar", "sale", "notice"],
   "supports": { "html": false, "autoRegister": true, "anchor": true },
   "attributes": {
