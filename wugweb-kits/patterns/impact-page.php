@@ -442,26 +442,32 @@
 <!-- /wp:columns --></section>
 <!-- /wp:group -->
 
-<!-- wp:group {"tagName":"aside","className":"is-style-service-cta"} -->
-<aside class="wp-block-group is-style-service-cta"><!-- wp:group -->
-<div class="wp-block-group"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Have meaningful work that needs support?</h3>
+<!-- wp:group {"tagName":"section","align":"full","className":"wrap"} -->
+<section class="wp-block-group alignfull wrap"><!-- wp:group {"align":"wide","className":"impact-closing","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dxl)"},"spacing":{"padding":{"top":"var:preset|spacing|g8","right":"var:preset|spacing|g8","bottom":"var:preset|spacing|g8","left":"var:preset|spacing|g8"}}},"backgroundColor":"yellow","textColor":"neutral-10","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide impact-closing has-neutral-10-color has-yellow-background-color has-text-color has-background" style="border-radius:var(--wp--custom--radius--xl);padding-top:var(--wp--preset--spacing--g-8);padding-right:var(--wp--preset--spacing--g-8);padding-bottom:var(--wp--preset--spacing--g-8);padding-left:var(--wp--preset--spacing--g-8)"><!-- wp:columns {"verticalAlignment":"center"} -->
+<div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"60%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:60%"><!-- wp:heading {"textColor":"neutral-10"} -->
+<h2 class="wp-block-heading has-neutral-10-color has-text-color">Have meaningful work that needs support?</h2>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph -->
-<p>Tell us what you're working on, who you're helping and where Wugweb could contribute.</p>
-<!-- /wp:paragraph -->
+<!-- wp:paragraph {"textColor":"neutral-9"} -->
+<p class="has-neutral-9-color has-text-color">Tell us what you're working on, who you're helping and where Wugweb could contribute.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
 
-<!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contact-us/">Request support</a></div>
+<!-- wp:column {"verticalAlignment":"center","width":"40%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:40%"><!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"neutral-10","textColor":"neutral-1"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-neutral-1-color has-neutral-10-background-color has-text-color has-background wp-element-button" href="/contact-us/">Request support</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"linkTarget":"_blank","rel":"noreferrer noopener"} -->
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://wa.me/919205996219" target="_blank" rel="noreferrer noopener">WhatsApp us</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
-<!-- /wp:group --></aside>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
