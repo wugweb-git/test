@@ -15,9 +15,6 @@ Decisions
 
 Impact page (55)
 - Images: campaign banner, poster, social post; Animal Writes cover (the draft animal testing one); Nawabi Tails; Robin Hood Army.
-- "You can help too" cards (wugweb-work, 6 Dec): keep the current form. The heading is the card's only link, so it must say what clicking does; the old form named the organisation and had a separate button. Make the two parallel and stop the body repeating the heading. Needs your yes on the exact text:
-  - Animal Writes heading: "Help Animal Writes grow" → "Support Animal Writes"; text: "Support animal-welfare advocacy and help the platform grow." → "Help the platform's animal welfare advocacy grow."
-  - Nawabi Tails heading: "Support Nawabi Tails" (unchanged); text: "Support rescue, rehabilitation and animal welfare." → "Help with its rescue, rehabilitation and animal welfare work."
 
 SEO
 - `www.test` DNS record in hPanel (Rank Math WWW canonicalisation).
@@ -88,6 +85,8 @@ Tool stack (Notion, parked 3 Dec)
 
 - Focus keyphrases (wugweb-seo, 6 Dec; Search Console unavailable, OpenRush 402): Impact "impact" → "our work for society" (page wording; Impact is a by-name page, not a search target; score 35 → 72); Reviews "wugweb reviews" → "reviews of wugweb" (by-name intent, already in the title; 24 → 68). InsightWeb synced (owner rows for pages 55 and 56). Old values `~/postfix-20261203/focus-kw-55-56.20261206-pre.txt`.
 - Alt text for icons and logos (wugweb-kits, 6 Dec): audit found every image correct already (logo wall "Name logo"; client logo in the case study brief, tool and platform chips alt="" because the name sits beside; sector icons aria-hidden). Only the logo wall earns a field: Client details > "Logo alt text" (`wugweb_wall_logo_alt`), empty keeps "Name logo". Decorative icons get no field, so nothing is read twice. Backup `~/postfix-20261203/theme-pre-logoalt-20261206.tgz`.
+
+- Impact "You can help too" cards (owner approved 6 Dec): headings "Support Animal Writes" and "Support Nawabi Tails"; text "Help the platform's animal welfare advocacy grow." and "Help with its rescue, rehabilitation and animal welfare work." On page 55 and in `patterns/impact-page.php`. Backups `~/postfix-20261203/post-55.20261206-pre-helpcards.html`, `theme-pre-helpcards-20261206.tgz`.
 
 ## Deferred by the owner
 

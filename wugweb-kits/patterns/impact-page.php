@@ -385,11 +385,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><a href="https://animalwrites.in/" target="_blank" rel="noreferrer noopener">Help Animal Writes grow</a></h3>
+<h3 class="wp-block-heading"><a href="https://animalwrites.in/" target="_blank" rel="noreferrer noopener">Support Animal Writes</a></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Support animal-welfare advocacy and help the platform grow.</p>
+<p>Help the platform&#8217;s animal welfare advocacy grow.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -411,7 +411,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Support rescue, rehabilitation and animal welfare.</p>
+<p>Help with its rescue, rehabilitation and animal welfare work.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
