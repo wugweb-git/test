@@ -10,7 +10,7 @@
   function tick() {
     if (bar.hidden) return;
     var below = 0;
-    if (sticky && sticky.classList.contains('is-visible') && getComputedStyle(sticky).display !== 'none') below = Math.round(sticky.getBoundingClientRect().height);
+    if (sticky && sticky.classList.contains('is-visible') && getComputedStyle(sticky).display !== 'none') below = sticky.offsetHeight;
     bar.style.setProperty('--ann-bottom', below + 'px');
     bar.classList.toggle('is-shown', window.scrollY > SHOW_AFTER);
   }
@@ -22,5 +22,6 @@
   });
   window.addEventListener('scroll', tick, { passive: true });
   window.addEventListener('resize', tick, { passive: true });
+  if (sticky && window.MutationObserver) new MutationObserver(tick).observe(sticky, { attributes: true, attributeFilter: ['class', 'hidden'] });
   tick();
 })();
