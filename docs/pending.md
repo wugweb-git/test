@@ -18,13 +18,16 @@ Impact page (55)
 
 SEO
 - `www.test` DNS record in hPanel (Rank Math WWW canonicalisation).
-- From the 3 Dec SEO drafts (`case-study-drafts/site-seo-pass-2026-12-03.md`, `service-keyword-map-2026-12-03.md`), still open:
+- From the 3 Dec SEO drafts (site SEO pass and service keyword map; both applied on test and removed 7 Dec), still open:
   - "wugweb": Home or About keeps it.
   - Growth phrases (you ruled out "digital marketing agency"): A, no copy change (marketing automation, martech consulting, ai-powered growth, crm) or B, Notion sub-services (marketing automation, martech, ai marketing, crm implementation; needs the words in the copy).
   - One owner page per shared phrase across the six services (AI, research, accessibility, performance, optimisation, change; list in the keyword map, section 9.3), and the RankWeb change so pillar pages win shared phrases over blog posts.
   - Spam links: disavow file once the referring-domain list is exported.
   - Keyword data: OpenSEO and OpenRush out of credits (OpenRush 402 again 6 Dec), Ahrefs plan too small, SE Ranking needs sign-in through /mcp. Any one unlocks volumes, Search Console by query and a keyword gap.
   - /work/ case study titles in US spelling (Modernizing, Digitizing, Optimizing, Democratizing): case study data, for the case study step.
+  - Growth capabilities against the Notion Sub Service table: Notion lists SEO, Performance marketing and campaigns, Content strategy, Social media marketing, none of which the page shows; the page's Growth operations and AI-powered growth are not in Notion. Align one to the other.
+  - Data still to fetch for the collective pass: OpenSEO exports (competitors, prompts, local, audit), Semrush reports (Domain Overview, backlinks, AI visibility), Google suggestions and Trends for the shared phrases.
+  - Location phrases ("best ui ux agency noida" and similar) sit at position 1 to 2 with no clicks: for a location page later, not the service pages.
 - Rank Math analyser 6 Dec (74/100), left as they are: www canonicalisation (the DNS record above), plugin auto-updates off, links ratio on home (8 external links: the 7 social profiles and WhatsApp), 23 requests (20 scripts, each a block's own file), "12 page titles without the focus keyword" (Rank Math reads the WordPress title, e.g. "Strategy"; every rendered SEO title carries its keyphrase except Reviews).
 
 Service pages (not case studies, blog or counters)
@@ -47,7 +50,7 @@ Blog posts (audit 29 Nov, all 103 read in full; nothing changed since; full repo
 
 Audit reports (findings only, recovered 7 Dec from the session replies)
 - Case studies, 29 Nov: `docs/case-study-audit-2026-11-29.md` (26 complete, 8 small fixes, 4 partial, 6 stubs; client permission for LinkedIn, Axis Bank, Kia, Cartier and Philip Morris to confirm).
-- Service pages, 2 Dec: `docs/service-pages-audit-2026-12-02.md` (duplicate CTA, Growth with 2 case studies, off-topic blog teasers and /services clean-up not rechecked since).
+- Service pages, 2 Dec: rechecked 7 Dec and removed. Fixed: duplicate CTA, tool headings, dashes, US spelling, /services counts and title, trailing slashes, share image alt, image sizes. Still open: the unsourced stat tiles (Parked list) and, skipped by you on 3 Dec, Growth's case studies and the off-topic related posts. In git at 18e031c.
 
 Tool stack (Notion, parked 3 Dec)
 - Table 10 has 25 rows named "DELETE: …" and the stale Tool_tech stack database (Wugweb HQ / Services) to delete; Adobe and GTag stubs need a decision. Optional: link Capability Area to Table 20 Service Sub-Group.
