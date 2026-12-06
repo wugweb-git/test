@@ -30,8 +30,9 @@
     window.dataLayer = window.dataLayer || [];
     var g = c && c.analytics ? 'granted' : 'denied';
     var gtag = window.gtag || function () { window.dataLayer.push(arguments); };
-    gtag('consent', 'update', { analytics_storage: g });
-    window.dataLayer.push({ event: 'wugweb_consent_update', analytics_consent: g });
+    /* Ad consent follows the analytics choice: that choice is what loads Meta and Pinterest (owner, 6 Dec 2026). */
+    gtag('consent', 'update', { analytics_storage: g, ad_storage: g, ad_user_data: g, ad_personalization: g });
+    window.dataLayer.push({ event: 'wugweb_consent_update', analytics_consent: g, ad_consent: g });
   }
   function apply(c) { if (c && c.analytics) release(); }
   var opener = null, scrollY = 0;
