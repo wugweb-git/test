@@ -2,7 +2,7 @@
 /**
  * SEO engine (theme side). Rank Math stays the SEO engine; this file only
  *  1. gives it a "production origin" while the site is served from a test host (host rewrite in canonical / og / JSON-LD / sitemaps / robots.txt),
- *  2. keeps the test host out of search (noindex via wp_robots + X-Robots-Tag; never a robots.txt Disallow),
+ *  2. can keep the test host out of search (noindex via wp_robots + X-Robots-Tag; off since 7 Dec 2026, see wugweb_test_noindex()),
  *  3. adds real-data JSON-LD by template through the rank_math/json_ld filter (or prints one @graph itself when Rank Math is inactive).
  * Everything keys off wugweb_seo_origin(): empty on the real host, so it does nothing after cutover.
  */
@@ -118,17 +118,20 @@ add_filter('robots_txt', function ($out) {
     return rtrim($out) . "\n\nSitemap: " . $o . (wugweb_rank_math_active() ? '/sitemap_index.xml' : '/wp-sitemap.xml') . "\n";
 }, 99);
 
-/* ── 2. Test host stays out of search ──────────────────────────────── */
+/* ── 2. Test host out of search: OFF since 7 Dec 2026 (owner: "Lift on test now") ── */
+// The test host is indexable; canonical and og URLs still point to the production origin (section 1).
+// To hide the test host again: add_filter('wugweb_test_noindex', '__return_true') or flip the default below.
+function wugweb_test_noindex() { return wugweb_is_test_host() && (bool) apply_filters('wugweb_test_noindex', false); }
 add_filter('wp_robots', function ($r) {
-    if (!wugweb_is_test_host()) return $r;
+    if (!wugweb_test_noindex()) return $r;
     unset($r['index'], $r['follow'], $r['max-image-preview']);
     $r['noindex'] = true; $r['nofollow'] = true; return $r;
 }, 99);
 add_filter('rank_math/frontend/robots', function ($r) {
-    if (!wugweb_is_test_host()) return $r;
+    if (!wugweb_test_noindex()) return $r;
     $r['index'] = 'noindex'; $r['follow'] = 'nofollow'; unset($r['max-snippet'], $r['max-video-preview'], $r['max-image-preview']); return $r;
 }, 99);
-add_action('init', function () { if (wugweb_is_test_host() && !headers_sent()) header('X-Robots-Tag: noindex, nofollow'); }, 0);
+add_action('init', function () { if (wugweb_test_noindex() && !headers_sent()) header('X-Robots-Tag: noindex, nofollow'); }, 0);
 
 /* ── 2b. Utility pages never belong in search (any host) ───────────── */
 function wugweb_is_utility_page() {

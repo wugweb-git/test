@@ -25,7 +25,7 @@ SEO
   - Spam links: disavow file once the referring-domain list is exported.
   - Keyword data: OpenSEO and OpenRush out of credits (OpenRush 402 again 6 Dec), Ahrefs plan too small, SE Ranking needs sign-in through /mcp. Any one unlocks volumes, Search Console by query and a keyword gap.
   - /work/ case study titles in US spelling (Modernizing, Digitizing, Optimizing, Democratizing): case study data, for the case study step.
-- Rank Math analyser 6 Dec (74/100), left as they are: noindex (test by design), www canonicalisation (the DNS record above), plugin auto-updates off, links ratio on home (8 external links: the 7 social profiles and WhatsApp), 23 requests (20 scripts, each a block's own file), "12 page titles without the focus keyword" (Rank Math reads the WordPress title, e.g. "Strategy"; every rendered SEO title carries its keyphrase except Reviews).
+- Rank Math analyser 6 Dec (74/100), left as they are: www canonicalisation (the DNS record above), plugin auto-updates off, links ratio on home (8 external links: the 7 social profiles and WhatsApp), 23 requests (20 scripts, each a block's own file), "12 page titles without the focus keyword" (Rank Math reads the WordPress title, e.g. "Strategy"; every rendered SEO title carries its keyphrase except Reviews).
 
 Service pages (not case studies, blog or counters)
 - Growth: industries strip shows one sector (Consumer & Retail, Fashion & Lifestyle), and the "Trusted by leading brands" logo strip is missing. Both read the Sectors, Industries and Clients ticked on the page, else Growth's case studies; only one case study maps to Growth (447, EekenLife, Consumer & Retail). Fix: tick them on the Growth page (needs the owner's list and a yes for the taxonomy ticks). Operations shows 11 sectors, Engineering 15.
@@ -50,7 +50,7 @@ Tool stack (Notion, parked 3 Dec)
 
 ## Go-live
 
-- Lift noindex; canonical moves to www.wugweb.com.
+- Canonical stays www.wugweb.com (already); test.wugweb.com noindex was lifted 7 Dec (see Done).
 - OpenAI pixel debug true to false in GTM.
 - Site Kit reconnect on the live domain.
 - RankWeb "Let trackers wait" stays off unless the fbq fix ships.
@@ -87,6 +87,8 @@ Tool stack (Notion, parked 3 Dec)
 - Alt text for icons and logos (wugweb-kits, 6 Dec): audit found every image correct already (logo wall "Name logo"; client logo in the case study brief, tool and platform chips alt="" because the name sits beside; sector icons aria-hidden). Only the logo wall earns a field: Client details > "Logo alt text" (`wugweb_wall_logo_alt`), empty keeps "Name logo". Decorative icons get no field, so nothing is read twice. Backup `~/postfix-20261203/theme-pre-logoalt-20261206.tgz`.
 
 - Impact "You can help too" cards (owner approved 6 Dec): headings "Support Animal Writes" and "Support Nawabi Tails"; text "Help the platform's animal welfare advocacy grow." and "Help with its rescue, rehabilitation and animal welfare work." On page 55 and in `patterns/impact-page.php`. Backups `~/postfix-20261203/post-55.20261206-pre-helpcards.html`, `theme-pre-helpcards-20261206.tgz`.
+
+- Noindex lifted on test.wugweb.com (owner, 7 Dec, "Lift on test now"): `wugweb_test_noindex()` in `inc/seo-engine.php`, default off; pages send index, follow; canonical, og URLs and the robots.txt sitemap still point to www.wugweb.com. Utility pages stay noindex (thank-you, contact error, 404, and pages with their own Rank Math noindex). To hide the test host again: `add_filter('wugweb_test_noindex', '__return_true')`. Backup `~/postfix-20261203/theme-pre-index-20261207.tgz`.
 
 ## Deferred by the owner
 
