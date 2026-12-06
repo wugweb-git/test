@@ -1,6 +1,6 @@
 # test.wugweb.com — pending
 
-Updated 2026-12-06, theme 0.9.272 (deployed to test over SSH on 2026-12-06; see Kits `docs/operations/installs.md`).
+Updated 2026-12-07 (theme deployed to test over SSH file by file on 7 Dec; no version bump).
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 ## Needs the owner
@@ -13,6 +13,7 @@ Decisions
 - Blog index and related-posts grids use the older one-column rule up to 1023px: bound them like the home teaser, or leave.
 - SCF Design System options page (Inactive, empty, no longer printed since 6 Dec): remove its field group and options page, or keep it off.
 - Delete `wp-content/uploads/zz-error-preview.html` on test (a static preview of the PHP error page; Claude's delete is blocked).
+- Career Health Assessment Platform (case study 449): no client is named in its title, text or fields. Name the client and Claude ticks it.
 
 Impact page (55)
 - Images: campaign banner, poster, social post; Animal Writes cover (the draft animal testing one); Nawabi Tails; Robin Hood Army.
@@ -65,10 +66,16 @@ Tool stack (Notion, parked 3 Dec)
 - Share image alt text is the page name ("Home", "About", "Wugweb"): write real alt text after looking at each og image.
 - Service pages: use the agreed discipline to sub service map as keywords (read the service page build first; shown to you before deploying).
 - Mobile speed check, once the PageSpeed quota is back (still 429 on 6 Dec; Rank Math 6 Dec: good on all key metrics).
+- Blog section and portfolio (case study grid): the sidebar still shows the old "Count" field above the Content panel; hide it so only "Number of items" shows.
+
+## Other session (case study reading)
+
+- Case study Services, Atomic services and Discipline ticks need each case study read; the owner left them to the other session (7 Dec). On 7 Dec: Services 0 of 47, Atomic services 0, Project type 0, Tool 2, Country 23, Discipline 45. Sections follow the page's Services by default, so they show everything until Services are ticked.
+- Nine templates (five `case-study-*`, `single-blog-4`, `single-blog-5`, `single-research`, `single-resources`) are on test with the global-sections part and the Also published on strip, and are not committed yet (that session's files).
 
 ## Parked by the owner (content and numbers)
 
-- Case studies: clients for 14 names with no client term, 32 project types, tool source on most (`taxonomy-move-list-4_case_studies.csv`, `taxonomy-move-list-2_platform.csv`).
+- Case studies: 32 project types, tool source on most (`taxonomy-move-list-4_case_studies.csv`, `taxonomy-move-list-2_platform.csv`).
 - Posts: missing taxonomy assignments (`taxonomy-move-list-3_posts.csv`).
 - Service hero stats with no source: Strategy 70%; Brand 306% and 71%; Experience $1→$100; Engineering 50ms; Growth 451% and 8%; Operations "0 unplanned downtime".
 - About and /services counts disagree: "112+ brands", "45+ industries", "Forty-four industries", "6+ years" (7 Dec: 47 published case studies on test, up from 44 on 3 Dec and 45 on 2 Dec; 12 sector groups on Industries).
@@ -81,6 +88,16 @@ Tool stack (Notion, parked 3 Dec)
 - OpenAI pixel debug true to false in GTM.
 - Site Kit reconnect on the live domain.
 - RankWeb "Let trackers wait" stays off unless the fbq fix ships.
+
+## Done 7 Dec (for reference)
+
+- Industries and blog sections moved out of the footer part into `parts/global-sections.html`, placed before the footer part in every template; the footer part keeps the yellow CTA band and the footer (owner: anything below the yellow CTA is footer; CTA and footer stay together for mobile). Commit 20b3869.
+- Every page carries the industries section, the blog section and the yellow CTA (owner, 7 Dec). Articles keep "More insights" as their blog section; a page with its own copy of a section (Home, service pages) drops the global one. Commits b1395f5, 37c0e4d.
+- Content panel on the blog section, case study grid, industries and client logos (`inc/core/includes/section-query.php`, `assets/js/wugweb-query-panel.js`): per block, All (no filter), Picked terms or This page's terms, filtered by any taxonomy, with count and order for post sections. Industries and logos take sectors or clients directly, or from the case studies with the chosen terms. Nothing found: the section shows all (or the service page's own rule). Default: This page's terms (blog and portfolio by Services, industries by Sector, logos by Client). Commits fa8aea1, dc61172.
+- Also published on strip (`wugweb/published-at`, B-58): logo-only tiles inside the container after the article or case study body; no link, no strip. SCF groups `group_wugweb_published_post` (Medium) and `group_wugweb_published_case` (Behance, Dribbble, Medium); marks from Simple Icons (CC0) in `assets/icons/publish/`. Links filled from the live profiles (medium.com/@vedanshu, behance.net/Wugweb and /vedanshu, dribbble.com/wugweb): 13 posts on Medium; 9 case studies on Behance (TOT Bridal, Metcred, Kia, Bankco, Axis Bank, Adneto website, Gratify, BodyShop, PVR); 4 on Dribbble (IndusNinja, Airtel Xsafe, Airtel Xstream Play, ad:tech and iMedia with the ad:tech 2022 Event Guide shot). Not linked: Lenskart Gold (no post on test), the iMedia Retail Event Guide shot (one link per case study), UI Explorations 2024 and an Instagram post (no case study), older Behance projects with no case study. Commits fe885e5, 15588cc.
+- Platform terms ticked from those links (Medium 255, Behance 173, Dribbble 175) on the same 26 posts and case studies, added to existing terms. Backup `~/wugweb-test-backups/platform-terms-before-20261207.json`.
+- Clients: already mapped on 46 of 47 case studies, grouped under parent companies (for example Airtel above Airtel Xstream Play and Airtel XSafe). 449 has no named client (Needs the owner).
+- Server backups this day: `~/wugweb-test-backups/` (templates-parts-20261207b.tgz, global-sections.php.20261207 and .20261207b, section-query-before-20261207.tgz, section-query-default-before-20261207.tgz, published-at-before-20261207.tgz).
 
 ## Done 6 Dec (for reference)
 
@@ -123,8 +140,8 @@ Services tree audit, offline page font (`system-ui`), admin bar font, contact fo
 
 ## Rules in force
 
-- Global sections (blog teaser, industries/sectors, action block) are decided per page in `wugweb_global_sections_for_page()` in `inc/core/includes/global-sections.php`: no blog teaser on blog surfaces; no sectors on industry-led or utility pages; legal pages carry none.
+- Global sections live in `parts/global-sections.html` (industries, blog section) above the footer part (yellow CTA band, footer). Every page shows all three (owner, 7 Dec); articles drop the global blog section for "More insights"; a page with its own copy drops the global one (`inc/core/includes/global-sections.php`). Each section's content follows its Content panel (`section-query.php`).
 - One taxonomy structure for every content type (see `docs/content-structure-master.md`).
 - One font family: Inter Tight.
 - Every FAQ uses `wugweb/faq-list`; FAQ schema comes from the theme into Rank Math's graph.
-- `acf-json`: repo and server level since 7 Dec (27 files). Deploys send it, skipping files SCF has edited more recently on the server.
+- `acf-json`: repo and server level since 7 Dec (31 files: 27, the 2 atomic service files, the 2 Also published on groups). Deploys send it, skipping files SCF has edited more recently on the server.

@@ -27,10 +27,12 @@ Every taxonomy below is attached to every public content type (posts, case studi
 | Discipline | `discipline` | What kind of design or strategy work |
 | Tool Stack | `tool` | What a project used (Figma, Shopify, WordPress, Webflow...) |
 | Service Sub-Groups | `service_group` | Service pages |
-| Platforms | `platform` | Where an article appears (Medium, Substack, X, LinkedIn, the Wugweb blog) |
+| Platforms | `platform` | Where an article or case study appears (Medium, Behance, Dribbble, Substack, X, LinkedIn, the Wugweb blog) |
 | Project Types | `project_type` | Kind of project |
 
-Platform is about where an article appears. Tools are never platforms. The word "published" is not used as a label.
+Platform is about where an article or case study appears. Tools are never platforms. The word "published" is not used as a taxonomy label; the one exception is the "Also published on" strip after articles and case studies, worded by the owner (7 Dec 2026).
+
+Also published on (7 Dec 2026): the link to the same piece elsewhere lives in URL fields, and the Platform term is ticked to match. Posts: `wugweb_pub_medium` (group `group_wugweb_published_post`). Case studies: `wugweb_pub_behance`, `wugweb_pub_dribbble`, `wugweb_pub_medium` (group `group_wugweb_published_case`). Block `wugweb/published-at` (B-58) shows one logo tile per filled link after the body; no link, no strip.
 
 ## 3. Admin menu
 
@@ -57,7 +59,7 @@ See `docs/pending.md`.
 - Still to check: one post with an FAQ in the Rich Results test.
 - Options page: Appearance > Design System (`ui_options_page_wugweb_design_system.json`, group `group_wugweb_design_system`). Fields `tenant_name`, `primary_color`, `secondary_color`, `accent_color`, `body_font`, `corner_radius` are read by `wugweb_kits_tenant_tokens()`. Defaults equal the code fallbacks, so an empty page changes nothing.
 - Labels use real plurals (Industries, Disciplines, Tools) in headings and search text; the Taxonomy menu keeps Industry, Discipline, Tool Stack.
-- Ownership: after the first copy, SCF owns post types, taxonomies, field groups and options pages. Edit and add them in the SCF screens (they save back to the server's `acf-json/`). Since 2026-12-07 the deploy sends `acf-json/` too: a repo file goes to the server unless the server copy has a newer `modified` (an SCF edit not yet in the repo), which is skipped with a warning. After editing in SCF, copy the changed files back into the repo so the next deploy carries them. On 2026-12-07 the repo was brought level with the server (27 files).
+- Ownership: after the first copy, SCF owns post types, taxonomies, field groups and options pages. Edit and add them in the SCF screens (they save back to the server's `acf-json/`). Since 2026-12-07 the deploy sends `acf-json/` too: a repo file goes to the server unless the server copy has a newer `modified` (an SCF edit not yet in the repo), which is skipped with a warning. After editing in SCF, copy the changed files back into the repo so the next deploy carries them. On 2026-12-07 the repo was brought level with the server (27 files); later that day the 2 atomic service files and the 2 Also published on groups were added (31).
 
 ## 7. Deploy and server (2026-12-01)
 
