@@ -5,7 +5,7 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
 ## Open, needs the owner
 
 - SCF (live on test 2026-12-01): add an FAQ to one post and one case study, then check FAQPage in the Rich Results test; open Appearance > Design System once; confirm taxonomy edit screens open from the Taxonomy menu. Post types, taxonomies and fields are now edited in SCF, not in the theme.
-- Decide whether `inc/amplitude.php` and the contact-submit change (both from `main`, copied to test on 2026-12-01) should stay on test.
+- Decide whether the contact-submit change (from `main`, copied to test on 2026-12-01) should stay on test. `inc/amplitude.php` stays in the theme, not GTM (owner, 6 Dec): checked 6 Dec, sends with consent, nothing without. Minor: the loader file is fetched twice per page (one event batch, no double count).
 - Optional: alt-text fields for icons and logos (master doc section 6 of the older draft) are not in SCF yet; the theme does not print them.
 
 - Purge the LiteSpeed cache after each deploy (term names, teaser, forms markup). Claude cannot purge it.
@@ -35,14 +35,15 @@ Updated 2026-12-01, theme 0.9.237 (deployed to test by rsync on 2026-12-01; the 
   - Keyphrase scores after the pass (wugweb-seo score-page, 3 Dec): Blog 81, Experience 74 (was 68), FAQ 73, Subscription 68, Home 67, About 65, Contact 63, Impact 34, Reviews 24. Impact and Reviews: focus keyword does not match the page wording; propose new ones if the owner asks. Rank Math's stored score only updates when a page is saved in the editor.
   - Skipped by the owner (3 Dec): Growth thin industries strip and work grid (owner adds content); unrelated related posts on Operations and Engineering; blog section B merges and 410s (proposals only).
 - InsightWeb on test (3 Dec): three site notes dated 3 Dec; nine Done recommendations (one per changed page, checked by the plugin 28 days later); five "Not now" items for the skipped findings. Google Trends RSS connection on, daily 06:45 UTC; market India through `inc/insightweb-site.php` (0d8900e), site language unchanged. The topic filter stays, so most days keep nothing. Backup: `~/postfix-20261203/insightweb-before.json`.
-- To do (owner, 3 Dec): change the term lists for `trends_related` (weekly; no seeds of its own, falls back to the first 5 interest keywords; plugin cap 5, owner wants 10) and `trends_interest` (monthly; only "design systems" and "digital marketing agency" are P1/P2; no anchor, so "design systems" = 100). Both ran by hand 3 Dec 04:37 UTC: interest 1 search, related 18 rising terms. Owner has no words in mind: pick the anchor and seeds from Wugweb's keyword data, show them, then deploy on a yes.
-- InsightWeb check window: 14 days (owner: "you decide, 28 is too long", 6 Dec), filter insightweb_rec_check_days. Kits change committed, not deployed to test.
+- Trends lists live on test 6 Dec (`inc/insightweb-site.php`, picked from the keyword data on the owner's "up to you"): anchor "ux design", 12 interest terms, 10 related seeds (the plugin reads the first 5). Backup `~/aw-backups/test-insightweb-site.php.20261206`.
+- InsightWeb check window: 14 days (owner: "you decide, 28 is too long", 6 Dec), filter insightweb_rec_check_days. Live on test 6 Dec (Kits e6d9914, two files); backup `~/aw-backups/test-insightweb-20261206/`.
 
 - Tracking (6 Dec):
   - GTM is not loading on test. Site Kit's Tag Manager module is off (active: pagespeed-insights, analytics-4, ads) and its container ID is empty; on 3 Dec it was on with GTM-KV9JWXZ, snippet on. Owner to reconnect it in Site Kit (Google sign-in). Until then none of the GTM tags run on test (Meta, Hotjar, Clarity, OpenAI, Pinterest, UX events, the generate_lead mapping); GA4 page views still come through Site Kit's GT-PZSC5C27.
   - RankWeb "Let trackers wait until the page has responded" turned off on test 6 Dec (it broke the Meta pixel). Backup `~/aw-backups/test-rankweb_seo_settings.20261206-1259.json`. The fbq wrap in `rankweb-yield.js` (lines 128-129) is still in the plugin code; fixing it in the repo is the owner's call.
   - After the reconnect: re-run the tracker check on test (consent and no-consent, thank-you lead) including Meta PageView and Lead.
   - GA4 key events: star generate_lead, contact_whatsapp and contact_email once they show in Recent events (owner).
+  - The PHP error page on test (`wp-content/php-error.php`) carries the Animal Writes logo and contact@animalwrites.in. Owner to say: replace it with a Wugweb one, or remove it.
   - At go-live: OpenAI pixel debug true to false in GTM; Site Kit reconnect on the live domain; RankWeb yield stays off unless the fbq fix ships.
 
 ## Deferred by the owner
