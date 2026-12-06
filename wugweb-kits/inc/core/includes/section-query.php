@@ -2,9 +2,9 @@
 /**
  * Section query: one "Content" setting shared by the section blocks, chosen per block wherever the section is placed.
  * Attribute `query` = { source, taxonomy, terms, count, order }.
- *   source ''      block default (what the section showed before)
+ *   source ''      everything, no filter (what the section showed before)
  *          'terms' the terms picked in the panel
- *          'page'  the terms ticked on the page (or post, case study, archive) the section is shown on
+ *          'page'  the terms ticked on the page (or post, case study, archive) the section is shown on; the block default
  * Post sections (blog, case studies) filter their posts by those terms.
  * Term sections (industries = sectors, client logos = clients) show those terms directly when the taxonomy is their own,
  * or else the sectors or clients of the case studies that carry those terms.
@@ -14,17 +14,20 @@ defined('ABSPATH') || exit;
 
 function wugweb_sq_blocks() {
     return array(
-        'wugweb/recent-thoughts'   => array('kind' => 'posts', 'post_type' => 'post'),
-        'wugweb/case-studies-grid' => array('kind' => 'posts', 'post_type' => 'case_study'),
-        'wugweb/industries-served' => array('kind' => 'terms', 'taxonomy' => 'sector'),
-        'wugweb/clients-served'    => array('kind' => 'terms', 'taxonomy' => 'client'),
+        // page_tax: the taxonomy a new or untouched block follows by default ("This page's terms"; owner, 7 Dec 2026).
+        'wugweb/recent-thoughts'   => array('kind' => 'posts', 'post_type' => 'post', 'page_tax' => 'services'),
+        'wugweb/case-studies-grid' => array('kind' => 'posts', 'post_type' => 'case_study', 'page_tax' => 'services'),
+        'wugweb/industries-served' => array('kind' => 'terms', 'taxonomy' => 'sector', 'page_tax' => 'sector'),
+        'wugweb/clients-served'    => array('kind' => 'terms', 'taxonomy' => 'client', 'page_tax' => 'client'),
     );
 }
 
 add_filter('register_block_type_args', function ($args, $name) {
-    if (!isset(wugweb_sq_blocks()[$name])) return $args;
+    $b = wugweb_sq_blocks()[$name] ?? null;
+    if (!$b) return $args;
     $args['attributes'] = isset($args['attributes']) ? $args['attributes'] : array();
-    $args['attributes']['query'] = array('type' => 'object', 'default' => new stdClass());
+    // Default: follow the terms ticked on the page the section is shown on; nothing ticked, the section shows all.
+    $args['attributes']['query'] = array('type' => 'object', 'default' => array('source' => 'page', 'taxonomy' => $b['page_tax']));
     return $args;
 }, 10, 2);
 

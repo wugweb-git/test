@@ -6,7 +6,7 @@ $used_sec = $pillar ? wugweb_core_service_terms($pillar, 'sector') : array(); //
 $used_ind = $pillar ? wugweb_core_service_terms($pillar, 'industry') : array();
 // Content panel (section-query.php): picked or page terms choose the sectors; industries under each follow the same filter, or the card setting when filtering by sector.
 $sq = wugweb_sq_section_terms($attributes, 'sector');
-if ($sq) { $pillar = 'query'; $used_sec = $sq; $used_ind = wugweb_sq_get($attributes)['taxonomy'] === 'sector' ? null : (wugweb_sq_section_terms($attributes, 'industry') ?: null); }
+if ($sq) { $pillar = 'query'; $used_sec = $sq; $sqq = wugweb_sq_get($attributes); $used_ind = $sqq['taxonomy'] === 'sector' ? ($sqq['source'] === 'page' ? (wugweb_core_page_terms('industry') ?: null) : null) : (wugweb_sq_section_terms($attributes, 'industry') ?: null); }
 if ($pillar && !$used_sec) { $pillar = ''; } // no mapped case studies yet: show the full showcase
 $sectors = array();
 foreach ((array) get_terms(array('taxonomy' => 'sector', 'hide_empty' => false)) as $t) {

@@ -33,6 +33,7 @@
   }
 
   function Panel(props) {
+    // Shows what is ticked; when nothing matches, the section shows all.
     var b = cfg.blocks[props.name], a = props.attributes, q = Object.assign({}, a.query || {});
     function put(patch) { props.setAttributes({ query: Object.assign({}, q, patch) }); }
     var source = q.source || '', opts = taxOptions(b);
@@ -40,14 +41,14 @@
     var taxObj = opts.filter(function (t) { return t.value === tax; })[0];
     var what = b.kind === 'posts' ? (b.post_type === 'post' ? 'posts' : 'case studies') : (b.taxonomy === 'sector' ? 'sectors' : 'clients');
     var help = source === 'page'
-      ? 'Shows ' + what + ' that share the ' + (taxObj ? taxObj.label.toLowerCase() : 'terms') + ' ticked on the page this section is shown on.'
-      : source === 'terms' ? 'Shows ' + what + ' for the terms picked below.' : 'Shows the section\'s default content.';
+      ? 'Shows ' + what + ' that share the ' + (taxObj ? taxObj.label.toLowerCase() : 'terms') + ' ticked on the page this section is shown on. Nothing ticked: shows all.'
+      : source === 'terms' ? 'Shows ' + what + ' for the terms picked below.' : 'Shows all, with no filter.';
     if (b.kind === 'terms' && source && tax !== b.taxonomy) help += ' Taken from the case studies with those terms.';
 
     return el(PanelBody, { title: 'Content', initialOpen: true },
       el(SelectControl, {
         label: 'Show', value: source, __next40pxDefaultSize: true, __nextHasNoMarginBottom: true, help: help,
-        options: [{ label: 'Default', value: '' }, { label: 'Picked terms', value: 'terms' }, { label: 'This page\'s terms', value: 'page' }],
+        options: [{ label: 'All (no filter)', value: '' }, { label: 'Picked terms', value: 'terms' }, { label: 'This page\'s terms', value: 'page' }],
         onChange: function (v) { put({ source: v, taxonomy: tax }); }
       }),
       source ? el(SelectControl, {
