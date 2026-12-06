@@ -49,20 +49,9 @@ Blog posts (audit 29 Nov, all 103 read in full; nothing changed since; full repo
 - Your call: keep, merge, rewrite or delete for each; Claude can propose one per post on request. Metadata scores in the report table (source `GitHub/blog_audit.csv`).
 
 Audit reports (findings only, recovered 7 Dec from the session replies)
-- Case studies, 29 Nov, rechecked 7 Dec: `docs/case-study-audit-2026-11-29.md`. Open: 470 timeline "June 2021" against Year 2024 (owner to say which); 483 and 485 "Sensei" (owner to say which product); 479 "learer" still in Notion CS-011; media from other case studies' folders shown on 470 to 490. Done 7 Dec: 479 typo, 476 Cartier sentence, 464 fields cleared, 56 Framer links to R2, 35 missing R2 files added to bodies, 3 broken links repointed.
+- Case studies, 29 Nov, rechecked 7 Dec: `docs/case-study-audit-2026-11-29.md`. Open: 483 and 485 "Sensei" (both Notion pages carry it; owner to say which); 479 "learer" still in Notion CS-011; media from other case studies' folders shown on 470 to 490. Done 7 Dec: 479 typo, 476 Cartier sentence, 464 fields cleared, 56 Framer links to R2, 35 missing R2 files added to bodies, 3 broken links repointed, 470 Timeline June 2024, 4 broken cover videos fixed.
+- Media and R2 across the site, 7 Dec: 179 published pages, posts and case studies render 1,383 media files, all 200, no Framer link, no unmuted video. Blog: 193 of 343 recorded R2 files were in use; the 39 unused OG images are now each post's share image (`wugweb_og_image`, Rank Math Facebook image; backups `~/postfix-20261203/blog-og-20261207/`); 3 recorded files are gone from R2 (handoff og.png, two unused alternates); the 107 old `assets/blog/` copies no longer exist. Not used on test, still in R2: 85 tool icons (`assets/tools/`) and 5 platform icons (`assets/platforms/`) with no icon field on the 294 tool and 112 platform terms (SCF term field, needs a yes); 4 `assets/vedanshu-personal/` files. Theme `inc/core/media-manifest.json` lists 6 old 404 addresses as a record (not rendered).
 - Service pages, 2 Dec: rechecked 7 Dec and removed. Fixed: duplicate CTA, tool headings, dashes, US spelling, /services counts and title, trailing slashes, share image alt, image sizes. Still open: the unsourced stat tiles (Parked list) and, skipped by you on 3 Dec, Growth's case studies and the off-topic related posts. In git at 18e031c.
-
-Taxonomies (Notion import of 7 Dec; backup `~/wugweb-test-backups/taxonomy-import-before-20261206-195907.json`)
-- Clients in Notion with no client on test: ITC Citadel (CLI-0051), Kits by Wugweb (CLI-0079; test has "Wugweb Kits"), Stayweb (CLI-0091; test has "Stayweb PMS"). Rename, merge or add: your call; no slugs changed.
-- Clients on test with no Notion row (16): AG&P, Airtel, Airtel Xstream Play, Gratify, Hyatt Restaurants, iMedia, ITC, ITC Dark Fantasy, LinkedIn Sales Navigator, MDA, NSL, NTUC U Care Fund, Stayweb PMS, Surya, Wugweb HRMS, Wugweb Kits.
-- Client Notes not imported (internal details such as "Employer"): import, or keep the field empty.
-- Philip Morris International: its Notion industry has no term on test, so no industry is set.
-- Uncategorised has no Category ID.
-- 14 tools with no category in Notion stay at the top level: Appsheet, Bitbucket, C#, Cloudwatch, DigitalOcean, ES6, Heroku, Jitter, Keep, Redux, Serverless, SQL, UIPath, Wix.
-- Pillar descriptions on the six services were empty and are now Claude's wording: check them.
-- Sector persona ("TBD" on 3 in Notion) and platform Domain authority (no values in Notion) left empty.
-- Platform tree: move Wix Partner to Partner Program and Influencer Marketing Hub to Marketing Platform? (suggested, not done)
-- Atomic services (90 in Notion) not imported: undecided.
 
 Tool stack (Notion, parked 3 Dec)
 - Table 10 has 25 rows named "DELETE: …" and the stale Tool_tech stack database (Wugweb HQ / Services) to delete; Adobe and GTag stubs need a decision. Optional: link Capability Area to Table 20 Service Sub-Group.
