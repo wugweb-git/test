@@ -55,4 +55,4 @@ None of these is on production.
 
 ## Open
 
-- Site pages: production images not used on any matching test page: services 32, blog index 10, work 3. Not yet reviewed by eye; many may belong to production's old layout.
+- Site pages: production images not used on any matching test page: home 29, about 36, services 32, blog index 10, work 3, contact 0. Not yet reviewed by eye; many may belong to production's old layout.
