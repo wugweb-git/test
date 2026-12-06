@@ -226,6 +226,12 @@ function wugweb_seo_videos($post) {
     }
     return $res;
 }
+/** The Organization address: the first office in the contact block's settings (one source for the page and the schema). */
+function wugweb_seo_org_address() {
+    $o = array('street' => 'Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B', 'locality' => 'Noida', 'region' => 'Uttar Pradesh', 'postcode' => '201301', 'country' => 'IN');
+    if (function_exists('wugweb_contact_settings')) { $s = wugweb_contact_settings(); if (!empty($s['offices'][0]['street'])) { $o = array_merge($o, array_filter((array) $s['offices'][0], 'is_string')); } }
+    return array_filter(array('@type' => 'PostalAddress', 'streetAddress' => $o['street'], 'addressLocality' => $o['locality'], 'addressRegion' => $o['region'], 'postalCode' => $o['postcode'], 'addressCountry' => $o['country']), 'strlen');
+}
 function wugweb_seo_entities() {
     $home = home_url('/'); $org_id = $home . '#organization'; $site_id = $home . '#website';
     $ent = array();
@@ -234,7 +240,7 @@ function wugweb_seo_entities() {
     $is_contact = is_page('contact-us');
     $ent['Organization'] = array('@type' => ($is_front || $is_contact) ? array('Organization', 'ProfessionalService') : 'Organization', '@id' => $org_id, 'name' => 'Wugweb', 'legalName' => 'Wug Web Services Private Limited', 'url' => $home, 'logo' => $logo,
         'email' => 'hello@wugweb.com', 'telephone' => '+919205996219', 'foundingDate' => '2020-12-04',
-        'address' => array('@type' => 'PostalAddress', 'streetAddress' => 'Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B', 'addressLocality' => 'Noida', 'addressRegion' => 'Uttar Pradesh', 'postalCode' => '201301', 'addressCountry' => 'IN'),
+        'address' => wugweb_seo_org_address(),
         'sameAs' => array('https://www.linkedin.com/company/wugweb', 'https://x.com/wugweb', 'https://www.facebook.com/wugweb', 'https://www.instagram.com/wugweb', 'https://www.youtube.com/channel/UC7qGSNvbvZqxZI8cA-Fijlg'));
     if ($is_front || $is_contact) { $ent['Organization']['image'] = $logo['url']; }
     $ent['WebSite'] = array('@type' => 'WebSite', '@id' => $site_id, 'url' => $home, 'name' => 'Wugweb', 'inLanguage' => 'en', 'publisher' => array('@id' => $org_id));

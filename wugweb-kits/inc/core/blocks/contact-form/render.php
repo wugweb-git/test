@@ -1,11 +1,20 @@
 <?php
-/** Contact Form: the enquiry form and the office / how-we-collaborate sidebar (pages/contact-us.astro). Posts to admin-post.php, see includes/contact-submit.php. */
+/** Contact Form: the enquiry form and the offices / how-we-collaborate sidebar. Posts to admin-post.php, see includes/contact-submit.php. */
+// Wording and options come from the Fluent Forms contact form (edit them there); pillars from the six Services pillars; the rest from this block's settings.
 $opt = wugweb_contact_options();
-$label = function ( $x ) { return str_replace( array( ' - ', '< 1 month' ), array( ' to ', 'under 1 month' ), $x ); }; // visible text only: stored values stay as they are
-$pillars = array(
-	'Strategy' => 'Product, Brand & Growth Architecture', 'Brand' => 'Identity Systems & Narrative Design', 'Experience' => 'UI/UX, Platforms & Design Systems',
-	'Engineering' => 'Web, App & Platform Modernisation', 'Growth' => 'Martech, CRO & Performance', 'Operations' => 'Managed Support & Maintenance',
-);
+$ff  = wugweb_ff_fields( wugweb_ff_form_id( 'contact' ) );
+$fl  = function ( $name, $key, $fallback ) use ( $ff ) { $x = $ff[ $name ][ $key ] ?? ''; return '' !== $x ? $x : $fallback; };
+$req = function ( $name ) use ( $ff ) { return in_array( $name, array( 'name', 'email', 'topic' ), true ) || ! empty( $ff[ $name ]['required'] ); };
+$star = '<span aria-hidden="true">*</span>';
+$optlabel = function ( $name, $value ) use ( $ff ) { return $ff[ $name ]['options'][ $value ] ?? $value; };
+$a = $attributes;
+$titles = array_values( (array) ( $a['sectionTitles'] ?? array() ) ) + array( '', '', '', '' );
+$pillar_text = (array) ( $a['pillarText'] ?? array() );
+$pillars = array(); // value (the Services pillar name) => description
+foreach ( wugweb_contact_pillars() as $slug => $name ) {
+	$t = get_term_by( 'slug', $slug, 'services' );
+	$pillars[ $name ] = ! empty( $pillar_text[ $slug ] ) ? $pillar_text[ $slug ] : ( $t ? wp_strip_all_tags( $t->description ) : '' );
+}
 // A failed server check sends the visitor back with their answers (kept 15 minutes) and what to fix.
 $v = array( 'name' => '', 'company' => '', 'email' => '', 'phone' => '', 'topic' => '', 'budget' => '', 'timeline' => '', 'interests' => array(), 'newsletter' => false );
 $token = isset( $_GET['cft'] ) ? sanitize_key( wp_unslash( $_GET['cft'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
@@ -16,7 +25,10 @@ $msgs = array(
 	'message-too-short' => array( 'topic', 'Tell us a little more: at least ' . WUGWEB_CONTACT_MIN_MESSAGE . ' characters.' ),
 );
 $errs = array();
-foreach ( $flags as $fl ) { if ( isset( $msgs[ $fl ] ) ) { $errs[ $msgs[ $fl ][0] ] = $msgs[ $fl ][1]; } }
+foreach ( $flags as $f1 ) {
+	if ( isset( $msgs[ $f1 ] ) ) { $errs[ $msgs[ $f1 ][0] ] = $msgs[ $f1 ][1]; }
+	elseif ( 0 === strpos( $f1, 'missing-' ) && isset( $ff[ substr( $f1, 8 ) ] ) ) { $errs[ substr( $f1, 8 ) ] = 'This is required.'; } // other fields marked required in Fluent Forms
+}
 $rate = in_array( 'rate', $flags, true );
 $e = function ( $k ) use ( $errs ) { return isset( $errs[ $k ] ) ? ' aria-invalid="true" aria-describedby="err-' . esc_attr( $k ) . '"' : ''; };
 $err = function ( $k ) use ( $errs ) { return isset( $errs[ $k ] ) ? '<p class="field-error" id="err-' . esc_attr( $k ) . '">' . esc_html( $errs[ $k ] ) . '</p>' : ''; };
@@ -25,52 +37,50 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core
 ?><div <?php echo get_block_wrapper_attributes( array( 'class' => 'contact-v2-body wrap', 'id' => 'enquiry' ) ); ?>><div class="contact-v2-grid">
 <div class="form-card">
+<h2 class="sr-only" id="enquiry-heading"><?php echo esc_html( $a['formHeading'] ?? 'Send an enquiry' ); ?></h2>
 <?php if ( $errs || $rate ) : ?><div class="form-alert" role="alert" tabindex="-1" data-form-alert><p><strong><?php echo $rate ? 'Too many enquiries from this connection today.' : 'Check the highlighted fields.'; ?></strong> <?php echo $rate ? 'Email hello@wugweb.com and we will pick it up.' : 'Your answers are kept below.'; ?></p></div><?php endif; ?>
-<form class="contact-form-v2" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate data-contact-form>
+<form aria-labelledby="enquiry-heading" class="contact-form-v2" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate data-contact-form>
 <input type="hidden" name="action" value="wugweb_contact"><input type="hidden" name="wg_ts" value="" data-ts>
 <label class="hp-field" aria-hidden="true">Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
 
-<fieldset class="form-section"><legend class="section-title">01. What pillar are you focusing on?</legend>
+<fieldset class="form-section"><legend class="section-title"><?php echo esc_html( $titles[0] ); ?></legend>
 <div class="pillar-grid">
 <?php foreach ( $pillars as $n => $d ) : ?><label class="pillar-selector"><input type="checkbox" name="interests[]" value="<?php echo esc_attr( $n ); ?>"<?php checked( in_array( $n, $v['interests'], true ) ); ?>><span class="selector-content"><span class="pillar-name"><?php echo esc_html( $n ); ?></span><span class="pillar-desc"><?php echo esc_html( $d ); ?></span></span></label>
 <?php endforeach; ?>
 </div></fieldset>
 
-<fieldset class="form-section"><legend class="section-title">02. Tell us about yourself</legend>
+<fieldset class="form-section"><legend class="section-title"><?php echo esc_html( $titles[1] ); ?></legend>
 <div class="inputs-row">
-<div class="field-group"><label for="cf-name">Your name <span aria-hidden="true">*</span></label><input type="text" id="cf-name" name="name" required autocomplete="name" placeholder="Jane Doe" value="<?php echo esc_attr( $v['name'] ); ?>"<?php echo $e( 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo $err( 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-<div class="field-group"><label for="cf-company">Company / organisation</label><input type="text" id="cf-company" name="company" autocomplete="organization" placeholder="e.g. Acme Corp" value="<?php echo esc_attr( $v['company'] ); ?>"></div>
+<div class="field-group"><label for="cf-name"><?php echo esc_html( $fl( 'name', 'label', 'Your name' ) ); ?> <?php echo $star; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></label><input type="text" id="cf-name" name="name" required autocomplete="name" placeholder="<?php echo esc_attr( $fl( 'name', 'placeholder', 'Jane Doe' ) ); ?>" value="<?php echo esc_attr( $v['name'] ); ?>"<?php echo $e( 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo $err( 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
+<div class="field-group"><label for="cf-company"><?php echo esc_html( $fl( 'company', 'label', 'Company / organisation' ) ); ?><?php echo $req( 'company' ) ? ' ' . $star : ''; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></label><input type="text" id="cf-company" name="company"<?php echo $req( 'company' ) ? ' required' : ''; ?> autocomplete="organization" placeholder="<?php echo esc_attr( $fl( 'company', 'placeholder', 'e.g. Acme Corp' ) ); ?>" value="<?php echo esc_attr( $v['company'] ); ?>"></div>
 </div>
 <div class="inputs-row">
-<div class="field-group"><label for="cf-email">Work email <span aria-hidden="true">*</span></label><input type="email" id="cf-email" name="email" required autocomplete="email" placeholder="name@company.com" value="<?php echo esc_attr( $v['email'] ); ?>"<?php echo $e( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo $err( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-<div class="field-group"><label for="cf-phone">Phone number</label><input type="tel" id="cf-phone" name="phone" autocomplete="tel" placeholder="+91 98765 43210" value="<?php echo esc_attr( $v['phone'] ); ?>"></div>
+<div class="field-group"><label for="cf-email"><?php echo esc_html( $fl( 'email', 'label', 'Work email' ) ); ?> <?php echo $star; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></label><input type="email" id="cf-email" name="email" required autocomplete="email" placeholder="<?php echo esc_attr( $fl( 'email', 'placeholder', 'name@company.com' ) ); ?>" value="<?php echo esc_attr( $v['email'] ); ?>"<?php echo $e( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo $err( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
+<div class="field-group"><label for="cf-phone"><?php echo esc_html( $fl( 'phone', 'label', 'Phone number' ) ); ?><?php echo $req( 'phone' ) ? ' ' . $star : ''; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></label><input type="tel" id="cf-phone" name="phone"<?php echo $req( 'phone' ) ? ' required' : ''; ?> autocomplete="tel" placeholder="<?php echo esc_attr( $fl( 'phone', 'placeholder', '+91 98765 43210' ) ); ?>" value="<?php echo esc_attr( $v['phone'] ); ?>"></div>
 </div></fieldset>
 
-<fieldset class="form-section"><legend class="section-title">03. Project details &amp; goals</legend>
-<div class="field-group"><label for="cf-topic">Scope &amp; objectives <span aria-hidden="true">*</span></label><textarea id="cf-topic" name="topic" rows="5" required minlength="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" placeholder="Briefly describe your goals, challenge, or vision..."<?php echo $e( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_textarea( $v['topic'] ); ?></textarea><?php echo $err( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div></fieldset>
+<fieldset class="form-section"><legend class="section-title"><?php echo esc_html( $titles[2] ); ?></legend>
+<div class="field-group"><label for="cf-topic"><?php echo esc_html( $fl( 'topic', 'label', 'Scope & objectives' ) ); ?> <?php echo $star; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></label><textarea id="cf-topic" name="topic" rows="5" required minlength="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" placeholder="<?php echo esc_attr( $fl( 'topic', 'placeholder', 'Briefly describe your goals, challenge or vision' ) ); ?>"<?php echo $e( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_textarea( $v['topic'] ); ?></textarea><?php echo $err( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div></fieldset>
 
-<fieldset class="form-section"><legend class="section-title">04. Investment &amp; timeline</legend>
-<div class="range-group"><p class="group-label" id="cf-budget-l">Estimated budget</p><div class="chips-row" role="radiogroup" aria-labelledby="cf-budget-l">
-<?php foreach ( $opt['budget'] as $b ) : ?><label class="radio-chip"><input type="radio" name="budget" value="<?php echo esc_attr( $b ); ?>"<?php checked( $v['budget'], $b ); ?>><span><?php echo esc_html( $label( $b ) ); ?></span></label><?php endforeach; ?>
+<fieldset class="form-section"><legend class="section-title"><?php echo esc_html( $titles[3] ); ?></legend>
+<div class="range-group"><p class="group-label" id="cf-budget-l"><?php echo esc_html( $fl( 'budget', 'label', 'Estimated budget' ) ); ?></p><div class="chips-row" role="radiogroup" aria-labelledby="cf-budget-l">
+<?php foreach ( $opt['budget'] as $b ) : ?><label class="radio-chip"><input type="radio" name="budget" value="<?php echo esc_attr( $b ); ?>"<?php checked( $v['budget'], $b ); ?>><span><?php echo esc_html( $optlabel( 'budget', $b ) ); ?></span></label><?php endforeach; ?>
 </div></div>
-<div class="range-group"><p class="group-label" id="cf-timeline-l">Target timeline</p><div class="chips-row" role="radiogroup" aria-labelledby="cf-timeline-l">
-<?php foreach ( $opt['timeline'] as $t ) : ?><label class="radio-chip"><input type="radio" name="timeline" value="<?php echo esc_attr( $t ); ?>"<?php checked( $v['timeline'], $t ); ?>><span><?php echo esc_html( $label( $t ) ); ?></span></label><?php endforeach; ?>
+<div class="range-group"><p class="group-label" id="cf-timeline-l"><?php echo esc_html( $fl( 'timeline', 'label', 'Target timeline' ) ); ?></p><div class="chips-row" role="radiogroup" aria-labelledby="cf-timeline-l">
+<?php foreach ( $opt['timeline'] as $t ) : ?><label class="radio-chip"><input type="radio" name="timeline" value="<?php echo esc_attr( $t ); ?>"<?php checked( $v['timeline'], $t ); ?>><span><?php echo esc_html( $optlabel( 'timeline', $t ) ); ?></span></label><?php endforeach; ?>
 </div></div></fieldset>
 
 <div class="form-footer">
-<label class="checkbox-optin"><input type="checkbox" name="newsletter" value="yes"<?php checked( $v['newsletter'] ); ?>><span>Subscribe to Wugweb insights &amp; editorial updates. Read our <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy Policy</a>.</span></label>
-<button type="submit" class="submit-btn"><span>Send enquiry</span><svg stroke-linejoin="round" stroke-linecap="round" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><?php echo wugweb_icon_use('arrow-right'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg></button>
+<label class="checkbox-optin"><input type="checkbox" name="newsletter" value="yes"<?php checked( $v['newsletter'] ); ?>><span><?php echo esc_html( $a['optinText'] ?? '' ); ?> <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>"><?php echo esc_html( $a['optinLinkLabel'] ?? 'Privacy Policy' ); ?></a>.</span></label>
+<button type="submit" class="submit-btn"><span><?php echo esc_html( $a['submitLabel'] ?? 'Send enquiry' ); ?></span><svg stroke-linejoin="round" stroke-linecap="round" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><?php echo wugweb_icon_use('arrow-right'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg></button>
 </div>
 </form></div>
 
 <aside class="sidebar-cards" aria-label="Offices and how we work">
-<div class="info-card glass-panel"><h2 class="card-title">Our offices</h2><div class="info-list"><div class="info-addresses">
-<div class="info-item"><span class="item-label">India office</span><a href="<?php echo esc_url( $map( 'Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B, Noida, UP 201301' ) ); ?>" target="_blank" rel="noopener noreferrer" class="item-value item-value-linked"><?php echo $pin; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B, Noida, UP 201301</a></div>
-<div class="info-item"><span class="item-label">UAE presence</span><a href="<?php echo esc_url( $map( 'Dubai Silicon Oasis, DTEC Campus, Dubai, UAE' ) ); ?>" target="_blank" rel="noopener noreferrer" class="item-value item-value-linked"><?php echo $pin; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>Dubai Silicon Oasis, DTEC Campus, Dubai, UAE</a></div>
-</div></div></div>
-<div class="info-card glass-panel"><h2 class="card-title">How we collaborate</h2><ol class="collab-steps">
-<li><span class="step-num">01</span><div><strong>Discovery &amp; alignment</strong><p>We reply within one business day and schedule a 30-minute strategy call.</p></div></li>
-<li><span class="step-num">02</span><div><strong>Tailored proposal</strong><p>Transparent scope, deliverables, timeline and value-based pricing.</p></div></li>
-<li><span class="step-num">03</span><div><strong>Agile execution</strong><p>Dedicated squad, bi-weekly sprints, and direct Slack communication.</p></div></li>
-</ol></div>
+<?php if ( ! empty( $a['offices'] ) ) : ?><div class="info-card glass-panel"><h2 class="card-title"><?php echo esc_html( $a['officesHeading'] ?? '' ); ?></h2><div class="info-list"><div class="info-addresses">
+<?php foreach ( (array) $a['offices'] as $o ) : $addr = (string) ( $o['address'] ?? '' ); if ( '' === $addr ) { continue; } ?><div class="info-item"><span class="item-label"><?php echo esc_html( $o['label'] ?? '' ); ?></span><a href="<?php echo esc_url( $map( $addr ) ); ?>" target="_blank" rel="noopener noreferrer" class="item-value item-value-linked"><?php echo $pin; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><?php echo esc_html( $addr ); ?></a></div>
+<?php endforeach; ?></div></div></div><?php endif; ?>
+<?php if ( ! empty( $a['steps'] ) ) : ?><div class="info-card glass-panel"><h2 class="card-title"><?php echo esc_html( $a['stepsHeading'] ?? '' ); ?></h2><ol class="collab-steps">
+<?php foreach ( array_values( (array) $a['steps'] ) as $i => $st ) : ?><li><span class="step-num"><?php echo esc_html( sprintf( '%02d', $i + 1 ) ); ?></span><div><strong><?php echo esc_html( $st['title'] ?? '' ); ?></strong><p><?php echo esc_html( $st['text'] ?? '' ); ?></p></div></li>
+<?php endforeach; ?></ol></div><?php endif; ?>
 </aside></div></div>

@@ -9,12 +9,71 @@ defined( 'ABSPATH' ) || exit;
 
 const WUGWEB_CONTACT_MIN_MESSAGE = 20;
 
+/**
+ * The Fluent Forms contact form is the source for the form's wording and options (edit it in Fluent Forms):
+ * per field name: label, placeholder, required, options (value => label). Empty when Fluent Forms is missing.
+ */
+function wugweb_ff_fields( $form_id ) {
+	static $cache = array();
+	if ( isset( $cache[ $form_id ] ) ) { return $cache[ $form_id ]; }
+	global $wpdb;
+	$out = array();
+	$table = $wpdb->prefix . 'fluentform_forms';
+	$json = $form_id ? $wpdb->get_var( $wpdb->prepare( "SELECT form_fields FROM {$table} WHERE id = %d", $form_id ) ) : null; // phpcs:ignore WordPress.DB.DirectDatabaseQuery,WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+	$data = $json ? json_decode( $json, true ) : null;
+	$walk = function ( $fields ) use ( &$walk, &$out ) {
+		foreach ( (array) $fields as $f ) {
+			if ( ! empty( $f['columns'] ) ) { foreach ( $f['columns'] as $c ) { $walk( $c['fields'] ?? array() ); } continue; }
+			$name = $f['attributes']['name'] ?? '';
+			if ( '' === $name ) { continue; }
+			$opts = array();
+			foreach ( (array) ( $f['settings']['advanced_options'] ?? array() ) as $o ) { if ( isset( $o['value'] ) ) { $opts[ (string) $o['value'] ] = (string) ( $o['label'] ?? $o['value'] ); } }
+			$out[ $name ] = array(
+				'label'       => wp_strip_all_tags( (string) ( $f['settings']['label'] ?? '' ) ),
+				'placeholder' => (string) ( $f['attributes']['placeholder'] ?? '' ),
+				'required'    => ! empty( $f['settings']['validation_rules']['required']['value'] ),
+				'options'     => $opts,
+			);
+		}
+	};
+	if ( is_array( $data ) ) { $walk( $data['fields'] ?? array() ); }
+	return $cache[ $form_id ] = $out;
+}
+
+/** The six pillars (top-level Services terms, in pillar order) as slug => name. The contact form maps its pillar choices to these. */
+function wugweb_contact_pillars() {
+	$out = array();
+	foreach ( (array) get_terms( array( 'taxonomy' => 'services', 'parent' => 0, 'hide_empty' => false, 'orderby' => 'term_id', 'order' => 'ASC' ) ) as $t ) {
+		if ( $t instanceof WP_Term ) { $out[ $t->slug ] = html_entity_decode( $t->name, ENT_QUOTES ); }
+	}
+	return $out ? $out : array( 'strategy' => 'Strategy', 'brand' => 'Brand', 'experience' => 'Experience', 'engineering' => 'Engineering', 'growth' => 'Growth', 'operations' => 'Operations' );
+}
+
+/** Allowed values: pillars from Services; budget and timeline from the Fluent Forms contact form (the values it stores). */
 function wugweb_contact_options() {
+	$ff = wugweb_ff_fields( wugweb_ff_form_id( 'contact' ) );
+	$keys = function ( $name, $fallback ) use ( $ff ) { return ! empty( $ff[ $name ]['options'] ) ? array_keys( $ff[ $name ]['options'] ) : $fallback; };
 	return array(
-		'interests' => array( 'Strategy', 'Brand', 'Experience', 'Engineering', 'Growth', 'Operations' ),
-		'budget'    => array( '<$5K', '$5K - $15K', '$15K - $35K', '$35K+' ),
-		'timeline'  => array( 'ASAP (< 1 month)', '1 - 3 months', '3 - 6 months', 'Exploring / Planning' ),
+		'interests' => array_values( wugweb_contact_pillars() ),
+		'budget'    => $keys( 'budget', array( '<$5K', '$5K - $15K', '$15K - $35K', '$35K+' ) ),
+		'timeline'  => $keys( 'timeline', array( 'ASAP (< 1 month)', '1 - 3 months', '3 - 6 months', 'Exploring / Planning' ) ),
 	);
+}
+
+/** The contact block's settings as saved on the contact page (offices, steps), with the block defaults. Used by the schema too. */
+function wugweb_contact_settings() {
+	static $s = null;
+	if ( null !== $s ) { return $s; }
+	$type = WP_Block_Type_Registry::get_instance()->get_registered( 'wugweb/contact-form' );
+	$s = array();
+	foreach ( (array) ( $type ? $type->attributes : array() ) as $k => $a ) { if ( array_key_exists( 'default', $a ) ) { $s[ $k ] = $a['default']; } }
+	$page = get_page_by_path( 'contact-us' );
+	if ( $page ) {
+		$find = function ( $blocks ) use ( &$find ) { foreach ( $blocks as $b ) { if ( 'wugweb/contact-form' === $b['blockName'] ) { return $b['attrs']; } $r = $find( $b['innerBlocks'] ?? array() ); if ( null !== $r ) { return $r; } } return null; };
+		$attrs = $find( parse_blocks( $page->post_content ) );
+		if ( is_array( $attrs ) ) { $s = array_merge( $s, $attrs ); }
+	}
+	return $s;
 }
 
 /** Read and validate the POST. Returns array( fields, problems ). */
@@ -38,6 +97,11 @@ function wugweb_contact_read( array $src ) {
 	if ( '' === $f['name'] ) { $problems[] = 'missing-name'; }
 	if ( ! is_email( $f['email'] ) ) { $problems[] = 'invalid-email'; }
 	if ( mb_strlen( $f['topic'] ) < WUGWEB_CONTACT_MIN_MESSAGE ) { $problems[] = 'message-too-short'; }
+	// Any other field marked required in the Fluent Forms contact form.
+	foreach ( wugweb_ff_fields( wugweb_ff_form_id( 'contact' ) ) as $name => $fd ) {
+		if ( empty( $fd['required'] ) || in_array( $name, array( 'name', 'email', 'topic', 'newsletter' ), true ) || ! array_key_exists( $name, $f ) ) { continue; }
+		if ( array() === $f[ $name ] || '' === $f[ $name ] ) { $problems[] = 'missing-' . $name; }
+	}
 	return array( $f, $problems );
 }
 

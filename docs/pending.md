@@ -7,7 +7,7 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 Decisions
 - Contact-submit change (from `main`, on test since 1 Dec): keep or drop.
-- Contact budget is in dollars only: add INR?
+- Contact budget is in dollars only: add INR? Owner, 7 Dec: not yet.
 - RideEV social branding (Dribbble shot 21087917, "Social Media Branding for RideEV"): the RideEV case study (487) does not cover it. Add a social branding section to the case study, then link the shot in its Dribbble URL field, or leave it unlinked.
 - SCF FAQ field group (blog posts and case studies, no FAQs there by owner's call): remove on a yes. `inc/faq-field.php` on the server is not loaded and not in the repo.
 - Blog index and related-posts grids use the older one-column rule up to 1023px: bound them like the home teaser, or leave.
@@ -97,6 +97,9 @@ Tool stack (Notion, parked 3 Dec)
 - Platform terms ticked from those links (Medium 255, Behance 173, Dribbble 175) on the same 26 posts and case studies, added to existing terms. Backup `~/wugweb-test-backups/platform-terms-before-20261207.json`.
 - Clients: already mapped on 46 of 47 case studies, grouped under parent companies (for example Airtel above Airtel Xstream Play and Airtel XSafe). 449 has no named client (Needs the owner).
 - `wp-content/uploads/zz-error-preview.html` deleted from test over SSH (owner, 7 Dec); copy in `~/wugweb-test-backups/zz-error-preview.20261207.html`.
+- Contact form on one source each (owner, 7 Dec): labels, placeholders, required fields and budget and timeline options come from Fluent Forms form 3 (`wugweb_ff_fields()` in `inc/core/includes/contact-submit.php`; edit them in Fluent Forms); the six pillars are the top-level Services terms, with their one-line text in the block's `pillarText` (falls back to the term description); section titles, opt-in, button, offices and collaboration steps are Contact Form block settings. The Organization schema address reads the first office (`wugweb_seo_org_address()` in `inc/seo-engine.php`). The form has a heading for screen readers ("Send an enquiry"). FF form 3 wording updated to match the page (backup `~/wugweb-test-backups/ff3-form_fields-20261207-before.json`, rebuilt from the known changes, 2 bytes off the original by JSON encoding).
+- Contact duplicates removed: the "What happens after I send the form?" and "Where are your offices?" FAQs came out of RankWeb's FAQ rows and the block fallback on page 53, leaving 3 questions; offices and steps stay in the sidebar only. Backups `~/wugweb-test-backups/page53-rankweb_faq-20261207.json`, `page53-content-20261207.html`, theme files in `theme-contact-20261207/`.
+- Contact form tested end to end on test (7 Dec): one enquiry marked TEST (Fluent Forms entry 3, test-enquiry@example.com) stored every field and went to /thank-you/; Fluent Forms logged the notification to hello@wugweb.com as initiated. Test has no mail log, so delivery is confirmed only by that inbox. Delete entry 3 after checking.
 - Server backups this day: `~/wugweb-test-backups/` (templates-parts-20261207b.tgz, global-sections.php.20261207 and .20261207b, section-query-before-20261207.tgz, section-query-default-before-20261207.tgz, published-at-before-20261207.tgz).
 
 ## Done 6 Dec (for reference)

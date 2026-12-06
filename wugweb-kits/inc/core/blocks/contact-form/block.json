@@ -40,9 +40,94 @@
   },
   "render": "file:./render.php",
   "style": "file:./style.css",
-  "attributes": {},
+  "attributes": {
+    "formHeading": {
+      "type": "string",
+      "default": "Send an enquiry"
+    },
+    "sectionTitles": {
+      "type": "array",
+      "default": [
+        "01. What pillar are you focusing on?",
+        "02. Tell us about yourself",
+        "03. Project details & goals",
+        "04. Investment & timeline"
+      ]
+    },
+    "pillarText": {
+      "type": "object",
+      "default": {
+        "strategy": "Product, Brand & Growth Architecture",
+        "brand": "Identity Systems & Narrative Design",
+        "experience": "UI/UX, Platforms & Design Systems",
+        "engineering": "Web, App & Platform Modernisation",
+        "growth": "Martech, CRO & Performance",
+        "operations": "Managed Support & Maintenance"
+      }
+    },
+    "optinText": {
+      "type": "string",
+      "default": "Subscribe to Wugweb insights & editorial updates. Read our"
+    },
+    "optinLinkLabel": {
+      "type": "string",
+      "default": "Privacy Policy"
+    },
+    "submitLabel": {
+      "type": "string",
+      "default": "Send enquiry"
+    },
+    "officesHeading": {
+      "type": "string",
+      "default": "Our offices"
+    },
+    "offices": {
+      "type": "array",
+      "default": [
+        {
+          "label": "India office",
+          "address": "Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B, Noida, UP 201301",
+          "street": "Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B",
+          "locality": "Noida",
+          "region": "Uttar Pradesh",
+          "postcode": "201301",
+          "country": "IN"
+        },
+        {
+          "label": "UAE presence",
+          "address": "Dubai Silicon Oasis, DTEC Campus, Dubai, UAE",
+          "street": "DTEC Campus, Dubai Silicon Oasis",
+          "locality": "Dubai",
+          "region": "Dubai",
+          "postcode": "",
+          "country": "AE"
+        }
+      ]
+    },
+    "stepsHeading": {
+      "type": "string",
+      "default": "How we collaborate"
+    },
+    "steps": {
+      "type": "array",
+      "default": [
+        {
+          "title": "Discovery & alignment",
+          "text": "We reply within one business day and schedule a 30-minute strategy call."
+        },
+        {
+          "title": "Tailored proposal",
+          "text": "Transparent scope, deliverables, timeline and value-based pricing."
+        },
+        {
+          "title": "Agile execution",
+          "text": "Dedicated squad, bi-weekly sprints, and direct Slack communication."
+        }
+      ]
+    }
+  },
   "icon": "email",
-  "description": "Contact enquiry form and offices sidebar (native, posts to admin-post.php).",
+  "description": "Contact enquiry form and offices sidebar. Field labels, placeholders, required fields and options come from the Fluent Forms contact form; pillars from the six Services pillars; offices and steps are set here.",
   "textdomain": "wugweb-kits",
   "keywords": [
     "contact",
