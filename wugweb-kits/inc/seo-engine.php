@@ -227,6 +227,11 @@ function wugweb_seo_videos($post) {
     return $res;
 }
 /** The Organization address: the first office in the contact block's settings (one source for the page and the schema). */
+/** Industry and discipline archives live at /industry/ and /discipline/ (owner, 7 Dec 2026); the old /blog/industry/ and /blog/discipline/ addresses redirect. */
+add_action('template_redirect', function () {
+    $path = isset($_SERVER['REQUEST_URI']) ? (string) wp_parse_url(esc_url_raw(wp_unslash($_SERVER['REQUEST_URI'])), PHP_URL_PATH) : '';
+    if (preg_match('#^/blog/(industry|discipline)/(.+)$#', $path, $m)) { wp_safe_redirect(home_url('/' . $m[1] . '/' . $m[2]), 301); exit; }
+}, 1);
 function wugweb_seo_org_address() {
     $o = array('street' => 'Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B', 'locality' => 'Noida', 'region' => 'Uttar Pradesh', 'postcode' => '201301', 'country' => 'IN');
     if (function_exists('wugweb_contact_settings')) { $s = wugweb_contact_settings(); if (!empty($s['offices'][0]['street'])) { $o = array_merge($o, array_filter((array) $s['offices'][0], 'is_string')); } }
