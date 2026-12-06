@@ -36,6 +36,11 @@ Case study body proposals (29 Nov, `case-study-drafts/*-body-v2.md`; nothing wri
 - iKan (CS-010): timeline 2024 or 2023; "second generation" wording; may the organisation portal be described; media folder.
 - RAK SME (CS-048): Timeline meta key still 2024 in the row; yours to change to 2023.
 
+Voice samples (2 Dec, `wugweb_site/.claude/skills/wugweb-voice/`, uncommitted; found 7 Dec)
+- Seven samples logged in `references/corpus.md`: S-001 to S-006 (the old service page copy, S-005 held back for the blind test) and S-007 (the "Wugweb_Services 2026" document). Rulings R-007 to R-009 recorded; the six service names added as proper nouns in `references/words.md`.
+- For each sample: unedited, edited by others, or AI-assisted? Until you say, none can support a voice rule.
+- Commit these four files to wugweb_site? That repo is the live Astro site, so nothing is committed there without your yes.
+
 Tool stack (Notion, parked 3 Dec)
 - Table 10 has 25 rows named "DELETE: …" and the stale Tool_tech stack database (Wugweb HQ / Services) to delete; Adobe and GTag stubs need a decision. Optional: link Capability Area to Table 20 Service Sub-Group.
 
