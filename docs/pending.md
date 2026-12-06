@@ -1,6 +1,6 @@
 # test.wugweb.com — pending
 
-Updated 2026-12-06, theme 0.9.263 (deployed to test over SSH on 2026-12-06; see Kits `docs/operations/installs.md`).
+Updated 2026-12-06, theme 0.9.271 (deployed to test over SSH on 2026-12-06; see Kits `docs/operations/installs.md`).
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 ## Needs the owner
@@ -69,7 +69,9 @@ Tool stack (Notion, parked 3 Dec)
 - Impact page rebuilt to the UAT order with impact cards (P-53, P-54; `styles/cards/card-impact*.json`, `assets/css/card-states.css`). The December 2025 community dogs campaign is NOT Animal Writes; directory 10,000+ settled.
 - British spelling on term names (Performance Optimisation renamed 6 Dec; slugs unchanged). Tobacco industry term deleted (backup `~/postfix-20261203/term-140-tobacco.json`).
 - Amplitude stays in the theme, not GTM: sends with consent, nothing without.
-- Wugweb Registry stays open: new blocks and patterns take the next number (P-55, B-57 onward), never reused.
+- Wugweb Registry stays open: new blocks and patterns take the next number, never reused. Next free: P-55, B-58 (B-57 is the announcement bar).
+- Phone messages on one screen (375 x 812): thank-you, contact error and 404 each end inside the screen (`form-status/style.css`, `page-hero/style.css`, 0.9.264).
+- Announcement bar (B-57, 0.9.265 to 0.9.271): never above the header; out of the header part. Placed inside a single post or case study only, never on pages or listings. Desktop: in its place. Below 1200px: the same yellow bar, left aligned, rides the bottom while the reader is in its section, on top of the sticky CTA bar on posts. Spec `docs/kits_design_system/blocks/announcement.md`. Not placed in any post yet.
 
 ## Deferred by the owner
 
