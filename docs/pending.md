@@ -8,6 +8,7 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 Decisions
 - Contact-submit change (from `main`, on test since 1 Dec): keep or drop.
 - Contact budget is in dollars only: add INR?
+- RideEV social branding (Dribbble shot 21087917, "Social Media Branding for RideEV"): the RideEV case study (487) does not cover it. Add a social branding section to the case study, then link the shot in its Dribbble URL field, or leave it unlinked.
 - SCF FAQ field group (blog posts and case studies, no FAQs there by owner's call): remove on a yes. `inc/faq-field.php` on the server is not loaded and not in the repo.
 - Blog index and related-posts grids use the older one-column rule up to 1023px: bound them like the home teaser, or leave.
 - SCF Design System options page (Inactive, empty, no longer printed since 6 Dec): remove its field group and options page, or keep it off.
