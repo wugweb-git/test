@@ -140,3 +140,19 @@ Text: of the production lines not on test word for word, three are real content 
 - 210 html sitemaps: "b) New Websites" section added from production; the old b) is now "c) Website Restructuring". Done.
 - 191 AI-powered CX: the only difference is three percentages (49%, 51%, 36%) with no source. Test removed them on purpose. Not imported.
 - 163 balancing: production has an "Automated Design Processes" heading and paragraph. It is a word-for-word copy of the AI in UX post's section, pasted in by mistake. Not imported. Its design thinking image is placed under b) User-Centric Design Thinking.
+
+## Post data, production against test (7 Dec 2026)
+
+Production's /blog page shows 11 posts; the sitemap lists 21, and every /blog/ link on production points to one of those 21. All 21 are covered here.
+
+Production page chrome is Framer template filler, not post data: every post shows the author "Anastasia Solovyova", most show the category "categoryFilter", nine show the same date 23 May 2024 and "5 mins read". None of it is imported.
+
+Done on test:
+- 211: title "When UX Meets CX: Designing Seamless Experiences", slug ux-meets-cx-seamless-experiences (production's).
+- 159: title "Top 10 Design Systems for UX/UI in 2026", slug top-10-design-systems-ux-ui-2026, conclusion year 2026.
+- Both: canonical fields updated, links in 12 posts and related-post fields in 3 records point to the new slugs. The old test addresses now return 404, with no redirect. The SEO title fields are unchanged. Backup: aw-backups/blog-2026-12-07/slugs-211-159.json.
+
+Still different (owner to decide):
+- Slugs: 7 test posts sit at a different address from production: 118 (googles vs google-s), 128 agile, 153 remote, 163 balancing, 195 AI in UX, 199 design work, 210 html sitemaps. Their production addresses are agile-working-in-ux, remote-design-work-pros-cons, balancing-user-needs-and-business-goals, ai-in-ux-design, design-work-concentration, html-sitemaps-for-seo-ux and 10-key-takeaways-from-google-s-material-design-guidelines.
+- Tags: production tags are missing on test for 16 posts (for example Framer, Figma, Product Design, Career, Accessibility, Growth, CX, Product Strategy, Design Systems, Design Ops). Adding them needs term creation, which waits for a yes.
+- Date: 118 is 21 Sept 2020 on production and 20 Feb 2021 on test. Other dates match, except the 9 posts that carry the template date on production.
