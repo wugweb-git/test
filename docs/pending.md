@@ -6,7 +6,6 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 ## Needs the owner
 
 Decisions
-- Case studies 463 (MusicLinkd) and 467 (TheBizGift) are published but carry noindex (Rank Math robots). Index them, or keep them hidden from search?
 - Philips post 3375 (published 7 Dec on test, https://test.wugweb.com/blog/phillips-tablet-assisted-selling-app/, imported exactly as the owner's doc): the brand is spelled "Phillips" in the title and text (brand: Philips); 15 of its 17 images are other studios' work (Nectar, KitchenAid, Closca, Cole Haan, Kvitka, Dribbble shots by Ali Zafar Iqbal, a demo by Oleg Frolov) and one is a univassist.com SEO audit, none credited; no cover, SEO title or description; category left at the default.
 - Contact-submit change (from `main`, on test since 1 Dec): keep or drop.
 - Contact budget is in dollars only: add INR? Owner, 7 Dec: not yet.
@@ -99,12 +98,13 @@ Tool stack (Notion, parked 3 Dec)
 - RankWeb "Let trackers wait" stays off unless the fbq fix ships.
 
 ## Done 7 Dec (for reference)
+- 463 (MusicLinkd) and 467 (TheBizGift) now indexed (owner, 7 Dec): Rank Math robots noindex to index; pages send index, follow. Backup `~/aw-backups/cs-drafts-2026-12-07/robots-463-467-before.json`.
 - Checked 7 Dec (end of day): all 715 theme files on test match the repo. Home and /work/ case study cards play their thumbnail clips. Pages 443, 445, 463, 467, 489 and 3375 return 200 with every media file 200 and no PHP errors. The nine new templates are committed (fdf88c6, 5941777).
 - Case study image alt: renderer reads "Section label | description" (commit 78c5a7f, deployed, backup `~/aw-backups/cs-alt-2026-12-07/before.tgz`). No descriptions written yet, so pages still print the generic alt.
-- Philips post 3375: built from the owner's Google Doc (same as `GitHub/phillips-media/phillips.docx`) on the Research template, 17 images in R2 `blog/phillips-tablet-assisted-selling-app/` with alt text, published on the owner's word. The doc's 18th image (Wugweb logo, not in the body) left out. Temporary copies on the server in `~/tmp-phillips/` (17 images and post.html) can be deleted on your yes.
+- Philips post 3375: built from the owner's Google Doc (same as `GitHub/phillips-media/phillips.docx`) on the Research template, 17 images in R2 `blog/phillips-tablet-assisted-selling-app/` with alt text, published on the owner's word. The doc's 18th image (Wugweb logo, not in the body) left out. Temporary copies on the server (`~/tmp-phillips/`) deleted on the owner's yes.
 - Docs removed 7 Dec (open items moved here, files in git): `case-studies-prod-vs-test-2026-12-07.md`, `blog-prod-vs-test-2026-12-07.md`, `case-study-audit-2026-11-29.md`. `blog-audit-2026-11-29.md` kept (49 posts still need your call).
 - Owner rulings 7 Dec: blog post 118 keeps the test date (20 Feb 2021). The Credits Engagement field is filled on the client, not on the case study.
-- Case study bodies: TheBizGift (467), MusicLinkd (463), iKan (445) and RAK SME (443) rebuilt on test from the owner's answers; NTUC duplicate 3367 (draft, noindex) built beside 489; taxonomy terms ticked on all six. The four body-v2 drafts deleted. Open: publish 3367 in place of 489, or keep both.
+- Case study bodies: TheBizGift (467), MusicLinkd (463), iKan (445) and RAK SME (443) rebuilt on test from the owner's answers; NTUC duplicate 3367 (draft, noindex) built beside 489; taxonomy terms ticked on all six. The four body-v2 drafts deleted. Owner, 7 Dec: keep both; 3367 stays a draft with noindex beside 489.
 
 - Industries and blog sections moved out of the footer part into `parts/global-sections.html`, placed before the footer part in every template; the footer part keeps the yellow CTA band and the footer (owner: anything below the yellow CTA is footer; CTA and footer stay together for mobile). Commit 20b3869.
 - Which global section shows where stays per page (owner, 7 Dec: stick to the list): Home and most pages show industries, blog section and CTA; /work/, case studies, industry and discipline archives, contact, subscription and 404 show the blog section and CTA; the blog index, articles (they have "More insights"), categories, tags, authors, search and sitemap show the CTA only; legal pages and /industries/ show none. Home gained its blog section (b1395f5); an "every page" change (37c0e4d) was reverted.
