@@ -41,7 +41,7 @@ Voice samples (2 Dec, `wugweb_site/.claude/skills/wugweb-voice/`, uncommitted; f
 - For each sample: unedited, edited by others, or AI-assisted? Until you say, none can support a voice rule.
 - Commit these four files to wugweb_site? That repo is the live Astro site, so nothing is committed there without your yes.
 
-Blog posts (audit 29 Nov, all 103 read in full; nothing changed since, report kept only in the session transcript)
+Blog posts (audit 29 Nov, all 103 read in full; nothing changed since; full report `docs/blog-audit-2026-11-29.md`)
 - 54 complete, 27 minor fixes (for example 110 title backslashes, 123 literal `$0`, 192 missing agency name), 22 major: 15 to rewrite or remove (124, 200, 185, 168, 160, 162, 143, 159, 186, 164, 135, 166, 191, 182, 196; 166 is a reputational risk), 7 off-topic or stale to keep or cut (188, 189, 190, 194, 193, 197, 208). Topic overlaps: 198, 202 and 203 share template text.
 - Your call: keep, merge, rewrite or delete for each; Claude can propose one per post on request. Metadata scores in `GitHub/blog_audit.csv`.
 
