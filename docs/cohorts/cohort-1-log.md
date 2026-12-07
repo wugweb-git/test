@@ -58,3 +58,11 @@ Skills used: `wugweb-kits:wugweb-kits`. Earlier passes used the same set above.
 - Re-tested at 375 px: the browser pane returns no layout-shift, long-task or LCP entries, even after a fresh load. So CLS, TBT and LCP can't be measured from it. The DevTools trace tool that `web-perf` needs is not connected in this session.
 - Item 14 stays **not started** until either the PageSpeed quota returns or a DevTools trace is available. Owner action: none needed; it's a tooling gap.
 - Item 16 (Count field) needs an admin login on test to read the block inspector. Not attempted: no credentials supplied. Owner action: confirm whether the Count field is still visible to editors, or supply a way to check it.
+
+## Update, item 16 checked in the built-in browser (read-only)
+
+- The built-in browser is signed in to test's admin. I opened editors only and saved nothing.
+- Blog page (post 51): the Blog Index block shows a "limit" number field. No "Count" label.
+- Home page (post 17): no blog section block in its content. The blog section is a global section (`parts/global-sections.html`), so it isn't edited on the page.
+- Still **not located**. Next: open the site editor's template parts, or the Case studies grid block on a page that has one, and read its settings. Item 16 stays **not started**.
+- Item 14 still blocked (speed tooling); this pass didn't touch it.
