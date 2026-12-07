@@ -29,6 +29,19 @@ Owner: Vedanshu. Session: cohort 3. Date: 7 Dec 2026. Test site only. Nothing ha
 - Cohort 1 asked (via the Cohort 1 session) to fix the remaining dashes on pending.md: 28 posts, 14 case studies, /terms-of-use/ and the 4 tab titles. Not applied. Owner's exact yes is still needed for each text. The earlier approval covered only the option 1 subset. Cohort 1 has been told the list will be sent to the owner first.
 - Still open: rising-term dismissals (rec 2), cookie wording (item 17), Design System page 2857 (item 12), Notion 25 rows (item 15), R2 deletes (item 14), wugweb_site backup (item 13), voice samples (item 16), block regroup (item 18), case study Year/Timeline and dates (item 3), unsourced numbers (item 4), alt-text owner questions (item 2), other empty wp_aw_* tables and the Impact-page button (item 8).
 
+## Applied on test, 7 Dec (on your instruction)
+
+- **Alt text, 360 images, 22 case studies.** Applied in bulk on test. Backups: ~/wugweb-test-backups/alt-text-before-20261207-101428-<post id>.json (22 files, one per post). Verified: 360 matched, 0 unmatched. Sample: post 463 now reads "Solution | The MusicLinkd homepage...". The 9 images in 463 and 467 had no section label, so each got "Solution", the nearest routed keyword, as the rule asked. Left alone: 36 logo or cover skips, 65 empty-src tags (listed in alt-text/empty-src.md), 489 and 3367 both kept.
+- **Dash fixes, 38 fields, under the two rules.** Rebuilt from the pre-option-1 backup (dash-fields-before-20261207-092833.json), then the revised rules, then the alt text. Backups of the live field before each write: ~/wugweb-test-backups/dash-alt-before-20261207-101714-<post id>-<field>.json (38 files). Verified: 0 dashes left in those fields except the two file names in 482 and 485 (left by rule 5). The phase headings in 174 use the wording from rule 4; "YoutTube" is now "YouTube"; quote attributions keep the names.
+- **Choices made without asking (listed so they can be undone):** ranges now use "to" (no rule given; 9 ranges). Capital letters after the quote attributions (By Andy Goodman, By Sundar Pichai, Credited at IDEO). Post 208 "manifestation of this." (default wording). Post 160 "so quickly" uses commas as rule 2 says.
+- **Still with dashes, outside this list:** client records (326, 328, 329 and others), and post revisions. They were not in the dash list, so they are not changed. Owner to say if they should be.
+- **Not changed:** cookie policy, computed counts, Year against Timeline, the source block, rising terms, Animal Writes tables, options page 2857, Notion, R2. Post 162 source block deferred as above.
+- Apply scripts and rule files: docs/cohorts/cohort-3/applied-2026-12-07/.
+
+## Deferred
+
+- **Source block on post 162 (deferred, owner 7 Dec):** do not put the source block on the post 162 stat lines for now. The "Source:" labels already on test stay as they are. The block itself is built (wugweb-kits, inc/core/blocks/source-note, registered in bootstrap.php) and unused.
+
 ## Items
 
 | # | Item | Status | What I found | Exact owner question |
