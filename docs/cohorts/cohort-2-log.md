@@ -228,3 +228,8 @@ Collected here at the coordinator's request (7 Dec). Nothing in this list is app
 - The owner's decision to apply the body refreshes of 201, 170 and 159 on test is recorded in `docs/cohorts-2026-12-07.md` under "Owner decisions collected once".
 - These refreshes were already applied on test earlier (commit 0d7a176, with backup `refresh-201-170-159-before-20261207-101858.json`). Nothing further was written for them in this round.
 - Log gap, unchanged: post 159's AI section is still held. It needs the list of AI tools the team has used, which only the owner can supply. Nothing was invented for it.
+
+## Closed by the coordinator (7 Dec)
+
+- **SEO length fixes (owner question 6): closed.** The flagged counts were wrong for pages with an apostrophe (the checker counted the entity as six characters). Read from Rank Math, all flagged pages are within limits. Only case study 473 (title and description) and post 162 (description) were real; the coordinator fixed both on test (backup `~/wugweb-test-backups/seo-audit-fixes-before-20261207-102840.json`). Details: section 5 of `docs/seo-audit-2026-12-07.md`.
+- **Post 154 (owner question 7): closed.** Read from Rank Math, title 59 and description 160, matching our record. No change.
