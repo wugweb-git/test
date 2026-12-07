@@ -1,0 +1,44 @@
+{
+  "apiVersion": 3,
+  "name": "wugweb/source-note",
+  "version": "1.0.0",
+  "title": "Source",
+  "category": "wugweb-blog-work",
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "render": "file:./render.php",
+  "style": "file:./style.css",
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": "Source"
+    },
+    "name": {
+      "type": "string",
+      "default": ""
+    },
+    "url": {
+      "type": "string",
+      "default": ""
+    },
+    "date": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "icon": "admin-links",
+  "description": "Highlights where a figure or claim comes from: a label, the source name (linked when the URL is https), and an optional date. Shows nothing when no source name is set.",
+  "textdomain": "wugweb-kits",
+  "keywords": [
+    "source",
+    "citation",
+    "stat",
+    "reference"
+  ]
+}
