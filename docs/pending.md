@@ -77,7 +77,8 @@ Audit reports (findings only, recovered 7 Dec from the session replies)
 - Service pages, 2 Dec: rechecked 7 Dec and removed. Fixed: duplicate CTA, tool headings, dashes, US spelling, /services counts and title, trailing slashes, share image alt, image sizes. Still open: the unsourced stat tiles (Parked list) and, skipped by you on 3 Dec, Growth's case studies and the off-topic related posts. In git at 18e031c.
 
 Tool stack (Notion, parked 3 Dec)
-- Table 10 has 25 rows named "DELETE: …" and the stale Tool_tech stack database (Wugweb HQ / Services) to delete; Adobe and GTag stubs need a decision. Optional: link Capability Area to Table 20 Service Sub-Group.
+- ~~Table 10 has 25 rows named "DELETE: …" and the stale Tool_tech stack database (Wugweb HQ / Services) to delete; Adobe and GTag stubs need a decision.~~ Done 7 Dec (owner: "do it"): the 25 rows, the Tool_tech stack database (172 rows, all present in Table 10; its TECH-156 Redis is TECH-025 there) and the Adobe and GTag stubs (no ID, slug or description; covered by TECH-004, 005, 138 and TECH-041, 042) are in Notion Trash, restorable. Table 10 now has 243 rows, each with a Technology ID. Left, optional: link Capability Area to Table 20 Service Sub-Group.
+- SEO audit, 7 Dec: `docs/seo-audit-2026-12-07.md` (271 addresses; fix list by cohort; move-day check: post sitemap 104, case study sitemap 42).
 
 ## InsightWeb check (7 Dec)
 
