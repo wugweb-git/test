@@ -12,6 +12,21 @@ Timings are the owner's approximate ranges from the brief (field 5, owner 7 Dec 
 
 Redesign or rebuild: how to choose for your product
 
+## Headline options (from draft-content, checked against owner rules)
+
+1. Redesign or rebuild: how to choose for your product (current working title)
+2. When a redesign is enough, and when to rebuild
+3. Redesign or rebuild? Test the structure before the surface
+
+Pick one before the voice check. Each is under 60 characters as rendered (count at publish).
+
+## Owner rules applied from the two skills
+
+- No FAQ section and no FAQPage schema (owner rule: FAQ only where the page shows questions for search, and this post has none). The searchfit template's FAQ section is dropped.
+- No HowTo schema.
+- The "How to test before you decide" section stays as prose, not a numbered FAQ.
+- Target length is set by the brief, not the 1500-word template default.
+
 ## Description (draft)
 
 Redesign when the structure of your product works and the surface does not. Rebuild when the structure is the problem. How to tell which one you have, and how to test before you decide.
