@@ -61,6 +61,18 @@ Status key: **ready** = proposal complete, owner can approve; **question** = nee
 - **Case study 488 (five figures):** keep. Open: house rule needs a source and date for each figure. None is on file.
 - **Case study 480 (20 million):** keep. Open: same rule, no source on file.
 
+## Read-only findings (coordinator round, 7 Dec). No writes to test.
+
+- **Home office:** Wugweb's address on test is Floor 19, WeWork Berger Delhi One, C-001/A2, Sector 16B, Noida, UP 201301 (Organization schema, test home HTML). So "in Noida" is supported by the site. Option 2 keeps "for Noida, Delhi and India", which needs no office claim.
+- **B1 exclusions (source: Subscription page, test):** the "Need something larger" list says these fall outside the subscription and are scoped separately: large standalone transformations; complete enterprise platforms; high-security portal systems; large native mobile apps with app store submission; major data migrations; full-scale rebrands; large campaign productions (video shoots, large external ads); dedicated full-time staffing; third-party software and production costs (CMS, hosting, fonts, assets, APIs, billed to the client); advertising or media spend. Use these in B1. The FAQ page (page 52) was not read for exclusions.
+- **Case study 480, 20 million:** a public target, not a result. Airtel stated a goal of 20 million paid users in 2022 (Xstream Premium launch) and restated it in 2023 (airtel.in press release, Oct 2023: 5 million paid subscribers). Latest figure found: 5 million, Oct 2023. Keep, with the target wording and source and date beside it. Owner to supply a newer figure if one exists.
+- **Case study 488, five Gratify figures:** no source found for Gratify or Adneto. Comparable figures in other vendors' apparel loyalty case studies do not carry over to Gratify. Kept as the owner ruled; listed below.
+
+## Only the owner can supply
+
+- Source and date for the five Gratify figures in case study 488 (40% AOV apparel, 2.2X LTV e-commerce, 130% new users FinTech, 48% CSAT retail, 32% repeat purchase e-commerce).
+- A newer Airtel subscriber figure than 5 million (Oct 2023), if the owner wants one on 480.
+
 ## Items
 
 | # | Cohort item | Status | Where | Owner question (see list above) |
