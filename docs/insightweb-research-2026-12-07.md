@@ -139,3 +139,17 @@ Position spread: 38 keywords at 1 to 3 (191 impressions), 53 at 4 to 10 (221), 1
 8. **Clean before the move.** Animal Writes tables and links off test, noise rising terms dismissed, test noindexed after the move, InsightWeb pointed at the live site.
 
 Blog impressions come mostly from the United States while buyers searching for an agency are in India; blog refreshes earn reach, location and hiring pages earn leads.
+
+## Rising and SERP data (InsightWeb store)
+
+Sources: OpenSEO SERP positions 29 Nov 2026 (market India), Semrush volume 1 Dec, Google Keyword Planner volume Nov, Google Trends via SerpApi 1 to 3 Dec, rising lists 29 Nov to 3 Dec.
+
+- **"ui ux design agency": 880 searches a month (Semrush), position 3 (OpenSEO, 29 Nov).** The most valuable term Wugweb holds. Home owns it; the move must keep its title, H1 and focus phrase. Position 3 to 1 is the largest single win available.
+- **Rising list is mostly mislabelled.** 101 of 129 come from one OpenSEO paste (29 Nov) of agency terms, each marked "new guide". They are buyer searches that home already ranks for (most at 1 to 5); writing guides for them would compete with home. Action: mark as home owned, not new guides.
+- **Noise to dismiss:** nvidia share price, best stroller travel systems, google scholar, operating systems, knowledge management systems, best seo tool, cadence design systems noida and stock (a company name, not the topic).
+- **Digital marketing agency (40,500 a month, Semrush; Trends 137 against design systems 100):** broad, outside the UI/UX positioning, flagged as a gap. Recommendation: do not chase; strategy decides if the Growth service ever targets it.
+- **Design systems signal is real:** "best design systems 2026" at 18.7, rising "design systems for claude design". Supports refreshing the design systems post for 2026 with an AI tools angle; one new post on design systems with AI is the only new post with a signal.
+- **Location:** many Delhi and Noida terms at position 1 to 2 with few clicks; the results page likely shows a map pack above. Google Business Profile not checked (unvalidated).
+- **Video commerce: 320 a month (Keyword Planner).** Real demand, wrong audience; keep, no investment.
+- **External tracker (30 Nov):** "emotional design" and "b2b user research" at 1, matching Search Console at 3.2 with 0 clicks: the snippet is the problem.
+- **Not worth chasing:** "web design agency" (82), "web designers" (121), "ui/ux web design services" (99).
