@@ -28,6 +28,12 @@ Status key: **ready** = proposal complete, owner can approve; **question** = nee
 
 ---
 
+## Owner decisions (7 Dec, chat)
+
+- **Approved as proposals:** 154 emotional design title and description (file 02, item 1); Philips 3375 fixes (file 05); case study passage rewrites for 474, 478, 479, 480, 482 (file 06). Approval covers the proposed text only. Each write to test still needs the exact text, a backup and a separate yes.
+- **Not yet decided:** the home title option (file 01). The owner said "approved" but did not name one. Still open.
+- **Not written:** nothing has been written to test, production, Sanity, Notion or WordPress.
+
 ## Items
 
 | # | Cohort item | Status | Where | Owner question (see list above) |
