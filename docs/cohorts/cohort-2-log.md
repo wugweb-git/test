@@ -210,3 +210,21 @@ Backup before the write: `/home/u544169507/wugweb-test-backups/cohort2-20261207/
 - Owner ruling: close the item and defer the stats fix. Post 162 stays published as it is on test. Nothing changed on the site.
 - Still on record: the post carries 2014 to 2018 figures (Animoto, Think With Google, Cisco, Adwords Agency, Ooyala) and the line "Published initially on Goodvidio Blog". Reopen with sourced 2026 figures, or with the owner's exact replacement text, when the owner asks.
 - Dash items for 162 stay in cohort 3 (the "Source:" labels and the "YoutTube" typo).
+
+## Owner questions (each asked once, with a recommended option)
+
+Collected here at the coordinator's request (7 Dec). Nothing in this list is applied until the owner says yes to the exact text.
+
+1. **Case study 488, Gratify figures:** the five figures stay on the page. Source and date are still needed. Recommended: give the source and date; if none by go-live, remove the figures and keep the narrowed text.
+2. **Case study 480, 20 million figure:** stays. Recommended: keep it with an attribution and date (Airtel public target, 2022 and Oct 2023), unless you have a newer figure to replace it.
+3. **Post 159, AI section:** held. Recommended: send the list of AI tools the team has used; until then the section stays out.
+4. **Blog verdicts, 22 posts** (`docs/cohorts/cohort-2/04-blog-audit-verdicts.md`): only 189, 190 (keep) and 135 (refresh) are recorded. Recommended: accept the verdicts in that file as proposed, post by post, with one yes each.
+5. **Buyer posts B1 (3587), B2 (3588), B3 (3589):** drafts only. Recommended: read each, then set one publish date after the pages they link to are live, one post at a time.
+6. **SEO length fixes from the audit** (`docs/seo-audit-2026-12-07.md`, Cohort 2 list: 7 titles over 60 characters, 17 descriptions outside 140 to 160): Recommended: one batch of exact text, approved in one yes, with a backup first.
+7. **Post 154 (emotional design), check before any change:** the coordinator's note says the title renders at 64 with the suffix and the description at 165. Our record says 59 and 160. Recommended: check the live page first; no change until that is settled.
+
+## Owner decision recorded (7 Dec, collected by the coordinator)
+
+- The owner's decision to apply the body refreshes of 201, 170 and 159 on test is recorded in `docs/cohorts-2026-12-07.md` under "Owner decisions collected once".
+- These refreshes were already applied on test earlier (commit 0d7a176, with backup `refresh-201-170-159-before-20261207-101858.json`). Nothing further was written for them in this round.
+- Log gap, unchanged: post 159's AI section is still held. It needs the list of AI tools the team has used, which only the owner can supply. Nothing was invented for it.
