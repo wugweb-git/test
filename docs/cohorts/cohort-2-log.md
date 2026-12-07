@@ -42,6 +42,17 @@ Status key: **ready** = proposal complete, owner can approve; **question** = nee
 - **B2 and B3 byline:** "Wugweb Design" is the author. Pronoun stays "we". Goal and date still open.
 - **Still open:** blog verdicts (22, not yet approved one by one), case study 488 figures, 474 facts, 480 figure, growth phrase option, design systems with AI.
 
+## Owner decisions, round 3 (7 Dec, chat)
+
+- **Growth phrases:** option A, no copy change.
+- **Design systems with AI:** option (a), refresh post 159 only, no new post.
+- **Case study 480 (20 million figure):** owner chose to keep it. House rule: every number needs a source and date. No source is on file, so this stays open until one is given.
+- **Blog verdicts:** 189 keep; 190 keep; 135 refresh (file 02, item 3 and file 04).
+- **Post 162:** "fix conflict" read as: keep the post, replace the 2014 to 2018 stats with sourced figures or remove them. To confirm.
+- **Post 166:** owner comment incomplete ("my experience it is"). Decision not recorded.
+- **Case study 488 (five figures):** not recorded. The reply quoted my recommendation, not a choice. To confirm (remove, or give source and date).
+- **Dashes (27 posts):** not part of these verdicts. Cohort 3 fixes them on a yes.
+
 ## Items
 
 | # | Cohort item | Status | Where | Owner question (see list above) |
