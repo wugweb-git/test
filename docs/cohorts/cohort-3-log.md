@@ -24,6 +24,28 @@ Owner: Vedanshu. Session: cohort 3. Date: 7 Dec 2026. Test site only. Nothing ha
 18. **US spelling (item 5) (APPROVED as rec 3, done):** approve Modernising, Digitising, Optimising, Democratising?
 19. **InsightWeb (item 7) (agency-term owner rows APPROVED as rec 1, done; rising dismissals (rec 2) still open):** the rising-term dismissals and the 101 agency-term ownership change wait for a yes (lists in insightweb/).
 
+## Owner questions, with recommendation (7 Dec, for the coordinator)
+
+Written once here. Nothing below is applied unless it is marked done.
+
+1. **Image file names (479, 482, 485, 486, 17 URLs with en dashes).** Recommend: copy each object to a hyphen name on R2 (additive, nothing deleted), then update the posts. Needs R2 write access; not done.
+2. **B1 buyer post, price.** Recommend: state the ₹95,000 figure (approved 3 Dec). Still needed: what the subscription excludes. That fact is in no source, so it stays blank.
+3. **Client records are published with internal notes** (326, 328, 329, 330, 331, 333, 334, 337, 338, 339, 370), including a credentials-related note on 326. Recommend: set these to private or draft after backup. Not done.
+4. **Animal Writes leftovers.** Recommend: drop the 7 empty wp_aw_* tables after backup; keep the Impact-page button. Not done (the owner's "nothing deleted" limit).
+5. **Design System options page (ID 2857).** Recommend: remove after backup. Not done.
+6. **Rising terms.** Recommend: flag the 8 noise terms as dismissed; keep the 5 to 7 real digital marketing searches. Not done.
+7. **Cookie policy.** Recommend: add the Amplitude row, with cookie names and duration checked against Amplitude's docs and the cookies set on test after consent. Not done (no change now, per the owner).
+8. **Year against Timeline (481, 482, 484, 486).** Recommend: Year = the last year in Timeline. Not done.
+9. **Unsourced numbers.** Recommend: source each or remove the tile; "112+ brands" = live client count. Not done (no change now, per the owner).
+10. **Alt text, labels and duplicates.** Applied: 360 descriptions; the 9 unlabelled images in 463 and 467 use "Solution". Recommend: keep duplicates (479, 486, 489, 3367, and the near-identical 471, 482, 483, 488) as they are. Owner to confirm.
+11. **Images without width and height** (docs/seo-audit-2026-12-07.md, Cohort 3 list, five posts and case studies). Recommend: add width and height attributes to the listed images. Not done.
+12. **Source block on post 162.** Deferred by the owner. Built and registered; unused.
+13. **Fluent Forms backup with personal data** (0600). Recommend: keep until the owner says delete.
+14. **R2 unreferenced files and old names.** Recommend: nothing until after the production move.
+15. **wugweb_site deleted backups (145 files).** Recommend: leave; not this cohort's repo.
+16. **Voice samples S-001 to S-007.** Recommend: owner decides commit and edit status.
+17. **Block folder regroup.** Recommend: wait until the other session is idle.
+
 ## Status update (7 Dec, later)
 
 - Cohort 1 asked (via the Cohort 1 session) to fix the remaining dashes on pending.md: 28 posts, 14 case studies, /terms-of-use/ and the 4 tab titles. Not applied. Owner's exact yes is still needed for each text. The earlier approval covered only the option 1 subset. Cohort 1 has been told the list will be sent to the owner first.
