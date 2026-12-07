@@ -1,0 +1,312 @@
+{
+ "brand": [
+  {
+   "category": "Frontend",
+   "items": [
+    "Redux",
+    "Next.js",
+    "React",
+    "Vue.js"
+   ]
+  },
+  {
+   "category": "Mobile",
+   "items": [
+    "React",
+    "Kotlin",
+    "Swift"
+   ]
+  },
+  {
+   "category": "Languages",
+   "items": [
+    "Javascript",
+    "ES6",
+    "Typescript",
+    "C#"
+   ]
+  },
+  {
+   "category": "Backend",
+   "items": [
+    "PHP",
+    "GraphQL",
+    "Laravel",
+    "NestJS",
+    "ASP.NET Core",
+    "Swagger / OpenAPI",
+    "Node.js",
+    "REST API"
+   ]
+  },
+  {
+   "category": "Database",
+   "items": [
+    "MongoDB",
+    "PostgreSQL",
+    "SQL"
+   ]
+  },
+  {
+   "category": "Infrastructure",
+   "items": [
+    "DigitalOcean",
+    "Serverless",
+    "AWS",
+    "Bitbucket",
+    "Heroku",
+    "Microsoft Azure",
+    "GitHub"
+   ]
+  }
+ ],
+ "engineering": [
+  {
+   "category": "Frontend",
+   "items": [
+    "Redux",
+    "Next.js",
+    "React",
+    "Vue.js"
+   ]
+  },
+  {
+   "category": "Mobile",
+   "items": [
+    "React",
+    "Kotlin",
+    "Swift"
+   ]
+  },
+  {
+   "category": "Languages",
+   "items": [
+    "Javascript",
+    "ES6",
+    "Typescript",
+    "C#"
+   ]
+  },
+  {
+   "category": "Backend",
+   "items": [
+    "PHP",
+    "GraphQL",
+    "Laravel",
+    "NestJS",
+    "ASP.NET Core",
+    "Swagger / OpenAPI",
+    "Node.js",
+    "REST API"
+   ]
+  },
+  {
+   "category": "Database",
+   "items": [
+    "MongoDB",
+    "PostgreSQL",
+    "SQL"
+   ]
+  },
+  {
+   "category": "Infrastructure",
+   "items": [
+    "DigitalOcean",
+    "Serverless",
+    "AWS",
+    "Bitbucket",
+    "Heroku",
+    "Microsoft Azure",
+    "GitHub"
+   ]
+  }
+ ],
+ "experience": [
+  {
+   "category": "User Research & Testing",
+   "items": [
+    "Maze",
+    "Dovetail",
+    "Lyssna",
+    "Remesh",
+    "UserZoom",
+    "UserLytics",
+    "Reflect",
+    "Trymata"
+   ]
+  },
+  {
+   "category": "Collaboration & Workflow",
+   "items": [
+    "Notion",
+    "Zeroheight",
+    "Supernova",
+    "UI Inspector",
+    "Keep"
+   ]
+  },
+  {
+   "category": "Designing & Prototyping",
+   "items": [
+    "Plasmic",
+    "Sketch",
+    "Figma",
+    "Vercel",
+    "RIVE",
+    "Webflow",
+    "penpot",
+    "Framer",
+    "Canva"
+   ]
+  },
+  {
+   "category": "Organization & Productivity",
+   "items": [
+    "Mem",
+    "Opal",
+    "ValidatorAI",
+    "Perplexity",
+    "Obsidian",
+    "Any.do",
+    "BeeDone",
+    "Tavus"
+   ]
+  },
+  {
+   "category": "AI-Powered Design Tools",
+   "items": [
+    "Uizard",
+    "Lummi",
+    "Galileo AI",
+    "Stockimg.ai",
+    "Khroma",
+    "Midjourney",
+    "OpenArt",
+    "Jitter",
+    "Illustroke"
+   ]
+  }
+ ],
+ "growth": [
+  {
+   "category": "Frontend",
+   "items": [
+    "Redux",
+    "Next.js",
+    "React",
+    "Vue.js"
+   ]
+  },
+  {
+   "category": "Mobile",
+   "items": [
+    "React",
+    "Kotlin",
+    "Swift"
+   ]
+  },
+  {
+   "category": "Languages",
+   "items": [
+    "Javascript",
+    "ES6",
+    "Typescript",
+    "C#"
+   ]
+  },
+  {
+   "category": "Backend",
+   "items": [
+    "PHP",
+    "GraphQL",
+    "Laravel",
+    "NestJS",
+    "ASP.NET Core",
+    "Swagger / OpenAPI",
+    "Node.js",
+    "REST API"
+   ]
+  },
+  {
+   "category": "Database",
+   "items": [
+    "MongoDB",
+    "PostgreSQL",
+    "SQL"
+   ]
+  },
+  {
+   "category": "Infrastructure",
+   "items": [
+    "DigitalOcean",
+    "Serverless",
+    "AWS",
+    "Bitbucket",
+    "Heroku",
+    "Microsoft Azure",
+    "GitHub"
+   ]
+  }
+ ],
+ "operations": [
+  {
+   "category": "Frontend",
+   "items": [
+    "Redux",
+    "Next.js",
+    "React",
+    "Vue.js"
+   ]
+  },
+  {
+   "category": "Mobile",
+   "items": [
+    "React",
+    "Kotlin",
+    "Swift"
+   ]
+  },
+  {
+   "category": "Languages",
+   "items": [
+    "Javascript",
+    "ES6",
+    "Typescript",
+    "C#"
+   ]
+  },
+  {
+   "category": "Backend",
+   "items": [
+    "PHP",
+    "GraphQL",
+    "Laravel",
+    "NestJS",
+    "ASP.NET Core",
+    "Swagger / OpenAPI",
+    "Node.js",
+    "REST API"
+   ]
+  },
+  {
+   "category": "Database",
+   "items": [
+    "MongoDB",
+    "PostgreSQL",
+    "SQL"
+   ]
+  },
+  {
+   "category": "Infrastructure",
+   "items": [
+    "DigitalOcean",
+    "Serverless",
+    "AWS",
+    "Bitbucket",
+    "Heroku",
+    "Microsoft Azure",
+    "GitHub"
+   ]
+  }
+ ]
+}
