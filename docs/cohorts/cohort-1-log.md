@@ -6,7 +6,7 @@ Status key: **done** · **proposed** (ready, waiting for a yes) · **blocked on 
 
 | # | Item | Status | What was found | Question for the owner |
 |---|---|---|---|---|
-| 1 | Two ranked blog 404s | blocked on owner | Re-checked now: `/blog/future-proofing-…-2023/` and `/blog/when-ux-meets-cx-…` both return **404** on test. The house rule is no redirects. | Let both 404, or allow an exception redirect to the live post? |
+| 1 | ~~Two ranked blog 404s~~ | Done: both 404, no redirect (owner, 7 Dec). blocked on owner | Re-checked now: `/blog/future-proofing-…-2023/` and `/blog/when-ux-meets-cx-…` both return **404** on test. The house rule is no redirects. | Let both 404, or allow an exception redirect to the live post? |
 | 2 | r2.dev throttling | blocked on owner | Media still served from `r2.dev` (bucket `wugweb-assets`, plugin offload live, 226 uploads). Needs a custom domain on the bucket in Cloudflare. | Set up a custom domain on the bucket before the move, or accept r2.dev? |
 | 3 | 16 grey-card case studies | blocked on owner | Pending list (re-checked 7 Dec): 443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469. Needs owner media; then Claude fills cover, clip and poster URLs (SCF write, needs yes). | Supply the media for these 16? |
 | 4 | GTM, Site Kit, `www.test` DNS | blocked on owner | Owner actions in GTM (OpenAI pixel debug), Site Kit reconnect on the live domain, and the `www.test` DNS record in hPanel. | None; owner to do. |
@@ -15,15 +15,15 @@ Status key: **done** · **proposed** (ready, waiting for a yes) · **blocked on 
 | 7 | `generate_lead` as GA4 key event; internal traffic filter | proposed | GA4 shows 0 key events in 28 days (413 sessions, 9 Nov to 6 Dec). Change is a GA4 setting, needs a yes. | Yes to mark `generate_lead` a key event and add the internal traffic filter? |
 | 8 | Test Fluent Forms enquiry and newsletter sign-up | proposed | Form submissions need a yes. Earlier test enquiry (entry 3, marked TEST) reached /thank-you/. Newsletter not tested. | Yes to one test enquiry and one newsletter sign-up, on test? |
 | 9 | Weekly SEO check and monthly AI answer sample | blocked (OpenSEO credits) | OpenSEO out of credits; OpenRush 402 on 6 Dec; SE Ranking needs sign-in via /mcp. Ahrefs free plan. | Add OpenSEO credits, or pick another tool? |
-| 10 | Home proof block; Experience H1 naming UI/UX design services | proposed (copy, not written) | Visible copy, so it goes through wugweb-work as current → proposed. No draft yet. Case study picks and client logos depend on item 12's list. | Pick 2 or 3 case studies and approve the exact H1 wording. |
-| 11 | Approach steps for the services parent page | blocked on owner | No Approach section on test or UAT. | Which steps: Strategy's five, or its own? |
+| 10 | ~~Home proof block; Experience H1 naming UI/UX design services~~ | Done on test: Experience H1 and home proof block live (backups taken). proposed (copy, not written) | Visible copy, so it goes through wugweb-work as current → proposed. No draft yet. Case study picks and client logos depend on item 12's list. | Pick 2 or 3 case studies and approve the exact H1 wording. |
+| 11 | ~~Approach steps for the services parent page~~ | Done on test: Approach section live. blocked on owner | No Approach section on test or UAT. | Which steps: Strategy's five, or its own? |
 | 12 | Growth sectors, industries, clients ticks | blocked on owner | Growth's industries strip shows one sector; logo strip missing. Ticks are a taxonomy write (needs yes) and need the owner's list. | Send the list of sectors, industries and clients for Growth, and a yes to tick them. |
-| 13 | Contact-submit change; INR budget | blocked on owner | Change on test since 1 Dec. INR budget: owner said "not yet" (7 Dec). | Keep or drop the contact-submit change? |
+| 13 | ~~Contact-submit change; INR budget~~ | Done: contact-submit change kept; INR stays "not yet". blocked on owner | Change on test since 1 Dec. INR budget: owner said "not yet" (7 Dec). | Keep or drop the contact-submit change? |
 | 14 | Speed: home mobile TBT 623 ms and LCP 2.5 s; home desktop CLS 0.15; /work/ mobile LCP 2.57 s | not started | PageSpeed lab quota still 429 (6 Dec), so no fresh measurement. Cause not yet traced in theme code. Safe theme fix allowed, but needs a measured cause first. | None. Next: measure locally (Lighthouse once quota back or a local run) and trace CLS and TBT causes. |
 | 15 | One-column grid up to 1023px (blog index, related posts) | blocked on owner | Rule is in `wugweb-kits/assets/css/site-shell.css` lines 876–889 (tablet blog cards one column, 768–1023.98px). | Bound them like the home teaser, or leave? |
-| 16 | Hide old "Count" field on blog section and portfolio | not started (location unknown) | No "Count" label string exists in the repo. Field is likely defined in the database (SCF or block setting), so it can't be hidden from code yet. Next: check the block inspector on test as admin. | None yet; once located, hiding it is a code change I can make. |
-| 17 | Footer CTA laptop and phone art | blocked on owner | Files live in `assets/brand/cta/`, hidden by `.cta-backdrop { display: none; }` as on UAT. | Show the art, or keep it hidden? |
-| 18 | Approach step copy: UAT or test wording | blocked on owner | Test keeps its own five-step copy (British); UAT uses a generic heading and US spelling. | Keep test's, or switch to UAT's? |
+| 16 | ~~Hide old "Count" field on blog section and portfolio~~ | Closed: Count field not reproducible. not started (location unknown) | No "Count" label string exists in the repo. Field is likely defined in the database (SCF or block setting), so it can't be hidden from code yet. Next: check the block inspector on test as admin. | None yet; once located, hiding it is a code change I can make. |
+| 17 | ~~Footer CTA laptop and phone art~~ | Closed: footer art kept hidden. blocked on owner | Files live in `assets/brand/cta/`, hidden by `.cta-backdrop { display: none; }` as on UAT. | Show the art, or keep it hidden? |
+| 18 | ~~Approach step copy: UAT or test wording~~ | Closed: test keeps its own Approach copy. blocked on owner | Test keeps its own five-step copy (British); UAT uses a generic heading and US spelling. | Keep test's, or switch to UAT's? |
 | 19 | RankWeb: pillar pages over blog posts on shared phrases | blocked on owner | Pillar change depends on the owner page list from Cohort 2 and the service keyword map. | Confirm the owner page per shared phrase. |
 
 ## Move-day checklist (prepared, not run)
@@ -203,7 +203,7 @@ Owner's yes: apply recommended options on test, with backup first, nothing delet
 
 | # | Item | Severity | Status | Recommendation |
 |---|---|---|---|---|
-| 1 | `/our-work/` in the sitemap, but it 301s to `/work/` | HIGH | **proposed** | Remove it from the sitemap. Redirect stays (already live). Needs the sitemap source (Rank Math or theme) before editing. |
+| 1 | ~~`/our-work/` in the sitemap, but it 301s to `/work/`~~ | Done: both 404, no redirect (owner, 7 Dec). HIGH | **proposed** | Remove it from the sitemap. Redirect stays (already live). Needs the sitemap source (Rank Math or theme) before editing. |
 | 2 | Two archive pages share the title "Strategy articles \| Wugweb" | HIGH | **proposed** | Give each archive its own title. Exact titles need the owner's wording (see Owner questions). |
 | 3 | Images with no width and height on 49 posts and case studies, from one block | MEDIUM | **not started** | Theme fix in the block that prints the images. Deferred with item 14 (speed) per the owner's note. |
 
