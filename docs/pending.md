@@ -2,6 +2,7 @@
 
 Updated 2026-12-07 (theme deployed to test over SSH file by file on 7 Dec; no version bump).
 Re-checked late 7 Dec, and again after the InsightWeb work (caches purged, key pages 200): theme on test matches the repo (0 files differ, nothing to deploy); all 294 tool terms have an icon; Go-live items below still open (two blog 404s, r2.dev, 16 case studies with no media).
+Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1 pending and enhancements, 2 content, 3 hygiene); one session per cohort, logs in `docs/cohorts/`.
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 ## Needs the owner
