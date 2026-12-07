@@ -214,3 +214,12 @@ Each question is written once, with the recommended option. The coordinator coll
 1. **Sitemap: remove `/our-work/`?** Recommend yes. It redirects to `/work/`, so keeping it in the sitemap sends search engines to a redirect. This is a search-config change, not visible copy.
 2. **Archive titles for "Strategy articles":** which archive gets which title? Recommend the two archives are named by their topic (category or tag), with the exact text approved by the owner before applying. Proposed text is not drafted yet, because it needs his wording.
 3. **Images without width and height (block fix):** recommend fixing it now, because it affects layout stability on 49 pages. Blocked on the owner's speed decision (item 14, currently deferred).
+
+## Update, 7 Dec 2026 (wrap-up): pending items
+
+Read-only checks this pass. Nothing changed on test.
+
+- **Archive titles (SEO audit item 2), status: proposed, waiting on exact text.** Current titles: `/blog/category/strategy/` (term 72) and `/blog/category/strategy-topic/` (term 86) both render "Strategy articles | Wugweb". `/discipline/strategy/` renders "Strategy: work and articles | Wugweb". The owner's yes must cover the exact new title text before any write.
+- **Image width and height (SEO audit item 3), status: source not found yet.** On `/blog/` all 112 images have width and height, so the block is not in the blog index. Next check: the single post and case study templates on a sample of the 49 pages, to name the block that prints the images without dimensions.
+- **Server `site-shell.css`, status: still holds the deployed card-loop rule.** Repo copy is restored to HEAD. The server copy needs restoring from `~/wugweb-test-backups/site-shell-20261207-pre-grid.css` on the owner's go.
+- **Git.** The checkout is on `cohort-3-2026-12-07`, not `main`. This log's commit is on that branch; it is not pushed to `main`, because that branch also holds cohort 3's unpushed commits (`7c577cb`, `349b03d`), which are not mine to publish.
