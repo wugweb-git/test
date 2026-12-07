@@ -193,3 +193,5 @@ Still not applied: post 201 and 170 and 159 refreshes (no approved body text), p
 - **Post 135:** no change. The current title and description already describe what the post covers (Supabase and NoSQL). Nothing in the post supports "Nomad".
 - **Refreshes 201, 170, 159:** not applied. The refresh copy must be shown and approved as exact text before it goes on test. Not drafted in this round.
 - **Philips 3375 images:** not applied. Each image needs the owner's choice: credit, remove or replace. Removing images deletes content, which needs the owner's yes.
+
+- **Philips 3375 images:** owner says "none". Read as: no image change. All 17 images stay as they are. Closed.
