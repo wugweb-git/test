@@ -48,6 +48,28 @@ Status key: **ready** = proposal complete, owner can approve; **question** = nee
 
 ---
 
+## Skills used per row (honest record)
+
+Loaded in this session: `wugweb-work`, `wugweb-seo`, `wugweb-strategy`, `wugweb-voice` (scripts/check.mjs run on the three buyer drafts). Not loaded and not used: `rampstack-seo:*`, `seo-skills:*` (including `seo-content-audit`, `seo-content-brief`, `seo-aeo-geo`), `wugweb-brand-os`. The peer message asked for them; they are not yet run, so no row claims them.
+
+| Row | Skills used |
+|---|---|
+| 1 Home title and description | wugweb-seo (plan limits), wugweb-voice check not run on this file |
+| 2 Zero-click titles | wugweb-seo (plan limits) |
+| 3 Refresh plans (170, 201) | wugweb-strategy (Review mode, reasoning only; no full mode run) |
+| 4 Design systems refresh | wugweb-strategy (Review), wugweb-seo (signal only) |
+| 5 Video commerce (162) | wugweb-strategy (Review) |
+| 6 Blog verdicts | wugweb-strategy (Review), audit reasons from 29 Nov (not re-run) |
+| 7 Philips 3375 | wugweb-work (not run in full; fix list only) |
+| 8 Case study rewrites | wugweb-work (not run in full; read-only passages) |
+| 9 Service keyword options | wugweb-seo (plan part, signal only) |
+| 10 Buyer posts B1 to B3 | wugweb-seo (keyword notes), wugweb-strategy (brief inputs), wugweb-work (not run in full), wugweb-voice check run (mechanical) |
+| 11 Design systems with AI | proposal only |
+| 12 Location page | proposal only |
+| 13 LinkedIn | no draft |
+
+Open with the peer's list: the helper skills are optional under the brief. To run them, the next step is to load each one and rerun the affected rows.
+
 ## Limits of this session (say them, not hide them)
 
 - **Blog verdicts are based on the 29 Nov audit.** On 7 Dec I re-read only the opening and headings of a few posts (135, 154, 159, 201, plus 125, 126 and 3375). The rest must be read on test before a verdict is approved.
