@@ -89,3 +89,11 @@ Skills used: `web-perf`, `superpowers:systematic-debugging`, `wugweb-kits:wugweb
 - The old `count` attribute is defined in `wugweb-kits/inc/core/blocks/case-studies-grid/block.json` (line 58) and `wugweb-kits/inc/core/blocks/recent-thoughts/block.json` (line 58). Neither block has an `edit.js`, and no inspector control labelled "Count" exists in the repo.
 - Hiding a control I can't locate is not safe. No change made. Item 16 stays **not started**.
 - Next: find which editor script builds the sidebar "Attributes" panel that shows `count` (the "All options are currently hidden" panel the editor displays for these blocks), then hide that one row and keep the attribute as the fallback the query panel reads.
+
+## Update, item 16: plugin source check (read only, test server)
+
+- Gutenberg on test is version 24.5.0 (`wp-content/plugins/gutenberg/gutenberg.php`).
+- `autoRegister` appears **only in `changelog.txt`** (line 3440: "Block JSON schema & PHP-only blocks: Add `autoRegister` support", PR 80173). It appears nowhere in `lib/`, `packages/` or `build/`.
+- The string "All options are currently hidden" (the Attributes panel text) is in `build/scripts/components/` and `edit-site`/`edit-widgets` builds only; that does not show how a control is chosen for an attribute.
+- **Conclusion: the mechanism is not confirmed.** The coordinator's account of a PHP-only auto-registration that builds the "Attributes" panel from block attributes cannot be verified in this plugin's source. No block code, `block.json` or query-panel script changed.
+- Item 16 stays **not started**. Next: confirm the Gutenberg version's editor code path (or an installed plugin that registers `case-studies-grid`/`recent-thoughts` on the client) before any change.
