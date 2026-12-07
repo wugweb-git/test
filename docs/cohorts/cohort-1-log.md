@@ -154,3 +154,37 @@ Other sessions' uncommitted files in `wugweb-kits/` (`inc/core/bootstrap.php` mo
 - **Check:** one H1 on the rendered page, text "UI/UX design services". Caches purged (`wp cache flush`, `wp litespeed-purge all`). Page title was already "UI/UX design services: research, UX and UI design | Wugweb"; not changed.
 - **Not changed:** the page title, the other headings and the production site. No deletion.
 - **Still open:** Approach section (items 11 and 18), home proof block (item 10), Growth ticks (item 12, taxonomy, not covered by the owner's yes).
+
+## Drafts for items 11, 18 and 10 (home proof block), 7 Dec 2026
+
+Skills used: `wugweb-work` (copy and proof), `wugweb-voice` (fixed rules only; voice is not calibrated, so these are rule-checked, not voice-approved), `wugweb-kits` (block structure). Nothing applied. Owner's yes on exact text applies per the standing rules.
+
+### Items 11 and 18: Approach section, services parent page (post 19)
+
+Source of the five steps: `wugweb-kits/inc/core/includes/service-data.json`, `strategy` (test's own British wording, unchanged). Block: the existing process timeline (`wugweb-kits/inc/core/blocks/process-timeline/`).
+
+- **Title (current: none on test, no Approach section):** "From first conversation to handover." This is the theme's own default for the timeline, so no new claim.
+- **Steps (current: none; proposed):**
+  1. Discover. Understand the business, customers, market and challenges.
+  2. Analyse. Identify opportunities, validate assumptions and prioritise initiatives.
+  3. Define. Develop strategic direction, success metrics and execution priorities.
+  4. Align. Build consensus across stakeholders and create a shared roadmap.
+  5. Evolve. Measure progress, adapt to change and keep refining the strategy.
+- **Why this set:** the owner's choice: Strategy's five steps, test's wording. UAT's generic heading and US spelling are not used (item 18).
+- **Fixed-rule check:** British spelling (Analyse, prioritise), sentence case, no dashes, no numbers, no client names.
+
+### Item 10: home proof block
+
+Source of the three cases: their titles and clients from the case study records (472, 489, 478). The logo wall already on home is kept as it is.
+
+- **Heading (current: none; proposed):** "Selected work"
+- **Card 1 (472):** "Demystifying Finance: Crafting the UX for a Credit Score Tool". Client: Aditya Birla Capital. Link: `/work/demystifying-finance-crafting-the-ux-for-aditya-birla-capital-s-credit-score-tool/`
+- **Card 2 (489):** "Digital Transformation for Enhanced Member Support". Client: NTUC U Care Fund. Link: `/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/`
+- **Card 3 (478):** "Redesigning the Careers Website: Where Passion Meets Excellence". Client: Cartier. Link: `/work/cartier-redesigning-the-career-website-where-passion-meets-excellence/`
+- **Link text:** "View case study" (existing button label style on test; not new copy).
+- **Check:** every title and client is from the record; no numbers; no dashes. The links point at the case study URLs, which I have not yet confirmed render with 200 (check before apply).
+
+### Open before apply
+- Confirm the three `/work/…` links return 200 on test (not checked in this pass).
+- The Approach section and proof block need the owner's yes on the exact text above, or his standing yes to apply recommended options on test.
+- Item 12 Growth ticks: still a taxonomy write, not covered by the owner's yes.
