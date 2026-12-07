@@ -97,3 +97,17 @@ Skills used: `web-perf`, `superpowers:systematic-debugging`, `wugweb-kits:wugweb
 - The string "All options are currently hidden" (the Attributes panel text) is in `build/scripts/components/` and `edit-site`/`edit-widgets` builds only; that does not show how a control is chosen for an attribute.
 - **Conclusion: the mechanism is not confirmed.** The coordinator's account of a PHP-only auto-registration that builds the "Attributes" panel from block attributes cannot be verified in this plugin's source. No block code, `block.json` or query-panel script changed.
 - Item 16 stays **not started**. Next: confirm the Gutenberg version's editor code path (or an installed plugin that registers `case-studies-grid`/`recent-thoughts` on the client) before any change.
+
+## Owner decisions, 7 Dec 2026 (recorded)
+
+- **Blog 404s (item 1): let them 404.** No redirect. Titles: post 159 "Top 10 Design Systems for UX/UI in 2026" (old address was the 2023 slug) and post 211 "When UX Meets CX: Designing Seamless Experiences" (old address was the `when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers` slug). Both live at new slugs. Status: done (decision only, nothing changed).
+- **Dashes (cohort 3 item 1): fix.** Routed to cohort 3 (it owns this work, queued 7 Dec). Cohort 1 changes no dash text.
+- **Philips post 3375 (spelling, image credits, cover, SEO fields): fix.** Visible copy needs exact text approved. Status: **proposed, waiting for a yes on exact text**. Spelling "Phillips" to "Philips" in title and body; credits for 15 borrowed images; cover; SEO title and description.
+- **Cleanup items (Fluent Forms entry 3, SCF groups, old R2 files, Notion stubs): yes.** Deletions are irreversible and the list has detail: confirm exact items before deleting (see questions).
+
+## Open questions
+
+- **Google service account for InsightWeb:** owner to create it (about 15 minutes), or is "yes" meant to start it? Owner action.
+- **Approach steps, services page:** "ok" received. Confirm which steps (Strategy's five, or its own) and which copy (test's, or UAT's).
+- **Contact-submit change (item 13):** no answer recorded. Keep or drop?
+- **Cleanup, exact list:** confirm (a) Fluent Forms entry 3 (TEST); (b) SCF FAQ field group and SCF Design System options page; (c) old R2 file names after the renames, and/or the 358 unreferenced files (`docs/r2-unreferenced-2026-12-07.txt`); production may still link old names; (d) Notion: 25 "DELETE" rows, the stale Tool_tech database, and the Adobe and GTag stubs.
