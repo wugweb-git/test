@@ -198,3 +198,19 @@ Owner's yes: apply recommended options on test, with backup first, nothing delet
 - **Backups on test:** `~/wugweb-test-backups/post19-20261207-pre-approach.html` (md5 `7c80c7d5a9f2938a8e9e71a140384b92`) and `~/wugweb-test-backups/post17-20261207-pre-proof.html` (md5 `697965f1e35f3276bcdbee997fd73cdf`). Restore by writing each file back as that page's content.
 - **Caches:** purged (`wp cache flush`, `wp litespeed-purge all`).
 - **Not done:** Growth ticks (item 12), a taxonomy write not covered by the owner's yes. The proof block's position is at the end of the home page content; if the owner wants it higher, that is a move, not a copy change.
+
+## SEO audit fix list, Cohort 1 (from docs/seo-audit-2026-12-07.md, lines 27 to 30)
+
+| # | Item | Severity | Status | Recommendation |
+|---|---|---|---|---|
+| 1 | `/our-work/` in the sitemap, but it 301s to `/work/` | HIGH | **proposed** | Remove it from the sitemap. Redirect stays (already live). Needs the sitemap source (Rank Math or theme) before editing. |
+| 2 | Two archive pages share the title "Strategy articles \| Wugweb" | HIGH | **proposed** | Give each archive its own title. Exact titles need the owner's wording (see Owner questions). |
+| 3 | Images with no width and height on 49 posts and case studies, from one block | MEDIUM | **not started** | Theme fix in the block that prints the images. Deferred with item 14 (speed) per the owner's note. |
+
+## Owner questions
+
+Each question is written once, with the recommended option. The coordinator collects them.
+
+1. **Sitemap: remove `/our-work/`?** Recommend yes. It redirects to `/work/`, so keeping it in the sitemap sends search engines to a redirect. This is a search-config change, not visible copy.
+2. **Archive titles for "Strategy articles":** which archive gets which title? Recommend the two archives are named by their topic (category or tag), with the exact text approved by the owner before applying. Proposed text is not drafted yet, because it needs his wording.
+3. **Images without width and height (block fix):** recommend fixing it now, because it affects layout stability on 49 pages. Blocked on the owner's speed decision (item 14, currently deferred).
