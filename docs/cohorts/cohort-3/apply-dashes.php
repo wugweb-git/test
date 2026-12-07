@@ -1,18 +1,18 @@
 <?php
 /**
- * Applies the dash change list (dash-spans-2026-12-07.json) to test.wugweb.com.
+ * Applies the dash change list (dash-spans-apply-option1-2026-12-07.json) to test.wugweb.com.
  * DO NOT RUN without the owner's yes for the exact change list.
  *
  * Usage (on the server, from the site root):
  *   wp eval-file apply-dashes.php -- --dry-run        (default: prints the plan, writes nothing)
- *   wp eval-file apply-dashes.php -- --apply          (backs up every field first, then writes)
+ *   DASH_APPLY=1 wp eval-file apply-dashes.php        (backs up every field first, then writes)
  *
  * Input: dash-spans JSON (copy it to the server next to this file).
  * Each change is a code-point span [start, end) in the stored field, replaced by "new".
  * A field is changed only if its sha1 still matches the guard (the field has not moved since the list was made).
  */
-$apply = in_array('--apply', $GLOBALS['argv'] ?? [], true);
-$json  = json_decode(file_get_contents(__DIR__ . '/dash-spans-2026-12-07.json'), true);
+$apply = (getenv('DASH_APPLY') === '1') || in_array('--apply', $GLOBALS['argv'] ?? [], true);
+$json  = json_decode(file_get_contents(__DIR__ . '/dash-spans-apply-option1-2026-12-07.json'), true);
 if (!$json) { WP_CLI::error('Span file not found or invalid.'); }
 
 $backup_dir = getenv('HOME') . '/wugweb-test-backups';
