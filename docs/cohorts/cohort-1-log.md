@@ -128,3 +128,21 @@ Changes on test: **none this pass.** Production untouched. Nothing deleted. GA4,
   - Industries: Digital Finance 10, Loyalty & Rewards 5, HRTech 5, eCommerce 4, Media 4, AI/ML 2, SaaS 2.
   - Clients: 47 names, one case study each except Adneto (2). Which ones are Growth work is not in the data; the owner must choose.
 - **7 GA4 key events, read only:** the lead event (`wugweb_lead`, mapped to GA4 `generate_lead`) shipped on test in commits `744abb2` and `060efe5` (3 Dec 2026). `generate_lead` was marked a key event on 6 Dec (`docs/pending.md`). The 9 Nov to 6 Dec window therefore predates both. Probable cause: timing, not a broken event. **Not verified:** GA4 has not been checked directly, and production may not carry the trigger. Owner check needed in GA4 realtime after a test enquiry.
+
+## Update, coordinator order (7 Dec 2026, after the owner's yes to apply recommended options on test)
+
+Owner's words, relayed: "yes" to applying recommended options on test, with backup before every write, nothing deleted, production untouched, each change logged with its backup path. Taxonomy ticks are not covered by that yes; they stay proposals.
+
+- **15 Blog grid, one column to 1023 px: no change needed on test.** Measured in the built-in browser:
+  - Blog index grid (`.blog-grid`): 2 columns at 900 px, 3 columns at 1280 px.
+  - Related posts (`.related-grid.is-posts`, on a post): 2 columns at 900 px.
+  - Featured pick (`.picks-big ul`): one item, so one column by design.
+  - Existing rules in `wugweb-kits/assets/css/site-shell.css` (lines 892 to 899) already give the home-teaser pattern.
+  - I edited the query-loop card rule (`.wp-block-post-template.wugweb-card-loop`), but it does not match the blog index, so it was the wrong rule. **Reverted** to the committed file; nothing deployed. A backup copy sits on test at `~/wugweb-test-backups/site-shell-20261207-pre-grid.css` (unchanged file, safe to ignore).
+- **7 GA4 key events: read-only cause.** The lead event `wugweb_lead` (GA4 `generate_lead`) shipped on test in `744abb2` and `060efe5` (3 Dec 2026). `generate_lead` was marked a key event on 6 Dec. The 9 Nov to 6 Dec window predates both. Probable cause: timing. Not verified in GA4 realtime; owner check after a test enquiry. No GA4 or GTM change.
+- **12 Growth list: proposal only.** Candidate sectors, industries and clients are above in this log (from the 47 published case studies). No case study is tagged with the Growth service. Ticks need a taxonomy yes, which the owner's yes does not cover.
+- **10 Experience H1 "UI/UX design services": blocked.** The owner's yes covers this copy, but the environment denied the database write on test (`wp post update` on post 22, the Experience page). Nothing changed on the server. Proposal: the heading `<h1 class="wp-block-heading page-title">Experience</h1>` in post 22 becomes `UI/UX design services`. Backup to be taken first. Needs the write permitted.
+- **11 and 18 Approach section, services parent page (post 19): not done.** Same write needs; Strategy's five steps with test's own wording. Not drafted yet in this pass.
+- **Home proof block (item 10): not done.** Named permission-cleared clients: Aditya Birla Capital (472), NTUC (489), Cartier (478), plus the existing logo wall. Not drafted in this pass.
+
+Other sessions' uncommitted files in `wugweb-kits/` (`inc/core/bootstrap.php` modified, `inc/core/blocks/source-note/` untracked) are not mine and were not touched.
