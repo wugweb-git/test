@@ -53,6 +53,14 @@ Status key: **ready** = proposal complete, owner can approve; **question** = nee
 - **Case study 488 (five figures):** not recorded. The reply quoted my recommendation, not a choice. To confirm (remove, or give source and date).
 - **Dashes (27 posts):** not part of these verdicts. Cohort 3 fixes them on a yes.
 
+## Owner decisions, round 4 (7 Dec, chat)
+
+- **Dashes (27 posts):** fix. Cohort 3 does it on a yes, with a backup first. Not done in cohort 2.
+- **Post 166:** keep. The audit flagged it as a reputational risk (names support staff). Owner decision recorded; the staff-name text is still in the post.
+- **Post 162 (video commerce):** fix the conflict by fixing the stats. Replace 2014 to 2018 figures with sourced ones or remove them. Exact text still needed.
+- **Case study 488 (five figures):** keep. Open: house rule needs a source and date for each figure. None is on file.
+- **Case study 480 (20 million):** keep. Open: same rule, no source on file.
+
 ## Items
 
 | # | Cohort item | Status | Where | Owner question (see list above) |
