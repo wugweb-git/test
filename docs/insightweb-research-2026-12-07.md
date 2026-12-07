@@ -110,3 +110,32 @@ Not set up. It needs OpenSEO's project linked to Search Console (link: app.opens
 3. Which page owns the hiring terms: home or a service page?
 4. Clear the noise rising terms and the Animal Writes tables and links on test?
 5. Set the contact form submit as a GA4 key event?
+
+## Demand by cluster (InsightWeb store, GSC query rows 17 Nov to 6 Dec 2026)
+
+| Cluster | Keywords | Impressions | Share | Clicks | Avg position |
+|---|---|---|---|---|---|
+| Location (Noida, Delhi, India) | 25 | 190 | 22% | 1 | 2.2 |
+| Video commerce | 27 | 192 | 22% | 0 | 29.3 |
+| Other blog topics | 72 | 191 | 22% | 0 | 31.4 |
+| UX metrics | 16 | 66 | 7% | 0 | 25.5 |
+| Hiring (agency, company, firm) | 30 | 58 | 6% | 0 | 16.7 |
+| Accessibility | 7 | 49 | 5% | 0 | 13.8 |
+| User research | 12 | 43 | 5% | 0 | 14.0 |
+| Design systems | 8 | 34 | 4% | 0 | 68.4 |
+| Brand (Wugweb, Vedanshu) | 2 | 18 | 2% | 1 | 14.1 |
+
+Position spread: 38 keywords at 1 to 3 (191 impressions), 53 at 4 to 10 (221), 13 at 11 to 20 (61), 95 at 21 or worse (368). Pages: blog 780 impressions and 1 click, site pages 315 and 2, case studies 10 and 0. Countries: United States 281, India 50, United Kingdom 45.
+
+## Recommendations, in order
+
+1. **Fix measurement first (this week).** Service account for InsightWeb (reads live and test without the Site Kit filter); contact form submit as a GA4 key event. Without both, no later change can be judged.
+2. **Win the location searches you already rank for.** 22% of impressions at position 2.2 with 1 click. The home title and description do not name Noida, Delhi or India; wugweb-work proposes a home title and description that do, inside the 60 and 140 to 160 limits. The parked location page becomes the second step if clicks stay low.
+3. **Give hiring searches an owner page.** 30 keywords at 16.7 with no page. Proposal: Experience (UI/UX design services) owns "ui ux design company/agency"; home keeps the brand. Owner decides.
+4. **Fix page one posts with no clicks.** 53 keywords at 4 to 10 earn nothing: accessibility (4), emotional design (3.2), b2b user research (3.2), nomad vs supabase (6.6). Title and description rewrites only, through wugweb-work.
+5. **Push the near misses into the top 10.** UX metrics (15 to 25) and user research (14 to 16): refresh body and internal links from the Experience service page.
+6. **Decide on video commerce.** 22% of impressions but off the agency audience and 0 clicks. Verdict: keep as is, no investment; it does not reach buyers.
+7. **Design systems post.** Refresh for 2026 and pick one address; today it sits at 68.
+8. **Clean before the move.** Animal Writes tables and links off test, noise rising terms dismissed, test noindexed after the move, InsightWeb pointed at the live site.
+
+Blog impressions come mostly from the United States while buyers searching for an agency are in India; blog refreshes earn reach, location and hiring pages earn leads.
