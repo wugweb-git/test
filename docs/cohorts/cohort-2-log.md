@@ -233,3 +233,6 @@ Collected here at the coordinator's request (7 Dec). Nothing in this list is app
 
 - **SEO length fixes (owner question 6): closed.** The flagged counts were wrong for pages with an apostrophe (the checker counted the entity as six characters). Read from Rank Math, all flagged pages are within limits. Only case study 473 (title and description) and post 162 (description) were real; the coordinator fixed both on test (backup `~/wugweb-test-backups/seo-audit-fixes-before-20261207-102840.json`). Details: section 5 of `docs/seo-audit-2026-12-07.md`.
 - **Post 154 (owner question 7): closed.** Read from Rank Math, title 59 and description 160, matching our record. No change.
+
+## Coordinator close-out (7 Dec late)
+Open items from this log are merged into one list at the top of `docs/pending.md` ("Open now"); the owner is asked once from there. Theme fixes for the SEO audit (image sizes, archive titles) were done by the coordinator and are live on test.

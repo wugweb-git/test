@@ -8,6 +8,37 @@ Struck out lines (~~like this~~) were done or closed on 7 Dec by the cohort sess
 Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1 pending and enhancements, 2 content, 3 hygiene); one session per cohort, logs in `docs/cohorts/`.
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
+## Open now (consolidated 7 Dec late, all three cohorts; asked once)
+
+Done today and live on test: Notion tool stack cleaned; SEO audit fixes (473 title and description, 162 description, Strategy topic archive title and description); real width and height on every R2 image, added at render from a stored size map (option `wugweb_remote_img_dims`, 112 images); alt text on 360 case study images; 13 noise rising terms dismissed; refreshes of 201, 170 and 159; Experience H1, Approach section and home proof block. Theme on test matches the repo (718 files). Git: `main` at the latest commit, tree clean.
+
+**Urgent**
+- 11 client records are published with internal notes (326, 328, 329, 330, 331, 333, 334, 337, 338, 339, 370); 326 has a credentials-related note. Recommend: set to private after backup. Needs your yes.
+
+**Only the owner can do**
+1. R2 custom domain in Cloudflare before the move (midday 8 Dec); Claude then repoints media addresses.
+2. Google service account for InsightWeb (about 15 minutes).
+3. GTM: OpenAI pixel debug off; Site Kit reconnect on the live domain; `www.test` DNS record.
+4. Media for the 16 grey-card case studies; the client name for 449.
+5. Facts: AI tools list for post 159; source and date for the five Gratify figures (488); a newer Airtel figure (480), if any; what the subscription excludes (B1).
+6. R2 write access, only if the 17 image files with dashes in their names should be renamed.
+
+**Needs your yes (recommendation in the cohort logs)**
+7. Blog verdicts: 22 posts, one yes each (`docs/cohorts/cohort-2/04`).
+8. B1, B2, B3 (posts 3587, 3588, 3589): your read, then a publish date after go-live.
+9. Case studies: Year against Timeline on 481, 482, 484, 486 (recommend Year = last Timeline year); unsourced numbers ("112+ brands", service stat tiles).
+10. Cookie policy: add the Amplitude row.
+11. Clean-up on test: drop the 7 empty `wp_aw_*` tables; remove Design System options page 2857; restore or commit the 145 deleted `wugweb_site` backups; voice samples S-001 to S-007.
+12. Growth page: the sectors, industries and clients to tick (taxonomy write).
+13. Blog grid: one column up to 1023px, or two from 768px. (Cohort 1's server-only card-loop rule was overwritten by the repo `site-shell.css` on 7 Dec.)
+
+**Claude, after the move**
+14. Site address exactly `https://www.wugweb.com`; post sitemap 104, case study sitemap 42; then noindex test and point InsightWeb at www.
+15. R2: unreferenced files and old names.
+16. Weekly SEO check and monthly AI citation check, once OpenSEO has credits.
+
+Known gaps: the first theme deploy on 7 Dec ran without a server backup (files recoverable from git). 22 files exist only on the test theme folder (macOS `._` files, `.bak` copies, `admin-columns.php`, `admin-icons.php`); left alone.
+
 ## Needs the owner
 
 Decisions

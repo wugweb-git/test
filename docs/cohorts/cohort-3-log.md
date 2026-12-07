@@ -96,3 +96,6 @@ Written once here. Nothing below is applied unless it is marked done.
 - `docs/cohorts/cohort-3/dash-change-list-2026-12-07.md`: item 1, full list.
 - `docs/cohorts/cohort-3/dash-spans-2026-12-07.json`: item 1, exact spans with sha1 guards.
 - `docs/cohorts/cohort-3/apply-dashes.php`: item 1, dry run by default, backup on --apply. Not run.
+
+## Coordinator close-out (7 Dec late)
+Open items from this log are merged into one list at the top of `docs/pending.md` ("Open now"); the owner is asked once from there. Theme fixes for the SEO audit (image sizes, archive titles) were done by the coordinator and are live on test.
