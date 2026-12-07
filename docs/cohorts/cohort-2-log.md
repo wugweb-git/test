@@ -195,3 +195,12 @@ Still not applied: post 201 and 170 and 159 refreshes (no approved body text), p
 - **Philips 3375 images:** not applied. Each image needs the owner's choice: credit, remove or replace. Removing images deletes content, which needs the owner's yes.
 
 - **Philips 3375 images:** owner says "none". Read as: no image change. All 17 images stay as they are. Closed.
+
+## Applied on test (owner approved the exact text, 7 Dec)
+
+Backup before the write: `/home/u544169507/wugweb-test-backups/cohort2-20261207/refresh-201-170-159-before-20261207-101858.json` (sha1 d75ab0a7...).
+
+- **201 (B2B research):** rank math title "B2B User Research for Product Strategy | Wugweb" (47); description (145); opening paragraph replaced; two sections added (B2B, small budget). Nothing deleted.
+- **170 (UX metrics):** two sections added at the top (quantitative and qualitative definitions; worked example, labelled illustrative). Title unchanged. Nothing deleted.
+- **159 (design systems):** rank math title "Top UX/UI design systems for 2026, and how AI fits | Wugweb" (59); description (142). The AI tools section is held until the owner gives the list of tools used. Body unchanged.
+- Not done: the internal link from the Experience service page to 201 and 170. That page belongs to cohort 1's service pages.
