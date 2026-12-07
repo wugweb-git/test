@@ -28,7 +28,7 @@ Search signal (field 9 for each comes from wugweb-seo; these are the inputs it h
 | 10 | Links | wugweb-seo link targets, to request; expected: /subscription/, /services/experience/, one case study from the proof map |
 | 11 | Source | New piece. Plan row: none yet (writing one needs the owner's yes) |
 | 12 | Must not say | No market price ranges or competitor prices without a source. No client named without permission status |
-| 13 | Account | Wugweb site blog. "We" or "I": owner's pick |
+| 13 | Account | Wugweb site blog. "We" or "I": follows the byline (owner, 7 Dec): "I" for a person's byline, "we" for Wugweb. Author: owner to set |
 | 14 | Co-post and tagging | None |
 | 15 | Publish dependency | /subscription/ live on www after the move |
 | 16 | Repurposing | Owner's LinkedIn post two weeks after |
@@ -54,7 +54,7 @@ Search signal (field 9 for each comes from wugweb-seo; these are the inputs it h
 | 10 | Links | Expected: /work/, /reviews/, /services/experience/ |
 | 11 | Source | New piece |
 | 12 | Must not say | No competitor named. No ranking or award without a source |
-| 13 | Account | Wugweb site blog. "We" or "I": owner's pick |
+| 13 | Account | Wugweb site blog. "We" or "I": follows the byline (owner, 7 Dec): "I" for a person's byline, "we" for Wugweb. Author: owner to set |
 | 14 | Co-post and tagging | None |
 | 15 | Publish dependency | /work/ and /reviews/ live on www |
 | 16 | Repurposing | Owner's LinkedIn post |
@@ -80,7 +80,7 @@ Search signal (field 9 for each comes from wugweb-seo; these are the inputs it h
 | 10 | Links | Expected: /services/experience/, /services/engineering/, the case study named |
 | 11 | Source | New piece |
 | 12 | Must not say | No timelines or cost figures without the owner's source. Client named only with permission |
-| 13 | Account | Wugweb site blog. "We" or "I": owner's pick |
+| 13 | Account | Wugweb site blog. "We" or "I": follows the byline (owner, 7 Dec): "I" for a person's byline, "we" for Wugweb. Author: owner to set |
 | 14 | Co-post and tagging | None |
 | 15 | Publish dependency | Case study named must be live and indexed on www |
 | 16 | Repurposing | Owner's LinkedIn post |
