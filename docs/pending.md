@@ -2,23 +2,24 @@
 
 Updated 2026-12-07 (theme deployed to test over SSH file by file on 7 Dec; no version bump).
 Re-checked late 7 Dec, and again after the InsightWeb work (caches purged, key pages 200): theme on test matches the repo (0 files differ, nothing to deploy); all 294 tool terms have an icon; Go-live items below still open (two blog 404s, r2.dev, 16 case studies with no media).
+Struck out lines (~~like this~~) were done or closed on 7 Dec by the cohort sessions; the result follows each. US spelling fixed in four /work/ titles (456, 457, 459, 464); Fluent Forms entry 3 deleted; Philips post spelling and SEO fields fixed; case study passages narrowed in 474, 478, 480, 482, 488.
 Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1 pending and enhancements, 2 content, 3 hygiene); one session per cohort, logs in `docs/cohorts/`.
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 ## Needs the owner
 
 Decisions
-- En and em dashes in visible text (crawl of all 176 published items on test, 7 Dec; your rule: none in visible copy). Fix each with words or a comma, " to " for ranges, backup first; or leave the blog posts until your per-post call from the blog audit:
-  - Posts (28, count in brackets): 113 (2), 118 (1), 121 (1), 122 (2), 135 (4), 140 (3), 143 (4), 153 (6), 159 (15), 160 (7), 161 (1), 162 (18), 166 (8), 168 (1), 174 (6), 182 (9), 189 (5), 190 (5), 193 (13), 194 (11), 196 (5), 197 (12), 198 (16), 202 (2), 203 (1), 208 (13), 210 (1), 3375 Philips (12; WordPress turns the doc's " - " into "–").
-  - Case studies (14): 444 (2), 448 (1), 452 (1), 456 (2), 461 (2), 463 (4), 465 (1), 470 (2), 471 (3), 476 (1), 482 (2), 484 (1), 485 (1), 489 (2).
-  - Pages (1): 61 (1).
-  - Separately, 4 browser tab titles use "–" as the Rank Math title separator.
+- ~~En and em dashes in visible text (crawl of all 176 published items on test, 7 Dec; your rule: none in visible copy). Fix each with words or a comma, " to " for ranges, backup first; or leave the blog posts until your per-post call from the blog audit:~~ Done 7 Dec (cohort 3): 151 dashes in 38 fields, quote attributions, Source labels and the 4 tab titles fixed on test; none left in published posts and pages. The post and case study lists below are closed with it.
+  - ~~Posts (28, count in brackets): 113 (2), 118 (1), 121 (1), 122 (2), 135 (4), 140 (3), 143 (4), 153 (6), 159 (15), 160 (7), 161 (1), 162 (18), 166 (8), 168 (1), 174 (6), 182 (9), 189 (5), 190 (5), 193 (13), 194 (11), 196 (5), 197 (12), 198 (16), 202 (2), 203 (1), 208 (13), 210 (1), 3375 Philips (12; WordPress turns the doc's " - " into "–").~~ Done.
+  - ~~Case studies (14): 444 (2), 448 (1), 452 (1), 456 (2), 461 (2), 463 (4), 465 (1), 470 (2), 471 (3), 476 (1), 482 (2), 484 (1), 485 (1), 489 (2).~~ Done.
+  - ~~Pages (1): 61 (1).~~ Done.
+  - ~~Separately, 4 browser tab titles use "–" as the Rank Math title separator.~~ Done.
 - `wugweb_site` (live site repo): `backups/_unsorted-remaining.json` is deleted in the working copy, not committed (found 7 Dec; not by this session). Restore it or commit the deletion?
 - Philips post 3375 (published 7 Dec on test, https://test.wugweb.com/blog/phillips-tablet-assisted-selling-app/, imported exactly as the owner's doc): the brand is spelled "Phillips" in the title and text (brand: Philips); 15 of its 17 images are other studios' work (Nectar, KitchenAid, Closca, Cole Haan, Kvitka, Dribbble shots by Ali Zafar Iqbal, a demo by Oleg Frolov) and one is a univassist.com SEO audit, none credited; no cover, SEO title or description; category left at the default.
-- Contact-submit change (from `main`, on test since 1 Dec): keep or drop.
+- ~~Contact-submit change (from `main`, on test since 1 Dec): keep or drop.~~ Kept (7 Dec).
 - Contact budget is in dollars only: add INR? Owner, 7 Dec: not yet.
 - RideEV social branding (Dribbble shot 21087917, "Social Media Branding for RideEV"): the RideEV case study (487) does not cover it. Add a social branding section to the case study, then link the shot in its Dribbble URL field, or leave it unlinked.
-- SCF FAQ field group (blog posts and case studies, no FAQs there by owner's call): remove on a yes. `inc/faq-field.php` on the server is not loaded and not in the repo.
+- ~~SCF FAQ field group (blog posts and case studies, no FAQs there by owner's call): remove on a yes. `inc/faq-field.php` on the server is not loaded and not in the repo.~~ Closed 7 Dec: the group is already absent on test.
 - Blog index and related-posts grids use the older one-column rule up to 1023px: bound them like the home teaser, or leave.
 - SCF Design System options page (Inactive, empty, no longer printed since 6 Dec): remove its field group and options page, or keep it off.
 - Career Health Assessment Platform (case study 449): no client is named in its title, text or fields. Name the client and Claude ticks it.
@@ -34,7 +35,7 @@ SEO
   - One owner page per shared phrase across the six services (AI, research, accessibility, performance, optimisation, change; list in the keyword map, section 9.3), and the RankWeb change so pillar pages win shared phrases over blog posts.
   - Spam links: disavow file once the referring-domain list is exported.
   - Keyword data: OpenSEO and OpenRush out of credits (OpenRush 402 again 6 Dec), Ahrefs plan too small, SE Ranking needs sign-in through /mcp. Any one unlocks volumes, Search Console by query and a keyword gap.
-  - /work/ case study titles in US spelling (Modernizing, Digitizing, Optimizing, Democratizing): case study data, for the case study step.
+  - ~~/work/ case study titles in US spelling (Modernizing, Digitizing, Optimizing, Democratizing).~~ Done 7 Dec.
   - Growth capabilities against the Notion Sub Service table: Notion lists SEO, Performance marketing and campaigns, Content strategy, Social media marketing, none of which the page shows; the page's Growth operations and AI-powered growth are not in Notion. Align one to the other.
   - Data still to fetch for the collective pass: OpenSEO exports (competitors, prompts, local, audit), Semrush reports (Domain Overview, backlinks, AI visibility), Google suggestions and Trends for the shared phrases.
   - Location phrases ("best ui ux agency noida" and similar) sit at position 1 to 2 with no clicks: for a location page later, not the service pages.
@@ -87,36 +88,36 @@ Measurement (step 1, before anything else can be judged)
 - On a yes: mark `generate_lead` (contact form submit) as a GA4 key event, and add an internal traffic filter (Delhi includes the team's own visits).
 
 Decided 7 Dec
-- Agency searches stay on home (31 keywords, 82 impressions, position 12.2; "ui ux design agency" 880 a month, Semrush, position 3, OpenSEO 29 Nov). No hiring page, no careers page; Experience keeps its title. Proposed, not done: Experience H1 "Experience" to name UI/UX design services, and a proof block on home (case study links, client logos). Both through wugweb-work, on a yes.
+- ~~Agency searches stay on home (31 keywords, 82 impressions, position 12.2; "ui ux design agency" 880 a month, Semrush, position 3, OpenSEO 29 Nov). No hiring page, no careers page; Experience keeps its title. Proposed, not done: Experience H1 "Experience" to name UI/UX design services, and a proof block on home (case study links, client logos). Both through wugweb-work, on a yes.~~ Done 7 Dec: Experience H1 is now "UI/UX design services" on test; 85 agency terms owned by home and 6 by Experience in InsightWeb. The home proof block is drafted (cohort 1 log), not applied.
 - Split of effort: about 50% technical SEO and measurement, 40% updating existing content, 10% new buyer posts. Do not chase "digital marketing agency" (40,500 a month).
 
 Content steps (through wugweb-work, on a yes)
-- Home title and description to name Noida, Delhi or India (location searches 22% of impressions at position 2.2, 1 click).
-- Title and description rewrites for page one posts with no clicks (accessibility, emotional design, b2b user research, nomad vs supabase).
+- ~~Home title and description to name Noida, Delhi or India (location searches 22% of impressions at position 2.2, 1 click).~~ Done 7 Dec on test: "UI/UX design agency for Noida, Delhi and India | Wugweb".
+- ~~Title and description rewrites for page one posts with no clicks (accessibility, emotional design, b2b user research, nomad vs supabase).~~ Emotional design (154) done on test; b2b research waits on the post 201 refresh; nomad and accessibility closed (no matching post or query).
 - Refresh UX metrics and user research posts with links from Experience; design systems post refreshed for 2026, one address.
-- Video commerce post: keep, no investment.
+- ~~Video commerce post: keep, no investment.~~ Kept.
 
 Buyer posts (`docs/briefs/buyer-posts-2026-12-07.md`; B1 cost, B2 choosing a UX agency, B3 redesign or rebuild)
-- Owner: author for each (pronoun follows the byline: "I" for a person, "we" for Wugweb).
-- Owner, B1: can the post state ₹95,000 a month, and what does the subscription exclude?
+- ~~Owner: author for each (pronoun follows the byline: "I" for a person, "we" for Wugweb).~~ Wugweb Design, "we".
+- ~~Owner, B1: can the post state ₹95,000 a month, and what does the subscription exclude?~~ Yes, ₹95,000; exclusions taken from the Subscription page. Drafts on test, unpublished: B1 3587, B2 3588, B3 3589.
 - Owner: goal and date for each. Then wugweb-seo keyword notes and link targets, then drafts.
 
 Cleanup (on a yes)
-- Dismiss noise rising terms and mark the 101 agency terms as home owned, not new guides.
-- Drop Animal Writes tables (222 keywords) and links (2,800 rows) on test.
+- ~~Dismiss noise rising terms and mark the 101 agency terms as home owned, not new guides.~~ Agency terms done (85 home, 6 Experience); intent and page type filled on all 499 keywords. Still open: the 13 rising terms to dismiss.
+- ~~Drop Animal Writes tables (222 keywords) and links (2,800 rows) on test.~~ Done 7 Dec (owner yes, backups): seven `wp_aw_si_*` tables and 2,800 link rows gone; links table 452 rows. Seven other empty `wp_aw_*` tables remain.
 - After the move: noindex or lock test; point InsightWeb at the live site.
 
 ## Claude can do next (say go)
 
 - InsightWeb analysis, 7 Dec (stored data on test; Search Console to 5 Dec 2026, 28 days: 1,286 impressions, 6 clicks):
   - Location searches are 36% of impressions (464; "ui ux web development agency in noida / delhi / ghaziabad", "best ui ux agency noida"), rank 1 to 2, 0 clicks, no page mapped: the parked location page.
-  - Hiring searches ("best ui ux agency", "ux redesign agency", "ui ux design company india"): settled 7 Dec, home keeps them (see InsightWeb check).
+  - ~~Hiring searches ("best ui ux agency", "ux redesign agency", "ui ux design company india"): settled 7 Dec, home keeps them (see InsightWeb check).~~ 
   - Blog near page one: video commerce post 380 impressions at 29, 0 clicks; measuring UX success 153 at 23 ("ux metrics" at 15); user research post at 16. Titles and descriptions (to wugweb-work): accessibility post's "design for disabilities" queries at about 4 and emotional design post at 7, both 0 clicks.
   - Keyword data: intent and page type blank on all 499, 496 at P3, 245 marked exclude, 249 with no page; conflicts on product designer, design systems and product strategy; gap on digital marketing agency; 129 rising terms unreviewed, top ones noise (nvidia share price, strollers).
   - AI answers: Wugweb cited in 0 of 15 prompts (checked 19 Nov).
   - PageSpeed lab, 6 Dec: home mobile 78, LCP 2.5 s, TBT 623 ms; home desktop CLS 0.15 (limit 0.1); /work/ mobile LCP 2.57 s.
 
-- Dashes in visible text (validation 7 Dec): em dash on /terms-of-use/ ("carefully — it may"); en dash in the browser tab title of 481 Career Health Assessment, PVR Cinemas Loyalty, Adneto Merchant Platform and the Philips post ("… – Wugweb", the stored SEO title); search results title ("Search Results for “design” – Wugweb", the theme's title separator); body text of the Philips post (2) and the top 10 design systems post (3, from the source posts). Replace with commas or "to"; titles need the Rank Math separator or the stored titles changed.
+- ~~Dashes in visible text (validation 7 Dec): em dash on /terms-of-use/ ("carefully — it may"); en dash in the browser tab title of 481 Career Health Assessment, PVR Cinemas Loyalty, Adneto Merchant Platform and the Philips post ("… – Wugweb", the stored SEO title); search results title ("Search Results for “design” – Wugweb", the theme's title separator); body text of the Philips post (2) and the top 10 design systems post (3, from the source posts). Replace with commas or "to"; titles need the Rank Math separator or the stored titles changed.~~ Done 7 Dec (cohort 3).
 
 - Fluent Forms test enquiry and one newsletter sign-up (form 3 notifies hello@wugweb.com; confirm the entry keeps the visitor's real IP, and that `wugweb_lead` reaches GA4 as generate_lead). Needs your yes: both submit forms.
 - Share image alt text is the page name ("Home", "About", "Wugweb"): write real alt text after looking at each og image.
@@ -140,9 +141,9 @@ Cleanup (on a yes)
 ## Go-live
 
 - Date (owner, 7 Dec): production move on the night of 7 Dec or midday 8 Dec 2026.
-- Two ranked blog addresses return 404 on test (new slugs; still 404 late 7 Dec): `/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/` (70 impressions, the only blog click in 28 days) and `/blog/when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers/` (8). The wugweb.com rule is no redirects for old addresses; owner to say whether these two are an exception. The other ranked addresses exist on test.
+- ~~Two ranked blog addresses return 404 on test (new slugs; still 404 late 7 Dec): `/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/` (70 impressions, the only blog click in 28 days) and `/blog/when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers/` (8). The wugweb.com rule is no redirects for old addresses; owner to say whether these two are an exception. The other ranked addresses exist on test.~~ Decided (owner, 7 Dec): let both 404, no redirect.
 - InsightWeb before the move: Bing fails "NotAuthorized" (since about 1 Dec); GA4 returns 0 rows (cause found 7 Dec: Site Kit's test.wugweb.com address filter; fix is the service account); Search Console 17 to 25 Nov restored from Rank Math's data (332 rows), 2 to 6 Dec from the domain property; its site address is test.wugweb.com and needs repointing after the move.
-- Animal Writes leftovers on test, not for production: seven `wp_aw_si_*` tables (222 keywords) and 2,800 of the 3,252 InsightWeb backlink rows from animalwrites.in. Nothing changed; owner to say drop or keep.
+- ~~Animal Writes leftovers on test, not for production: seven `wp_aw_si_*` tables (222 keywords) and 2,800 of the 3,252 InsightWeb backlink rows from animalwrites.in. Nothing changed; owner to say drop or keep.~~ Done 7 Dec, see InsightWeb check.
 - Before the move: R2 media serves from r2.dev, which Cloudflare rate-limits; put a custom domain on the bucket. 16 case studies still show grey cards (443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469; media from the owner; re-checked late 7 Dec). Dashes list under "Claude can do next".
 - Canonical stays www.wugweb.com (already); test.wugweb.com noindex was lifted 7 Dec (see Done).
 - OpenAI pixel debug true to false in GTM.
@@ -169,7 +170,7 @@ Cleanup (on a yes)
 - `wp-content/uploads/zz-error-preview.html` deleted from test over SSH (owner, 7 Dec); copy in `~/wugweb-test-backups/zz-error-preview.20261207.html`.
 - Contact form on one source each (owner, 7 Dec): labels, placeholders, required fields and budget and timeline options come from Fluent Forms form 3 (`wugweb_ff_fields()` in `inc/core/includes/contact-submit.php`; edit them in Fluent Forms); the six pillars are the top-level Services terms, with their one-line text in the block's `pillarText` (falls back to the term description); section titles, opt-in, button, offices and collaboration steps are Contact Form block settings. The Organization schema address reads the first office (`wugweb_seo_org_address()` in `inc/seo-engine.php`). The form has a heading for screen readers ("Send an enquiry"). FF form 3 wording updated to match the page (backup `~/wugweb-test-backups/ff3-form_fields-20261207-before.json`, rebuilt from the known changes, 2 bytes off the original by JSON encoding).
 - Contact duplicates removed: the "What happens after I send the form?" and "Where are your offices?" FAQs came out of RankWeb's FAQ rows and the block fallback on page 53, leaving 3 questions; offices and steps stay in the sidebar only. Backups `~/wugweb-test-backups/page53-rankweb_faq-20261207.json`, `page53-content-20261207.html`, theme files in `theme-contact-20261207/`.
-- Contact form tested end to end on test (7 Dec): one enquiry marked TEST (Fluent Forms entry 3, test-enquiry@example.com) stored every field and went to /thank-you/; Fluent Forms logged the notification to hello@wugweb.com as initiated. Test has no mail log, so delivery is confirmed only by that inbox. Delete entry 3 after checking.
+- Contact form tested end to end on test (7 Dec): one enquiry marked TEST (Fluent Forms entry 3, test-enquiry@example.com) stored every field and went to /thank-you/; Fluent Forms logged the notification to hello@wugweb.com as initiated. Test has no mail log, so delivery is confirmed only by that inbox. Entry 3 deleted 7 Dec (owner yes).
 - Patterns grouped into folders (owner, 7 Dec): `patterns/` sections, cards, data, charts, pages, landing, post, overlays, saved; slugs unchanged; list in `docs/pattern-moves-20261207.tsv`. Blog mosaic back on GenerateBlocks grids (`patterns/pages/blog-mosaic.php`), theme CSS keeps the grid if the plugin is off. On test 7 Dec.
 - GenerateBlocks free library imported (owner, 7 Dec: "import patterns and sync with our style and keep"): 37 patterns in `patterns/generateblocks/` (category "GenerateBlocks library"), still GenerateBlocks blocks so they stay editable; restyled to theme text and surface colours, theme buttons (neutral-6, surface hover, small radius), section padding 96/70/48 and a 1200px container; images use `assets/images/placeholder.svg`; placeholder copy kept (Lorem and labels). On test 7 Dec (242 theme patterns registered).
 - Templates audited (7 Dec): all 23 have header, main, one h1, global sections per the list, footer. Archive, search, category, tag, industry and discipline pages now use the page hero (term name, no "Category:" prefix; term description as lede) and a results section with a hidden h2; the industry filter showed disciplines (block accepted only discipline) and is fixed. Blog 3, 4 and 5 (`single-research`, `single-blog-4`, `single-blog-5`) are kept and follow the rules but render like Blog 1 until the article block gets layouts.
