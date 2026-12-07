@@ -1,6 +1,7 @@
 # test.wugweb.com — pending
 
 Updated 2026-12-07 (theme deployed to test over SSH file by file on 7 Dec; no version bump).
+Re-checked late 7 Dec: theme on test matches the repo (0 files differ, nothing to deploy); all 294 tool terms have an icon; Go-live items below still open (two blog 404s, r2.dev, 16 case studies with no media).
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 ## Needs the owner
@@ -121,10 +122,10 @@ Full write-up: `docs/insightweb-research-2026-12-07.md`. Site Kit now reads `sc-
 ## Go-live
 
 - Date (owner, 7 Dec): production move on the night of 7 Dec or midday 8 Dec 2026.
-- Two ranked blog addresses return 404 on test (new slugs): `/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/` (70 impressions, the only blog click in 28 days) and `/blog/when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers/` (8). The wugweb.com rule is no redirects for old addresses; owner to say whether these two are an exception. The other ranked addresses exist on test.
+- Two ranked blog addresses return 404 on test (new slugs; still 404 late 7 Dec): `/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/` (70 impressions, the only blog click in 28 days) and `/blog/when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers/` (8). The wugweb.com rule is no redirects for old addresses; owner to say whether these two are an exception. The other ranked addresses exist on test.
 - InsightWeb before the move: Bing fails "NotAuthorized" (since about 1 Dec); GA4 returns 0 rows; daily Search Console has gaps (22 of the last 28 days); its site address is test.wugweb.com and needs repointing after the move.
 - Animal Writes leftovers on test, not for production: seven `wp_aw_si_*` tables (222 keywords) and 2,800 of the 3,252 InsightWeb backlink rows from animalwrites.in. Nothing changed; owner to say drop or keep.
-- Before the move: R2 media serves from r2.dev, which Cloudflare rate-limits; put a custom domain on the bucket. 16 case studies still show grey cards (media from the owner). Dashes list under "Claude can do next".
+- Before the move: R2 media serves from r2.dev, which Cloudflare rate-limits; put a custom domain on the bucket. 16 case studies still show grey cards (443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469; media from the owner; re-checked late 7 Dec). Dashes list under "Claude can do next".
 - Canonical stays www.wugweb.com (already); test.wugweb.com noindex was lifted 7 Dec (see Done).
 - OpenAI pixel debug true to false in GTM.
 - Site Kit reconnect on the live domain.
