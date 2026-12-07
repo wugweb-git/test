@@ -41,7 +41,7 @@ Status key: **ready** = proposal complete, owner can approve; **question** = nee
 | 7 | Philips post 3375: fix list | question (publication clearance first) | `cohort-2/05-philips-3375-fixes.md` | Q10 |
 | 8 | Case studies 474, 488 (Adneto tone); templated text in 478, 479, 480, 482 | ready for proposals; figures in 488 need source | `cohort-2/06-case-study-rewrites.md` | Q11 to Q13 |
 | 9 | Service page keyword items: growth phrases A or B; owner page per shared phrase | question | `cohort-2/07-service-keyword-options.md` | Q14 |
-| 10 | Buyer posts B1, B2, B3 | B2 and B3 draft ready for voice check; B1 partial, blocked on ₹95,000 and exclusions; keyword notes ready | `cohort-2/08-buyer-post-keyword-notes.md`, `09-...B1-partial...`, `10-...B2...`, `11-...B3...` | Q15 |
+| 10 | Buyer posts B1, B2, B3 | B2 and B3 draft ready for voice check; B1 drafted with ₹95,000 confirmed by owner (7 Dec chat), blocked only on the subscription exclusions (the "1,000$" figure is unexplained, not used); keyword notes ready | `cohort-2/08-buyer-post-keyword-notes.md`, `09-...B1-partial...`, `10-...B2...`, `11-...B3...` | Q15 |
 | 11 | Design systems with AI (new post) | proposal, not drafted | `cohort-2/12-proposals-not-drafted.md` | Q16 |
 | 12 | Location page | hold: only if home's location clicks stay low after item 1 (60-day read) | `cohort-2/12-proposals-not-drafted.md` | none yet |
 | 13 | LinkedIn post for each buyer post, two weeks after it goes live | hold: needs the posts live first | none (no draft) | Q17 |

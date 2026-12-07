@@ -2,9 +2,10 @@
 
 Status: partial draft. Stops at the two points that depend on the ₹95,000 figure and the subscription exclusions, as the owner asked. Nothing published. Pronoun: "we" (Wugweb), until the owner bylines a person.
 
-Blocked until the owner answers:
-1. **Can the post state ₹95,000 a month?** (brief question 1; owner approved the subscription at this price on 3 Dec 2026, per the brief, but the owner asked to confirm before this post uses it.)
-2. **What the subscription excludes** (brief question 2). No exclusion list exists in the source. Not drafted.
+Owner answer (7 Dec 2026, chat): the ₹95,000 figure is fine. The post now states ₹95,000 a month. The owner also wrote "1,000$". No source in the brief gives a dollar price, so the draft uses ₹95,000 only. If $1,000 is meant as the price, the owner must say so.
+
+Still blocked:
+1. **What the subscription excludes** (brief question 2). The owner has not answered. Not drafted.
 
 ---
 
@@ -33,7 +34,7 @@ A fixed project fits a defined piece of work with a clear end: a redesign of one
 
 A subscription fits work that arrives in pieces: new screens each month, small changes, a team that needs designers on call. Work goes in as requests. The team handles one active request at a time, so a request is not lost in a queue.
 
-[OWNER QUESTION: state the monthly price, ₹95,000, and confirm the subscription terms here before this section is finished.]
+The subscription is ₹95,000 a month, with requests turned around in 1 to 3 business days by a senior team (owner, 3 Dec 2026, as in the brief). Only one active request runs at a time.
 
 ## What a quote should list
 
@@ -51,6 +52,8 @@ If a quote does not list these, ask for them before you compare prices.
 ## A limit
 
 [OWNER QUESTION: what the subscription does not cover. Not drafted. Do not publish this section until the owner supplies the exclusions.]
+
+Still missing for the post to publish: that exclusions list. Everything else in B1 is drafted.
 
 ## Next step (draft)
 
