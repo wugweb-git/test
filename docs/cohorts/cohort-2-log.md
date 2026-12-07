@@ -204,3 +204,9 @@ Backup before the write: `/home/u544169507/wugweb-test-backups/cohort2-20261207/
 - **170 (UX metrics):** two sections added at the top (quantitative and qualitative definitions; worked example, labelled illustrative). Title unchanged. Nothing deleted.
 - **159 (design systems):** rank math title "Top UX/UI design systems for 2026, and how AI fits | Wugweb" (59); description (142). The AI tools section is held until the owner gives the list of tools used. Body unchanged.
 - Not done: the internal link from the Experience service page to 201 and 170. That page belongs to cohort 1's service pages.
+
+## Post 162 (video commerce): closed, deferred (owner, 7 Dec)
+
+- Owner ruling: close the item and defer the stats fix. Post 162 stays published as it is on test. Nothing changed on the site.
+- Still on record: the post carries 2014 to 2018 figures (Animoto, Think With Google, Cisco, Adwords Agency, Ooyala) and the line "Published initially on Goodvidio Blog". Reopen with sourced 2026 figures, or with the owner's exact replacement text, when the owner asks.
+- Dash items for 162 stay in cohort 3 (the "Source:" labels and the "YoutTube" typo).
