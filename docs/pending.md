@@ -172,6 +172,16 @@ Cleanup (on a yes)
 - Cookie policy: lists only Google Tag Manager, Google Analytics and Razorpay; update after all integrations are in (owner, 6 Dec).
 - Skipped 3 Dec: Growth thin industries strip and work grid; unrelated related posts on Operations and Engineering; blog section B merges and 410s.
 
+## Done 7 Dec late: DNS on Cloudflare, media on cdn.wugweb.com
+
+- wugweb.com nameservers moved to Cloudflare (owner). Records checked against the old Hostinger zone: root and www (Framer, DNS only), test (Hostinger, proxied), uat (added: CNAME wugweb.pages.dev, proxied; it was missing after the import), cdn (R2 custom domain on wugweb-assets), 5 Google MX, SPF, DKIM (2048-bit, unchanged), DMARC p=none, MS and Google verification TXT, MTA-STS and TLS-RPT TXT. Email unchanged.
+- R2 CORS policy (GET, HEAD; wugweb.com, www, test, uat) and a cache rule "Cache R2 media on cdn.wugweb.com" (edge 7 days).
+- Found: the R2 plugin signed every media address for 1 hour (`signed_urls` on), so cached pages showed broken images: 456 of 754 media files returned 403 on test before the fix, including the logo and blog thumbnails.
+- Fixed: R2 plugin `custom_domain` https://cdn.wugweb.com, `signed_urls` off (backup `~/wugweb-test-backups/r2cs_settings-20261207-before-cdn.json`). Must-use plugin `wugweb-cdn-host.php` rewrites the r2.dev host to cdn.wugweb.com in page, feed and REST output (theme files and stored content keep r2.dev; remove the file to go back). Must-use plugin `wugweb-cloudflare-ip.php` sets the visitor IP from CF-Connecting-IP only for Cloudflare addresses. Sources in `dropins/mu-plugins/`.
+- Checked: all 750 R2 files load from cdn before the switch; after it, 130 of 130 sitemap pages 200, 753 media files all 200 (749 on cdn), no r2.dev or signed address left. Only change: 108 pages now share the Rank Math default og.jpg instead of the 512px W icon (icon still the favicon); one post gained its thumbnail.
+- Owner to do: SSL/TLS mode Full (Strict) (origin certificate valid to 23 Feb 2027; Claude's click was blocked); DNSSEC (enable in Cloudflare, then add the DS record in hPanel); DMARC Management on, then p=quarantine after clean reports; MTA-STS record has no policy page (same before the move).
+- Not confirmed: real visitor IP on a form entry (needs one test enquiry).
+
 ## Go-live
 
 - Date (owner, 7 Dec late): production move at midday on 8 Dec 2026. The owner adds the R2 custom domain first.
