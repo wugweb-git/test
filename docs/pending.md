@@ -1,5 +1,7 @@
 # test.wugweb.com — pending
 
+Owner, 7 Dec late: move at midday on 8 Dec; owner adds the R2 custom domain first; cohort-3 branch merged into main. Details in `docs/cohorts-2026-12-07.md`.
+
 Updated 2026-12-07 (theme deployed to test over SSH file by file on 7 Dec; no version bump).
 Re-checked late 7 Dec, and again after the InsightWeb work (caches purged, key pages 200): theme on test matches the repo (0 files differ, nothing to deploy); all 294 tool terms have an icon; Go-live items below still open (two blog 404s, r2.dev, 16 case studies with no media).
 Struck out lines (~~like this~~) were done or closed on 7 Dec by the cohort sessions; the result follows each. US spelling fixed in four /work/ titles (456, 457, 459, 464); Fluent Forms entry 3 deleted; Philips post spelling and SEO fields fixed; case study passages narrowed in 474, 478, 480, 482, 488.
