@@ -34,6 +34,14 @@ Status key: **ready** = proposal complete, owner can approve; **question** = nee
 - **Not yet decided:** the home title option (file 01). The owner said "approved" but did not name one. Still open.
 - **Not written:** nothing has been written to test, production, Sanity, Notion or WordPress.
 
+## Owner decisions, round 2 (7 Dec, chat)
+
+- **Post 201 (B2B):** ship the B2B title with the body refresh. Not written yet.
+- **Post 162 (video commerce):** keep as the cohort plan says. Open point: its stats are from 2014 to 2018, so "as it is" keeps them. Owner to confirm.
+- **Philips 3375:** cleared to publish (owner yes). Fixes still need the exact-text yes.
+- **B2 and B3 byline:** "Wugweb Design" is the author. Pronoun stays "we". Goal and date still open.
+- **Still open:** blog verdicts (22, not yet approved one by one), case study 488 figures, 474 facts, 480 figure, growth phrase option, design systems with AI.
+
 ## Items
 
 | # | Cohort item | Status | Where | Owner question (see list above) |
