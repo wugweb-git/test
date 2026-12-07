@@ -111,3 +111,20 @@ Skills used: `web-perf`, `superpowers:systematic-debugging`, `wugweb-kits:wugweb
 - **Approach steps, services page:** "ok" received. Confirm which steps (Strategy's five, or its own) and which copy (test's, or UAT's).
 - **Contact-submit change (item 13):** no answer recorded. Keep or drop?
 - **Cleanup, exact list:** confirm (a) Fluent Forms entry 3 (TEST); (b) SCF FAQ field group and SCF Design System options page; (c) old R2 file names after the renames, and/or the 358 unreferenced files (`docs/r2-unreferenced-2026-12-07.txt`); production may still link old names; (d) Notion: 25 "DELETE" rows, the stale Tool_tech database, and the Adobe and GTag stubs.
+
+## Coordinator decisions, applied as far as the standing rules allow (7 Dec 2026)
+
+Changes on test: **none this pass.** Production untouched. Nothing deleted. GA4, GTM, taxonomy and SCF writes remain proposals.
+
+- **13 Contact-submit change:** keep (decision recorded; tested end to end 7 Dec). No change.
+- **17 Footer CTA art:** stays hidden, as UAT. **Closed.**
+- **16 Count field:** closed as not reproducible. The only control found is "limit" on Blog Index. **Closed.**
+- **14 Speed:** no further work until a throttled run is possible. Desktop LCP 5.2 s is the r2.dev hero video (item 2). CLS and TBT wait on a throttled run.
+- **15 Blog grid, one column to 1023 px:** measured at 900 px on test: `.blog-grid` is already two columns (406 px each). The one-column layout comes from `.wp-block-post-template.wugweb-card-loop` (`wugweb-kits/assets/css/site-shell.css`, the query-loop card rule), which its comment says is "one column … never two". Bounding it like the home teaser would reverse a documented decision. **Blocked on a design decision:** keep one column to 1200 px, or allow two columns from 768 px?
+- **11 and 18 Approach section, services parent page:** not applied. Visible copy needs the owner's yes on exact text (standing rule). Prepare: Strategy's five steps with test's British wording, shown as current to proposed.
+- **10 Experience H1 and home proof block:** not applied. Visible copy needs the owner's yes on exact text. Named clients given: Aditya Birla Capital (472), NTUC (489), Cartier (478), plus the existing logo wall.
+- **12 Growth sectors, industries, clients (read only, not ticked):** the Services taxonomy has no case study tagged Growth, so the Growth page has no data to draw on. Candidate counts across the 47 published case studies:
+  - Sectors: Fintech 12, Consumer & Retail 10, Technology 7, HR & Workforce 7, Media & Entertainment 6.
+  - Industries: Digital Finance 10, Loyalty & Rewards 5, HRTech 5, eCommerce 4, Media 4, AI/ML 2, SaaS 2.
+  - Clients: 47 names, one case study each except Adneto (2). Which ones are Growth work is not in the data; the owner must choose.
+- **7 GA4 key events, read only:** the lead event (`wugweb_lead`, mapped to GA4 `generate_lead`) shipped on test in commits `744abb2` and `060efe5` (3 Dec 2026). `generate_lead` was marked a key event on 6 Dec (`docs/pending.md`). The 9 Nov to 6 Dec window therefore predates both. Probable cause: timing, not a broken event. **Not verified:** GA4 has not been checked directly, and production may not carry the trigger. Owner check needed in GA4 realtime after a test enquiry.
