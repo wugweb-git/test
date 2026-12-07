@@ -3,12 +3,12 @@
 defined('ABSPATH') || exit;
 
 $template = array(
-  array('n'=>'01','slug'=>'strategy','title'=>'Strategy','sub'=>'Turn vision into direction. Direction into results.','bg'=>'var(--neutral-8)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'sprint','name'=>'Sprint','body'=>'A focused strategy sprint to sharpen positioning, pressure-test the opportunity and turn complex thinking into a direction your teams and your audiences can actually act on.'),array('id'=>'partnership','name'=>'Partnership','body'=>'An embedded strategy partnership for the bigger bets: transformation programmes, new market entry, and roadmaps that need dedicated thinking over quarters, not weeks.')),'gallery'=>array('axis-bank','metcred','sadhan','indusninja')),
-  array('n'=>'02','slug'=>'brand','title'=>'Brand','sub'=>'Creating brands that stand the test of time.','bg'=>'var(--neutral-7)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'foundations','name'=>'Foundations','body'=>'A complete brand foundation built to hold its own alongside organisations ten times your size, from visual identity to voice, delivered as a system your team can actually run with.'),array('id'=>'partnership','name'=>'Partnership','body'=>'A bespoke brand partnership with dedicated creative resource for the work that needs more room: a full rebrand, a campaign identity, or something nobody has done before.')),'gallery'=>array('inkompass','visione','sadhan','axis-bank')),
-  array('n'=>'03','slug'=>'experience','title'=>'Experience','sub'=>'Design experiences people choose, enjoy and return to.','bg'=>'var(--neutral-8)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'foundations','name'=>'Foundations','body'=>'A research-led UX and UI build designed to convert, communicate and hold up under scrutiny: journeys, interfaces and a design system that ships with the product.'),array('id'=>'partnership','name'=>'Partnership','body'=>'An ongoing experience partnership for multi-product estates: continuous research, a governed design system, and a design team that stays with the roadmap.')),'gallery'=>array('airtel-xsafe','inkompass','metcred','visione')),
-  array('n'=>'04','slug'=>'engineering','title'=>'Engineering','sub'=>'Build digital products designed to perform, scale and evolve.','bg'=>'var(--neutral-7)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'build','name'=>'Build','body'=>'A production-grade web or app build on modern foundations: performant, accessible, secure by default, and handed over with the documentation to keep it that way.'),array('id'=>'partnership','name'=>'Partnership','body'=>'A long-run engineering partnership: a dedicated squad on your roadmap, covering platform work, integrations, cloud and the reliability that comes after launch.')),'gallery'=>array('metcred','indusninja','airtel-xsafe','visione')),
-  array('n'=>'05','slug'=>'growth','title'=>'Growth','sub'=>'Turn attention into customers. Customers into advocates.','bg'=>'var(--neutral-8)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'foundations','name'=>'Foundations','body'=>'A martech and analytics foundation that turns scattered tooling into one measurable acquisition engine: tracking, automation and reporting you can trust.'),array('id'=>'partnership','name'=>'Partnership','body'=>'A retained growth partnership running lifecycle automation, AI-assisted campaigns and experimentation against targets we agree upfront and report on monthly.')),'gallery'=>array('indusninja','sadhan','axis-bank','airtel-xsafe')),
-  array('n'=>'06','slug'=>'operations','title'=>'Operations','sub'=>'Keep your digital products secure, reliable and evolving.','bg'=>'var(--neutral-7)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'essentials','name'=>'Essentials','body'=>'A QA, no-code and automation pass that removes the manual work slowing delivery down: test coverage, workflow automation and the tooling to keep releases boring.'),array('id'=>'partnership','name'=>'Partnership','body'=>'An embedded operations partnership covering continuous QA, release engineering and site reliability so your products ship faster and scale without friction.')),'gallery'=>array('visione','sadhan','inkompass','indusninja')),
+  array('n'=>'01','slug'=>'strategy','title'=>'Strategy','sub'=>'Turn vision into direction. Direction into results.','bg'=>'var(--neutral-8)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'sprint','name'=>'Sprint','body'=>'A focused strategy sprint to sharpen positioning, pressure-test the opportunity and turn complex thinking into a direction your teams and your audiences can actually act on.'),array('id'=>'partnership','name'=>'Partnership','body'=>'An embedded strategy partnership for the bigger bets: transformation programmes, new market entry, and roadmaps that need dedicated thinking over quarters, not weeks.'))),
+  array('n'=>'02','slug'=>'brand','title'=>'Brand','sub'=>'Creating brands that stand the test of time.','bg'=>'var(--neutral-7)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'foundations','name'=>'Foundations','body'=>'A complete brand foundation built to hold its own alongside organisations ten times your size, from visual identity to voice, delivered as a system your team can actually run with.'),array('id'=>'partnership','name'=>'Partnership','body'=>'A bespoke brand partnership with dedicated creative resource for the work that needs more room: a full rebrand, a campaign identity, or something nobody has done before.'))),
+  array('n'=>'03','slug'=>'experience','title'=>'Experience','sub'=>'Design experiences people choose, enjoy and return to.','bg'=>'var(--neutral-8)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'foundations','name'=>'Foundations','body'=>'A research-led UX and UI build designed to convert, communicate and hold up under scrutiny: journeys, interfaces and a design system that ships with the product.'),array('id'=>'partnership','name'=>'Partnership','body'=>'An ongoing experience partnership for multi-product estates: continuous research, a governed design system, and a design team that stays with the roadmap.'))),
+  array('n'=>'04','slug'=>'engineering','title'=>'Engineering','sub'=>'Build digital products designed to perform, scale and evolve.','bg'=>'var(--neutral-7)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'build','name'=>'Build','body'=>'A production-grade web or app build on modern foundations: performant, accessible, secure by default, and handed over with the documentation to keep it that way.'),array('id'=>'partnership','name'=>'Partnership','body'=>'A long-run engineering partnership: a dedicated squad on your roadmap, covering platform work, integrations, cloud and the reliability that comes after launch.'))),
+  array('n'=>'05','slug'=>'growth','title'=>'Growth','sub'=>'Turn attention into customers. Customers into advocates.','bg'=>'var(--neutral-8)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'foundations','name'=>'Foundations','body'=>'A martech and analytics foundation that turns scattered tooling into one measurable acquisition engine: tracking, automation and reporting you can trust.'),array('id'=>'partnership','name'=>'Partnership','body'=>'A retained growth partnership running lifecycle automation, AI-assisted campaigns and experimentation against targets we agree upfront and report on monthly.'))),
+  array('n'=>'06','slug'=>'operations','title'=>'Operations','sub'=>'Keep your digital products secure, reliable and evolving.','bg'=>'var(--neutral-7)','fg'=>'var(--fg)','accent'=>'var(--color-accent-primary)','tiers'=>array(array('id'=>'essentials','name'=>'Essentials','body'=>'A QA, no-code and automation pass that removes the manual work slowing delivery down: test coverage, workflow automation and the tooling to keep releases boring.'),array('id'=>'partnership','name'=>'Partnership','body'=>'An embedded operations partnership covering continuous QA, release engineering and site reliability so your products ship faster and scale without friction.'))),
 );
 $panels = (!empty($attributes['panels']) && is_array($attributes['panels'])) ? $attributes['panels'] : $template;
 
@@ -25,6 +25,26 @@ $resolve = function ($key) use ($cs_all, $norm) {
     }
   }
   return array('media' => '', 'label' => ucwords(str_replace('-', ' ', $key)), 'url' => home_url('/work/'));
+};
+// Gallery from data: published case studies mapped to this panel's pillar,
+// case studies no earlier panel has shown first, then featured, then newest; only those with an image
+// (cover or featured image, else the thumbnail clip's poster). A gallery set on the block by an editor still wins.
+$from_attrs = !empty($attributes['panels']) && is_array($attributes['panels']);
+$svc_shown = array();
+$by_pillar = function ($pillar) use (&$svc_shown) {
+  $rank = array();
+  // Same rule as every service block: wugweb_core_pillar_case_studies() in includes/service-data.php.
+  foreach (wugweb_core_pillar_case_studies($pillar) as $i => $p) {
+    $f = wugweb_fields_case_study($p->ID);
+    $media = (string) $f['image'] !== '' ? $f['image'] : (string) get_post_meta($p->ID, 'wugweb_cs_thumb_poster', true);
+    if ($media === '') { continue; }
+    $score = (isset($svc_shown[$p->ID]) ? 2 : 0) + (get_post_meta($p->ID, 'wugweb_cs_featured', true) ? 0 : 1);
+    $rank[] = array($score, $i, array('media' => $media, 'label' => $f['client'] ?: get_the_title($p->ID), 'url' => $f['url'], 'id' => $p->ID));
+  }
+  usort($rank, function ($a, $b) { return $a[0] === $b[0] ? $a[1] - $b[1] : $a[0] - $b[0]; });
+  $out = array_slice(array_column($rank, 2), 0, 4);
+  foreach ($out as $it) { $svc_shown[$it['id']] = true; }
+  return $out;
 };
 $wrap = get_block_wrapper_attributes(array('class' => 'svc-stack'));
 ?>
@@ -53,7 +73,8 @@ $wrap = get_block_wrapper_attributes(array('class' => 'svc-stack'));
         <?php endforeach; ?>
       </div>
       <div class="svc-gallery">
-        <?php $svc_ids = array(); foreach ($s['gallery'] as $g) : $item = $resolve($g); if (!empty($item['id'])) { $svc_ids[] = $item['id']; }
+        <?php $svc_items = ($from_attrs && !empty($s['gallery'])) ? array_map($resolve, (array) $s['gallery']) : $by_pillar($s['slug']);
+          $svc_ids = array(); foreach ($svc_items as $item) : if (!empty($item['id'])) { $svc_ids[] = $item['id']; }
           $is_video = (bool) preg_match('/\.(mp4|webm)(\?|$)/i', $item['media']); ?>
         <a href="<?php echo esc_url($item['url']); ?>" aria-label="<?php echo esc_attr($item['label'] . ', case study'); ?>">
           <?php if ($is_video) : ?><video aria-hidden="true" muted loop playsinline preload="none" data-src="<?php echo esc_url($item['media']); ?>"></video>
