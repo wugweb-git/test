@@ -146,3 +146,27 @@ Open with the peer's list: the helper skills are optional under the brief. To ru
 - `docs/cohorts/cohort-2/10-buyer-post-B2-draft.md`
 - `docs/cohorts/cohort-2/11-buyer-post-B3-draft.md`
 - `docs/cohorts/cohort-2/12-proposals-not-drafted.md`
+
+## Applied on test (7 Dec, after the owner's yes in chat)
+
+Backup, taken before every write: `/home/u544169507/wugweb-test-backups/cohort2-20261207/posts-before-20261207-101207.json` (sha1 c5ecf3e6..., posts 17, 154, 3375, 474, 478, 479, 480, 482: title, content, rank math title and description). Production not touched. Nothing deleted or unpublished.
+
+| Post | Change | Verified on rendered page |
+|---|---|---|
+| Home (17) | Rank math title "UI/UX design agency for Noida, Delhi and India \| Wugweb" (55); description "Our UI/UX design agency serves Noida, Delhi and India: research, UX and UI design, brand and engineering, delivered by one team from strategy to launch." (152) | Yes, title and description, 200 |
+| 154 Emotional design | Rank math title "Emotional Design: Norman's Three Levels in Digital Products" (59); description (160) | Yes, 200 |
+| 3375 Philips | Post title "Philips Tablet Assisted Selling App"; "Phillips" to "Philips" in body (3 occurrences); rank math title (44); description option A (141). Images, cover unchanged | Yes, 200 |
+| 474 Bankco | "engineered to revolutionize" to "designed to help" (2); "significantly" removed; "substantial" removed | Yes, 200 |
+| 488 Gratify | "significantly boost" to "boost" (2). The five figures kept as the owner ruled | Yes, 200 |
+| 478 Cartier | "yielded significant positive outcomes" replaced; "Rich, engaging content drew in..." replaced | Yes, 200 |
+| 480 Airtel Xstream | "resonating with a diverse national audience" and "attracting new users through compelling offers" narrowed. The 20 million figure kept as the owner ruled | Yes, 200 |
+| 482 Airtel Xsafe | "helped drive tangible sales" narrowed | Yes, 200 |
+
+Not applied, and why:
+- 479 Inkompass: the phrase "yielded substantial positive outcomes" is not in the post content, so it could not be matched.
+- 482: a dash from the original text remains. Cohort 3 fixes dashes.
+- 201 body refresh, 170 refresh, 159 refresh, 135, B2 and B3 drafts, B1: not applied in this pass. They need written copy, a voice check and reading each piece in full first.
+- 3375 images and cover: the owner has not chosen credit, removal or replacement for each image, so nothing changed there.
+- 162: keep, no change, as the cohort plan says.
+
+Open in the owner's words: source and date for the five Gratify figures in 488, and a newer Airtel figure than 5 million (October 2023) if one exists.
