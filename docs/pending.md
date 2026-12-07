@@ -78,6 +78,14 @@ Tool stack (Notion, parked 3 Dec)
 
 ## Claude can do next (say go)
 
+- InsightWeb analysis, 7 Dec (stored data on test; Search Console to 5 Dec 2026, 28 days: 1,286 impressions, 6 clicks):
+  - Location searches are 36% of impressions (464; "ui ux web development agency in noida / delhi / ghaziabad", "best ui ux agency noida"), rank 1 to 2, 0 clicks, no page mapped: the parked location page.
+  - Hiring searches (59 keywords, 143 impressions: "best ui ux agency", "ux redesign agency", "ui ux design company india") have no owner page; owner picks home or a service page.
+  - Blog near page one: video commerce post 380 impressions at 29, 0 clicks; measuring UX success 153 at 23 ("ux metrics" at 15); user research post at 16. Titles and descriptions (to wugweb-work): accessibility post's "design for disabilities" queries at about 4 and emotional design post at 7, both 0 clicks.
+  - Keyword data: intent and page type blank on all 499, 496 at P3, 245 marked exclude, 249 with no page; conflicts on product designer, design systems and product strategy; gap on digital marketing agency; 129 rising terms unreviewed, top ones noise (nvidia share price, strollers).
+  - AI answers: Wugweb cited in 0 of 15 prompts (checked 19 Nov).
+  - PageSpeed lab, 6 Dec: home mobile 78, LCP 2.5 s, TBT 623 ms; home desktop CLS 0.15 (limit 0.1); /work/ mobile LCP 2.57 s.
+
 - Dashes in visible text (validation 7 Dec): em dash on /terms-of-use/ ("carefully — it may"); en dash in the browser tab title of 481 Career Health Assessment, PVR Cinemas Loyalty, Adneto Merchant Platform and the Philips post ("… – Wugweb", the stored SEO title); search results title ("Search Results for “design” – Wugweb", the theme's title separator); body text of the Philips post (2) and the top 10 design systems post (3, from the source posts). Replace with commas or "to"; titles need the Rank Math separator or the stored titles changed.
 
 - Fluent Forms test enquiry and one newsletter sign-up (form 3 notifies hello@wugweb.com; confirm the entry keeps the visitor's real IP, and that `wugweb_lead` reaches GA4 as generate_lead). Needs your yes: both submit forms.
@@ -102,6 +110,9 @@ Tool stack (Notion, parked 3 Dec)
 ## Go-live
 
 - Date (owner, 7 Dec): production move on the night of 7 Dec or midday 8 Dec 2026.
+- Two ranked blog addresses return 404 on test (new slugs): `/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/` (70 impressions, the only blog click in 28 days) and `/blog/when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers/` (8). The wugweb.com rule is no redirects for old addresses; owner to say whether these two are an exception. The other ranked addresses exist on test.
+- InsightWeb before the move: Bing fails "NotAuthorized" (since about 1 Dec); GA4 returns 0 rows; daily Search Console has gaps (22 of the last 28 days); its site address is test.wugweb.com and needs repointing after the move.
+- Animal Writes leftovers on test, not for production: seven `wp_aw_si_*` tables (222 keywords) and 2,800 of the 3,252 InsightWeb backlink rows from animalwrites.in. Nothing changed; owner to say drop or keep.
 - Before the move: R2 media serves from r2.dev, which Cloudflare rate-limits; put a custom domain on the bucket. 16 case studies still show grey cards (media from the owner). Dashes list under "Claude can do next".
 - Canonical stays www.wugweb.com (already); test.wugweb.com noindex was lifted 7 Dec (see Done).
 - OpenAI pixel debug true to false in GTM.
