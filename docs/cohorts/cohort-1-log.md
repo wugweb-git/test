@@ -66,3 +66,26 @@ Skills used: `wugweb-kits:wugweb-kits`. Earlier passes used the same set above.
 - Home page (post 17): no blog section block in its content. The blog section is a global section (`parts/global-sections.html`), so it isn't edited on the page.
 - Still **not located**. Next: open the site editor's template parts, or the Case studies grid block on a page that has one, and read its settings. Item 16 stays **not started**.
 - Item 14 still blocked (speed tooling); this pass didn't touch it.
+
+## Update, items 14 and 16 (coordinator notes, 7 Dec 2026)
+
+Skills used: `web-perf`, `superpowers:systematic-debugging`, `wugweb-kits:wugweb-kits`. Browser: the built-in browser (buffered observers work here, unlike the earlier attempt).
+
+### Item 14 (speed), measured on test home, cold load in the built-in browser
+
+| Width | CLS | LCP element and time | Long tasks, TBT |
+|---|---|---|---|
+| 1024 (earlier pass) | 0 (no shifts) | 1 entry | 3 long tasks (not itemised) |
+| 1200 | 0 (no shifts) | `VIDEO.hero-video` (home.mp4 from r2.dev), 5,228 ms | none, TBT 0 |
+| 375 | 0 (no shifts) | `SPAN` (hero headline word), 2,604 ms | none, TBT 0 |
+
+- Lab figures from PageSpeed (6 Dec) that this pass does **not** reproduce: home desktop CLS 0.15, home mobile TBT 623 ms. The pane runs unthrottled, so blocking time may not show here. Not confirmed.
+- Confirmed: mobile LCP 2.6 s matches the lab's 2.5 s; the LCP is the hero headline text.
+- Desktop LCP is the hero video (r2.dev). That video is the LCP element at 1200 px, so the r2.dev move (item 2) also affects it.
+- No cause is confirmed for any of the three lab figures, so **no code changed**. Candidates to check next, with locations: hero headline text in the home template (LCP element at 375 px); hero video `hero-video` on home (1200 px LCP element, `wugweb-kits` home template). Item 14 stays **not started** until a throttled trace confirms the TBT and CLS causes.
+
+### Item 16 (Count field)
+
+- The old `count` attribute is defined in `wugweb-kits/inc/core/blocks/case-studies-grid/block.json` (line 58) and `wugweb-kits/inc/core/blocks/recent-thoughts/block.json` (line 58). Neither block has an `edit.js`, and no inspector control labelled "Count" exists in the repo.
+- Hiding a control I can't locate is not safe. No change made. Item 16 stays **not started**.
+- Next: find which editor script builds the sidebar "Attributes" panel that shows `count` (the "All options are currently hidden" panel the editor displays for these blocks), then hide that one row and keep the attribute as the fallback the query panel reads.
