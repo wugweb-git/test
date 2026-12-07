@@ -78,17 +78,14 @@ Tool stack (Notion, parked 3 Dec)
 
 ## InsightWeb check (7 Dec)
 
-Checked on test (InsightWeb 1.6.0). Search Console refreshed for 30 days through the plugin; days 17 to 25 Nov restored from Rank Math (see below). Roles and scores recomputed.
+Full write-up: `docs/insightweb-research-2026-12-07.md`. Site Kit now reads `sc-domain:wugweb.com` (owner, 7 Dec; backup in `~/aw-backups/insightweb-2026-12-07-sc-settings.json`), but Site Kit still filters Search Console and GA4 to test.wugweb.com, so InsightWeb sees only test traffic. Open for the owner:
 
-- **Two Search Console properties are mixed in one table.** Site Kit reads `https://test.wugweb.com/`; Rank Math reads `https://wugweb.com/`. Days up to 25 Nov are production, days from 26 Nov are test. Scores and quick wins blend both. Needs a ruling: which property InsightWeb on test should read.
-- **test.wugweb.com is getting Google impressions on its own** (526 in 26 Nov to 5 Dec, 0 clicks, mostly blog posts). Relevant to the go-live: after the move, test must not compete with www.
-- **GA4 returns nothing.** Property `G-W5WJ1PMTKD` gives 0 rows on every report, so the engagement score is 0 for all 499 keywords. Likely cause: consent default is denied for all four types. Not confirmed.
-- **Broken sources:** Bing (NotAuthorized), OpenRush key (401), URL Inspection (Google quota, 147 pages not reached, 0 recorded as indexed). OpenSEO has no credits and no Search Console link; Ahrefs is on the free plan; OpenRush connector out of credits. No outside connector could add data today.
-- **Keyword table is flat:** 496 of 499 keywords are P3; intent and page type are empty on all 499; 354 have no owner page. The local agency terms (Noida, Delhi, India) rank 1 to 2 on the production home page and have no owner page in InsightWeb. Which page owns them is the owner's call.
-- **Rising terms are noisy:** "nvidia share price", "best stroller travel systems", "google scholar" sit as new-guide ideas. Need dismissing.
-- **Page 1 with no clicks (title and description work):** "b2b user research" pos 3.2, "emotional design" 3.2, accessibility posts pos 4, "nomad vs supabase" 6.6.
-- **Dated post:** the design systems post still says 2023 and sits at 61 to 78 for "best design systems"; production's slug is `top-10-design-systems-ux-ui-2026`, test's is the 2023 one. Slug choice needs the owner.
-- **Restore note:** my 30-day refresh emptied 20 to 25 Nov (the test property has no rows there). Restored the same day from Rank Math's table; nothing lost.
+- Google service account for InsightWeb so it reads live and test together (recommended).
+- Two ranked blog addresses 404 on test: exception to "no redirects" or not.
+- Owner page for hiring terms; location page stays parked.
+- Clear noise rising terms, Animal Writes tables (222 keywords) and links (2,800 rows) on test.
+- Contact form submit as a GA4 key event (0 key events today).
+- After the move: noindex or lock test; point InsightWeb at the live site.
 
 ## Claude can do next (say go)
 
