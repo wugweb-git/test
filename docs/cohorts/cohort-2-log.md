@@ -186,3 +186,10 @@ Fix made in the same pass: the first B1 and B2 drafts had an SEO title with " | 
 Not published. Undo: the owner can move these three to trash in WordPress. Nothing was deleted here.
 
 Still not applied: post 201 and 170 and 159 refreshes (no approved body text), post 135 (the title already describes what the post covers), post 479 (phrase not found), Philips 3375 images (per-image choice not yet made by the owner).
+
+## Round, 7 Dec (after "do it")
+
+- **Case study 479 (Inkompass), applied on test.** Three passages narrowed: the applicant pool, program understanding and global reach. Matched exact text; the "Stronger Employer Brand" passage was not changed. Rendered page 200 and shows the new text. Backup: the 7 Dec backup file (posts 474 to 482 were in it; 479 included). The post still holds one dash from its original text (cohort 3).
+- **Post 135:** no change. The current title and description already describe what the post covers (Supabase and NoSQL). Nothing in the post supports "Nomad".
+- **Refreshes 201, 170, 159:** not applied. The refresh copy must be shown and approved as exact text before it goes on test. Not drafted in this round.
+- **Philips 3375 images:** not applied. Each image needs the owner's choice: credit, remove or replace. Removing images deletes content, which needs the owner's yes.
