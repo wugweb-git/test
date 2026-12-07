@@ -5,14 +5,14 @@ Owner: Vedanshu. Session: cohort 3. Date: 7 Dec 2026. Test site only. Nothing ha
 ## Owner questions (answer once)
 
 1. **Dashes (item 1), comma rule:** 124 of the 167 post and page changes are ordinary dashes that become a comma. Approve the comma, or name another default?
-2. **Dashes, quotes:** the dash before the quote attributions for Andy Goodman (193, twice), Sundar Pichai (193), Chris Messina (159) and "credited at IDEO" (202) is removed. The quote words stay. Yes?
-3. **Dashes, "Source:":** 11 stat lines in post 162 gain "Source:" before the source name. Yes, or keep the name alone?
+2. **Dashes, quotes (APPROVED, applied):** the dash before the quote attributions for Andy Goodman (193, twice), Sundar Pichai (193), Chris Messina (159) and "credited at IDEO" (202) is removed. The quote words stay. Yes?
+3. **Dashes, "Source:" (APPROVED, applied):** 11 stat lines in post 162 gain "Source:" before the source name. Yes, or keep the name alone?
 4. **Dashes, file names:** two gallery files (482 and 485) contain a dash in the file name. Renaming them is an R2 change. Leave, or rename on a yes?
-5. **SEO titles and meta (item 1):** change " – Wugweb" to " | Wugweb" on 449, 450, 473 and 3375 (the four tab titles), and "6–14" to "6 to 14" in 486's meta description. Yes?
+5. **SEO titles and meta (item 1) (APPROVED for the tab titles, applied; 486 meta description applied per the item 1 entry):** change " – Wugweb" to " | Wugweb" on 449, 450, 473 and 3375 (the four tab titles), and "6–14" to "6 to 14" in 486's meta description. Yes?
 6. **Phase headings (174):** "Phase 1: Research: What Users Really Needed" has two colons. Choose the wording.
 7. **Post 162 typo:** "YoutTube" should read "YouTube". Yes?
-8. **Animal Writes leftovers (item 8):** drop the wp_aw_* tables and the 2,800 backlink rows on test, or keep them? Either way they stay off production.
-9. **Fluent Forms entry 3 (item 11):** delete the TEST entry? Yes or no.
+8. **Animal Writes leftovers (item 8) (APPROVED as rec 5, done):** drop the wp_aw_* tables and the 2,800 backlink rows on test, or keep them? Either way they stay off production.
+9. **Fluent Forms entry 3 (item 11) (APPROVED as rec 6, done):** delete the TEST entry? Yes or no.
 10. **SCF (item 12):** remove the FAQ field group and the Design System options page? Yes or no.
 11. **wugweb_site backup (item 13):** restore backups/_unsorted-remaining.json or commit the deletion?
 12. **Old R2 files (item 14):** delete the 358 unreferenced files? Yes or no. Old names too?
@@ -21,8 +21,13 @@ Owner: Vedanshu. Session: cohort 3. Date: 7 Dec 2026. Test site only. Nothing ha
 15. **Blocks (item 18):** approve the folder regroup once the other session is idle?
 16. **Case study years and dates (item 3):** which rule for Year against Timeline? Options are in the item 3 entry below.
 17. **Unsourced numbers (item 4):** remove or keep each number? Options are in the item 4 entry below.
-18. **US spelling (item 5):** approve Modernising, Digitising, Optimising, Democratising?
-19. **InsightWeb (item 7):** the rising-term dismissals and the 101 agency-term ownership change wait for a yes (lists in insightweb/).
+18. **US spelling (item 5) (APPROVED as rec 3, done):** approve Modernising, Digitising, Optimising, Democratising?
+19. **InsightWeb (item 7) (agency-term owner rows APPROVED as rec 1, done; rising dismissals (rec 2) still open):** the rising-term dismissals and the 101 agency-term ownership change wait for a yes (lists in insightweb/).
+
+## Status update (7 Dec, later)
+
+- Cohort 1 asked (via the Cohort 1 session) to fix the remaining dashes on pending.md: 28 posts, 14 case studies, /terms-of-use/ and the 4 tab titles. Not applied. Owner's exact yes is still needed for each text. The earlier approval covered only the option 1 subset. Cohort 1 has been told the list will be sent to the owner first.
+- Still open: rising-term dismissals (rec 2), cookie wording (item 17), Design System page 2857 (item 12), Notion 25 rows (item 15), R2 deletes (item 14), wugweb_site backup (item 13), voice samples (item 16), block regroup (item 18), case study Year/Timeline and dates (item 3), unsourced numbers (item 4), alt-text owner questions (item 2), other empty wp_aw_* tables and the Impact-page button (item 8).
 
 ## Items
 
