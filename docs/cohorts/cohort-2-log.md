@@ -1,0 +1,81 @@
+# Cohort 2 log: new content and content updates
+
+Session: cohort 2 (7 Dec 2026). Scope: `docs/cohorts-2026-12-07.md`, Cohort 2, items 1 to 13. Test site only. Nothing published, written to Sanity, Notion or WordPress, or deployed. Drafts and proposals live in `docs/cohorts/cohort-2/`.
+
+Status key: **ready** = proposal complete, owner can approve; **question** = needs an owner answer first; **hold** = waits on another item or data; **proposal** = plan only.
+
+---
+
+## Owner questions (asked once, here)
+
+1. **Home title (item 1).** Option 1, 2 or 3 in file 01? Is Wugweb based in Noida or Delhi, or does it serve those cities from elsewhere? (Options say "serving".)
+2. **Zero-click titles (item 2).** Approve the 154 emotional design title and description (file 02, item 1)?
+3. **B2B research (item 3).** For post 201: ship the B2B title with the body refresh, or hold it?
+4. **Nomad vs Supabase (item 2).** Post 135 never mentions Nomad. A, B or C (file 02, item 3)?
+5. **Accessibility (item 2).** Which query or page did "accessibility (about 4)" come from? The store shows no keyword at position about 4 (file 02, item 4).
+6. **Design systems address (item 4).** Keep the 2023 address (the one that ranks, now 404 on test), or the 2026 address (the one the test post now uses)? Either way no redirect unless the owner makes an exception (file 03, part C).
+7. **Blog verdicts (item 6).** Approve each of the 22 verdicts (file 04), one by one.
+8. **Post 162 video commerce (item 5 and 6).** The cohort says keep as it is; the audit says rewrite (stats from 2014 to 2018). Which?
+9. **Post 166 (item 6).** Retire (unpublish, no redirect), or rewrite without the staff names?
+10. **Philips post 3375 (item 7).** Is this post cleared to stay published? It names Dentsu Webchutney and reads as a client scope document. Then: spelling fix, description option A or B, and each image credit, remove or replace (file 05).
+11. **Case study 488 (item 8).** The five result figures have no source or date. Provide a source and date for each, or approve removal (file 06).
+12. **Case study 474 (item 8).** Confirm "super app for banks" and the AI rewards engine from the client brief (file 06).
+13. **Case studies 478 to 482 (item 8).** Approve the narrowed outcome lines. Confirm the 20 million figure in 480 is not to appear (file 06).
+14. **Growth phrases (item 9).** Option A or B (file 07)? Send the keyword map section 9.3 if its owners differ from the proposed ones.
+15. **Buyer posts (item 10).** An author, goal and date for B1, B2 and B3. Byline: "we" in the drafts, switches to "I" if a person is named. For B1: confirm ₹95,000 a month, and say what the subscription excludes (file 09).
+16. **Design systems with AI (item 11).** Option A (refresh post 159 only) or B (a new post)? (file 12).
+17. **LinkedIn (item 13).** No draft. A post for each buyer post, two weeks after it goes live. Owner to confirm the account and the date once the posts are live.
+
+---
+
+## Items
+
+| # | Cohort item | Status | Where | Owner question (see list above) |
+|---|---|---|---|---|
+| 1 | Home title and description: Noida, Delhi, India, keep "ui ux design agency" | ready | `cohort-2/01-home-title-description.md` | Q1 |
+| 2 | Titles and descriptions for zero-click page one posts | ready for 154; question for 201 and 135; no proposal for accessibility | `cohort-2/02-zero-click-titles.md` | Q2 to Q5 |
+| 3 | Refresh bodies and links: UX metrics (170) and user research (201) | proposal | `cohort-2/03-refresh-plans.md`, parts A and B | Q3 |
+| 4 | Design systems post: 2026 refresh with AI tools angle, one address | question (address) | `cohort-2/03-refresh-plans.md`, part C | Q6 |
+| 5 | Video commerce post (162): keep as it is, no investment | question (conflict with audit) | `cohort-2/04-blog-audit-verdicts.md` | Q8 |
+| 6 | Blog audit: one verdict per major post (22) | proposal | `cohort-2/04-blog-audit-verdicts.md` | Q7, Q9 |
+| 7 | Philips post 3375: fix list | question (publication clearance first) | `cohort-2/05-philips-3375-fixes.md` | Q10 |
+| 8 | Case studies 474, 488 (Adneto tone); templated text in 478, 479, 480, 482 | ready for proposals; figures in 488 need source | `cohort-2/06-case-study-rewrites.md` | Q11 to Q13 |
+| 9 | Service page keyword items: growth phrases A or B; owner page per shared phrase | question | `cohort-2/07-service-keyword-options.md` | Q14 |
+| 10 | Buyer posts B1, B2, B3 | B2 and B3 draft ready for voice check; B1 partial, blocked on ₹95,000 and exclusions; keyword notes ready | `cohort-2/08-buyer-post-keyword-notes.md`, `09-...B1-partial...`, `10-...B2...`, `11-...B3...` | Q15 |
+| 11 | Design systems with AI (new post) | proposal, not drafted | `cohort-2/12-proposals-not-drafted.md` | Q16 |
+| 12 | Location page | hold: only if home's location clicks stay low after item 1 (60-day read) | `cohort-2/12-proposals-not-drafted.md` | none yet |
+| 13 | LinkedIn post for each buyer post, two weeks after it goes live | hold: needs the posts live first | none (no draft) | Q17 |
+
+---
+
+## Limits of this session (say them, not hide them)
+
+- **Blog verdicts are based on the 29 Nov audit.** On 7 Dec I re-read only the opening and headings of a few posts (135, 154, 159, 201, plus 125, 126 and 3375). The rest must be read on test before a verdict is approved.
+- **Case studies:** I read the opening and the closing outcome lines of 474, 478, 479, 480, 482 and 488. I did not read the middle sections. Read them before the rewrites are approved.
+- **Accessibility item:** no query in the store sits at position about 4. The brief's figure is not confirmed.
+- **Keyword volumes:** only "ui ux design cost" was checked (Ubersuggest, 7 Dec, 20 a month). All other volumes are from the research note and marked unvalidated where they are not from a named source.
+- **Images:** I did not look at the images on 3375 or on any case study. The owner's "15 of 17 are other studios' work" is supported by the alt text only, not by viewing the files.
+- **Keyword map (pending.md section 9.3):** not in the docs I read.
+- **Voice check:** the mechanical check runs; voice is not calibrated (no samples), so no draft passes voice. Results in `cohort-2/12-proposals-not-drafted.md`, part 3.
+
+## Things found that other cohorts should know
+
+- **Design systems address (cohort 1 and 3 overlap).** The test post now uses `/blog/top-10-design-systems-ux-ui-2026/`. The 2023 address that ranks returns 404 on test. The research note said the test slug still said 2023; it does not.
+- **Philips 3375 dashes.** The pending list says 12 en or em dashes in 3375. The raw post content on test has none; check the rendered page.
+- **Philips 3375 is a scope document** and names a client. Cohort 3 (client permission rules) may need to see it.
+- **Rank Math separator** on 3375 is an en dash (cohort 3 item 1).
+
+## Files
+
+- `docs/cohorts/cohort-2/01-home-title-description.md`
+- `docs/cohorts/cohort-2/02-zero-click-titles.md`
+- `docs/cohorts/cohort-2/03-refresh-plans.md`
+- `docs/cohorts/cohort-2/04-blog-audit-verdicts.md`
+- `docs/cohorts/cohort-2/05-philips-3375-fixes.md`
+- `docs/cohorts/cohort-2/06-case-study-rewrites.md`
+- `docs/cohorts/cohort-2/07-service-keyword-options.md`
+- `docs/cohorts/cohort-2/08-buyer-post-keyword-notes.md`
+- `docs/cohorts/cohort-2/09-buyer-post-B1-partial-draft.md`
+- `docs/cohorts/cohort-2/10-buyer-post-B2-draft.md`
+- `docs/cohorts/cohort-2/11-buyer-post-B3-draft.md`
+- `docs/cohorts/cohort-2/12-proposals-not-drafted.md`
