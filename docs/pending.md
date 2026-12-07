@@ -10,7 +10,7 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 ## Open now (consolidated 7 Dec late, all three cohorts; asked once)
 
-Done today and live on test: Notion tool stack cleaned; SEO audit fixes (473 title and description, 162 description, Strategy topic archive title and description); real width and height on every R2 image, added at render from a stored size map (option `wugweb_remote_img_dims`, 112 images); alt text on 360 case study images; 13 noise rising terms dismissed; refreshes of 201, 170 and 159; Experience H1, Approach section and home proof block. Theme on test matches the repo (718 files). Git: `main` at the latest commit, tree clean.
+Done today and live on test: Notion tool stack cleaned; SEO audit fixes (473 title and description, 162 description, Strategy topic archive title and description); real width and height on every R2 image, added at render from a stored size map (option `wugweb_remote_img_dims`, 112 images; verified on all 151 posts and case studies, 2,057 images, none missing); alt text on 360 case study images; 13 noise rising terms dismissed; refreshes of 201, 170 and 159; Experience H1, Approach section and home proof block. Theme on test matches the repo (718 files). Git: `main` at the latest commit, tree clean.
 
 **Urgent**
 - 11 client records are published with internal notes (326, 328, 329, 330, 331, 333, 334, 337, 338, 339, 370); 326 has a credentials-related note. Recommend: set to private after backup. Needs your yes.
