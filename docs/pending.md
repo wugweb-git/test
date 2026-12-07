@@ -8,6 +8,16 @@ Struck out lines (~~like this~~) were done or closed on 7 Dec by the cohort sess
 Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1 pending and enhancements, 2 content, 3 hygiene); one session per cohort, logs in `docs/cohorts/`.
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
+## 8 Dec 2026: five issues and dashboard items (done on test, checked)
+
+- Cloudflare: SSL Full (strict); DNSSEC on (DS 2371, alg 13, on all .com servers, validating at 1.1.1.1, 8.8.8.8, 9.9.9.9); DMARC `p=none` with Cloudflare and dmarc-reports@ reports (first report in about 24 hours); visitor IP recorded by Fluent Forms (entry 4 on form 3, "IP test (please ignore)", left for you to delete).
+- Blog: all 103 posts that exist on UAT now have the UAT cover as featured image (media library, `<slug>-cover.webp`, alt = title); 9 subtitles from UAT; Design Systems and Accessibility terms on 10 posts. Six test-only posts have no UAT cover. Old thumbnails and trial attachments 3601 to 3603 are still in the library (not deleted).
+- Case studies: 38 project type terms on 47 case studies (none for Career Health Assessment, PVR Cinemas Loyalty, SellSage). Kia: partner is Adneto in the body but EasyRewardz in the Sanity field; your call.
+- Service pages and the Services stack: case studies come from data (ticked Services term, else Notion Services, else disciplines); no hardcoded galleries. Operations shows one: NTUC's ticked terms lack Operations; Spark, Stayweb, HRMS and RAK have no image.
+- Schema: one node per @id on every page (Rank Math #schema-NNNN page nodes folded in); Services, Blog and Work are CollectionPage with an ItemList; Work breadcrumb id fixed; posts carry articleSection and tag keywords. Checked on all 130 sitemap pages.
+- Field groups: "Case study data" (34 fields) and "Post data" (20 fields) show every synced Notion column in wp-admin; 3,738 stored values read back unchanged.
+- Local note: this Mac's ISP DNS still has the old delegation (cdn.wugweb.com not found), so cdn images can look broken here until it expires; other resolvers are fine.
+
 ## Open now (consolidated 7 Dec late, all three cohorts; asked once)
 
 Done today and live on test: Notion tool stack cleaned; SEO audit fixes (473 title and description, 162 description, Strategy topic archive title and description); real width and height on every R2 image, added at render from a stored size map (option `wugweb_remote_img_dims`, 112 images; verified on all 151 posts and case studies, 2,057 images, none missing); alt text on 360 case study images; 13 noise rising terms dismissed; refreshes of 201, 170 and 159; Experience H1, Approach section and home proof block. Theme on test matches the repo (718 files). Git: `main` at the latest commit, tree clean.

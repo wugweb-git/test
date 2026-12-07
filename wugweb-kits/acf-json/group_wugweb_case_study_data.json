@@ -1,0 +1,819 @@
+{
+    "key": "group_wugweb_case_study_data",
+    "title": "Case study data",
+    "fields": [
+        {
+            "key": "field_wugweb_cs_tab_hero",
+            "label": "Hero and details",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_wugweb_cs_subtitle",
+            "label": "Subtitle",
+            "name": "wugweb_cs_subtitle",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Line under the title in the hero and on cards.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_short_title",
+            "label": "Short title",
+            "name": "wugweb_cs_short_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Short name for cards and menus, for example Wugweb Kits.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_client",
+            "label": "Client",
+            "name": "wugweb_cs_client",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Client name as shown in the hero. The Client taxonomy term links to the client page.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_client_logo",
+            "label": "Client logo URL",
+            "name": "wugweb_cs_client_logo",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "Logo shown beside the client in the hero. Falls back to the Client term logo.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "https://",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_country",
+            "label": "Country",
+            "name": "wugweb_cs_country",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Where the client is based, for example India or USA / Canada.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_platform",
+            "label": "Platform",
+            "name": "wugweb_cs_platform",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "What was built, for example Website or Mobile app.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_industry",
+            "label": "Industry",
+            "name": "wugweb_cs_industry",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Comma separated. Shown in the hero and used as the schema genre.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_sector",
+            "label": "Sector",
+            "name": "wugweb_cs_sector",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Comma separated.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_project_type",
+            "label": "Project type",
+            "name": "wugweb_cs_project_type",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "For example Rewards and Feedback Platform. The Project type taxonomy is set from this.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_categories",
+            "label": "Categories",
+            "name": "wugweb_cs_categories",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Comma separated work categories, for example Web and App Dev, Martech and AI.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_primary_discipline",
+            "label": "Primary discipline",
+            "name": "wugweb_cs_primary_discipline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "One discipline, for example UX Design.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_additional_disciplines",
+            "label": "Additional disciplines",
+            "name": "wugweb_cs_additional_disciplines",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Comma separated.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_services",
+            "label": "Services (Notion)",
+            "name": "wugweb_cs_services",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Comma separated pillars from the Notion Services relation, for example Experience, Growth. Used to place the case study on service pages when no Services term is ticked.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_results",
+            "label": "Results",
+            "name": "wugweb_cs_results",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "One result per line as number | label, for example 70% | Fewer HR tickets. Real, sourced numbers only.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 4,
+            "placeholder": "",
+            "new_lines": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_live_url",
+            "label": "Live URL",
+            "name": "wugweb_cs_live_url",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Live site address, with https://.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_prototype_url",
+            "label": "Prototype URL",
+            "name": "wugweb_cs_prototype_url",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Prototype address, with https://.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_featured",
+            "label": "Featured",
+            "name": "wugweb_cs_featured",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Featured case studies come first in service galleries and lists.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "allow_in_bindings": 0,
+            "ui": 1,
+            "ui_on_text": "Yes",
+            "ui_off_text": "No"
+        },
+        {
+            "key": "field_wugweb_cs_tab_seo",
+            "label": "SEO",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_wugweb_cs_seo_title",
+            "label": "SEO title",
+            "name": "wugweb_cs_seo_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "60 characters or fewer.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_seo_description",
+            "label": "SEO description",
+            "name": "wugweb_cs_seo_description",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "140 to 160 characters.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 3,
+            "placeholder": "",
+            "new_lines": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_focus_keyword",
+            "label": "Focus keyword",
+            "name": "wugweb_cs_focus_keyword",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_schema_type",
+            "label": "Schema type",
+            "name": "wugweb_cs_schema_type",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "CreativeWork": "CreativeWork"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 1,
+            "ui": 0,
+            "ajax": 0,
+            "placeholder": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_canonical_url",
+            "label": "Canonical path",
+            "name": "wugweb_cs_canonical_url",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Path on wugweb.com, for example /work/slug/.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_og_image",
+            "label": "Social image URL",
+            "name": "wugweb_cs_og_image",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "Image shared on social. Falls back to the cover.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "https://",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_tab_ai",
+            "label": "AI and related",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_wugweb_cs_ai_summary",
+            "label": "AI summary",
+            "name": "wugweb_cs_ai_summary",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Plain summary of the project for answer engines.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 5,
+            "placeholder": "",
+            "new_lines": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_ai_keywords",
+            "label": "AI keywords",
+            "name": "wugweb_cs_ai_keywords",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Comma separated.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_related_cases",
+            "label": "Related case studies",
+            "name": "wugweb_cs_related_cases",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Comma separated case study slugs.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 2,
+            "placeholder": "",
+            "new_lines": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_related_posts",
+            "label": "Related posts",
+            "name": "wugweb_cs_related_posts",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Comma separated blog post slugs.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 2,
+            "placeholder": "",
+            "new_lines": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_assets",
+            "label": "Assets",
+            "name": "wugweb_cs_assets",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Links to source assets (Notion, Drive). Not shown on the site.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "rows": 3,
+            "placeholder": "",
+            "new_lines": "",
+            "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_tab_sync",
+            "label": "Sync",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_wugweb_cs_case_study_id",
+            "label": "Case study ID",
+            "name": "wugweb_cs_case_study_id",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Notion ID, for example CS-050. Do not change.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_client_post_id",
+            "label": "Client post ID",
+            "name": "wugweb_cs_client_post_id",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Set by the sync.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "min": "",
+            "max": "",
+            "step": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_owner",
+            "label": "Owner",
+            "name": "wugweb_cs_owner",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_read_time",
+            "label": "Read time (minutes)",
+            "name": "wugweb_cs_read_time",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Set by the sync.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "min": "",
+            "max": "",
+            "step": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_word_count",
+            "label": "Word count",
+            "name": "wugweb_cs_word_count",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Set by the sync.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "min": "",
+            "max": "",
+            "step": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_wugweb_cs_date_last_updated_start",
+            "label": "Last updated",
+            "name": "wugweb_cs_date_last_updated_start",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "YYYY-MM-DD, set by the sync.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "33",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "allow_in_bindings": 1,
+            "maxlength": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "case_study"
+            }
+        ]
+    ],
+    "menu_order": 10,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Every Notion column synced to a case study that the Case study group does not show. Names match the Notion columns, so do not rename them.",
+    "show_in_rest": 1,
+    "display_title": "",
+    "enable_acf_abilities": 1,
+    "ai_description": "",
+    "modified": 1796669864
+}
