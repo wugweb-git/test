@@ -38,3 +38,17 @@ Run only when the coordinator confirms the move has happened.
 ## Blocked on OpenSEO credits
 
 Item 9 only. Everything else above runs without it.
+
+## Update, measurement pass (item 14, speed)
+
+Skills used: `web-perf`, `superpowers:systematic-debugging`, `wugweb-kits:wugweb-kits` (loaded). Earlier passes used `wugweb-work`, `wugweb-seo`, `wugweb-strategy`.
+
+- Browser read of `https://test.wugweb.com/` (cold load, 7 Dec 2026): TTFB 656 ms, DOMContentLoaded 1,017 ms, 43 script resources.
+- CLS and long tasks were **not captured**. The observer was attached after load, so no layout-shift or long-task entries exist. Causes remain unconfirmed. Next: a fresh load with observers in place (or a DevTools trace via `web-perf`), then trace the shift and blocking script.
+- Item 14 status stays **not started** until a cause is confirmed. No theme code changed.
+
+## Update, item 16 (Count field)
+
+Skills used: `wugweb-kits:wugweb-kits`. Earlier passes used the same set above.
+
+- Repo search for a "Count" label in `inc/`, `assets/js/` and `acf-json/` found nothing. The field likely comes from the database or a block setting outside the repo. Still **not started**; needs an admin check of the block inspector on test.
