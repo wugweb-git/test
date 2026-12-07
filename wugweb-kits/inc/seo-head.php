@@ -48,6 +48,8 @@ function wugweb_term_archive_title() {
     if (!(is_category() || is_tag() || is_tax())) return '';
     $t = get_queried_object();
     if (!$t || empty($t->name)) return '';
+    $own = trim((string) get_term_meta($t->term_id, 'rank_math_title', true));
+    if ($own !== '' && strpos($own, '%') === false && mb_strlen($own) <= 60) return $own;
     $name = html_entity_decode($t->name, ENT_QUOTES);
     $tail = array('category' => ' articles', 'discipline' => ': work and articles', 'industry' => ' case studies');
     $base = $name . ($tail[$t->taxonomy] ?? '');

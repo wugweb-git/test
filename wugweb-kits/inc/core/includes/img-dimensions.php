@@ -1,6 +1,6 @@
 <?php
 /**
- * Width and height for Image blocks that point at a file inside the theme.
+ * Width and height for images that point at a file inside the theme, or at a measured file on R2.
  *
  * Core adds width and height only for Media Library attachments. An Image block
  * whose src is a theme file (for example assets/brand/logo-large.svg in the
@@ -44,15 +44,33 @@ if (!function_exists('wugweb_theme_file_dimensions')) {
   }
 }
 
-add_filter('render_block_core/image', function ($html) {
+/**
+ * Sizes of images that live outside the theme (R2). Filled once by WP-CLI, never fetched while a page renders.
+ * Option `wugweb_remote_img_dims`: URL path => array(width, height). Keyed by path, so a change of media host keeps the map.
+ */
+if (!function_exists('wugweb_remote_img_dimensions')) {
+  function wugweb_remote_img_dimensions($src) {
+    static $map = null;
+    if ($map === null) { $map = get_option('wugweb_remote_img_dims', array()); if (!is_array($map)) { $map = array(); } }
+    $path = (string) wp_parse_url($src, PHP_URL_PATH);
+    return ($path !== '' && isset($map[$path][0], $map[$path][1])) ? array((int) $map[$path][0], (int) $map[$path][1]) : null;
+  }
+}
+
+/** Every block: add the file's real width and height to an img that has neither. Saved markup is untouched. */
+add_filter('render_block', function ($html) {
   if (strpos((string) $html, '<img') === false || !class_exists('WP_HTML_Tag_Processor')) { return $html; }
   $p = new WP_HTML_Tag_Processor($html);
+  $changed = false;
   while ($p->next_tag('img')) {
     if ($p->get_attribute('width') || $p->get_attribute('height')) { continue; }
-    $dims = wugweb_theme_file_dimensions((string) $p->get_attribute('src'));
+    $src = (string) $p->get_attribute('src');
+    $dims = wugweb_theme_file_dimensions($src);
+    if (!$dims) { $dims = wugweb_remote_img_dimensions($src); }
     if (!$dims) { continue; }
     $p->set_attribute('width', (string) $dims[0]);
     $p->set_attribute('height', (string) $dims[1]);
+    $changed = true;
   }
-  return $p->get_updated_html();
+  return $changed ? $p->get_updated_html() : $html;
 }, 20);
