@@ -170,3 +170,19 @@ Not applied, and why:
 - 162: keep, no change, as the cohort plan says.
 
 Open in the owner's words: source and date for the five Gratify figures in 488, and a newer Airtel figure than 5 million (October 2023) if one exists.
+
+## Buyer post drafts created on test (7 Dec, owner "approved")
+
+New posts, so no backup was needed (nothing overwritten). All three are unpublished drafts, author Wugweb Design (user 6), written in "we".
+
+| Draft | Post ID | Title (rendered) | Description | Notes |
+|---|---|---|---|---|
+| B1 | 3587 | What UI/UX design costs, and what a quote should include (56) | 140 characters | ₹95,000 a month. Exclusions taken from the live Subscription page list (ten items). |
+| B2 | 3588 | How to choose a UX agency: what to ask and what to check (56) | 148 characters | Names two case studies (Aditya Birla Capital, NTUC U Care Fund), no outcomes. |
+| B3 | 3589 | Redesign or rebuild: how to choose for your product (51) | 156 characters | Timings as approximate sprints. Sentence on the NTUC project removed (not confirmed as a rebuild). |
+
+Fix made in the same pass: the first B1 and B2 drafts had an SEO title with " | Wugweb" added (65 characters, over the 60 limit). It is now the post title alone (56 characters), so the rendered title stays within 60.
+
+Not published. Undo: the owner can move these three to trash in WordPress. Nothing was deleted here.
+
+Still not applied: post 201 and 170 and 159 refreshes (no approved body text), post 135 (the title already describes what the post covers), post 479 (phrase not found), Philips 3375 images (per-image choice not yet made by the owner).
