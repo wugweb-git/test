@@ -1,7 +1,7 @@
 # test.wugweb.com — pending
 
 Updated 2026-12-07 (theme deployed to test over SSH file by file on 7 Dec; no version bump).
-Re-checked late 7 Dec: theme on test matches the repo (0 files differ, nothing to deploy); all 294 tool terms have an icon; Go-live items below still open (two blog 404s, r2.dev, 16 case studies with no media).
+Re-checked late 7 Dec, and again after the InsightWeb work (caches purged, key pages 200): theme on test matches the repo (0 files differ, nothing to deploy); all 294 tool terms have an icon; Go-live items below still open (two blog 404s, r2.dev, 16 case studies with no media).
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 ## Needs the owner
@@ -79,20 +79,37 @@ Tool stack (Notion, parked 3 Dec)
 
 ## InsightWeb check (7 Dec)
 
-Full write-up: `docs/insightweb-research-2026-12-07.md`. Site Kit now reads `sc-domain:wugweb.com` (owner, 7 Dec; backup in `~/aw-backups/insightweb-2026-12-07-sc-settings.json`), but Site Kit still filters Search Console and GA4 to test.wugweb.com, so InsightWeb sees only test traffic. Open for the owner:
+Full write-up: `docs/insightweb-research-2026-12-07.md` (recommendations in order, rising and SERP data); also in Notion "Wugweb Digital Marketing", sections 14 and 15. Site Kit now reads `sc-domain:wugweb.com` (owner, 7 Dec; backup `~/aw-backups/insightweb-2026-12-07-sc-settings.json`; that property has data from 2 Dec only), but Site Kit filters Search Console and GA4 to test.wugweb.com, so InsightWeb sees only test traffic and GA4 reads 0. GA4 read in the browser instead (28 days: 413 sessions, 0 key events; India 59.55% engaged, Singapore and US mostly bots).
 
-- Google service account for InsightWeb so it reads live and test together (recommended).
-- Two ranked blog addresses 404 on test: exception to "no redirects" or not.
-- Owner page for hiring terms; location page stays parked.
-- Clear noise rising terms, Animal Writes tables (222 keywords) and links (2,800 rows) on test.
-- Contact form submit as a GA4 key event (0 key events today).
+Measurement (step 1, before anything else can be judged)
+- Owner creates a Google service account for InsightWeb (about 15 minutes: Google Cloud, add its email to Search Console and GA4, paste the key in InsightWeb Settings). Reads live and test together.
+- On a yes: mark `generate_lead` (contact form submit) as a GA4 key event, and add an internal traffic filter (Delhi includes the team's own visits).
+
+Decided 7 Dec
+- Agency searches stay on home (31 keywords, 82 impressions, position 12.2; "ui ux design agency" 880 a month, Semrush, position 3, OpenSEO 29 Nov). No hiring page, no careers page; Experience keeps its title. Proposed, not done: Experience H1 "Experience" to name UI/UX design services, and a proof block on home (case study links, client logos). Both through wugweb-work, on a yes.
+- Split of effort: about 50% technical SEO and measurement, 40% updating existing content, 10% new buyer posts. Do not chase "digital marketing agency" (40,500 a month).
+
+Content steps (through wugweb-work, on a yes)
+- Home title and description to name Noida, Delhi or India (location searches 22% of impressions at position 2.2, 1 click).
+- Title and description rewrites for page one posts with no clicks (accessibility, emotional design, b2b user research, nomad vs supabase).
+- Refresh UX metrics and user research posts with links from Experience; design systems post refreshed for 2026, one address.
+- Video commerce post: keep, no investment.
+
+Buyer posts (`docs/briefs/buyer-posts-2026-12-07.md`; B1 cost, B2 choosing a UX agency, B3 redesign or rebuild)
+- Owner: author for each (pronoun follows the byline: "I" for a person, "we" for Wugweb).
+- Owner, B1: can the post state ₹95,000 a month, and what does the subscription exclude?
+- Owner: goal and date for each. Then wugweb-seo keyword notes and link targets, then drafts.
+
+Cleanup (on a yes)
+- Dismiss noise rising terms and mark the 101 agency terms as home owned, not new guides.
+- Drop Animal Writes tables (222 keywords) and links (2,800 rows) on test.
 - After the move: noindex or lock test; point InsightWeb at the live site.
 
 ## Claude can do next (say go)
 
 - InsightWeb analysis, 7 Dec (stored data on test; Search Console to 5 Dec 2026, 28 days: 1,286 impressions, 6 clicks):
   - Location searches are 36% of impressions (464; "ui ux web development agency in noida / delhi / ghaziabad", "best ui ux agency noida"), rank 1 to 2, 0 clicks, no page mapped: the parked location page.
-  - Hiring searches (59 keywords, 143 impressions: "best ui ux agency", "ux redesign agency", "ui ux design company india") have no owner page; owner picks home or a service page.
+  - Hiring searches ("best ui ux agency", "ux redesign agency", "ui ux design company india"): settled 7 Dec, home keeps them (see InsightWeb check).
   - Blog near page one: video commerce post 380 impressions at 29, 0 clicks; measuring UX success 153 at 23 ("ux metrics" at 15); user research post at 16. Titles and descriptions (to wugweb-work): accessibility post's "design for disabilities" queries at about 4 and emotional design post at 7, both 0 clicks.
   - Keyword data: intent and page type blank on all 499, 496 at P3, 245 marked exclude, 249 with no page; conflicts on product designer, design systems and product strategy; gap on digital marketing agency; 129 rising terms unreviewed, top ones noise (nvidia share price, strollers).
   - AI answers: Wugweb cited in 0 of 15 prompts (checked 19 Nov).
@@ -123,7 +140,7 @@ Full write-up: `docs/insightweb-research-2026-12-07.md`. Site Kit now reads `sc-
 
 - Date (owner, 7 Dec): production move on the night of 7 Dec or midday 8 Dec 2026.
 - Two ranked blog addresses return 404 on test (new slugs; still 404 late 7 Dec): `/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/` (70 impressions, the only blog click in 28 days) and `/blog/when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers/` (8). The wugweb.com rule is no redirects for old addresses; owner to say whether these two are an exception. The other ranked addresses exist on test.
-- InsightWeb before the move: Bing fails "NotAuthorized" (since about 1 Dec); GA4 returns 0 rows; daily Search Console has gaps (22 of the last 28 days); its site address is test.wugweb.com and needs repointing after the move.
+- InsightWeb before the move: Bing fails "NotAuthorized" (since about 1 Dec); GA4 returns 0 rows (cause found 7 Dec: Site Kit's test.wugweb.com address filter; fix is the service account); Search Console 17 to 25 Nov restored from Rank Math's data (332 rows), 2 to 6 Dec from the domain property; its site address is test.wugweb.com and needs repointing after the move.
 - Animal Writes leftovers on test, not for production: seven `wp_aw_si_*` tables (222 keywords) and 2,800 of the 3,252 InsightWeb backlink rows from animalwrites.in. Nothing changed; owner to say drop or keep.
 - Before the move: R2 media serves from r2.dev, which Cloudflare rate-limits; put a custom domain on the bucket. 16 case studies still show grey cards (443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469; media from the owner; re-checked late 7 Dec). Dashes list under "Claude can do next".
 - Canonical stays www.wugweb.com (already); test.wugweb.com noindex was lifted 7 Dec (see Done).
