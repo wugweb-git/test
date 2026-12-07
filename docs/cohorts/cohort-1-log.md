@@ -188,3 +188,13 @@ Source of the three cases: their titles and clients from the case study records 
 - Confirm the three `/work/…` links return 200 on test (not checked in this pass).
 - The Approach section and proof block need the owner's yes on the exact text above, or his standing yes to apply recommended options on test.
 - Item 12 Growth ticks: still a taxonomy write, not covered by the owner's yes.
+
+## Applied on test (7 Dec 2026): Approach section and home proof block
+
+Owner's yes: apply recommended options on test, with backup first, nothing deleted, production untouched.
+
+- **Items 11 and 18, Approach section on Services (page 19):** appended `wugweb/process-timeline` with `{"pillar":"strategy","showCta":false}`. Shows Strategy's five steps (Discover, Analyse, Define, Align, Evolve) in test's own wording. The title shown is Strategy's own approach title ("A collaborative framework for confident decision-making."), not the default in the draft. Verified on the rendered `/services/` page.
+- **Item 10, home proof block (page 17):** appended a "Selected work" heading and three cards (core columns, headings, buttons) linking to the case studies 472, 489 and 478. All three links returned 200 before the change. Verified on the rendered home page.
+- **Backups on test:** `~/wugweb-test-backups/post19-20261207-pre-approach.html` (md5 `7c80c7d5a9f2938a8e9e71a140384b92`) and `~/wugweb-test-backups/post17-20261207-pre-proof.html` (md5 `697965f1e35f3276bcdbee997fd73cdf`). Restore by writing each file back as that page's content.
+- **Caches:** purged (`wp cache flush`, `wp litespeed-purge all`).
+- **Not done:** Growth ticks (item 12), a taxonomy write not covered by the owner's yes. The proof block's position is at the end of the home page content; if the owner wants it higher, that is a move, not a copy change.
