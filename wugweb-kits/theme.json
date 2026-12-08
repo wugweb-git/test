@@ -49,6 +49,14 @@
       ]
     },
     {
+      "name": "case-study-framer",
+      "title": "Case study 6: wugweb.com (Framer)",
+      "postTypes": [
+        "case_study",
+        "post"
+      ]
+    },
+    {
       "name": "single-resources",
       "title": "Blog 2: Resources",
       "postTypes": [

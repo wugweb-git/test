@@ -40,7 +40,8 @@
         "bento",
         "panels",
         "editorial",
-        "showcase"
+        "showcase",
+        "framer"
       ],
       "default": "auto"
     }
