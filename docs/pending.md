@@ -9,6 +9,8 @@ Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 ## 8 Dec 2026: About page synced to wugweb.com (done on test, checked)
+- Values section: service-impact-bento variant `values`, wugweb.com's arrangement on the block's own tiles (picture beside the heading card, four dark value cards with a feather tag and number, the last a full video, about-7.mp4, played by view.js, still under reduced motion). The Why bento's scale tile now uses home/web-app-development.mp4 so no video repeats.
+- RankWeb CSS pruner: a comment inside a media block, or pruning the block's last rule, drops its closing brace and pulls later rules into that media query. Keep comments outside media blocks.
 - Order now as on wugweb.com: title, counters, video with statement, values, culture, Booking new partnerships, team, reviews band, partners logo marquee, FAQ, impact bento. Page 18 backup: ~/wugweb-test-backups/about-18-20261208-pre.html; theme files: about-20261208-pre.tgz.
 - Theme blocks only: page-hero gains part (intro, media); counters gain the plus mark and the grey number token; inline-cta gains a picture and an h2 section mode; marquee gains a logos mode (two rows of the shared logo card, opposite directions, edge fade, pause button, still under reduced motion).
 - Video statement: light type on a dark wash with the Wugweb logo, word by word; the old difference blend made it dark on light frames.

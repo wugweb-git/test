@@ -4,7 +4,7 @@
  * from services/[slug].astro). Data: service-data.json `bentoTitle` + `bento`.
  */
 defined('ABSPATH') || exit;
-$variant = in_array(($attributes['variant'] ?? 'pillar'), array('why', 'about'), true) ? $attributes['variant'] : 'pillar';
+$variant = in_array(($attributes['variant'] ?? 'pillar'), array('why', 'about', 'values'), true) ? $attributes['variant'] : 'pillar';
 $lede = '';
 $media_image = isset($attributes['mediaImage']) ? esc_url($attributes['mediaImage']) : '';
 // Natural size of mediaImage, so the browser reserves its box before it loads.
@@ -19,10 +19,43 @@ if ($variant === 'about') {
     array('col'=>0,'span'=>'tall','title'=>'Direction and a brand that lasts','body'=>'We turn vision into direction, then build the brand that carries it: positioning, identity, messaging and the guidelines your team keeps.','tone'=>'light','image'=>wugweb_r2_url('assets/site/services/service_benefit_6.webp'),'fit'=>'cover'),
     array('col'=>0,'span'=>'strip','kind'=>'cta','href'=>'/contact-us/','linkLabel'=>"Let's talk"),
     array('col'=>1,'span'=>'short','title'=>'Experiences people return to','body'=>'We design experiences people choose, enjoy and return to: grounded in research, clear to use and accessible.'),
-    array('col'=>1,'span'=>'mid','title'=>'Products built to scale','body'=>'We build digital products designed to perform, scale and evolve, and hand over systems your team can run.','video'=>wugweb_r2_url('assets/site/about/about-7.mp4'),'fit'=>'inset'),
+    array('col'=>1,'span'=>'mid','title'=>'Products built to scale','body'=>'We build digital products designed to perform, scale and evolve, and hand over systems your team can run.','video'=>wugweb_r2_url('assets/site/home/web-app-development.mp4'),'fit'=>'inset'),
     array('col'=>2,'span'=>'slim','kind'=>'stack','items'=>array_map(function ($n) { return array('name' => $n); }, $tools)),
     array('col'=>2,'span'=>'tall','title'=>'Growth and care after launch','body'=>'We turn attention into customers, then keep the product secure, reliable and improving long after it ships.','image'=>wugweb_r2_url('assets/site/about/about_5.webp'),'fit'=>'cover'),
   );
+} elseif ($variant === 'values') {
+  // About values (owner, 8 Dec 2026: the wugweb.com About values section, its arrangement only, every look from this
+  // block's tiles): a picture beside a card with the heading and line, then four value cards in a row, each with a
+  // feather tag and its number; the last is a full video with its title only, as on wugweb.com.
+  $v_feather = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.086 18.412A2 2 0 0112.67 19H5v-7.672a2 2 0 01.586-1.414L11.75 3.75a6 6 0 118.49 8.49z"/><path d="M16 8 2 22"/><path d="M17.488 15H9"/></svg>'; // Lucide feather, ISC licence
+  $v_items = array(
+    array('t' => 'Bold', 'p' => 'We balance distinctive expression with measurable results.', 'tag' => 'Expression'),
+    array('t' => 'Adaptive', 'p' => 'We build flexible solutions without sacrificing creative vision.', 'tag' => 'Flexibility'),
+    array('t' => 'Distinct', 'p' => 'We reject sameness, crafting experiences with unique identities.', 'tag' => 'Identity'),
+    array('t' => 'Start smart, start small', 'p' => '', 'tag' => 'Focus', 'video' => wugweb_r2_url('assets/site/about/about-7.mp4')),
+  );
+  $v_wrap = get_block_wrapper_attributes(array('class' => 'wrap bento-block bento-values', 'id' => 'values', 'aria-labelledby' => 'values-title'));
+  ?>
+<section <?php echo $v_wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped by core ?>>
+  <div class="bento-values-intro">
+    <div class="bento-tile media-cover bento-values-pic" data-appear="card"><span class="bento-media is-cover"><img src="<?php echo esc_url(wugweb_r2_url('assets/site/about/about-section.jpg')); ?>" alt="" loading="lazy" decoding="async" /></span></div>
+    <div class="bento-tile bento-values-text" data-appear="card">
+      <h2 id="values-title" data-reveal><?php echo esc_html('Bringing intuitive and beautiful innovations to life.'); ?></h2>
+      <p class="bento-lede"><?php echo esc_html('Creating projects at the nexus of design and technology, bringing the future into the present. We develop comprehensive strategies, looking from a hybrid and more coherent perspective. Then we give it a life of its own by equipping it with cutting-edge systems that allow it to adapt to and live in the wild, ever-evolving environment.'); ?></p>
+    </div>
+  </div>
+  <ul class="bento-values-grid" role="list">
+    <?php foreach ($v_items as $vi => $it) : $v_media = !empty($it['video']); ?>
+    <li class="bento-tile<?php echo $v_media ? ' media-cover' : ''; ?>" data-appear="card">
+      <span class="bento-top"><span class="bento-tag"><?php echo $v_feather; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed markup ?><?php echo esc_html($it['tag']); ?></span><span class="bento-top-n" aria-hidden="true"><?php echo esc_html(sprintf('%02d', $vi + 1)); ?></span></span>
+      <?php if ($v_media) : ?><span class="bento-media is-cover"><video data-bento-video src="<?php echo esc_url($it['video']); ?>" preload="metadata" muted loop playsinline tabindex="-1" aria-hidden="true"></video></span><?php endif; ?>
+      <div class="bento-body"><h3><?php echo esc_html($it['t']); ?></h3><?php if ($it['p'] !== '') : ?><p><?php echo esc_html($it['p']); ?></p><?php endif; ?></div>
+    </li>
+    <?php endforeach; ?>
+  </ul>
+</section>
+  <?php
+  return;
 } elseif ($variant === 'why') {
   // services/index.astro "Why Wugweb?" bento: media opens the left column, weight falls to the middle.
   $heading = '';
@@ -107,12 +140,13 @@ $columns = 3;
 $show_numbers = false;
 $anchor = !empty($attributes['anchor']);
 $wrap_args = array('class' => 'wrap bento-block');
-if ($heading !== '') { $wrap_args['aria-labelledby'] = 'bento-block-title'; } else { $wrap_args['aria-label'] = 'Why us'; }
-if (!$anchor) { $wrap_args['id'] = 'bento-block'; }
+$title_id = $variant === 'values' ? 'values-title' : 'bento-block-title';
+if ($heading !== '') { $wrap_args['aria-labelledby'] = $title_id; } else { $wrap_args['aria-label'] = 'Why us'; }
+if (!$anchor) { $wrap_args['id'] = $variant === 'values' ? 'values' : 'bento-block'; }
 $wrap = get_block_wrapper_attributes($wrap_args);
 ?>
 <section <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
-  <?php if ($heading !== '') : ?><h2 data-reveal id="bento-block-title"><?php echo esc_html($heading); ?></h2><?php endif; ?>
+  <?php if ($heading !== '') : ?><h2 data-reveal id="<?php echo esc_attr($title_id); ?>"><?php echo esc_html($heading); ?></h2><?php endif; ?>
   <?php if ($lede !== '') : ?><p class="bento-lede" data-reveal><?php echo esc_html($lede); ?></p><?php endif; ?>
 
   <span class="bento-cursor" data-bento-cursor aria-hidden="true"></span>
@@ -137,6 +171,12 @@ $wrap = get_block_wrapper_attributes($wrap_args);
         if ($media) { $cls[] = 'media-' . $fit; }
       ?>
       <<?php echo $tag; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- tag name is a fixed a/div choice; attributes escaped ?><?php echo !empty($t['href']) ? ' href="' . esc_url($t['href']) . '"' : ''; ?> class="<?php echo esc_attr(implode(' ', $cls)); ?>">
+        <?php if (!empty($t['tag']) || !empty($t['n'])) : ?>
+          <span class="bento-top">
+            <?php if (!empty($t['tag'])) : ?><span class="bento-tag"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use($t['tag'][0]); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><?php echo esc_html($t['tag'][1]); ?></span><?php endif; ?>
+            <?php if (!empty($t['n'])) : ?><span class="bento-top-n" aria-hidden="true"><?php echo esc_html($t['n']); ?></span><?php endif; ?>
+          </span>
+        <?php endif; ?>
         <?php if (!empty($t['eyebrow'])) : ?><span class="bento-eyebrow"><?php echo esc_html($t['eyebrow']); ?></span><?php endif; ?>
         <?php if (!empty($t['mark'])) : ?>
           <span class="bento-mark" aria-hidden="true">

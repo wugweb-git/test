@@ -345,20 +345,44 @@
   .bento:hover .bento-tile { filter: brightness(0.66) saturate(0.8); }
   .bento .bento-tile:hover { filter: none; }
 
+  /* Reduced motion: the recede is a state change, not motion, so it stays but instantly; the caption is content,
+     so it shows. No comments inside this block and the caption rule not last: the RankWeb CSS pruner breaks a media
+     block on an inner comment or on pruning its last rule, which pulled the rules after it into reduced motion. */
   @media (prefers-reduced-motion: reduce) {
-    /* The recede is a state change, not motion, so it stays — but instantly. */
     .bento-tile,
     .bento-caption,
     .bento-media img,
     .bento-media video { transition: none; }
     .bento-tile.is-link:hover { transform: none; }
+    .bento-caption { opacity: var(--opacity-100); transform: none; }
     .bento-tile:hover .bento-media img,
     .bento-tile:hover .bento-media video { transform: scale(1.015); }
-    /* The caption is content, not decoration — show it rather than hide it. */
-    .bento-caption { opacity: var(--opacity-100); transform: none; }
   }
 
 .bento-media.is-cover .wugweb-ph{display:block;width:100%;height:100%;aspect-ratio:auto;border-radius:0}
 
 .bento-media.is-cover:has(.wugweb-ph)::after{display:none}
 .bento-media.is-inset .wugweb-ph{aspect-ratio:16/10;border-radius:0}
+
+/* Tag and number row (values variant, owner 8 Dec 2026): an icon tag on the left, the value's number on the right,
+   at the top of the tile; the title and line stay at the bottom. */
+.bento-top{position:relative;z-index:var(--layer-base);display:flex;align-items:center;justify-content:space-between;gap:var(--gap-3);margin-bottom:auto;padding-bottom:var(--gap-6)}
+.bento-tag{display:inline-flex;align-items:center;gap:var(--gap-2);min-height:var(--chip-size);padding:0 var(--gap-4);border-radius:var(--radius-full);background:color-mix(in srgb,var(--neutral-0) 10%,transparent);font-size:var(--fluid-body-sm);color:var(--fg)}
+.bento-tag svg{flex:0 0 auto;inline-size:var(--chip-glyph);block-size:var(--chip-glyph);color:var(--color-yellow)}
+.bento-top-n{font-size:var(--fluid-body-md);font-variant-numeric:tabular-nums;color:var(--fg-muted)}
+.bento-tile.is-light .bento-tag{background:color-mix(in srgb,var(--color-ash) 8%,transparent);color:var(--color-ash)}
+.bento-tile.is-light .bento-tag svg{color:var(--color-ash)}
+.bento-tile.is-light .bento-top-n{color:color-mix(in srgb,var(--color-ash) 65%,transparent)}
+.bento-tile.media-cover .bento-tag{background:color-mix(in srgb,var(--neutral-10) 45%,transparent);color:var(--neutral-1)}
+.bento-tile.media-cover .bento-top-n{color:var(--neutral-1)}
+
+/* Values variant (About, owner 8 Dec 2026): wugweb.com's arrangement on this block's own tiles, gaps and floors:
+   a picture beside the heading card, then four value cards (two up from 768, four up from 1024). */
+.bento-values-intro{display:grid;gap:var(--gap-4)}
+.bento-values-pic{min-height:17rem}
+.bento-values-text{justify-content:center}
+.bento-values-text .bento-lede{margin-top:var(--gap-5)}
+.bento-values-grid{display:grid;gap:var(--gap-4);margin:var(--gap-4) 0 0;padding:0;list-style:none}
+.bento-values-grid .bento-tile{min-height:17rem}
+@media (min-width:768px){.bento-values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.bento-values-intro{grid-template-columns:5fr 7fr}.bento-values-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.bento-values-grid .bento-tile{min-height:20rem}}

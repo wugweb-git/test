@@ -60,7 +60,8 @@
       "enum": [
         "pillar",
         "why",
-        "about"
+        "about",
+        "values"
       ],
       "default": "pillar"
     },
@@ -80,7 +81,7 @@
   "render": "file:./render.php",
   "style": "file:./style.css",
   "icon": "layout",
-  "description": "Service Impact Bento — Wugweb block.",
+  "description": "Service Impact Bento \u2014 Wugweb block.",
   "viewScript": "file:./view.js",
   "textdomain": "wugweb-kits",
   "keywords": [
