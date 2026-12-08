@@ -1,0 +1,48 @@
+/* Entrances (assets/js/wugweb-appear.js): timed, once, no exit. Values measured on wugweb.com, 8 Dec 2026.
+   Hidden only while the head gate .js-reveal is on and the element has not come in, so content can never
+   stay invisible: the gate's watchdog lifts it if the script never runs. */
+:root {
+  --appear-ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+[data-appear] {
+  --appear-y: 40px; --appear-dur: 0.4s; --appear-delay: 0.45s;
+  transition:
+    opacity var(--appear-dur) var(--appear-ease) calc(var(--appear-delay) + var(--appear-wait, 0s)),
+    translate var(--appear-dur) var(--appear-ease) calc(var(--appear-delay) + var(--appear-wait, 0s));
+}
+[data-appear="card"] { --appear-y: 70px; --appear-dur: 0.48s; }
+[data-appear="block"] { --appear-y: 80px; --appear-dur: 0.6s; --appear-delay: 0.2s; }
+[data-appear="banner"] { --appear-y: 150px; --appear-dur: 0.55s; --appear-delay: 0.3s; }
+.js-reveal [data-appear]:not(.is-in):not([data-appear="words"]) { opacity: 0; translate: 0 var(--appear-y); }
+/* One system per element: the class-based scroll animations in site-shell.css (service sections, with their
+   exit fade) would otherwise run on top of these. */
+.js-appear [data-appear] { animation: none !important; }
+/* site-shell.css also hides some of these by class (service sections) for its own animations: once in, shown.
+   Headings are always shown as a box; their words do the hiding. */
+.js-appear [data-appear].is-in, .js-appear [data-appear="words"] { opacity: 1 !important; }
+
+/* Headings: the words, not the box. */
+[data-appear="words"] { transition: none; }
+[data-appear="words"] .appear-word {
+  display: inline-block;
+  transition-property: opacity, filter, translate;
+  transition-duration: 0.58s;
+  transition-timing-function: var(--appear-ease);
+  transition-delay: calc(0.4s + var(--appear-wait, 0s) + var(--i, 0) * 50ms);
+}
+.js-reveal [data-appear="words"]:not(.is-in) .appear-word { opacity: 0.001; filter: blur(10px); translate: 0 10px; }
+
+/* The closing banner's sheen keeps drifting with the page as before (it was tied to data-scroll="banner"). */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-appear-banner] .cta-sheen { animation: wugweb-sheen linear both; animation-timeline: view(); animation-range: cover; }
+  }
+}
+
+/* Trusted by wall: the script writes transform and opacity per tile on scroll, so no transition there. */
+.logo-grid { position: relative; }
+.js-appear .logos-band.is-pinned .logo-tile { will-change: transform, opacity; }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-appear], [data-appear="words"] .appear-word { transition: none; }
+}

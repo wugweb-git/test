@@ -23,10 +23,11 @@
     display: flex; align-items: center; gap: var(--gap-4);
     text-decoration: none;
     transition:
-      background-color var(--duration-fast) var(--easing-standard),
+      background-color var(--duration-fast) ease,
       box-shadow var(--duration-fast) var(--easing-standard),
       transform var(--duration-fast) var(--easing-standard);
   }
+  .sector-name { transition: color var(--duration-fast) ease; }
   .sector-icon-tile {
     flex: none; display: grid; place-items: center;
     width: var(--tile); height: var(--tile);
@@ -92,12 +93,11 @@
   /* ── States ──────────────────────────────────────────────────────────
      Pseudo-classes and media queries only. Yellow appears only as the
      hover / press accent on the icon, never at rest. */
+  /* Hover as on wugweb.com: the card surface lifts a step (#191919 to #2B2B2B) and the name softens to
+     neutral-2, over 200ms. No jump or shadow. The icon takes the yellow accent, never at rest. */
   @media (hover: hover) and (pointer: fine) {
-    .sector-card:hover {
-      background: var(--surface-2);
-      box-shadow: var(--elevation-3);
-      transform: translateY(calc(var(--gap-1) * -1));   /* 4px max */
-    }
+    .sector-card:hover { background: var(--surface-2); }
+    .sector-card:hover .sector-name { color: var(--neutral-2); }
     .sector-card:hover .sector-icon-tile { color: var(--color-yellow); background: var(--surface); }
   }
   .sector-card:focus-visible {

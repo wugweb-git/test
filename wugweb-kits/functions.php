@@ -150,7 +150,7 @@ add_filter('render_block', function ($content, $block) {
     if (!$GLOBALS['wugweb_gsap']) {
         if (in_array($n, array('wugweb/framework-loop', 'wugweb/process-timeline', 'wugweb/stat-card', 'wugweb/chart'), true)
             || strpos($content, 'data-headline') !== false
-            || preg_match('/data-scroll="(bento|cardstack|assemble)"/', $content)) { $GLOBALS['wugweb_gsap'] = true; }
+            || preg_match('/data-scroll="(bento|cardstack)"/', $content)) { $GLOBALS['wugweb_gsap'] = true; }
     }
     return $content;
 }, 10, 2);
@@ -158,6 +158,9 @@ add_action('wp_enqueue_scripts', function () {
     $v = wp_get_theme()->get('Version'); $u = get_theme_file_uri('assets/js/');
     wp_enqueue_script('wugweb-video', $u . 'wugweb-video.js', array(), $v, true);
     wp_enqueue_script('wugweb-reveal', $u . 'wugweb-reveal.js', array(), $v, true);
+    // Entrances as on wugweb.com (timed, once, no exit) and the Trusted by wall; takes the reveal hooks before GSAP sees them.
+    wp_enqueue_script('wugweb-appear', $u . 'wugweb-appear.js', array('wugweb-reveal'), $v, true);
+    wp_enqueue_style('wugweb-appear', get_theme_file_uri('assets/css/appear.css'), array('wugweb-site-shell'), $v);
     wp_enqueue_script('wugweb-media', $u . 'wugweb-media.js', array(), $v, true);
 });
 add_action('wp_footer', function () {

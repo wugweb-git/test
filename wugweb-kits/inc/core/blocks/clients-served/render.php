@@ -18,9 +18,9 @@ $split = 14; $sd = $pillar ? (wugweb_core_service_data($pillar)['clients'] ?? ar
 $heading = wugweb_core_attr_or_pillar('wugweb/clients-served', $attributes, 'heading', $sd['heading'] ?? null);
 $accent = wugweb_core_attr_or_pillar('wugweb/clients-served', $attributes, 'headingAccent', $sd['accent'] ?? null);
 if (($pillar || $sq) && count($logos) < $split) { $split = (int) ceil(count($logos) / 2); } // keep the title mid-wall on a short list
-$tile = function ($l) { return '<li class="logo-tile">' . (!empty($l['url']) ? '<img src="' . esc_url($l['url']) . '" alt="' . esc_attr(($l['alt'] ?? '') !== '' ? $l['alt'] : $l['name'] . ' logo') . '" loading="lazy" decoding="async" />' : '<span class="wugweb-ph" style="--ph-ar:16/9;border-radius:inherit" aria-hidden="true"></span>') . '</li>'; };
- // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?><section <?php echo get_block_wrapper_attributes(array('class' => 'logos-band', 'id' => 'logos-band', 'aria-labelledby' => 'logos-band-title')); ?>><div class="wrap logos" data-scroll="fade-up"><ul class="logo-grid" data-scroll="assemble"><?php
+$tile = function ($l) { return wugweb_logo_tile_html($l, 'li'); }; // logo card: includes/logo-mark.php, shared with the Card · Client logo block
+ // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?><section <?php echo get_block_wrapper_attributes(array('class' => 'logos-band', 'id' => 'logos-band', 'aria-labelledby' => 'logos-band-title')); ?>><div class="wrap logos" data-logowall-stage><ul class="logo-grid" data-logowall><?php
 foreach (array_slice($logos, 0, $split) as $l) echo $tile($l); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- tile closure escapes its values 
-?><li class="logo-grid-title" data-assemble-static><h2 class="logos-heading" data-reveal id="logos-band-title"><?php echo esc_html($heading); ?> <span><?php echo esc_html($accent); ?></span></h2></li><?php
+?><li class="logo-grid-title" data-assemble-static><h2 class="logos-heading" data-appear-static id="logos-band-title"><?php echo esc_html($heading); ?> <span><?php echo esc_html($accent); ?></span></h2></li><?php
 foreach (array_slice($logos, $split) as $l) echo $tile($l); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- tile closure escapes its values 
 ?></ul></div></section>
