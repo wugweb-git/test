@@ -3,7 +3,7 @@
 .wugweb-kpi-strip{padding-block:var(--wp--preset--spacing--50)}
 .wugweb-kpi-strip .wp-block-column{padding:1.25rem;border:1px solid var(--line-strong);border-radius:var(--radius-lg);background:var(--wp--preset--color--ash)}
 .wugweb-kpi-strip strong{display:block;color:var(--wp--preset--color--yellow);font-size:var(--wp--preset--font-size--display);line-height:1;font-weight:800}
-.wugweb-kpi-strip p{color:var(--wp--preset--color--neutral-2)}
+.wugweb-kpi-strip p{color:var(--fg-muted)}
 .wugweb-case-study-chapter{padding-block:var(--wp--preset--spacing--50)}
 .wugweb-case-study-chapter .wp-block-image img{border-radius:var(--radius-xl)}
 .wugweb-form-shell{max-width:760px;padding:var(--wp--preset--spacing--50);border:1px solid var(--line-strong);border-radius:var(--radius-2xl);background:var(--wp--preset--color--ash);color:var(--wp--preset--color--neutral-1)}
@@ -37,39 +37,39 @@
    Card surface, a header band, faint row lines, no outer outline; numbers tabular.
    Styles change only what they need: Comparison (= default), Data (compact),
    Feature matrix and Pricing (picked column), Spec sheet (label and value), Minimal (no card), Bordered (column lines). */
-.wp-block-table{margin-block:var(--gap-6);overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border:0;border-radius:var(--radius-lg);background:var(--color-surface-elevated);font-variant-numeric:tabular-nums;font-size:var(--t-body);line-height:var(--lh-body);color:var(--fg-muted)}
-.wp-block-table table{width:100%;min-width:32rem;border:0;border-collapse:separate;border-spacing:0;background:none;font-size:inherit;line-height:inherit}
-.wp-block-table :is(th,td){padding:var(--gap-4) var(--gap-5);border:0;border-bottom:var(--stroke-thin) solid var(--line);background:none;color:inherit;text-align:left;vertical-align:top;overflow-wrap:normal;word-break:normal;hyphens:manual;transition:background-color var(--duration-fast) var(--easing-out)}
+.wp-block-table{margin-block:var(--gap-6);overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border:0;border-radius:var(--radius-lg);background:var(--color-surface-elevated);font-variant-numeric:tabular-nums;line-height:var(--lh-body);color:var(--fg-muted)}
+.wp-block-table table{width:100%;min-width:32rem;background:none;font-size:inherit;line-height:inherit}
+.wp-block-table :is(th,td){color:inherit;text-align:left;vertical-align:top;overflow-wrap:normal;word-break:normal;hyphens:manual;transition:background-color var(--duration-fast) var(--easing-out)}
 .wp-block-table .table-scroll{margin:0;overflow:visible}
 /* Core "fixed width cells" squeezes columns and breaks words mid-word: columns size to their content and the table scrolls instead. */
 .wp-block-table table.has-fixed-layout{table-layout:auto}
 .wp-block-table .has-fixed-layout :is(th,td){word-break:normal;overflow-wrap:normal}
 /* Header band: a real thead, or a first body row made only of th cells. */
-.wp-block-table :is(thead :is(th,td),tbody tr:first-child:not(:has(td))>th){background:var(--surface-2);color:var(--fg);font-size:var(--t-sm);font-weight:var(--font-weight-semibold);white-space:nowrap;border-bottom:0}
+.wp-block-table :is(thead :is(th,td),tbody tr:first-child:not(:has(td))>th){background:var(--head-bg,var(--wp--preset--color--ash));color:var(--head-fg,var(--fg));white-space:nowrap}
+/* Styles variables per table style (theme.json core/table variations): zebra rows, frame. */
+.wp-block-table tbody tr:nth-child(even) :is(td,th){background:var(--row-zebra,none)}
+.wp-block-table:is(.is-style-bordered,.is-style-pricing) table{border:var(--stroke-thin) solid var(--frame,var(--wp--custom--line-strong))}
 .wp-block-table tbody :is(th,td):first-child{color:var(--fg);font-weight:var(--font-weight-medium)}
-.wp-block-table tbody tr:first-child:not(:has(td))>th{border-bottom:0}
-.wp-block-table tbody tr:last-child :is(td,th){border-bottom:0}
-.wp-block-table tfoot td{color:var(--fg);font-weight:var(--font-weight-semibold);border-top:var(--stroke-thin) solid var(--line-strong);border-bottom:0}
+.wp-block-table tfoot td{color:var(--fg);font-weight:var(--font-weight-semibold)}
 .wp-block-table :is(td,th) a{color:var(--fg);text-decoration:underline;text-underline-offset:.2em}
-@media (hover:hover){.wp-block-table:not(.is-style-spec) tbody tr:hover :is(td,th){background:color-mix(in srgb,var(--fg) calc(var(--opacity-5) * 100%),transparent)}}
-.wp-block-table figcaption,.wp-block-table .wp-element-caption{margin:0;padding:var(--gap-3) var(--gap-5);border-top:var(--stroke-thin) solid var(--line);font-size:var(--t-micro);line-height:var(--lh-caption);color:var(--fg-muted);text-align:left}
+@media (hover:hover){.wp-block-table:not(.is-style-spec) tbody tr:hover :is(td,th){background:var(--row-hover,color-mix(in srgb,var(--fg) calc(var(--opacity-5) * 100%),transparent))}}
+.wp-block-table figcaption,.wp-block-table .wp-element-caption{margin:0;padding:var(--gap-3) var(--gap-4);line-height:var(--lh-caption);text-align:left}
 /* Data: compact rows, single-line cells. */
 .wp-block-table.is-style-data :is(th,td){padding-block:var(--gap-3);white-space:nowrap}
 /* Feature matrix and Pricing: the second column is the picked one. */
-.wp-block-table:is(.is-style-matrix,.is-style-pricing) :is(th,td):nth-child(2){background:color-mix(in srgb,var(--color-yellow) calc(var(--opacity-10) * 100%),transparent)}
-.wp-block-table:is(.is-style-matrix,.is-style-pricing) thead :is(th,td):nth-child(2){color:var(--color-yellow)}
+.wp-block-table:is(.is-style-matrix,.is-style-pricing) :is(th,td):nth-child(2){background:var(--pick-bg,color-mix(in srgb,var(--color-yellow) calc(var(--opacity-10) * 100%),transparent))}
+.wp-block-table:is(.is-style-matrix,.is-style-pricing) thead :is(th,td):nth-child(2){color:var(--pick-fg,var(--color-yellow))}
 .wp-block-table.is-style-pricing tbody tr:first-child td{color:var(--fg);font-size:var(--t-h4);font-weight:var(--font-weight-bold)}
 /* Spec sheet: label and value, no header band. */
 .wp-block-table.is-style-spec table{min-width:0}
-.wp-block-table.is-style-spec thead :is(th,td){background:none;color:var(--fg-muted)}
+.wp-block-table.is-style-spec thead :is(th,td){color:var(--fg-muted)}
 .wp-block-table.is-style-spec tbody :is(th,td):first-child{width:35%;color:var(--fg-muted);font-size:var(--t-sm);font-weight:var(--font-weight-regular)}
 .wp-block-table.is-style-spec tbody :is(th,td)+td{color:var(--fg)}
 /* Minimal: no card, row lines only. */
 .wp-block-table.is-style-minimal{background:none;border-radius:0}
-.wp-block-table.is-style-minimal thead :is(th,td){background:none;color:var(--fg-muted);border-bottom:var(--stroke-thin) solid var(--line-strong)}
+.wp-block-table.is-style-minimal thead :is(th,td){color:var(--fg-muted)}
 .wp-block-table.is-style-minimal :is(th,td):first-child{padding-left:0}
 /* Bordered: faint column lines. */
-.wp-block-table.is-style-bordered :is(th,td)+:is(th,td){border-left:var(--stroke-thin) solid var(--line)}
 /* Phones: the first column stays put while the rest scrolls; the spec sheet stacks label over value. */
 @media (max-width:767.98px){
   .wp-block-table:not(.is-style-spec,.is-style-minimal) :is(th,td):first-child{position:sticky;left:0;z-index:var(--layer-base);background:var(--color-surface-elevated)}
@@ -237,7 +237,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 .wp-block-group.is-style-value-card>.wp-block-group:first-child>:last-child{color:var(--wb-muted);font-size:var(--fluid-label);font-variant-numeric:tabular-nums}
 .wp-block-group.is-style-value-card>.wp-block-group:last-child{display:flex;flex-direction:column;gap:var(--gap-3)}
 .wp-block-group.is-style-value-card>.wp-block-group:last-child>*{margin:0}
-.wp-block-group.is-style-value-card :is(h2,h3){font-size:var(--fluid-h4);line-height:var(--core-line-height-snug)}
+.wp-block-group.is-style-value-card :is(h2,h3){font-size:var(--fluid-h4);line-height:var(--core-line-height-normal)}
 .wp-block-group.is-style-value-card p:not(.is-style-chip){color:var(--wb-muted)}
 .wp-block-columns:has(.is-style-value-card) .wp-block-cover{height:100%;min-height:22rem;border-radius:var(--radius-lg);overflow:hidden}
 .wp-block-columns:has(.is-style-value-card) .wp-block-cover img{transition:scale var(--wb-slow) var(--wb-ease)}

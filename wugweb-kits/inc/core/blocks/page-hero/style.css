@@ -17,7 +17,7 @@
 .about-hero-statement.is-lead{bottom:calc(var(--gap-6) + 3rem);font-size:var(--fluid-h1);font-weight:var(--font-weight-bold);line-height:1.12;letter-spacing:-.03em;max-width:22ch}
 .about-hero-statement.is-sub{bottom:var(--gap-6);font-family:var(--font-body);font-size:var(--fluid-body-lg);font-weight:var(--font-weight-medium);opacity:var(--opacity-70)}
 @media (min-width:768px){.about-hero-statement{padding-inline:var(--gap-8)}.about-hero-statement.is-lead{bottom:calc(var(--gap-8) + 3.25rem)}.about-hero-statement.is-sub{bottom:var(--gap-8)}}
-.about-hero-lede{margin-top:var(--gap-6);max-width:52ch;font-size:var(--fluid-body-lg);line-height:var(--core-line-height-relaxed);color:var(--fg-muted)}
+.about-hero-lede{margin-top:var(--gap-6);max-width:52ch;font-size:var(--fluid-body-lg);line-height:var(--lh-body);color:var(--fg-muted)}
 /* services / work / blog index */
 .services-hero,.work-hero,.blog-hero{padding-block:var(--space-page-head) var(--space-section-md)}
 .services-hero-content h1,.work-hero-content h1,.blog-hero-content h1{max-width:18ch;margin-bottom:var(--gap-5)}
@@ -26,7 +26,7 @@
 /* faq */
 .faq-lede,.faq-updated{max-width:55ch}
 .faq h1{margin-block:var(--gap-3) var(--gap-5);max-width:16ch}
-.faq-lede{line-height:var(--core-line-height-relaxed)}
+.faq-lede{line-height:var(--lh-body)}
 .faq-updated{font-family:var(--font-body);font-size:var(--t-sm);color:var(--fg-muted);margin-top:var(--gap-2)}
 /* contact */
 .contact-v2-hero{max-width:800px;margin-bottom:var(--space-section-md)}.page-hero--contact .contact-v2-container{padding-top:var(--section-y)}
@@ -135,3 +135,11 @@
 }
 /* Archive, search and taxonomy pages: the results section under the page hero (section rhythm at the bottom; the hero carries the top). */
 .archive-body{padding-bottom:var(--space-section-md)}
+/* About video (owner, 8 Dec 2026: as on wugweb.com): the Wugweb logo top left, the statement in light type on a dark wash
+   so it reads over any frame, revealed word by word. Replaces the difference blend, which turned the type dark on light frames. */
+.about-hero--media{padding-block:0}
+.about-hero-frame::after{inset:0;height:auto;background:linear-gradient(to top,color-mix(in srgb,var(--neutral-10) 72%,transparent) 0%,color-mix(in srgb,var(--neutral-10) 35%,transparent) 60%,color-mix(in srgb,var(--neutral-10) 20%,transparent) 100%)}
+.about-hero-frame .about-hero-statement{mix-blend-mode:normal;color:var(--neutral-1);z-index:var(--layer-card)}
+.about-hero-frame .about-hero-statement.is-sub{color:color-mix(in srgb,var(--neutral-1) 78%,transparent);opacity:1}
+.about-hero-logo{position:absolute;top:var(--gap-6);left:var(--gap-6);z-index:var(--layer-card);width:clamp(6rem,10vw,9.3rem);height:auto}
+@media (min-width:768px){.about-hero-logo{top:var(--gap-8);left:var(--gap-8)}}

@@ -83,7 +83,7 @@
     margin-top: var(--gap-3);
     font-size: var(--fluid-body-sm);
     color: var(--fg-muted);
-    line-height: var(--core-line-height-relaxed);
+    line-height:var(--lh-body);
   }
   .approach-cta-btn { margin-top: var(--gap-6); display: inline-flex; }
   .approach-cta-link {

@@ -192,7 +192,7 @@
 .hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
 .sidebar-cards{display:flex;flex-direction:column;gap:var(--gap-6)}
 .glass-panel{background:var(--surface-elevated);box-shadow:var(--shadow-sm);border-radius:var(--radius-sm);padding:var(--gap-6)}
-.card-title{font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);text-transform:uppercase;letter-spacing:.08em;margin:0 0 var(--gap-4);font-weight:400}
+.card-title{font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);text-transform:uppercase;letter-spacing:.08em;margin:0 0 var(--gap-4);font-weight:var(--font-weight-semibold)}
 .info-list,.info-addresses{display:flex;flex-direction:column;gap:var(--gap-4)}
 @media (min-width:640px){.info-addresses{flex-direction:row;gap:var(--gap-6)}.info-addresses .info-item{flex:1;min-width:0}}
 .info-item{display:flex;flex-direction:column;gap:var(--gap-1)}

@@ -14,7 +14,7 @@
   font-style: italic;
   color: var(--color-text-primary);
   font-size: var(--fluid-body-lg);
-  line-height: 1.6;
+  line-height:var(--lh-body);
 }
 .pt-quote-text p {
   margin: 0;

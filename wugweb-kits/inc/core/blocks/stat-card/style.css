@@ -7,7 +7,7 @@
    BentoBlock applies to its light tiles. */
 .stat-n { font-family: var(--font-body); font-size: var(--fluid-h2); font-weight: var(--font-weight-bold); color: var(--color-ash); display: block; }
 .stat-label { color: var(--color-ash); font-size: var(--fluid-body-md); font-weight: var(--font-weight-medium); margin-top: var(--gap-3); display: block; }
-.stat-copy { margin-top: var(--gap-2); font-size: var(--fluid-body-sm); color: color-mix(in srgb, var(--color-ash) 72%, transparent); line-height: var(--core-line-height-relaxed); }
+.stat-copy { margin-top: var(--gap-2); font-size: var(--fluid-body-sm); color: color-mix(in srgb, var(--color-ash) 72%, transparent); line-height:var(--lh-body); }
 
 .stat-card-wrap .stat-suffix{color:var(--color-ash);font-size:1em}
 .stat-n .stat-num{font-variant-numeric:tabular-nums}
@@ -23,4 +23,4 @@
 .value-card:hover{border-color:color-mix(in srgb,var(--neutral-0) 22%,transparent);background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--shadow-md)}
 .value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:.06em}
 .value-card h3{font-size:var(--fluid-h4);font-weight:var(--font-weight-semibold);color:var(--fg);margin:0}
-.value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--core-line-height-relaxed)}
+.value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--lh-body)}

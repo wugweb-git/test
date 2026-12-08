@@ -47,7 +47,7 @@
   .pm-title h2 { font-size: var(--t-h3); margin-top: var(--gap-3); }
   .pm-lede {
     margin-top: var(--gap-4); color: var(--fg-muted);
-    font-size: var(--fluid-body-md); line-height: var(--core-line-height-relaxed);
+    font-size: var(--fluid-body-md); line-height:var(--lh-body);
   }
 
   /* ---- map ---- */

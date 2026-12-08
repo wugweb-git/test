@@ -153,7 +153,7 @@ body.wugweb-tenant-wugweb{line-height:var(--core-line-height-normal)}
 .wp-site-blocks>*{margin-block:0}
 section:not(section section):not(.global-final-cta){padding-block:var(--section-y)!important;margin-block:0!important;width:100%;isolation:isolate;scroll-margin-top:var(--header-height)}
 section:not(section section)>.wrap{padding-block:0!important}
-.wp-site-blocks h1.page-title:not(.wp-block-wugweb-page-hero h1){font-size:var(--t-display);line-height:.96;letter-spacing:-.03em;text-wrap:balance}
+.wp-site-blocks h1.page-title:not(.wp-block-wugweb-page-hero h1){font-size:var(--t-display);line-height:var(--lh-h1);letter-spacing:-.03em;text-wrap:balance}
 
 /* Base text (global.css): paragraphs carry no margin and the muted colour; links inherit. */
 body p{margin:0;color:var(--fg-muted);font-size:var(--fluid-body-md);font-weight:var(--font-weight-regular);line-height:var(--core-line-height-normal)}
@@ -219,18 +219,6 @@ button,input,select,textarea,optgroup{font-family:var(--font-body)}
 .wp-block-post-terms.is-style-blend>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-50) * 100%),transparent);color:var(--fg);-webkit-backdrop-filter:var(--glass-light);backdrop-filter:var(--glass-light)}
 .wp-block-post-terms.is-style-blend>a:hover{background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-70) * 100%),transparent)}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.wp-block-post-terms.is-style-blend>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-90) * 100%),transparent)}}
-/* Tag Cloud: the same three styles on its links. */
-.wp-block-tag-cloud:is(.is-style-chip,.is-style-pill,.is-style-blend){display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-2);text-transform:none;letter-spacing:normal}
-.wp-block-tag-cloud:is(.is-style-chip,.is-style-pill,.is-style-blend) a{display:inline-flex;align-items:center;min-height:var(--chip-size);margin:0;padding:0 var(--gap-3);border:0;border-radius:var(--radius-sm);line-height:var(--core-line-height-none);text-decoration:none;transition:background-color var(--duration-fast) var(--easing-out),color var(--duration-fast) var(--easing-out)}
-.wp-block-tag-cloud.is-style-chip a{box-shadow:inset 0 0 0 var(--stroke-thin) var(--line);background:transparent;color:var(--fg)}
-.wp-block-tag-cloud.is-style-chip a:hover{background:var(--color-surface-elevated)}
-.wp-block-tag-cloud.is-style-pill a{background:var(--color-surface-elevated);color:var(--fg-muted)}
-.wp-block-tag-cloud.is-style-pill a:hover{background:var(--surface-2);color:var(--fg)}
-.wp-block-tag-cloud.is-style-blend a{background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-50) * 100%),transparent);color:var(--fg);-webkit-backdrop-filter:var(--glass-light);backdrop-filter:var(--glass-light)}
-.wp-block-tag-cloud.is-style-blend a:hover{background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-70) * 100%),transparent)}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.wp-block-tag-cloud.is-style-blend a{background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-90) * 100%),transparent)}}
-.wp-block-tag-cloud:is(.is-style-chip,.is-style-pill,.is-style-blend) a:focus-visible{outline:var(--stroke-focus) solid var(--color-accent-primary);outline-offset:var(--stroke-focus)}
-@media (pointer:coarse){.wp-block-tag-cloud:is(.is-style-chip,.is-style-pill,.is-style-blend) a{min-height:var(--control-size)}}
 /* Keyboard focus only (focus-visible): the one ring the tag has, needed so keyboard users can see where they are. */
 .wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend)>a:focus-visible{outline:var(--stroke-focus) solid var(--color-accent-primary);outline-offset:var(--stroke-focus)}
 @media (pointer:coarse){.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend)>a{min-height:var(--control-size)}}
@@ -241,7 +229,6 @@ button,input,select,textarea,optgroup{font-family:var(--font-body)}
    hover and focus-visible on linked media, reduced motion. Low specificity (:where) so block styles win.
    ========================================================================== */
 :where(.wp-block-image,.wp-block-post-featured-image,.wp-block-media-text__media,.wp-block-gallery) img{background:var(--color-surface-elevated);outline:var(--stroke-hairline) solid var(--line);outline-offset:calc(var(--stroke-hairline) * -1)}
-:where(.wp-block-gallery.has-nested-images) figure.wp-block-image img{border-radius:var(--radius-lg)}
 :where(.wp-block-image,.wp-block-post-featured-image,.wp-block-gallery figure) a{display:block;border-radius:inherit;outline:none}
 :where(.wp-block-image,.wp-block-post-featured-image,.wp-block-gallery figure) a img{transition:opacity var(--duration-fast) var(--easing-out),filter var(--duration-fast) var(--easing-out)}
 @media (hover:hover){:where(.wp-block-image,.wp-block-gallery figure) a:hover img{opacity:var(--opacity-hover)}}
