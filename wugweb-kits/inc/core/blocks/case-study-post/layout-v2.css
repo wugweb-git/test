@@ -186,8 +186,10 @@
   aspect-ratio: 16 / 9;
   object-fit: contain;
   display: block;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
   background: var(--color-surface-elevated);
+  outline: var(--stroke-hairline) solid var(--line);
+  outline-offset: calc(var(--stroke-hairline) * -1);
   cursor: pointer;
 }
 .case-video-toggle {
@@ -201,9 +203,11 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--color-surface-elevated);
+  background: color-mix(in srgb, var(--color-surface-page) calc(var(--opacity-70) * 100%), transparent);
+  -webkit-backdrop-filter: blur(var(--blur-sm));
+  backdrop-filter: blur(var(--blur-sm));
   color: var(--color-text-primary);
-  border: var(--stroke-thin) solid var(--color-border-subtle);
+  border: 0;
   border-radius: var(--radius-full);
   font: inherit;
   line-height: 1;

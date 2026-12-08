@@ -186,9 +186,7 @@
 .article-summary{background:var(--color-surface-elevated);border-radius:var(--radius-xl);padding:var(--gap-6);margin:0 0 var(--gap-8)}
 .article-summary h2{margin-top:0!important}
 .article-summary li a{text-decoration:underline}
-.table-scroll,.wp-block-table{overflow-x:auto;margin:var(--gap-6) 0;-webkit-overflow-scrolling:touch}
-.table-scroll table,.wp-block-table table{min-width:520px;width:100%;border-collapse:collapse;font-size:15px;line-height:1.4}
-.table-scroll :is(th,td),.wp-block-table :is(th,td){padding:var(--gap-3) var(--gap-4);border-bottom:var(--stroke-thin) solid var(--line);text-align:left;vertical-align:top}
+.table-scroll{overflow-x:auto;margin:var(--gap-6) 0;-webkit-overflow-scrolling:touch} /* tables: assets/css/content-blocks.css */
 .article-faq{margin-top:var(--gap-10)}
 .article-faq>h2{margin-top:0!important}
 .faq-item{border-bottom:var(--stroke-thin) solid var(--line)}
@@ -293,7 +291,6 @@
 @media (min-width:1200px){.wugweb-article-post .post-grid{grid-template-columns:230px minmax(0,720px);column-gap:var(--gap-8)}}
 
 .faq-item summary{font-size:var(--fluid-body-lg)}
-.table-scroll table,.wp-block-table table{font-size:var(--fluid-body-sm)}
 .promo-text,.article-toc .toc-item a{font-size:var(--fluid-body-sm)}
 
 .byline-main,.byline-sub{font-size:var(--fluid-body-sm)}

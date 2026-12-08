@@ -85,7 +85,7 @@ add_action('init', function () {
     register_block_style('core/button', array('name' => 'ghost', 'label' => 'Ghost'));
     register_block_style('core/paragraph', array('name' => 'label', 'label' => 'Label'));
     register_block_style('core/paragraph', array('name' => 'caption', 'label' => 'Caption'));
-    foreach (array('core/post-terms', 'core/tag-cloud', 'core/group') as $wb_blk) { register_block_style($wb_blk, array('name' => 'chip', 'label' => 'Chip')); register_block_style($wb_blk, array('name' => 'pill', 'label' => 'Pill')); }
+    foreach (array('core/post-terms', 'core/tag-cloud', 'core/group', 'core/icon') as $wb_blk) { register_block_style($wb_blk, array('name' => 'chip', 'label' => 'Chip')); register_block_style($wb_blk, array('name' => 'pill', 'label' => 'Pill')); register_block_style($wb_blk, array('name' => 'blend', 'label' => 'Blend')); }
     register_block_style('core/group', array('name' => 'label', 'label' => 'Label'));
     foreach (array('primary' => 'Primary', 'secondary' => 'Secondary', 'small' => 'Small') as $wb_n => $wb_l) { register_block_style('core/button', array('name' => $wb_n, 'label' => $wb_l)); }
     register_block_style('core/group', array('name' => 'surface', 'label' => 'Surface card'));
@@ -125,12 +125,14 @@ if (!in_array('wugweb-core/wugweb-core.php', (array) get_option('active_plugins'
 }
 require_once __DIR__ . '/inc/case-study-fallback.php';
 require_once __DIR__ . '/inc/seo-engine.php';
+require_once __DIR__ . '/inc/faq-accordion.php';
 if (is_admin()) { require_once __DIR__ . '/inc/editor-metaboxes.php'; require_once __DIR__ . '/inc/scf-field-types.php'; }
 require_once __DIR__ . '/inc/a11y-names.php';
 if (is_admin()) { require_once __DIR__ . '/inc/admin-registry.php'; }
 require_once __DIR__ . '/inc/seo-head.php';
 require_once __DIR__ . '/inc/insightweb-site.php';
 require_once __DIR__ . '/inc/core/includes/icons.php';
+require_once __DIR__ . '/inc/core/includes/video.php';
 require_once __DIR__ . '/inc/amplitude.php';
 require_once __DIR__ . '/inc/ab-testing.php';
 require_once __DIR__ . '/inc/landing-ui.php';
@@ -150,7 +152,7 @@ add_filter('render_block', function ($content, $block) {
     if (!$GLOBALS['wugweb_gsap']) {
         if (in_array($n, array('wugweb/framework-loop', 'wugweb/process-timeline', 'wugweb/stat-card', 'wugweb/chart'), true)
             || strpos($content, 'data-headline') !== false
-            || preg_match('/data-scroll="(bento|cardstack|assemble)"/', $content)) { $GLOBALS['wugweb_gsap'] = true; }
+            || preg_match('/data-scroll="(bento|cardstack)"/', $content)) { $GLOBALS['wugweb_gsap'] = true; }
     }
     return $content;
 }, 10, 2);
@@ -158,6 +160,9 @@ add_action('wp_enqueue_scripts', function () {
     $v = wp_get_theme()->get('Version'); $u = get_theme_file_uri('assets/js/');
     wp_enqueue_script('wugweb-video', $u . 'wugweb-video.js', array(), $v, true);
     wp_enqueue_script('wugweb-reveal', $u . 'wugweb-reveal.js', array(), $v, true);
+    // Entrances as on wugweb.com (timed, once, no exit) and the Trusted by wall; takes the reveal hooks before GSAP sees them.
+    wp_enqueue_script('wugweb-appear', $u . 'wugweb-appear.js', array('wugweb-reveal'), $v, true);
+    wp_enqueue_style('wugweb-appear', get_theme_file_uri('assets/css/appear.css'), array('wugweb-site-shell'), $v);
     wp_enqueue_script('wugweb-media', $u . 'wugweb-media.js', array(), $v, true);
 });
 add_action('wp_footer', function () {

@@ -1,8 +1,4 @@
 :where(.wp-block-quote),.is-style-wugweb-ash-quote{background:var(--wp--preset--color--ash);border-left:3px solid var(--wp--preset--color--yellow);border-radius:0 var(--radius-lg) var(--radius-lg) 0;padding:1.25rem 1.5rem;margin-block:1.75rem;color:var(--wp--preset--color--neutral-1)}
-.wp-block-table,.is-style-wugweb-table{overflow-x:auto;border:1px solid var(--line-strong);border-radius:var(--radius-lg)}
-.wp-block-table table{width:100%;border-collapse:collapse}
-.wp-block-table th{background:var(--wp--preset--color--ash);color:var(--wp--preset--color--yellow);text-align:left;padding:.85rem 1rem}
-.wp-block-table td{padding:.85rem 1rem;border-top:1px solid var(--line)}
 .is-style-wugweb-details{border:1px solid var(--line-strong);border-radius:var(--radius-lg);background:var(--wp--preset--color--ash);padding:1rem}
 .wugweb-kpi-strip{padding-block:var(--wp--preset--spacing--50)}
 .wugweb-kpi-strip .wp-block-column{padding:1.25rem;border:1px solid var(--line-strong);border-radius:var(--radius-lg);background:var(--wp--preset--color--ash)}
@@ -18,13 +14,6 @@
 :where(.wp-block-code,.wp-block-preformatted){border-radius:var(--radius-lg);background:var(--wp--preset--color--neutral-9);border:1px solid var(--line-strong)}
 @media(max-width:767.98px){.wugweb-kpi-strip .wp-block-columns{flex-direction:column}.wugweb-form-shell{margin-inline:var(--shell-gutter,16px)}}
 
-/* Table style: Comparison (header band, row dividers, first column stays visible when it scrolls on phones). */
-.wp-block-table.is-style-comparison table{border-collapse:separate;border-spacing:0;width:100%;border:var(--stroke-thin,1px) solid var(--line-strong);border-radius:var(--radius-md);overflow:hidden}
-.wp-block-table.is-style-comparison :is(th,td){padding:var(--gap-3) var(--gap-4);border:0;border-bottom:var(--stroke-thin,1px) solid var(--line);text-align:left;vertical-align:top}
-.wp-block-table.is-style-comparison thead th{background:var(--head-bg,var(--color-surface-elevated));color:var(--head-fg,var(--fg));font-weight:var(--font-weight-semibold);border-bottom:var(--stroke-thin,1px) solid var(--line-strong)}
-.wp-block-table.is-style-comparison tbody tr:nth-child(even) :is(td,th){background:var(--row-zebra,color-mix(in srgb,var(--fg) 3%,transparent))}
-.wp-block-table.is-style-comparison tbody tr:last-child :is(td,th){border-bottom:0}
-@media(max-width:767.98px){.wp-block-table.is-style-comparison :is(th,td):first-child{position:sticky;left:0;background:var(--bg);z-index:var(--layer-base,1)}.wp-block-table.is-style-comparison thead th:first-child{background:var(--head-bg,var(--color-surface-elevated))}}
 /* Group style: Callout (key takeaways, notes). */
 .wp-block-group.is-style-callout{padding:var(--callout-pad,var(--gap-6));border-radius:var(--callout-radius,var(--radius-lg));background:var(--callout-bg,var(--color-surface-elevated));border:var(--stroke-thin,1px) solid var(--line);border-left:4px solid var(--callout-accent,var(--color-yellow))}
 .wp-block-group.is-style-callout>:first-child{margin-top:0}
@@ -43,60 +32,54 @@
 /* Low priority on purpose: it only has to beat the Styles defaults for p and headings, so the muted-text rules below still win. */
 :where(.wp-block-group.is-style-bento>*,.wp-block-group.is-style-metric,.wp-block-group.is-style-link-card,.wp-block-group.is-style-stat-card,.wp-block-group.is-style-value-card,.wp-block-group.is-style-cta-split,.wp-block-group.is-style-notched,.wp-block-group.is-style-pinned-row>*,.wp-block-group.is-style-folder) :is(h1,h2,h3,h4,h5,h6,p,li,cite):not(.wb-x){color:inherit}
 
-/* ── Tables ─────────────────────────────────────────────────────────── */
-.wp-block-table{font-variant-numeric:tabular-nums}
-.wp-block-table figcaption{margin-top:var(--gap-2);color:var(--fg-muted);font-size:var(--fluid-caption)}
-.wp-block-table:is(.is-style-data,.is-style-matrix,.is-style-spec,.is-style-minimal,.is-style-bordered,.is-style-pricing){border:0;border-radius:0;overflow-x:auto;overscroll-behavior-x:contain}
-.wp-block-table:is(.is-style-data,.is-style-matrix,.is-style-spec,.is-style-minimal,.is-style-bordered,.is-style-pricing) table{width:100%;font-size:inherit}
-.wp-block-table:is(.is-style-data,.is-style-matrix,.is-style-spec,.is-style-minimal,.is-style-bordered,.is-style-pricing) :is(th,td){transition:background-color var(--wb-fast) var(--wb-ease)}
-/* Data: numbers right-aligned, compact rows, hover row highlight. */
-.wp-block-table.is-style-data table{border-collapse:separate;border-spacing:0;border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-md);overflow:hidden}
-.wp-block-table.is-style-data :is(th,td){padding:var(--gap-2) var(--gap-4);border:0;border-bottom:var(--stroke-thin) solid var(--line);white-space:nowrap}
-.wp-block-table.is-style-data thead th{background:var(--head-bg,var(--color-surface-elevated));color:var(--head-fg,var(--fg-muted));font-size:var(--fluid-label);font-weight:var(--font-weight-medium);letter-spacing:.02em}
-.wp-block-table.is-style-data :is(th,td):not(:first-child){text-align:right}
-.wp-block-table.is-style-data tbody tr:last-child :is(td,th){border-bottom:0}
-.wp-block-table.is-style-data tfoot td{font-weight:var(--font-weight-semibold);border-top:var(--stroke-regular) solid var(--line-strong)}
-/* Feature matrix: plan columns centred, the second column is the recommended one. */
-.wp-block-table.is-style-matrix table{border-collapse:separate;border-spacing:0}
-.wp-block-table.is-style-matrix :is(th,td){padding:var(--gap-3) var(--gap-4);border:0;border-bottom:var(--stroke-thin) solid var(--line);text-align:center}
-.wp-block-table.is-style-matrix :is(th,td):first-child{text-align:left;color:var(--fg-muted)}
-.wp-block-table.is-style-matrix thead th{background:none;color:var(--fg);font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);border-bottom:var(--stroke-regular) solid var(--line-strong)}
-.wp-block-table.is-style-matrix :is(th,td):nth-child(2){background:var(--pick-bg,color-mix(in srgb,var(--color-yellow) 8%,transparent))}
-.wp-block-table.is-style-matrix thead th:nth-child(2){border-radius:var(--radius-md) var(--radius-md) 0 0;color:var(--pick-fg,var(--color-yellow))}
-/* Spec sheet: label and value, no header band, never scrolls. */
-.wp-block-table.is-style-spec table{border-collapse:collapse;min-width:0}
-.wp-block-table.is-style-spec :is(th,td){padding:var(--gap-3) 0;border:0;border-bottom:var(--stroke-thin) solid var(--line);text-align:left;vertical-align:top;background:none;color:inherit}
-.wp-block-table.is-style-spec :is(td,th):first-child{width:35%;padding-right:var(--gap-6);color:var(--fg-muted);font-size:var(--fluid-label)}
-/* Minimal: row lines only. */
-.wp-block-table.is-style-minimal table{border-collapse:collapse;min-width:0}
-.wp-block-table.is-style-minimal :is(th,td){padding:var(--gap-3) var(--gap-2);border:0;border-bottom:var(--stroke-thin) solid var(--line);background:none;color:inherit;text-align:left}
-.wp-block-table.is-style-minimal thead th{color:var(--fg-muted);font-weight:var(--font-weight-medium)}
-/* Row headers (th in the body, scope="row"): plain text, not the header band. */
-.wp-block-table:is(.is-style-comparison,.is-style-data,.is-style-matrix,.is-style-spec,.is-style-minimal,.is-style-bordered,.is-style-pricing) tbody th{background:none;color:inherit;font-weight:var(--font-weight-medium);text-align:left}
-/* Bordered: Minimal with an outer frame, rounded corners and column lines. */
-.wp-block-table.is-style-bordered table{border-collapse:separate;border-spacing:0;border:var(--stroke-thin) solid var(--frame,var(--line-strong));border-radius:var(--radius-md);overflow:hidden}
-.wp-block-table.is-style-bordered :is(th,td){padding:var(--gap-3) var(--gap-4);border:0;border-bottom:var(--stroke-thin) solid var(--line);background:none;color:inherit;text-align:left;vertical-align:top}
+/* ── Tables ─────────────────────────────────────────────────────────
+   One design for every table, content left-aligned (Wugweb reads left to right).
+   Card surface, a header band, faint row lines, no outer outline; numbers tabular.
+   Styles change only what they need: Comparison (= default), Data (compact),
+   Feature matrix and Pricing (picked column), Spec sheet (label and value), Minimal (no card), Bordered (column lines). */
+.wp-block-table{margin-block:var(--gap-6);overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border:0;border-radius:var(--radius-lg);background:var(--color-surface-elevated);font-variant-numeric:tabular-nums;font-size:var(--t-body);line-height:var(--lh-body);color:var(--fg-muted)}
+.wp-block-table table{width:100%;min-width:32rem;border:0;border-collapse:separate;border-spacing:0;background:none;font-size:inherit;line-height:inherit}
+.wp-block-table :is(th,td){padding:var(--gap-4) var(--gap-5);border:0;border-bottom:var(--stroke-thin) solid var(--line);background:none;color:inherit;text-align:left;vertical-align:top;overflow-wrap:normal;word-break:normal;hyphens:manual;transition:background-color var(--duration-fast) var(--easing-out)}
+.wp-block-table .table-scroll{margin:0;overflow:visible}
+/* Core "fixed width cells" squeezes columns and breaks words mid-word: columns size to their content and the table scrolls instead. */
+.wp-block-table table.has-fixed-layout{table-layout:auto}
+.wp-block-table .has-fixed-layout :is(th,td){word-break:normal;overflow-wrap:normal}
+/* Header band: a real thead, or a first body row made only of th cells. */
+.wp-block-table :is(thead :is(th,td),tbody tr:first-child:not(:has(td))>th){background:var(--surface-2);color:var(--fg);font-size:var(--t-sm);font-weight:var(--font-weight-semibold);white-space:nowrap;border-bottom:0}
+.wp-block-table tbody :is(th,td):first-child{color:var(--fg);font-weight:var(--font-weight-medium)}
+.wp-block-table tbody tr:first-child:not(:has(td))>th{border-bottom:0}
+.wp-block-table tbody tr:last-child :is(td,th){border-bottom:0}
+.wp-block-table tfoot td{color:var(--fg);font-weight:var(--font-weight-semibold);border-top:var(--stroke-thin) solid var(--line-strong);border-bottom:0}
+.wp-block-table :is(td,th) a{color:var(--fg);text-decoration:underline;text-underline-offset:.2em}
+@media (hover:hover){.wp-block-table:not(.is-style-spec) tbody tr:hover :is(td,th){background:color-mix(in srgb,var(--fg) calc(var(--opacity-5) * 100%),transparent)}}
+.wp-block-table figcaption,.wp-block-table .wp-element-caption{margin:0;padding:var(--gap-3) var(--gap-5);border-top:var(--stroke-thin) solid var(--line);font-size:var(--t-micro);line-height:var(--lh-caption);color:var(--fg-muted);text-align:left}
+/* Data: compact rows, single-line cells. */
+.wp-block-table.is-style-data :is(th,td){padding-block:var(--gap-3);white-space:nowrap}
+/* Feature matrix and Pricing: the second column is the picked one. */
+.wp-block-table:is(.is-style-matrix,.is-style-pricing) :is(th,td):nth-child(2){background:color-mix(in srgb,var(--color-yellow) calc(var(--opacity-10) * 100%),transparent)}
+.wp-block-table:is(.is-style-matrix,.is-style-pricing) thead :is(th,td):nth-child(2){color:var(--color-yellow)}
+.wp-block-table.is-style-pricing tbody tr:first-child td{color:var(--fg);font-size:var(--t-h4);font-weight:var(--font-weight-bold)}
+/* Spec sheet: label and value, no header band. */
+.wp-block-table.is-style-spec table{min-width:0}
+.wp-block-table.is-style-spec thead :is(th,td){background:none;color:var(--fg-muted)}
+.wp-block-table.is-style-spec tbody :is(th,td):first-child{width:35%;color:var(--fg-muted);font-size:var(--t-sm);font-weight:var(--font-weight-regular)}
+.wp-block-table.is-style-spec tbody :is(th,td)+td{color:var(--fg)}
+/* Minimal: no card, row lines only. */
+.wp-block-table.is-style-minimal{background:none;border-radius:0}
+.wp-block-table.is-style-minimal thead :is(th,td){background:none;color:var(--fg-muted);border-bottom:var(--stroke-thin) solid var(--line-strong)}
+.wp-block-table.is-style-minimal :is(th,td):first-child{padding-left:0}
+/* Bordered: faint column lines. */
 .wp-block-table.is-style-bordered :is(th,td)+:is(th,td){border-left:var(--stroke-thin) solid var(--line)}
-.wp-block-table.is-style-bordered thead th{color:var(--fg-muted);font-weight:var(--font-weight-medium);font-size:var(--fluid-label);border-bottom-color:var(--line-strong)}
-.wp-block-table.is-style-bordered tbody tr:last-child :is(td,th){border-bottom:0}
-/* Pricing: one column per plan, first body row is the price, the second column is the recommended plan. */
-.wp-block-table.is-style-pricing table{border-collapse:separate;border-spacing:0;border:var(--stroke-thin) solid var(--frame,var(--line-strong));border-radius:var(--radius-md);overflow:hidden}
-.wp-block-table.is-style-pricing :is(th,td){padding:var(--gap-3) var(--gap-4);border:0;border-bottom:var(--stroke-thin) solid var(--line);background:none;color:inherit;text-align:center;vertical-align:middle}
-.wp-block-table.is-style-pricing :is(th,td):first-child{text-align:left;color:var(--fg-muted)}
-.wp-block-table.is-style-pricing thead th{color:var(--fg);font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);border-bottom-color:var(--line-strong)}
-.wp-block-table.is-style-pricing tbody tr:first-child td{font-size:var(--fluid-h4);font-weight:var(--font-weight-bold);color:var(--fg)}
-.wp-block-table.is-style-pricing :is(th,td):nth-child(2){background:var(--pick-bg,var(--color-surface-elevated))}
-.wp-block-table.is-style-pricing thead th:nth-child(2){box-shadow:inset 0 3px 0 var(--pick-fg,var(--color-yellow))}
-.wp-block-table.is-style-pricing tbody tr:last-child :is(td,th){border-bottom:0}
-@media (hover:hover){.wp-block-table.is-style-data tbody tr:hover :is(td,th),.wp-block-table:is(.is-style-minimal,.is-style-bordered) tbody tr:hover :is(td,th){background:var(--row-hover,color-mix(in srgb,var(--fg) 4%,transparent))}}
 /* Phones: the first column stays put while the rest scrolls; the spec sheet stacks label over value. */
 @media (max-width:767.98px){
-  .wp-block-table:is(.is-style-data,.is-style-matrix,.is-style-pricing) :is(th,td):first-child{position:sticky;left:0;z-index:var(--layer-base,1);background:var(--bg)}
-  .wp-block-table.is-style-data thead th:first-child{background:var(--head-bg,var(--color-surface-elevated))}
+  .wp-block-table:not(.is-style-spec,.is-style-minimal) :is(th,td):first-child{position:sticky;left:0;z-index:var(--layer-base);background:var(--color-surface-elevated)}
+  .wp-block-table:not(.is-style-spec,.is-style-minimal) :is(thead :is(th,td),tbody tr:first-child:not(:has(td))>th):first-child{background:var(--surface-2)}
+  .wp-block-table :is(th,td){padding-inline:var(--gap-4)}
   .wp-block-table.is-style-spec :is(tr,td,th){display:block;width:auto}
-  .wp-block-table.is-style-spec :is(td,th):first-child{padding:var(--gap-3) 0 0;border-bottom:0}
-  .wp-block-table.is-style-spec :is(td,th)+td{padding-top:var(--gap-1)}
+  .wp-block-table.is-style-spec tbody :is(td,th):first-child{width:auto;padding-bottom:0;border-bottom:0}
+  .wp-block-table.is-style-spec tbody :is(td,th)+td{padding-top:var(--gap-1)}
 }
+@media (prefers-reduced-motion:reduce){.wp-block-table :is(th,td){transition:none}}
 
 /* ── Quotes ─────────────────────────────────────────────────────────── */
 /* Statement: one big line, no box. Size, weight and colour come from Styles; the mark uses --mark-color. */

@@ -20,6 +20,7 @@ $wugweb_cl2_part = isset($part) ? $part : 'all';
 $wugweb_cl2_groups = array(); $wugweb_cl2_cur = null;
 foreach ($wugweb_cl2 as $b) {
     if ($wugweb_cl2_part === 'hero' && $b['type'] !== 'hero') { continue; }
+    if ($b['type'] === 'next' && isset($attributes['upNext']) && !$attributes['upNext']) { continue; } // Up next off for this template
     $wugweb_cl2_is_more = in_array($b['type'], array('related', 'next'), true); // the More part: related and next case studies
     if ($wugweb_cl2_part === 'body' && ($b['type'] === 'hero' || $wugweb_cl2_is_more)) { continue; }
     if ($wugweb_cl2_part === 'more' && !$wugweb_cl2_is_more) { continue; }

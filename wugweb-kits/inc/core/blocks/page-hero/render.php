@@ -72,15 +72,15 @@ case 'narrow':
   echo '<section class="hero-section is-narrow wrap" id="hero-section" aria-labelledby="page-hero-title">' . $h1 . ($lede !== '' ? '<p class="hero-lead" data-reveal>' . esc_html($lede) . '</p>' : '') . '</section>'; break; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
 case 'service':
   echo '<section class="detail-hero" id="detail-hero" aria-labelledby="page-hero-title"><div class="hero-glow" data-reveal></div><div class="wrap detail-hero-content">' . $eb . $h1 . ($sub !== '' ? '<p class="hero-sub" data-reveal>' . esc_html($sub) . '</p>' : '') . ($lede !== '' ? '<p class="hero-text" data-reveal>' . esc_html($lede) . '</p>' : ''); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
-  if ($tags) { echo '<ul class="service-tags" data-reveal>'; foreach ($tags as $t) echo '<li>' . esc_html($t) . '</li>'; echo '</ul>'; }
+  echo wugweb_tags_html($tags, 'chip', array('label' => 'Tags', 'class' => 'service-tags')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside
   echo ($b1 ? str_replace('class="btn', 'data-reveal class="btn', $b1) : '') . '</div></section>'; break; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
 case 'article':
   echo '<header class="post-hero" id="article-hero"><h1 id="page-hero-title" data-reveal>' . esc_html($title) . '</h1>' . ($lede !== '' ? '<p class="article-intro" data-reveal>' . esc_html($lede) . '</p>' : '');
-  if ($tags) { echo '<ul class="article-tags" aria-label="Tags" data-reveal>'; foreach ($tags as $t) echo '<li class="u-tag">' . esc_html($t) . '</li>'; echo '</ul>'; }
+  echo wugweb_tags_html($tags, 'chip', array('label' => 'Tags', 'class' => 'article-tags')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside
   echo '</header>'; break;
 case 'case':
   echo '<section class="work-detail-hero" id="work-detail-hero" aria-labelledby="page-hero-title"><div class="wrap">' . $eb . '<h1 id="page-hero-title">' . esc_html($title) . '</h1>' . ($lede !== '' ? '<p class="work-subtitle">' . esc_html($lede) . '</p>' : ''); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
-  if ($tags) { echo '<div class="work-tags">'; foreach ($tags as $t) echo '<span class="u-tag">' . esc_html($t) . '</span>'; echo '</div>'; }
+  echo wugweb_tags_html($tags, 'chip', array('label' => 'Tags', 'class' => 'work-tags')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside
   echo '</div></section>'; break;
 default:
   echo '<section class="wrap" aria-labelledby="page-hero-title">' . $eb . $h1 . ($lede !== '' ? '<p data-reveal>' . esc_html($lede) . '</p>' : '') . '</section>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 

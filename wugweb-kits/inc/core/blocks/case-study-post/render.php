@@ -14,7 +14,9 @@ if (!$id) { return; }
 $part = in_array($attributes['part'] ?? 'all', array('hero', 'body', 'more'), true) ? $attributes['part'] : 'all';
 // Layout v2 (off unless the option wugweb_case_layout_v2 is on or the URL has ?cl=2): separate files, this legacy path below is unchanged.
 // Layout per template: auto (v2 when switched on, else the legacy page below), or bento, panels, editorial, showcase (layout-alt.php).
-$layout = in_array($attributes['layout'] ?? 'auto', array('bento', 'panels', 'editorial', 'showcase'), true) ? $attributes['layout'] : 'auto';
+$layout = in_array($attributes['layout'] ?? 'auto', array('bento', 'panels', 'editorial', 'showcase', 'framer'), true) ? $attributes['layout'] : 'auto';
+// framer: the www.wugweb.com case page from the record's wugweb_cs_framer data (layout-framer.php). Without that data the page falls back to the panels layout.
+if ($layout === 'framer') { if ((string) get_post_meta($id, 'wugweb_cs_framer', true) !== '') { require __DIR__ . '/layout-framer.php'; return; } $layout = 'panels'; }
 if ($layout === 'auto' && function_exists('wugweb_case_layout_v2_active') && wugweb_case_layout_v2_active()) { require __DIR__ . '/layout-v2.php'; return; }
 $m = function ($k) use ($id) { return trim((string) get_post_meta($id, 'wugweb_cs_' . $k, true)); };
 // Media is linked only where the file exists on our own storage; Framer / Dribbble CDN links stay grey boxes.

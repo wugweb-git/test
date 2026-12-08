@@ -3,6 +3,7 @@
 if (!defined('ABSPATH')) { exit; }
 require_once __DIR__ . '/includes/service-data.php';
 require_once __DIR__ . '/includes/service-seo-sync.php';
+require_once __DIR__ . '/includes/tags.php';
 require_once __DIR__ . '/includes/cards.php';
 require_once __DIR__ . '/includes/blog-card-blocks.php';
 require_once __DIR__ . '/includes/card-data.php';
@@ -66,6 +67,7 @@ require_once __DIR__ . '/includes/block-bindings.php';
 require_once __DIR__ . '/includes/blog-display.php';
 require_once __DIR__ . '/includes/tool-chips.php';
 require_once __DIR__ . '/includes/clients.php';
+require_once __DIR__ . '/includes/logo-mark.php';
 require_once __DIR__ . '/includes/global-sections.php';
 require_once __DIR__ . '/includes/master-menu.php';
 require_once __DIR__ . '/includes/author-avatar.php';

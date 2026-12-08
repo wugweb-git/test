@@ -20,3 +20,5 @@
 /* Section head above a card grid (home and service pages): title left, button right. */
 :is(.work-head,.svc-work-head){display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--gap-6);margin-bottom:var(--gap-12)}
 :is(.work-head,.svc-work-head) h2{font-size:var(--t-h3);max-width:22ch}
+/* Disciplines on the Portfolio card are Tag_Chip (wugweb-blocks.css "Tag"); this only spaces the row under the title. */
+.work-content .wp-block-post-terms.work-category{margin-top:var(--gap-3);padding:0;border:0;font-size:inherit;color:inherit}

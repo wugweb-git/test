@@ -29,7 +29,8 @@ function wugweb_core_cs_disciplines($post_id) {
 
 /**
  * Published case studies that map to a service, newest first.
- * Services ticked on the case study (services taxonomy, set by hand in wp-admin) win; none ticked, its disciplines decide.
+ * Services ticked on the case study (services taxonomy, set by hand in wp-admin) win; none ticked, the Notion Services
+ * relation (wugweb_cs_services) decides; neither present, its disciplines decide.
  */
 function wugweb_core_pillar_case_studies($pillar) {
     static $cache = array();
@@ -41,6 +42,12 @@ function wugweb_core_pillar_case_studies($pillar) {
         $ticked = wp_get_post_terms($p->ID, 'services', array('fields' => 'slugs'));
         if ($ticked && !is_wp_error($ticked)) {
             if (in_array($pillar, $ticked, true)) { $out[] = $p; }
+            continue;
+        }
+        // The Services relation in the Notion case study table (synced as wugweb_cs_services, e.g. "Experience, Growth").
+        $notion = array_filter(array_map('sanitize_key', array_map('trim', explode(',', (string) get_post_meta($p->ID, 'wugweb_cs_services', true)))));
+        if ($notion) {
+            if (in_array($pillar, $notion, true)) { $out[] = $p; }
             continue;
         }
         foreach (wugweb_core_cs_disciplines($p->ID) as $d) {

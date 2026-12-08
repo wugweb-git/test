@@ -40,9 +40,14 @@
         "bento",
         "panels",
         "editorial",
-        "showcase"
+        "showcase",
+        "framer"
       ],
       "default": "auto"
+    },
+    "upNext": {
+      "type": "boolean",
+      "default": true
     }
   },
   "icon": "portfolio",

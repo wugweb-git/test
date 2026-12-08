@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/case-study-card",
   "version": "2.0.0",
-  "title": "Card · Case study (related / grid)",
+  "title": "Portfolio card (old, use Portfolio card)",
   "category": "wugweb-cards",
   "supports": {
     "html": false,
@@ -35,12 +35,13 @@
       "style": true,
       "width": true
     },
-    "shadow": true
+    "shadow": true,
+    "inserter": false
   },
   "render": "file:./render.php",
   "style": "file:./style.css",
   "icon": "id-alt",
-  "description": "Case study card for Related work and the work grid section.",
+  "description": "Retired. Kept only so old saved content still renders; it now prints the Portfolio card.",
   "attributes": {
     "postId": {
       "type": "integer",

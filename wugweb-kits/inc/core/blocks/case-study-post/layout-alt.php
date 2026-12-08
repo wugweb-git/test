@@ -136,7 +136,7 @@ if ($hero && ($part === 'all' || $part === 'hero')) :
   <?php if ($hero['clientName'] !== '') : ?><p class="eyebrow"><?php echo esc_html($hero['clientName']); ?></p><?php endif; ?>
   <h1 id="work-detail-hero-title"><?php echo esc_html($h_title); ?></h1>
   <?php if ($hero['subtitle'] !== '') : ?><p class="work-subtitle"><?php echo wugweb_cl2_inline($hero['subtitle']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in wugweb_cl2_inline() ?></p><?php endif; ?>
-  <?php if ($hero['tags']) : ?><div class="work-tags"><?php foreach ($hero['tags'] as $t) : ?><span class="u-tag"><?php echo esc_html($t); ?></span><?php endforeach; ?></div><?php endif; ?>
+  <?php if ($hero['tags']) : ?><?php echo wugweb_tags_html($hero['tags'], 'chip', array('label' => 'Tags', 'class' => 'work-tags')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside ?><?php endif; ?>
   <?php if ($hero['meta']) : ?><dl class="work-meta"><?php foreach ($hero['meta'] as $r) : ?><div><dt class="meta-label"><?php echo esc_html($r[0]); ?></dt><dd><?php echo wugweb_cl2_inline($r[1]); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in wugweb_cl2_inline() ?></dd></div><?php endforeach; ?></dl><?php endif; ?>
   <?php echo wugweb_ai_summary_html($id); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built with esc_url/esc_html ?>
 </div></section>

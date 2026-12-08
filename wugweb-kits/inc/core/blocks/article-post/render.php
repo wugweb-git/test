@@ -130,7 +130,7 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
     <h1 id="article-hero-title" data-reveal><?php echo esc_html(get_the_title($id)); ?></h1>
     <?php if ($excerpt) : ?><p class="article-intro" data-reveal><?php echo esc_html(wp_strip_all_tags($excerpt)); ?></p><?php endif; ?>
     <?php echo str_replace('%CLS%', 'is-hero', $byline_tpl); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>
-    <?php if (count($cats) > 1) : ?><ul class="article-cats" aria-label="Categories"><?php foreach (array_slice($cats, 1) as $ct) : ?><li><?php echo $ct[1] !== '' ? '<a class="tag-chip" href="' . esc_url($ct[1]) . '">' . esc_html($ct[0]) . '</a>' : '<span class="tag-chip">' . esc_html($ct[0]) . '</span>'; ?></li><?php endforeach; ?></ul><?php endif; ?>
+    <?php if (count($cats) > 1) : ?><?php echo wugweb_tags_html(array_slice($cats, 1), 'chip', array('taxonomy' => 'category', 'label' => 'Categories', 'class' => 'article-cats')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside ?><?php endif; ?>
     <?php echo wugweb_ai_summary_html($id); // phpcs:ignore WordPress.Security.EscapeOutput ?>
   </header>
   <?php if ($cover) : ?>
@@ -160,7 +160,7 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
       <div class="article-empty"><p>Full article coming soon. Browse more <a href="<?php echo esc_url(home_url('/blog/')); ?>">insights</a>.</p></div>
       <?php endif; ?>
     <?php if ($tag_list) : ?>
-    <nav class="article-tags" aria-label="Tags"><span class="tags-label">Tags</span><ul><?php foreach ($tag_list as $tg) : ?><li><?php echo $tg[1] !== '' ? '<a class="tag-chip" rel="tag" href="' . esc_url($tg[1]) . '">' . esc_html($tg[0]) . '</a>' : '<span class="tag-chip">' . esc_html($tg[0]) . '</span>'; ?></li><?php endforeach; ?></ul></nav>
+    <nav class="article-tags" aria-label="Tags"><span class="tags-label">Tags</span><?php echo wugweb_tags_html($tag_list, 'chip'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside ?></nav>
     <?php endif; ?>
     <?php if ($bio !== '') : ?>
     <aside class="article-author" aria-label="About the author">
