@@ -14,6 +14,8 @@
  *   Impact     summary, four points in a row, one wide image
  *   Strategic Insights & Design Philosophy: summary, three columns of a point and an image, one wide closing video
  * The page has no visible title on the Framer site; the h1 is kept for search and screen readers only.
+ * Layout shell and tokens as the theme guide (docs/layout-shell.md); entrances as on wugweb.com through data-appear
+ * (headings word by word, text 40px, cards and media 80px; assets/js/wugweb-appear.js). No hover or scroll-linked motion on prod.
  * Included from render.php ($id, $part).
  */
 defined('ABSPATH') || exit;
@@ -34,15 +36,15 @@ $fr_media = function ($m, $cls = '') use ($fr_brand) {
     if ($src === '') { return ''; }
     $ar = (!empty($m['w']) && !empty($m['h'])) ? ' style="aspect-ratio:' . (int) $m['w'] . '/' . (int) $m['h'] . '"' : '';
     if (($m['type'] ?? '') === 'video') {
-        return '<figure class="fr-media fr-media--video ' . esc_attr($cls) . '"' . $ar . '><video src="' . esc_url($src) . '" autoplay muted loop playsinline preload="metadata" aria-label="' . esc_attr($fr_brand . ' case study video') . '"></video></figure>';
+        return '<figure class="fr-media fr-media--video ' . esc_attr($cls) . '"' . $ar . ' data-appear="block"><video src="' . esc_url($src) . '" autoplay muted loop playsinline preload="metadata" aria-label="' . esc_attr($fr_brand . ' case study video') . '"></video></figure>';
     }
     $alt = (string) ($m['alt'] ?? '') !== '' ? $m['alt'] : $fr_brand . ' case study image';
-    return '<figure class="fr-media ' . esc_attr($cls) . '"' . $ar . '><img src="' . esc_url($src) . '" alt="' . esc_attr($alt) . '" loading="lazy" decoding="async"></figure>';
+    return '<figure class="fr-media ' . esc_attr($cls) . '"' . $ar . ' data-appear="block"><img src="' . esc_url($src) . '" alt="' . esc_attr($alt) . '" loading="lazy" decoding="async"></figure>';
 };
 $fr_point = function ($it) {
     $t = trim((string) ($it['t'] ?? '')); $d = trim((string) ($it['d'] ?? ''));
     if ($t === '' && $d === '') { return ''; }
-    return '<li class="fr-point">' . ($t !== '' ? '<h3 class="fr-point-title">' . esc_html($t) . '</h3>' : '') . ($d !== '' ? '<p class="fr-point-text">' . esc_html($d) . '</p>' : '') . '</li>';
+    return '<li class="fr-point" data-appear="block">' . ($t !== '' ? '<h3 class="fr-point-title">' . esc_html($t) . '</h3>' : '') . ($d !== '' ? '<p class="fr-point-text">' . esc_html($d) . '</p>' : '') . '</li>';
 };
 $fr_slot = function ($media, $slot) { return array_values(array_filter((array) $media, function ($m) use ($slot) { return ($m['slot'] ?? '') === $slot; })); };
 ?>
@@ -52,7 +54,7 @@ $fr_slot = function ($media, $slot) { return array_values(array_filter((array) $
   <h1 class="fr-title screen-reader-text"><?php echo esc_html(get_the_title($id)); ?></h1>
   <dl class="fr-facts">
     <?php foreach ((array) $fr['meta'] as $f) : if (trim((string) ($f[1] ?? '')) === '') { continue; } ?>
-    <div class="fr-fact"><dt><?php echo esc_html($f[0]); ?></dt><dd><?php echo esc_html($f[1]); ?></dd></div>
+    <div class="fr-fact" data-appear="block"><dt><?php echo esc_html($f[0]); ?></dt><dd><?php echo esc_html($f[1]); ?></dd></div>
     <?php endforeach; ?>
   </dl>
 </header>
@@ -62,10 +64,10 @@ $fr_slot = function ($media, $slot) { return array_values(array_filter((array) $
 <?php foreach ((array) $fr['secs'] as $si => $s) :
     $kind = (string) ($s['kind'] ?? ''); $sid = 'fr-' . sanitize_title($s['title']) ?: 'fr-' . $si; ?>
   <section class="fr-sec fr-sec--<?php echo esc_attr($kind); ?>" aria-labelledby="<?php echo esc_attr($sid); ?>">
-    <div class="fr-head<?php echo $kind === 'insights' ? ' fr-head--stacked' : ''; ?>" data-reveal>
-      <h2 class="fr-sec-title" id="<?php echo esc_attr($sid); ?>"><?php echo esc_html($s['title']); ?></h2>
+    <div class="fr-head<?php echo $kind === 'insights' ? ' fr-head--stacked' : ''; ?>">
+      <h2 class="fr-sec-title" id="<?php echo esc_attr($sid); ?>" data-appear="words"><?php echo esc_html($s['title']); ?></h2>
       <?php if (!empty($s['paras']) || !empty($s['summary'])) : ?>
-      <div class="fr-lead">
+      <div class="fr-lead" data-appear="<?php echo !empty($s['paras']) ? 'block' : 'text'; ?>">
         <?php foreach ((array) ($s['paras'] ?? array()) as $p) { echo '<p>' . esc_html($p) . '</p>'; } ?>
         <?php if (!empty($s['summary'])) { echo '<p>' . esc_html($s['summary']) . '</p>'; } ?>
       </div>
@@ -84,7 +86,7 @@ $fr_slot = function ($media, $slot) { return array_values(array_filter((array) $
         echo '</div>';
     } elseif ($items) {
         $n = count($items) > 4 ? 3 : count($items);
-        echo '<ul class="fr-points" style="--fr-cols:' . (int) $n . '">';
+        echo '<ul class="fr-points" style="--fr-cols-lg:' . (int) $n . '">';
         foreach ($items as $it) { echo $fr_point($it); } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in $fr_point
         echo '</ul>';
     }
