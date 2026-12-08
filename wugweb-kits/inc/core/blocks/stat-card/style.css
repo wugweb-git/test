@@ -52,3 +52,6 @@
 .wp-block-wugweb-page-hero:has(+.stats-wrap)>section,.wp-block-wugweb-page-hero:has(+.wp-block-wugweb-about-section.stats)>section{padding-bottom:var(--gap-8) !important}
 .wp-block-wugweb-page-hero+.stats-wrap,.wp-block-wugweb-page-hero+.wp-block-wugweb-about-section.stats{margin-top:0;padding-top:0 !important;border-top:0}
 @media (min-width:768px){.wp-block-wugweb-page-hero:has(+.stats-wrap)>section,.wp-block-wugweb-page-hero:has(+.wp-block-wugweb-about-section.stats)>section{padding-bottom:var(--gap-12) !important}}
+.is-style-hero-service:has(+.wp-block-wugweb-about-section.stats){padding-bottom:var(--gap-8) !important}
+.is-style-hero-service+.wp-block-wugweb-about-section.stats{margin-top:0;padding-top:0 !important;border-top:0}
+@media (min-width:768px){.is-style-hero-service:has(+.wp-block-wugweb-about-section.stats){padding-bottom:var(--gap-12) !important}}

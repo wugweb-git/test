@@ -58,6 +58,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
 ?>
 <section <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
   <h2 data-reveal id="approach-section-title"><?php echo esc_html($title); ?></h2>
+  <?php if (!empty($d['approachLede'])) : ?><p class="approach-lede" data-reveal><?php echo esc_html($d['approachLede']); ?></p><?php endif; ?>
 
   <div class="approach-layout<?php echo $show_cta ? '' : ' approach-layout--solo'; ?>">
     <ol class="approach-cards" data-scroll="cardstack">

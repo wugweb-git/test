@@ -13,6 +13,9 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 - Brand page (21): section 2 is the wugweb.com statement card (lead line in heading weight, paragraph under it, both from the left; `p.is-lead` rule in site-shell.css). The pillar bento is replaced by `service-impact-bento` variant `brand-why`: wugweb.com copy and media (attachments 3932 to 3935), feather tags Vision, Experience, Storytelling, Evolution with 01 to 04. Backup ~/wugweb-test-backups/brand-21-20261208-pre.html.
 - Services bento: tools tile is now round logo icons (names kept for screen readers), the chat picture is square and fills the light tile's width. X and Discord logos taken from the wugweb.com tile into `assets/images/tools/`.
 - Checked at 390 and 1440: no overflow, one h1, no script errors.
+- Brand page rebuilt to the wugweb.com Brand & Strategy page, section for section: hero copy, About counters, statement card, the nine services (names, lines and clips from wugweb.com; three clips and posters added to the media library, 3937 to 3942), work, trust band, Why us bento, approach (five steps and intro line), tools, the ten wugweb.com FAQs, partners, industries, recent thoughts, closing band. The framework loop and the 306% stats row are off the page. Backup ~/wugweb-test-backups/brand-21-20261208-pre-prodsync.html.
+- wugweb.com's last FAQ answer is cut off on the live site ("We spearhead brand activation,"); ours reads "We spearhead brand activation." until the owner gives the full line.
+- cta-band ids: a second band on a page gets `global-final-cta-2`, so two bands no longer clash.
 
 ## 8 Dec 2026: About page synced to wugweb.com (done on test, checked)
 - Hero to counters space (About, Services): one rule in stat-card/style.css; the hero keeps gap-12 (gap-8 on mobile) below it, the counters add no padding or rule.

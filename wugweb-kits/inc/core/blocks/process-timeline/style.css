@@ -304,3 +304,6 @@
     .approach-toggle::after { content: ""; position: absolute; inset: -4px; }
     .approach-cta-link::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 44px; translate: 0 -50%; }
   }
+
+/* Approach intro line (Brand page, owner 8 Dec 2026, from wugweb.com). */
+.approach-section .approach-lede{max-width:60ch;margin-top:var(--gap-4);color:var(--fg-muted);font-size:var(--t-l);line-height:var(--lh-l)}
