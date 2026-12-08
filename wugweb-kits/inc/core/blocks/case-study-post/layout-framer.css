@@ -1,82 +1,32 @@
-/* Case study layout "framer" (layout-framer.php): the www.wugweb.com case study page, on the theme's layout shell
-   (docs/layout-shell.md): each part is a full-width section that owns the gutter (16 / 32 / 48) and the vertical
-   rhythm (48 / 70 / 96); its content is capped at 1200. Breakpoints 768 and 1200, gaps --grid-gap (16 / 24 / 32).
-   Type, weights, line heights, colours, radii, spacing and timing are theme tokens, with headings and leads styled as template 2
-   (case-chapter-title: h2 size, semibold; case-chapter-lead: body-lg, secondary); proportions (fact cards three a row, heading beside its lead over
-   3 of 12 columns, the 506 : 822 styles pair, the two stacked images beside a tall one, three insight columns)
-   follow the Framer page measured 8 Dec 2026. Entrances: data-appear in the markup (assets/js/wugweb-appear.js). */
-.wugweb-cs-framer { color: var(--color-text-primary); }
-.wugweb-cs-framer .fr-hero,
-.wugweb-cs-framer .fr-sec {
-  box-sizing: border-box;
-  width: 100%;
-  position: relative;
-  padding-inline: max(var(--shell-gutter), calc((100% - 1200px) / 2));
-  padding-block: var(--section-y);
-  scroll-margin-top: var(--header-height, 108px);
-}
-.fr-body { display: block; }
-.is-part-body .fr-sec:first-child { padding-block-start: 0; }
+/* Case study layout "framer" (layout-framer.php). Every look comes from template 2 (layout-v2.css); this file only
+   places the Framer page's arrangement on those components, at template 2's breakpoints (768, 1024):
+   four points in a row where a section has four, two stacked images beside a tall one, three insight columns.
+   Plus the motion hooks: the scale set by layout-framer.js and the hover zoom (owner, reference kyrik.studio). */
+.wugweb-cs-framer .fr-facts dd { margin: 0; }
 
-/* Hero: six fact cards, three a row from 1200. */
-.fr-facts { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--grid-gap); margin: 0; }
-.fr-fact { background: var(--color-surface-elevated); border-radius: var(--radius-2xl); padding: var(--space-page-xs); }
-.fr-fact dt { font-size: var(--fluid-body-md); line-height: var(--lh-body); color: var(--color-text-primary); margin: 0 0 var(--space-page-xs); }
-.fr-fact dd { font-size: var(--fluid-body-lg); line-height: var(--lh-body); margin: 0; color: var(--color-text-primary); }
-.fr-fact:first-child dd { font-size: var(--fluid-h4); font-weight: var(--font-weight-semibold); line-height: var(--lh-tight); }
-
-/* Sections: heading beside its lead (3 of 12 columns), then points and media. */
-.fr-sec { display: grid; gap: var(--grid-gap); align-content: start; }
-.fr-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--grid-gap); align-items: start; }
-.fr-sec-title { font-size: var(--fluid-h2); line-height: var(--lh-tight); font-weight: var(--font-weight-semibold); color: var(--color-text-primary); margin: 0; overflow-wrap: break-word; }
-.fr-lead { font-size: var(--fluid-body-lg); line-height: var(--lh-l); color: var(--color-text-secondary); display: grid; gap: var(--space-page-xs); max-inline-size: 65ch; }
-.fr-lead p { margin: 0; }
-
-/* Points: one ruled panel. */
-.fr-points { --fr-cols: 1; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--fr-cols), minmax(0, 1fr)); background: var(--color-surface-elevated); border: var(--stroke-thin) solid var(--color-border-subtle); border-radius: var(--radius-2xl); overflow: hidden; }
-.fr-point { padding: var(--space-page-md) var(--space-page-sm); border-inline-start: var(--stroke-thin) solid var(--color-border-subtle); border-block-start: var(--stroke-thin) solid var(--color-border-subtle); margin: calc(-1 * var(--stroke-thin)) 0 0 calc(-1 * var(--stroke-thin)); }
-.fr-point-title { font-size: var(--fluid-body-md); line-height: var(--lh-body); font-weight: var(--font-weight-semibold); margin: 0 0 var(--space-page-sm); color: var(--color-text-primary); }
-.fr-point-text { font-size: var(--fluid-body-md); line-height: var(--lh-body); margin: 0; color: var(--color-text-secondary); }
-
-/* Media. */
-.fr-media { margin: 0; overflow: hidden; background: var(--color-surface-elevated); }
-.fr-media img, .fr-media video { display: block; width: 100%; height: 100%; object-fit: cover; }
-.fr-media--full { width: 100%; }
-.fr-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--grid-gap); }
-.fr-pair .fr-media { aspect-ratio: 16 / 10 !important; border-radius: var(--radius-2xl); }
-.fr-mosaic { display: grid; grid-template-columns: minmax(0, 1fr); }
-.fr-mosaic-stack { display: grid; min-height: 0; }
-.fr-mosaic .fr-media { aspect-ratio: 4 / 3 !important; min-height: 0; }
-
-/* Strategic insights: columns of a point and an image. */
-.fr-head--stacked { grid-template-columns: minmax(0, 1fr) !important; }
-.fr-cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--grid-gap); align-items: start; }
-.fr-col-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--grid-gap); }
-.fr-col .fr-point { border: 0; margin: 0; padding: var(--space-page-xs); }
-.fr-col-media { list-style: none; }
-.fr-col .fr-media { border-radius: var(--radius-2xl); aspect-ratio: 432 / 214 !important; }
-
-@media (min-width: 768px) {
-  .fr-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .fr-points { --fr-cols: 2 !important; }
-  .fr-pair { grid-template-columns: 506fr 822fr; aspect-ratio: 1344 / 498; }
-  .fr-pair .fr-media { aspect-ratio: auto !important; height: 100%; }
-  .fr-mosaic { grid-template-columns: 1fr 1fr; aspect-ratio: 1344 / 746; }
-  .fr-mosaic-stack { grid-template-rows: 1fr 1fr; }
-  .fr-mosaic .fr-media { aspect-ratio: auto !important; height: 100%; }
-}
-@media (min-width: 1200px) {
-  .fr-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .fr-head { grid-template-columns: repeat(12, minmax(0, 1fr)); }
-  .fr-head > .fr-sec-title { grid-column: 1 / span 3; }
-  .fr-head > .fr-lead { grid-column: 4 / -1; }
-  .fr-points { --fr-cols: var(--fr-cols-lg, 4) !important; }
-  .fr-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+/* --breakpoint-lg */ @media (min-width: 1024px) {
+  .wugweb-cs-framer .case-points[data-count="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
-/* Hover: the picture zooms to 1.05 inside its frame (reference kyrik.studio). Off without a pointer or under reduced motion. */
+/* Two stacked images beside a tall one. */
+/* --breakpoint-md */ @media (min-width: 768px) {
+  .wugweb-cs-framer .fr-mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+  .wugweb-cs-framer .fr-mosaic-tall { grid-column: 2; grid-row: 1 / span 2; }
+  .wugweb-cs-framer .fr-mosaic .case-mosaic-media { block-size: 100%; object-fit: cover; }
+}
+
+/* Strategic insights: three columns of a point and an image. */
+.wugweb-cs-framer .fr-cols { display: grid; gap: var(--space-page-md); margin: var(--space-page-lg) 0 0; align-items: start; }
+.wugweb-cs-framer .fr-col { grid-template-columns: minmax(0, 1fr) !important; margin: 0; }
+.wugweb-cs-framer .fr-col .case-figure { margin: 0; }
+.wugweb-cs-framer .fr-col-media { list-style: none; }
+/* --breakpoint-lg */ @media (min-width: 1024px) { .wugweb-cs-framer .fr-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Motion: scale with the scroll (layout-framer.js sets --fr-scale) and a 1.05 zoom on hover, inside the picture's own
+   rounded frame. Both off under reduced motion. */
+.wugweb-cs-framer :is(.case-chapter > .case-figure, .case-chapter > .case-video, .case-pair, .fr-mosaic) { scale: var(--fr-scale, 1); }
+.wugweb-cs-framer :is(.case-figure, .case-pair-item, .case-mosaic-item) { overflow: hidden; border-radius: var(--radius-md); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .fr-media img, .fr-media video { transition: scale var(--duration-ms-700) var(--appear-ease); }
-  .fr-media:hover img, .fr-media:hover video { scale: 1.05; }
+  .wugweb-cs-framer :is(.case-figure-media, .case-pair-media, .case-mosaic-media) { transition: scale var(--duration-ms-700) var(--appear-ease); }
+  .wugweb-cs-framer :is(.case-figure, .case-pair-item, .case-mosaic-item):hover img { scale: 1.05; }
 }
-.fr-media--full, .fr-pair, .fr-mosaic { scale: var(--fr-scale, 1); }

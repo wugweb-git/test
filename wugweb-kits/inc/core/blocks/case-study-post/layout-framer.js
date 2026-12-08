@@ -9,7 +9,7 @@
   if (!g || !ST || !g.matchMedia) { return; }
   g.registerPlugin(ST);
   g.matchMedia().add('(prefers-reduced-motion: no-preference)', function () {
-    g.utils.toArray('.wugweb-cs-framer .fr-media--full, .wugweb-cs-framer .fr-pair, .wugweb-cs-framer .fr-mosaic').forEach(function (el) {
+    g.utils.toArray('.wugweb-cs-framer .case-chapter > .case-figure, .wugweb-cs-framer .case-chapter > .case-video, .wugweb-cs-framer .case-pair, .wugweb-cs-framer .fr-mosaic').forEach(function (el) {
       g.timeline({ scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: true } })
         .fromTo(el, { '--fr-scale': 0.86 }, { '--fr-scale': 1, ease: 'none', duration: 0.5 })
         .to(el, { '--fr-scale': 0.94, ease: 'none', duration: 0.5 });
