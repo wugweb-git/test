@@ -63,7 +63,11 @@
         "about",
         "values",
         "services",
-        "brand-why"
+        "brand-why",
+        "experience-why",
+        "engineering-why",
+        "growth-why",
+        "operations-why"
       ],
       "default": "pillar"
     },

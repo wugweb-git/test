@@ -4,7 +4,7 @@
  * from services/[slug].astro). Data: service-data.json `bentoTitle` + `bento`.
  */
 defined('ABSPATH') || exit;
-$variant = in_array(($attributes['variant'] ?? 'pillar'), array('why', 'about', 'values', 'services', 'brand-why'), true) ? $attributes['variant'] : 'pillar';
+$variant = in_array(($attributes['variant'] ?? 'pillar'), array('why', 'about', 'values', 'services', 'brand-why', 'experience-why', 'engineering-why', 'growth-why', 'operations-why'), true) ? $attributes['variant'] : 'pillar';
 $lede = '';
 $media_image = isset($attributes['mediaImage']) ? esc_url($attributes['mediaImage']) : '';
 // Natural size of mediaImage, so the browser reserves its box before it loads.
@@ -37,6 +37,69 @@ if ($variant === 'about') {
     array('col'=>1,'span'=>'mid','title'=>'Authentic brand storytelling','body'=>'We uncover the core of your brand to craft stories that resonate, connect, and inspire loyalty.','tag'=>array('feather','Storytelling'),'n'=>'03'),
     array('col'=>2,'span'=>'slim','kind'=>'media','video'=>$b_m('Brand why: video'),'fit'=>'cover'),
     array('col'=>2,'span'=>'tall','title'=>'Data-driven brand evolution','body'=>'As a forward-thinking brand strategy consulting agency, we use analytics to shape decisions, optimise brand value, and evolve with purpose.','image'=>$b_m('Brand why: evolution'),'fit'=>'cover','tag'=>array('feather','Evolution'),'n'=>'04'),
+  );
+} elseif (in_array($variant, array('experience-why', 'engineering-why', 'growth-why', 'operations-why'), true)) {
+  // Per-pillar "Why us?" (owner, 8 Dec 2026: the wugweb.com service bentos, their copy on this block's tiles, filled with
+  // the Framer canvas visuals the owner asked to reuse). Same arrangement as brand-why. Copy: experience-design,
+  // martech-genai and qa-testing on wugweb.com; engineering has only its lede there, so its cards are our own
+  // service-data.json engineering points. Media are media library copies, found by title.
+  $p_m = function ($title) { $q = get_posts(array('post_type' => 'attachment', 'title' => $title, 'numberposts' => 1, 'fields' => 'ids')); return $q ? (string) wp_get_attachment_url($q[0]) : ''; };
+  $why = array(
+    'experience-why' => array(
+      'lede' => 'Deeper connections forged through intuitive, impactful user experience design services. Experiences crafted here transcend the ordinary, driving engagement and fostering lasting brand loyalty.',
+      'cards' => array(
+        array('Empathy-driven design', 'User needs and behavioural insights that define design decisions, ensuring authentic connections.', 'Empathy'),
+        array('Collaborative design partnership', 'Alignment and co-creation define the client relationship, leading to exceptional results.', 'Partnership'),
+        array('Optimised journey mapping', 'Boundaries are pushed through journey mapping to create unique, memorable experiences that set industry standards.', 'Journeys'),
+        array('Data-informed innovation', 'Insights from data and analytics illuminate design pathways, optimising performance and satisfaction.', 'Data'),
+      ),
+      'media' => array('Bento visual: fintech app', 'Bento visual: learn to design site', 'Bento visual: pink phone art', 'Bento visual: web layout collage'),
+    ),
+    'engineering-why' => array(
+      'lede' => 'Your digital vision deserves more than just clean code. It demands a partner who can architect transformative experiences. As a future-focused web and app development company, we empower growth through precision, scalability, and innovation.',
+      'cards' => array(
+        array('Connected digital systems', 'Custom solutions that combine strategic thinking with sound technology for lasting impact.', 'Systems'),
+        array('Platforms built to scale', 'Platforms and web applications that adapt as your business grows.', 'Scale'),
+        array('Systems that work together', 'Tools, platforms and teams connected through CMS integration, sound architecture and secure applications.', 'Integration'),
+        array('Agile delivery', 'Ideas turned into products quickly and precisely, through collaboration and continuous improvement.', 'Delivery'),
+      ),
+      'media' => array('Bento visual: Kits component library', 'Bento visual: code and laptop', 'Bento visual: dark dialog clip', 'Bento visual: credentials interface'),
+    ),
+    'growth-why' => array(
+      'lede' => 'Your marketing deserves a strategic partner who architects digital revolutions, not just deploys tools. We build lasting alliances, empowering you to lead with AI-powered growth and responsible AI practices grounded in transparency and ethics.',
+      'cards' => array(
+        array('Integrated innovation', 'Experience the synergy of MarTech and AI integration, delivering bespoke strategies that unlock intelligent targeting and redefine leadership.', 'Innovation'),
+        array('Strategic growth partnership', 'We go beyond execution with managed MarTech services and growth-led marketing strategies focused on long-term impact.', 'Partnership'),
+        array('Ethical AI leadership', 'We implement transparent automation built on trust, ensuring every AI-driven solution upholds responsible AI principles.', 'Ethics'),
+        array('Data-driven mastery', 'Harness the full potential of marketing analytics, predictive insights, and conversion optimisation to drive measurable success.', 'Data'),
+      ),
+      'media' => array('Bento visual: revenue chart', 'Bento visual: 3D Google mark', 'Bento visual: AI site generator clip', 'Bento visual: neon portal'),
+    ),
+    'operations-why' => array(
+      'lede' => 'In the fast-moving digital world, your business needs more than bug checks. You need a trusted partner that treats software quality assurance as a core business driver.',
+      'cards' => array(
+        array('Build user trust', 'We deliver seamless, error-free experiences through rigorous manual and automated QA services, helping you earn long-term user confidence.', 'Trust'),
+        array('Optimise performance and ROI', 'By embedding test planning and execution early, we help reduce rework and delays, boosting development efficiency and business outcomes.', 'Performance'),
+        array('Safeguard brand integrity', 'Our quality assurance services reduce costly bugs and failures, ensuring your brand is known for reliability and performance.', 'Integrity'),
+        array('Support confident innovation', 'With robust test automation frameworks and a proactive approach, we give you the confidence to innovate without compromising on quality.', 'Innovation'),
+      ),
+      'media' => array('Bento visual: analytics dashboard', 'Bento visual: card design', 'Bento visual: colour bars loop', 'Bento visual: app interface on gradient'),
+    ),
+  );
+  $w = $why[$variant];
+  $heading = 'Why us?';
+  $lede = $w['lede'];
+  $c = $w['cards'];
+  $m = array_map($p_m, $w['media']);
+  $slim = array('col'=>2,'span'=>'slim','kind'=>'media','fit'=>'cover');
+  if (preg_match('/\.(mp4|webm)$/i', $m[2])) { $slim['video'] = $m[2]; } else { $slim['image'] = $m[2]; }
+  $tiles = array(
+    array('col'=>0,'span'=>'tall','title'=>$c[0][0],'body'=>$c[0][1],'image'=>$m[0],'fit'=>'inset','tag'=>array('feather',$c[0][2]),'n'=>'01'),
+    array('col'=>0,'span'=>'strip','kind'=>'cta','href'=>'/contact-us/','linkLabel'=>"Let's talk"),
+    array('col'=>1,'span'=>'tall','title'=>$c[1][0],'body'=>$c[1][1],'image'=>$m[1],'fit'=>'inset','tag'=>array('feather',$c[1][2]),'n'=>'02'),
+    array('col'=>1,'span'=>'mid','title'=>$c[2][0],'body'=>$c[2][1],'tag'=>array('feather',$c[2][2]),'n'=>'03'),
+    $slim,
+    array('col'=>2,'span'=>'tall','title'=>$c[3][0],'body'=>$c[3][1],'image'=>$m[3],'fit'=>'cover','tag'=>array('feather',$c[3][2]),'n'=>'04'),
   );
 } elseif ($variant === 'services') {
   // Services "Why Wugweb?" (owner, 8 Dec 2026: the wugweb.com Services bento, its copy, media and arrangement, on this
