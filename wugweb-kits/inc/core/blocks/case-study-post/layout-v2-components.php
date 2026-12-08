@@ -46,7 +46,7 @@ function wugweb_cl2_related($b) {
     $next = $b['type'] === 'next';
     $items = $next ? array($b['item']) : $b['items'];
     $h = $b['type'] . '-head';
-    $o = '<section class="' . ($next ? 'case-related case-related--next' : 'case-related') . '" aria-labelledby="' . esc_attr($h) . '" data-reveal><h2 class="case-related-head" id="' . esc_attr($h) . '">' . ($next ? 'Up next' : 'Related case studies') . '</h2><ul class="work-grid">';
+    $o = '<section class="' . ($next ? 'case-related case-related--next' : 'case-related' . (!empty($b['pair']) ? ' case-related--pair' : '')) . '" aria-labelledby="' . esc_attr($h) . '" data-reveal><h2 class="case-related-head" id="' . esc_attr($h) . '">' . ($next ? 'Up next' : 'Related case studies') . '</h2><ul class="work-grid">';
     foreach ($items as $it) {
         if (empty($it['id'])) { continue; }
         $o .= wugweb_portfolio_card_block(wugweb_work_card_data((int) $it['id']));

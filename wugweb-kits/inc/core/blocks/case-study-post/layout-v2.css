@@ -778,3 +778,9 @@
   .wugweb-case-study-v2:is(.is-style-stacked,.is-style-centred) .case-hero-meta:has(dt:nth-of-type(8)) dt{break-after:avoid}
   .wugweb-case-study-v2:is(.is-style-stacked,.is-style-centred) .case-hero-meta:has(dt:nth-of-type(8)) dd{break-before:avoid;margin-block:var(--space-page-2xs,4px) var(--space-page-md)}
 }
+
+/* Case study end (owner, 8 Dec 2026): More from the project (parts/case-study-more.html), then portfolio cards two per row from 768. */
+.case-project-more { display: grid; gap: var(--space-page-sm); }
+.case-project-more .published-at { padding: 0; margin: 0; }
+.case-related--pair .work-grid { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 768px) { .case-related--pair .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

@@ -48,6 +48,10 @@
     "upNext": {
       "type": "boolean",
       "default": true
+    },
+    "pair": {
+      "type": "boolean",
+      "default": false
     }
   },
   "icon": "portfolio",

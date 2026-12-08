@@ -141,6 +141,9 @@ Cleanup (on a yes)
 - ~~Drop Animal Writes tables (222 keywords) and links (2,800 rows) on test.~~ Done 7 Dec (owner yes, backups): seven `wp_aw_si_*` tables and 2,800 link rows gone; links table 452 rows. Seven other empty `wp_aw_*` tables remain.
 - After the move: noindex or lock test; point InsightWeb at the live site.
 
+- Case study end, every case study template (7 files, owner OK 8 Dec): body, then More from the project (new template part `parts/case-study-more.html`: heading, tags as Post Terms chips, Also published on; room for a testimonial later), then portfolio cards two per row (case study block More part with the new `pair` switch: related and up next as one set, no repeats, up to 4), then the blog section (`wugweb/recent-thoughts`), then the final CTA. Up next and Industries removed. Tested on draft 3724 first (now back on its own template), then checked live on a Framer, a default, a reverse and a no-template case study: all 200, right order, Also published on inside More. Backups `cs-end-v2-before-20261208.tgz`, `cs-templates-end-before-20261208.tgz`.
+- Block map rewritten (`wugweb-kits/docs/block-map.md`, subagent, not yet checked by Claude): 63 blocks; 26 keep, 8 merge, 19 to patterns, 10 retire (proposal).
+
 ## Linting later (owner, 8 Dec)
 
 - Headings still off the Styles line height or weight (measured 8 Dec at 1440 wide, 9 pages): page hero H1 `.page-title` (0.96, Styles 1.2) on About, Services, Work, Blog, FAQ; blog cards `.bc-title`; core Accordion headings on FAQ (weight 400, Styles 600); `.approach-card-body` h3; contact `.card-title`; `.case-related-head`; article body h2 (1.25); About team h2 (1.2); `.bento-body` h3; `.value-card` h3; article newsletter h2.
