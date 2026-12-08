@@ -1,12 +1,10 @@
-  /* Culture */
-  .culture {   }
+  .culture{ /* Culture */    }
   .culture-head { display: flex; gap: var(--gap-8); align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
   .culture-head h2 { font-size: var(--t-h3); }
   .culture-head p { margin-top: var(--gap-5); max-width: 60ch; color: var(--fg-muted); }
   .culture-visual { width: min(var(--culture-visual), 100%); aspect-ratio: 1/1.1; object-fit: cover; border-radius: var(--radius-md); border: var(--stroke-thin) solid var(--line); }
   .culture-grid { list-style: none; margin: var(--gap-8) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-3); }
-  /* Culture values: light pills. On the light surface use --color-ash (--fg-muted measured 1.76:1 against #F4F4F4). */
-  .culture-grid li { background: var(--neutral-1); border: var(--stroke-thin) solid var(--line); border-radius: var(--radius-sm); padding: var(--gap-3) var(--gap-6); font-family: var(--font-body); font-size: var(--fluid-label); color: color-mix(in srgb, var(--color-ash) 82%, transparent); transition: border-color var(--duration-normal) ease, color var(--duration-normal) ease; }
+  .culture-grid li{ /* Culture values: light pills. On the light surface use --color-ash (--fg-muted measured 1.76:1 against #F4F4F4). */  background: var(--neutral-1); border: var(--stroke-thin) solid var(--line); border-radius: var(--radius-sm); padding: var(--gap-3) var(--gap-6); font-family: var(--font-body); font-size: var(--fluid-label); color: color-mix(in srgb, var(--color-ash) 82%, transparent); transition: border-color var(--duration-normal) ease, color var(--duration-normal) ease; }
   .culture-grid li:hover { border-color: var(--line-strong); color: var(--fg); }
 
   .reviews {  }
@@ -42,10 +40,8 @@
 .value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:.06em}
 .value-card h3{font-size:var(--fluid-h4);font-weight:var(--font-weight-semibold);color:var(--fg)}
 .value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--core-line-height-relaxed)}
-/* wugweb.com About look: stat cards with label and 01–04 on top, big light number, short line at the bottom; slow light flip on hover. */
-.value-n{color:var(--fg-muted);font-size:var(--fluid-label);font-variant-numeric:tabular-nums;letter-spacing:0}
-/* Value cards: index top right, title and line at the bottom of a tall card. */
-.value-card{display:flex;flex-direction:column;justify-content:flex-end;min-height:20rem;transition-duration:var(--duration-ms-700)}
+.value-n{ /* wugweb.com About look: stat cards with label and 01–04 on top, big light number, short line at the bottom; slow light flip on hover. */ color:var(--fg-muted);font-size:var(--fluid-label);font-variant-numeric:tabular-nums;letter-spacing:0}
+.value-card{ /* Value cards: index top right, title and line at the bottom of a tall card. */ display:flex;flex-direction:column;justify-content:flex-end;min-height:20rem;transition-duration:var(--duration-ms-700)}
 .value-n{position:absolute;top:var(--gap-6);right:var(--gap-6);margin:0}
 .value-card p{font-size:var(--fluid-body-md)}
 @media (hover:hover){
@@ -53,8 +49,7 @@
   .value-card:hover :is(h3,p,.value-n){color:var(--neutral-9)}
 }
 @media (prefers-reduced-motion:reduce){.value-card{transition:none}}
-/* Reviews band (wugweb.com About layout): heading on the left, the review platforms on the right, on the elevated surface. */
-.reviews-band{display:grid;gap:var(--gap-8);align-items:center;padding:var(--space-page-lg);border-radius:var(--radius-lg);background:var(--color-surface-elevated)}
+.reviews-band{ /* Reviews band (wugweb.com About layout): heading on the left, the review platforms on the right, on the elevated surface. */ display:grid;gap:var(--gap-8);align-items:center;padding:var(--space-page-lg);border-radius:var(--radius-lg);background:var(--color-surface-elevated)}
 .reviews-band h2{margin:0;font-size:var(--t-h3);max-width:20ch;color:var(--fg)}
 .reviews-platforms{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-6)}
 .reviews-platforms a{display:flex;flex-direction:column;gap:var(--gap-2);color:var(--fg);text-decoration:none}

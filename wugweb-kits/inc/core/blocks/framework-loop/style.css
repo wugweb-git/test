@@ -1,9 +1,8 @@
-  /* ---- full-bleed stage ----
+  .process-map-section{ /* ---- full-bleed stage ----
      The section is its own viewport: 100vw wide, one screen tall, with the block
      filling it. The 100vw bleed needs `overflow: clip` on an ancestor and
      breaks inside any ancestor carrying transform / filter / contain — the
-     same constraint the Ambient Backdrop Layer documents. */
-  .process-map-section {
+     same constraint the Ambient Backdrop Layer documents. */ 
     width: 100vw;
     margin-left: calc(50% - 50vw);
     /* One screen minus the sticky header, so a stage scrolled to the top of
@@ -19,8 +18,7 @@
   /* Full-bleed stage, content still capped at 1200 like every section. */
   @media (min-width: 1024px) { .process-map-section { padding: var(--gap-8) max(var(--shell-gutter), calc((100% - 1200px) / 2)); } }
 
-  /* ---- the block ---- */
-  .pm-panel {
+  .pm-panel{ /* ---- the block ---- */ 
     margin: 0;
     flex: 1 1 auto;
     /* The panel is itself a flex item of the section, so it needs the same
@@ -50,12 +48,10 @@
     font-size: var(--fluid-body-md); line-height: var(--core-line-height-relaxed);
   }
 
-  /* ---- map ---- */
-  /* The map is the whole section now, so it can never be hidden. It grows to
+  .pm-scroll{ /* ---- map ---- */  /* The map is the whole section now, so it can never be hidden. It grows to
      take whatever the block has left after the title, and below the width it
      needs it scrolls inside its own container — the page body still must not
-     scroll sideways. */
-  .pm-scroll {
+     scroll sideways. */ 
     /* The wide canvas is desktop-only; below 900px the vertical run replaces
        it. `display` is set once, here and in the media query below — declaring
        it again further down silently overrode the `none`. */
@@ -76,11 +72,10 @@
     overflow-x: auto; overscroll-behavior-x: contain;
   }
   @media (min-width: 1024px) { .pm-scroll { display: flex; } }
-  /* Fit-box: take the height the stage has left, derive width from the field's
+  .pm-figure{ /* Fit-box: take the height the stage has left, derive width from the field’s
      own ratio, and clamp back by width on narrow screens. The ratio must stay
      exact — the chips are positioned in percentages of this element, so any
-     letterboxing between it and the SVG would desync every label. */
-  .pm-figure {
+     letterboxing between it and the SVG would desync every label. */ 
     position: relative;
     aspect-ratio: 1280 / 720;
     height: 100%;
@@ -91,14 +86,13 @@
   }
   .pm-svg { display: block; width: 100%; height: 100%; }
 
-  /* Palette: greys only, no hue anywhere.
+  .pm-ring{ /* Palette: greys only, no hue anywhere.
      Hierarchy is carried by brightness — the field sits low on the neutral
      ramp, the loop and the lit phase step up it. Yellow was here first and was
      wrong twice over: the pillar accent (--svc-experience is #09E2C0) read as
      cyan across the whole section, and swapping it for the brand yellow just
      moved the same problem to a colour capped at 10% of the page. A diagram
-     this dense does not need hue to separate its layers. */
-  .pm-ring {
+     this dense does not need hue to separate its layers. */ 
     fill: none;
     stroke: color-mix(in srgb, var(--fg-muted) 15%, transparent);
     stroke-width: 1; stroke-dasharray: 3 7;
@@ -110,8 +104,7 @@
     stroke-width: var(--pm-line-w, 1.25);
     transition: stroke var(--duration-normal) var(--easing-smooth);
   }
-  /* An edge belongs to the two phases it joins, so it lights for either. */
-  .pm-figure.is-focused .pm-edge { stroke: color-mix(in srgb, var(--fg-muted) 22%, transparent); }
+  .pm-figure.is-focused .pm-edge{ /* An edge belongs to the two phases it joins, so it lights for either. */  stroke: color-mix(in srgb, var(--fg-muted) 22%, transparent); }
   .pm-figure.is-focused .pm-edge.is-lit { stroke: var(--neutral-2); }
   .pm-figure.hide-cursor { cursor: none; }
   .pm-spoke { stroke: color-mix(in srgb, var(--fg-muted) 30%, transparent); stroke-width: 1; }
@@ -127,17 +120,14 @@
   .pm-dot { fill: var(--fg); stroke: var(--bg); stroke-width: 2.5; }
   .pm-dot.is-quiet { fill: var(--fg-muted); stroke-width: 2; }
 
-  /* the return loop — brighter grey, not a colour */
-  .pm-loop-path { fill: none; stroke: var(--neutral-3); stroke-width: 1.25; stroke-dasharray: 4 5; }
+  .pm-loop-path{ /* the return loop — brighter grey, not a colour */  fill: none; stroke: var(--neutral-3); stroke-width: 1.25; stroke-dasharray: 4 5; }
   .pm-arrow { fill: var(--neutral-3); }
   .pm-loop-label { font-size: 11px; font-weight: var(--font-weight-semibold); fill: var(--neutral-3); }
 
-  /* ---- satellites ---- */
-  .pm-sats { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
+  .pm-sats{ /* ---- satellites ---- */  list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
   .pm-sat { position: absolute; width: 8.4%; margin-left: -4.2%; }
-  /* Sit clear of the dot: fans that point up hang above it, fans that point
-     down hang below. */
-  .pm-sat.is-up { transform: translateY(calc(-100% - 12px)); }
+  .pm-sat.is-up{ /* Sit clear of the dot: fans that point up hang above it, fans that point
+     down hang below. */  transform: translateY(calc(-100% - 12px)); }
   .pm-sat.is-down { transform: translateY(12px); }
   .pm-chip {
     display: flex; align-items: center; gap: var(--gap-2);
@@ -158,17 +148,16 @@
   }
   .pm-chip-text { min-width: 0; }
 
-  /* ---- phase focus ----
+  .pm-sat, .pm-hub, .pm-ring, .pm-spoke, .pm-dot{ /* ---- phase focus ----
      Hovering or scrolling to a phase lights that hub, its rings, spokes, dots
      and chips, and pushes everything else back. `filter`, not `opacity` — GSAP
      owns opacity here for the draw-on sequence, and two owners on one property
      is the bug that cost a day on the BentoBlock.
 
      z-index is the other half, on the documented scale: chips rest at
-     --layer-base, the lit phase's rise to --layer-card so an overlapping label
-     can never be read half-under a neighbour's, and the chip actually under
-     the pointer rises again to --layer-popover over its own siblings. */
-  .pm-sat, .pm-hub, .pm-ring, .pm-spoke, .pm-dot {
+     --layer-base, the lit phase’s rise to --layer-card so an overlapping label
+     can never be read half-under a neighbour’s, and the chip actually under
+     the pointer rises again to --layer-popover over its own siblings. */ 
     transition: filter var(--duration-normal) var(--easing-smooth),
                 opacity var(--duration-normal) var(--easing-smooth);
   }
@@ -189,8 +178,7 @@
   .pm-figure.is-focused .pm-sat.is-lit .pm-chip {
   }
 
-  /* The pointer's own target wins over the rest of its phase. */
-  .pm-figure .pm-sat:hover { filter: none !important; z-index: var(--layer-popover); }
+  .pm-figure .pm-sat:hover{ /* The pointer’s own target wins over the rest of its phase. */  filter: none !important; z-index: var(--layer-popover); }
   .pm-figure .pm-sat:hover .pm-chip { }
   .pm-figure .pm-sat:hover .pm-icon { stroke: var(--neutral-2); }
 
@@ -201,11 +189,10 @@
     .pm-sat, .pm-hub, .pm-ring, .pm-spoke, .pm-dot { transition: none; }
   }
 
-  /* ---- narrow-screen run ----
+  .pm-run{ /* ---- narrow-screen run ----
      The same map, turned through 90°. A vertical rail carries the numbered
-     hubs; each phase's steps sit beside it as the same chips the wide canvas
-     uses, so nothing has to be learned twice. */
-  .pm-run { list-style: none; margin: var(--gap-6) 0 0; padding: 0; display: grid; gap: 0; }
+     hubs; each phase’s steps sit beside it as the same chips the wide canvas
+     uses, so nothing has to be learned twice. */  list-style: none; margin: var(--gap-6) 0 0; padding: 0; display: grid; gap: 0; }
   @media (min-width: 1024px) { .pm-run { display: none; } }
 
   .pm-run-phase {
@@ -215,9 +202,8 @@
     gap: var(--gap-4);
     padding-bottom: var(--gap-6);
   }
-  /* The rail. Drawn per item and stopped on the last, so it never runs past
-     the final phase into empty space. */
-  .pm-run-phase::before {
+  .pm-run-phase::before{ /* The rail. Drawn per item and stopped on the last, so it never runs past
+     the final phase into empty space. */ 
     content: '';
     position: absolute;
     left: calc(2.25rem / 2 - 0.5px);
@@ -268,8 +254,7 @@
   }
   .pm-run-loop p { margin: 0; font-size: var(--fluid-label); color: var(--fg-muted); }
 
-  /* ---- outcomes: one line per phase. Mobile shows it inside .pm-run; from 1024 a row under the map. ---- */
-  .pm-outcome-label { color: var(--fg); font-weight: var(--font-weight-semibold); }
+  .pm-outcome-label{ /* ---- outcomes: one line per phase. Mobile shows it inside .pm-run; from 1024 a row under the map. ---- */  color: var(--fg); font-weight: var(--font-weight-semibold); }
   .pm-run-outcome { margin: var(--gap-3) 0 0; font-size: var(--fluid-label); line-height: var(--core-line-height-tight); color: var(--fg-muted); }
   .pm-outcomes { display: none; list-style: none; margin: var(--gap-5) 0 0; padding: 0; }
   @media (min-width: 1024px) {

@@ -49,8 +49,26 @@ case 'faq':
   echo '<section class="wrap faq" id="faq" aria-labelledby="page-hero-title">' . $h1 . ($lede !== '' ? '<p class="faq-lede" data-reveal>' . esc_html($lede) . '</p>' : '') . ($sub !== '' ? '<p class="faq-updated" data-reveal>' . esc_html($sub) . '</p>' : '') . '</section>'; break; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
 case 'contact':
   echo '<div class="contact-v2-container wrap"><header class="contact-v2-hero">' . (!empty($a['badge']) ? '<div class="hero-badge"><span class="pulse-dot"></span><span>' . esc_html($a['badge']) . '</span></div>' : '') . $h1 . ($lede !== '' ? '<p class="hero-statement">' . esc_html($lede) . '</p>' : '') . ($sub !== '' ? '<p class="hero-subtext">' . esc_html($sub) . '</p>' : '') . '<div class="hero-quick-actions">'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
-  foreach ((array) ($a['chips'] ?? array()) as $c) { if (empty($c['label'])) continue; $ext = !empty($c['href']) && strpos($c['href'], 'http') === 0; echo !empty($c['href']) ? '<a href="' . esc_url($c['href']) . '" class="quick-chip"' . ($ext ? ' target="_blank" rel="noopener noreferrer"' : '') . '>' . esc_html($c['label']) . '</a>' : '<span class="quick-sla">' . esc_html($c['label']) . '</span>'; }
-  echo '</div></header></div>'; break;
+  foreach ((array) ($a['chips'] ?? array()) as $c) { if (empty($c['label'])) continue; $ext = !empty($c['href']) && strpos($c['href'], 'http') === 0; $ci = in_array($c['icon'] ?? '', array('mail', 'phone', 'message-circle', 'clock'), true) ? '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . wugweb_icon_use($c['icon']) . '</svg>' : ''; echo !empty($c['href']) ? '<a href="' . esc_url($c['href']) . '" class="quick-chip"' . ($ext ? ' target="_blank" rel="noopener noreferrer"' : '') . '>' . $ci . esc_html($c['label']) . '</a>' : '<span class="quick-sla">' . $ci . esc_html($c['label']) . '</span>'; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- icon markup is fixed, names from an allowlist
+  echo '</div></header>';
+  /* Contact card beside the heading (owner, 8 Dec 2026: as wugweb.com/contact-us): email, phones, address. */
+  $cc = array_filter((array) ($a['card'] ?? array()), function ($c) { return !empty($c['value']); });
+  if ($cc) {
+    echo '<address class="contact-card">';
+    foreach ($cc as $c) {
+      $ic = in_array($c['icon'] ?? '', array('mail', 'phone', 'map-pin'), true) ? $c['icon'] : 'mail';
+      $lines = array_filter(array_map('trim', explode("\n", (string) $c['value'])));
+      echo '<div class="contact-card-item"><p class="contact-card-label"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . wugweb_icon_use($ic) . '</svg>' . esc_html($c['label'] ?? '') . '</p><p class="contact-card-value">'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+      $out = array();
+      foreach ($lines as $l) {
+        $href = 'mail' === $ic ? 'mailto:' . $l : ('phone' === $ic ? 'tel:' . preg_replace('/[^0-9+]/', '', $l) : '');
+        $out[] = $href ? '<a href="' . esc_url($href) . '">' . esc_html($l) . '</a>' : esc_html($l);
+      }
+      echo implode('<br>', $out) . '</p></div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+    }
+    echo '</address>';
+  }
+  echo '</div>'; break;
 case 'notfound':
   /* 404 (owner, 6 Dec 2026: the UAT 404 is the 404; design and functions enhanced). Game: view.js. */
   $nf_path = is_404() && isset($_SERVER['REQUEST_URI']) ? wp_parse_url(esc_url_raw(wp_unslash($_SERVER['REQUEST_URI'])), PHP_URL_PATH) : '';

@@ -1,10 +1,9 @@
   .bento-block { position: relative; padding-block: var(--space-section-xl); border-top: var(--stroke-thin) solid var(--line); }
 
-  /* Cursor invert — the block's one bold moment. A disc that follows the
+  .bento-cursor{ /* Cursor invert — the block’s one bold moment. A disc that follows the
      pointer and inverts whatever it crosses via `difference`, so type and
      imagery flip rather than being covered by an overlay. Pointer-devices only;
-     it is decoration, so it never replaces the real cursor's affordance. */
-  .bento-cursor {
+     it is decoration, so it never replaces the real cursor’s affordance. */ 
     position: absolute;
     top: 0;
     left: 0;
@@ -37,10 +36,9 @@
 
   .bento-col { display: flex; flex-direction: column; gap: var(--gap-4); }
 
-  /* One padding value per tile, published as a variable so the pinned eyebrow
+  .bento-tile{ /* One padding value per tile, published as a variable so the pinned eyebrow
      and mark sit on the same inset as the copy. They were hardcoded to gap-5 /
-     gap-6 before, which drifted out of line on tall and slim tiles. */
-  .bento-tile {
+     gap-6 before, which drifted out of line on tall and slim tiles. */ 
     --bento-pad: var(--gap-6);
     position: relative;
     display: flex;
@@ -55,8 +53,7 @@
     text-decoration: none;
   }
 
-  /* Floors when stacked; the tile grows past them if its content needs it. */
-  .bento-tile.is-tall  { min-height: 17rem; }
+  .bento-tile.is-tall{ /* Floors when stacked; the tile grows past them if its content needs it. */  min-height: 17rem; }
   .bento-tile.is-mid   { min-height: 15rem; }
   .bento-tile.is-short { min-height: 13rem; }
   .bento-tile.is-slim  { min-height: 10rem; }
@@ -66,10 +63,9 @@
      so no single tall floor pushes its column past the others. */
   @media (min-width: 1024px) {
     .bento-col { min-height: 39rem; }
-    /* shrink 0 is load-bearing: an explicit min-height overrides the automatic
+    .bento-tile{ /* shrink 0 is load-bearing: an explicit min-height overrides the automatic
        flex minimum, so with shrink:1 a tile can compress below its own content
-       and clip. Grow still shares the leftover space by weight. */
-    .bento-tile { flex: 0 0 auto; }
+       and clip. Grow still shares the leftover space by weight. */  flex: 0 0 auto; }
     .bento-tile.is-tall  { min-height: 15rem; flex-grow: 519; }
     .bento-tile.is-mid   { min-height: 12rem; flex-grow: 343; }
     .bento-tile.is-short { min-height: 10rem; flex-grow: 250; }
@@ -85,19 +81,16 @@
 
   .bento-body { position: relative; z-index: var(--layer-base); min-width: 0; }
 
-  /* Type and inset scale with the tile's weight. Without this every tile shouts
-     at the same volume and the block reads flat however uneven the boxes are. */
-  /* `text-wrap: balance` stays — measured, it reduces the tile's content height
-     (removing it took the worst scrollHeight excess from 4px to 14px). */
-  .bento-tile h3 { font-size: var(--t-h5); font-weight: var(--font-weight-semibold); line-height: var(--lh-tight); text-wrap: balance; }
+  .bento-tile h3{ /* Type and inset scale with the tile’s weight. Without this every tile shouts
+     at the same volume and the block reads flat however uneven the boxes are. */  /* `text-wrap: balance` stays — measured, it reduces the tile’s content height
+     (removing it took the worst scrollHeight excess from 4px to 14px). */  font-size: var(--t-h5); font-weight: var(--font-weight-semibold); line-height: var(--lh-tight); text-wrap: balance; }
   .bento-tile.is-mid h3  { font-size: var(--fluid-h4); }
   .bento-tile.is-tall h3 { font-size: var(--fluid-h3); }
   .bento-tile p { margin-top: var(--gap-3); font-size: var(--fluid-body-sm); line-height: var(--core-line-height-relaxed); color: var(--fg-muted); max-width: 46ch; }
   .bento-tile.is-tall { --bento-pad: var(--gap-8); }
   .bento-tile.is-slim, .bento-tile.is-short { --bento-pad: var(--gap-5); }
 
-  /* Index, in the same mono numbering the rest of the site uses. */
-  .bento-n {
+  .bento-n{ /* Index, in the same mono numbering the rest of the site uses. */ 
     display: block;
     margin-bottom: var(--gap-3);
     font-family: var(--font-body);
@@ -108,8 +101,7 @@
   .bento-tile.is-light .bento-n { color: color-mix(in srgb, var(--color-ash) 55%, transparent); }
   .bento-tile.is-accent .bento-n { color: var(--neutral-9); opacity: var(--opacity-soft); }
 
-  /* A whisper of grain so flat tiles are not dead rectangles. */
-  .bento-tile::before {
+  .bento-tile::before{ /* A whisper of grain so flat tiles are not dead rectangles. */ 
     content: '';
     position: absolute;
     inset: 0;
@@ -120,13 +112,11 @@
   }
   .bento-tile.media-cover::before { display: none; }
 
-  /* ── media ── */
-  .bento-media.is-cover { position: absolute; inset: 0; z-index: var(--layer-background); }
+  .bento-media.is-cover{ /* ── media ── */  position: absolute; inset: 0; z-index: var(--layer-background); }
   .bento-media.is-cover img,
   .bento-media.is-cover video { width: 100%; height: 100%; object-fit: cover; display: block; }
-  /* Strong enough that copy reads over any photograph, not just dark ones —
-     a 55% mid-stop was leaving titles fighting the image. */
-  .bento-media.is-cover::after {
+  .bento-media.is-cover::after{ /* Strong enough that copy reads over any photograph, not just dark ones —
+     a 55% mid-stop was leaving titles fighting the image. */ 
     content: '';
     position: absolute;
     inset: 0;
@@ -138,22 +128,20 @@
       transparent 100%
     );
   }
-  /* Media rests fractionally scaled so no edge gap can show, then pushes in on
-     hover. Timing matches the reference: 0.45s on an ease-out-quint curve
-     (theirs is cubic-bezier(.23,1,.32,1); --easing-smooth is .22,1,.36,1,
-     identical within rounding). */
   .bento-media.is-cover img,
   .bento-media.is-cover video,
   .bento-media.is-inset img,
-  .bento-media.is-inset video {
+  .bento-media.is-inset video{ /* Media rests fractionally scaled so no edge gap can show, then pushes in on
+     hover. Timing matches the reference: 0.45s on an ease-out-quint curve
+     (theirs is cubic-bezier(.23,1,.32,1); --easing-smooth is .22,1,.36,1,
+     identical within rounding). */ 
     transform: scale(1.015);
     transition: transform 0.45s var(--easing-smooth);
   }
   .bento-tile:hover .bento-media img,
   .bento-tile:hover .bento-media video { transform: scale(1.06); }
 
-  /* Caption: held under the tile's own copy, rising in on hover. */
-  .bento-caption {
+  .bento-caption{ /* Caption: held under the tile’s own copy, rising in on hover. */ 
     display: block;
     margin-top: var(--gap-3);
     font-family: var(--font-body);
@@ -169,8 +157,7 @@
   .bento-tile:hover .bento-caption { opacity: var(--opacity-100); transform: translateY(0); }
   .bento-tile.is-light .bento-caption { color: color-mix(in srgb, var(--color-ash) 65%, transparent); }
 
-  /* Contained: sits above the copy, in flow, so the tile grows to fit both. */
-  .bento-media.is-inset {
+  .bento-media.is-inset{ /* Contained: sits above the copy, in flow, so the tile grows to fit both. */ 
     display: block;
     margin-bottom: var(--gap-5);
     border-radius: var(--radius-lg);
@@ -181,10 +168,8 @@
   .bento-media.is-inset video { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
   .media-inset { justify-content: flex-start; }
 
-  /* ── tones ── */
-  /* Explicit dark ink on the light tile — never --fg inheriting onto a near-white
-     surface, which is a 1:1 contrast ratio. */
-  .bento-tile.is-light { background: var(--neutral-1); color: var(--color-ash); }
+  .bento-tile.is-light{ /* ── tones ── */  /* Explicit dark ink on the light tile — never --fg inheriting onto a near-white
+     surface, which is a 1:1 contrast ratio. */  background: var(--neutral-1); color: var(--color-ash); }
   .bento-tile.is-light h3 { color: var(--color-ash); }
   .bento-tile.is-light p { color: color-mix(in srgb, var(--color-ash) 72%, transparent); }
   .bento-tile.is-light .bento-media.is-cover::after {
@@ -200,34 +185,29 @@
   .bento-tile.is-accent h3, .bento-tile.is-accent p { color: var(--neutral-9); }
   .bento-tile.is-accent p { opacity: var(--opacity-soft); }
 
-  /* ── kinds ── */
-  .bento-stat { display: block; font-family: var(--font-body); font-size: var(--fluid-display); font-weight: var(--font-weight-extrabold); line-height: var(--core-line-height-none); }
+  .bento-stat{ /* ── kinds ── */  display: block; font-family: var(--font-body); font-size: var(--fluid-display); font-weight: var(--font-weight-extrabold); line-height: var(--core-line-height-none); }
   .bento-stat-label { display: block; margin-top: var(--gap-3); font-size: var(--fluid-body-md); color: var(--fg-muted); }
   .bento-tile.is-accent .bento-stat-label { color: var(--neutral-9); opacity: var(--opacity-soft); }
 
   .bento-stack { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-2); }
   .bento-stack li { font-family: var(--font-body); font-size: var(--fluid-caption); padding: var(--gap-2) var(--gap-3); border: var(--stroke-thin) solid var(--line-strong); border-radius: var(--radius-sm); color: var(--fg-muted); display: inline-flex; align-items: center; gap: var(--gap-2); }
   .bento-stack li img { width: var(--gap-5); height: var(--gap-5); object-fit: contain; flex-shrink: 0; }
-  /* A slim tile is 172 units tall by weight; unbounded chips were pushing it to
-     249 and flattening the column's rhythm. Clip the overflow row instead. */
-  .bento-tile.is-slim .bento-stack { max-height: 6.5rem; overflow: hidden; }
+  .bento-tile.is-slim .bento-stack{ /* A slim tile is 172 units tall by weight; unbounded chips were pushing it to
+     249 and flattening the column’s rhythm. Clip the overflow row instead. */  max-height: 6.5rem; overflow: hidden; }
 
   .bento-cta { display: flex; align-items: center; gap: var(--gap-3); font-family: var(--font-body); font-size: var(--fluid-label); letter-spacing: .04em; text-transform: uppercase; }
   .bento-cta img { height: var(--gap-8); width: auto; }
 
-  /* Copy at the top instead of the bottom. */
-  .bento-tile.align-start { justify-content: flex-start; }
+  .bento-tile.align-start{ /* Copy at the top instead of the bottom. */  justify-content: flex-start; }
 
-  /* Editorial: the title carries the tile, over the media. */
-  .bento-tile.has-headline h3 {
+  .bento-tile.has-headline h3{ /* Editorial: the title carries the tile, over the media. */ 
     font-size: var(--fluid-h1);
     font-weight: var(--font-weight-bold);
     line-height: var(--core-line-height-tight);
     text-wrap: balance;
   }
 
-  /* Corner marks — pinned, so they sit clear of the copy at either alignment. */
-  .bento-eyebrow {
+  .bento-eyebrow{ /* Corner marks — pinned, so they sit clear of the copy at either alignment. */ 
     position: absolute;
     top: var(--bento-pad);
     left: var(--bento-pad);
@@ -255,8 +235,7 @@
   }
   .bento-mark svg { width: 100%; height: 100%; fill: none; display: block; }
 
-  /* Checklist */
-  .bento-list { list-style: none; margin: var(--gap-5) 0 0; padding: 0; display: flex; flex-direction: column; }
+  .bento-list{ /* Checklist */  list-style: none; margin: var(--gap-5) 0 0; padding: 0; display: flex; flex-direction: column; }
   .bento-list li {
     display: flex;
     align-items: center;
@@ -269,8 +248,7 @@
   .bento-list svg { width: var(--gap-4); height: var(--gap-4); flex-shrink: 0; opacity: var(--opacity-soft); }
   .bento-tile.is-light .bento-list li { }
 
-  /* Floating chips over cover media */
-  .bento-chips {
+  .bento-chips{ /* Floating chips over cover media */ 
     position: absolute;
     inset: var(--gap-5);
     z-index: var(--layer-base);
@@ -295,24 +273,21 @@
   .bento-chip strong { font-size: var(--fluid-body-md); font-weight: var(--font-weight-semibold); color: var(--fg); }
   .bento-chip em { font-style: normal; font-size: var(--fluid-caption); color: var(--fg-muted); }
 
-  /* ── interaction ──
+  .bento-tile{ /* ── interaction ──
      Every tile responds, not just the linked one: the border lifts and the
-     surface warms. Linked tiles add a rise on top so they read as clickable. */
-  /* `transform` is deliberately NOT transitioned here: GSAP owns the tile's
+     surface warms. Linked tiles add a rise on top so they read as clickable. */  /* `transform` is deliberately NOT transitioned here: GSAP owns the tile’s
      transform for the enter/exit, and a CSS transition on the same property
      makes GSAP capture a mid-transition value as its baseline — the tiles then
      settle at the from-state instead of their natural one. The lift comes from
-     elevation and the media zoom (on a child) instead. */
-  .bento-tile {
+     elevation and the media zoom (on a child) instead. */ 
     transition:
       border-color var(--duration-normal) var(--easing-smooth),
       background-color var(--duration-normal) var(--easing-smooth),
       box-shadow var(--duration-normal) var(--easing-smooth);
   }
-  /* Bevel: a lit top edge and a shadowed bottom edge inside the border, over a
+  .bento-tile{ /* Bevel: a lit top edge and a shadowed bottom edge inside the border, over a
      cast shadow outside it. Both insets are hairlines — at any more it reads as
-     a 2008 button rather than a milled edge. */
-  .bento-tile {
+     a 2008 button rather than a milled edge. */ 
     box-shadow:
       inset 0 1px 0 color-mix(in srgb, var(--neutral-0) 9%, transparent),
       inset 0 -1px 0 color-mix(in srgb, var(--neutral-10) 45%, transparent),
@@ -332,16 +307,14 @@
   }
   .bento-tile.is-link:hover { background: var(--surface-2); }
   .bento-tile.is-link:focus-visible { outline: var(--focus-primary); outline-offset: var(--focus-offset); }
-  /* The number and mark pick up the accent as the tile wakes. */
   .bento-tile:hover .bento-n,
-  .bento-tile:hover .bento-mark { color: var(--color-accent-primary); opacity: var(--opacity-100); }
+  .bento-tile:hover .bento-mark{ /* The number and mark pick up the accent as the tile wakes. */  color: var(--color-accent-primary); opacity: var(--opacity-100); }
 
-  /* Interaction as hierarchy: while the pointer is in the block, the tiles you
+  .bento-tile{ /* Interaction as hierarchy: while the pointer is in the block, the tiles you
      are not exploring recede and the one you are stays fully lit. No extra
      chrome — the movement does the directing.
      `filter` deliberately, not `opacity`: GSAP owns opacity for the enter/exit
-     and writes it inline, which CSS could not override. */
-  .bento-tile { transition-property: border-color, background-color, box-shadow, filter; }
+     and writes it inline, which CSS could not override. */  transition-property: border-color, background-color, box-shadow, filter; }
   .bento:hover .bento-tile { filter: brightness(0.66) saturate(0.8); }
   .bento .bento-tile:hover { filter: none; }
 
@@ -364,9 +337,8 @@
 .bento-media.is-cover:has(.wugweb-ph)::after{display:none}
 .bento-media.is-inset .wugweb-ph{aspect-ratio:16/10;border-radius:0}
 
-/* Tag and number row (values variant, owner 8 Dec 2026): an icon tag on the left, the value's number on the right,
-   at the top of the tile; the title and line stay at the bottom. */
-.bento-top{position:relative;z-index:var(--layer-base);display:flex;align-items:center;justify-content:space-between;gap:var(--gap-3);margin-bottom:auto;padding-bottom:var(--gap-6)}
+.bento-top{ /* Tag and number row (values variant, owner 8 Dec 2026): an icon tag on the left, the value’s number on the right,
+   at the top of the tile; the title and line stay at the bottom. */ position:relative;z-index:var(--layer-base);display:flex;align-items:center;justify-content:space-between;gap:var(--gap-3);margin-bottom:auto;padding-bottom:var(--gap-6)}
 .bento-tag{display:inline-flex;align-items:center;gap:var(--gap-2);min-height:var(--chip-size);padding:0 var(--gap-4);border-radius:var(--radius-full);background:color-mix(in srgb,var(--neutral-0) 10%,transparent);font-size:var(--fluid-body-sm);color:var(--fg)}
 .bento-tag svg{flex:0 0 auto;inline-size:var(--chip-glyph);block-size:var(--chip-glyph);color:var(--color-yellow)}
 .bento-top-n{font-size:var(--fluid-body-md);font-variant-numeric:tabular-nums;color:var(--fg-muted)}
@@ -376,9 +348,8 @@
 .bento-tile.media-cover .bento-tag{background:color-mix(in srgb,var(--neutral-10) 45%,transparent);color:var(--neutral-1)}
 .bento-tile.media-cover .bento-top-n{color:var(--neutral-1)}
 
-/* Values variant (About, owner 8 Dec 2026): wugweb.com's arrangement on this block's own tiles, gaps and floors:
-   a picture beside the heading card, then four value cards (two up from 768, four up from 1024). */
-.bento-values-intro{display:grid;gap:var(--gap-4)}
+.bento-values-intro{ /* Values variant (About, owner 8 Dec 2026): wugweb.com’s arrangement on this block’s own tiles, gaps and floors:
+   a picture beside the heading card, then four value cards (two up from 768, four up from 1024). */ display:grid;gap:var(--gap-4)}
 .bento-values-pic{min-height:17rem}
 .bento-values-text{justify-content:center}
 .bento-values-text .bento-lede{margin-top:var(--gap-5)}
@@ -387,9 +358,8 @@
 @media (min-width:768px){.bento-values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:1024px){.bento-values-intro{grid-template-columns:5fr 7fr}.bento-values-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.bento-values-grid .bento-tile{min-height:20rem}}
 
-/* Notification card on a text tile (services variant, owner 8 Dec 2026: the wugweb.com storytelling tile's card, in
-   this block's tokens): a dimmed card behind, the live one in front, at the top of the tile. */
-.bento-note{position:relative;z-index:var(--layer-base);display:grid;margin-bottom:auto;padding-top:var(--gap-4);padding-bottom:var(--gap-6)}
+.bento-note{ /* Notification card on a text tile (services variant, owner 8 Dec 2026: the wugweb.com storytelling tile’s card, in
+   this block’s tokens): a dimmed card behind, the live one in front, at the top of the tile. */ position:relative;z-index:var(--layer-base);display:grid;margin-bottom:auto;padding-top:var(--gap-4);padding-bottom:var(--gap-6)}
 .bento-note-back{justify-self:center;width:85%;padding:var(--gap-2) var(--gap-4) var(--gap-6);border-radius:var(--radius-lg) var(--radius-lg) 0 0;background:var(--surface-2);font-size:var(--fluid-caption);letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--fg-subtle)}
 .bento-note-card{display:flex;align-items:center;gap:var(--gap-4);margin-top:calc(var(--gap-4) * -1);padding:var(--gap-3);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-lg);background:var(--neutral-9);box-shadow:var(--shadow-lg)}
 .bento-note-icon{display:grid;place-items:center;inline-size:var(--gap-12);block-size:var(--gap-12);border-radius:var(--radius-md);background:var(--neutral-10);color:var(--color-yellow)}
@@ -398,8 +368,7 @@
 .bento-note-text strong{font-weight:var(--font-weight-regular);font-size:var(--fluid-body-lg);color:var(--fg)}
 .bento-note-text small{font-size:var(--fluid-body-sm);color:var(--fg-subtle)}
 
-/* Services "Why Wugweb?" (owner, 8 Dec 2026, as on wugweb.com): the tool stack as round logo icons, names kept for screen readers only, and the light tile's picture square, filling the tile's width. */
-.bento-tile.stack-icons .bento-stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap-3);max-height:none;overflow:visible;justify-items:center}
+.bento-tile.stack-icons .bento-stack{ /* Services ”Why Wugweb?” (owner, 8 Dec 2026, as on wugweb.com): the tool stack as round logo icons, names kept for screen readers only, and the light tile’s picture square, filling the tile’s width. */ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap-3);max-height:none;overflow:visible;justify-items:center}
 .bento-tile.stack-icons .bento-stack li{inline-size:calc(var(--gap-12) + var(--gap-4));block-size:calc(var(--gap-12) + var(--gap-4));padding:0;justify-content:center;border-radius:50%;background:var(--surface-2);border-color:color-mix(in srgb,var(--neutral-0) 10%,transparent)}
 .bento-tile.stack-icons .bento-stack li img{inline-size:var(--gap-8);block-size:var(--gap-8)}
 .bento-tile.stack-icons .bento-stack-name{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

@@ -1,8 +1,6 @@
   
-  /* Full-width section with a 48rem content column carved by padding (was a
-     48rem cap on the section itself, so the section was not full width). */
-
-  .reviews-section { padding-block: var(--space-section-md); border-top: var(--stroke-thin) solid var(--line); }
+  .reviews-section{ /* Full-width section with a 48rem content column carved by padding (was a
+     48rem cap on the section itself, so the section was not full width). */  padding-block: var(--space-section-md); border-top: var(--stroke-thin) solid var(--line); }
   .section-header { max-width: 48rem; }
   .section-header h2 { margin-top: var(--gap-3); }
   .section-lead { margin-top: var(--gap-4); color: var(--fg-muted); }
@@ -44,12 +42,11 @@
   }
   .platform-card:hover .platform-cta { color: var(--fg); }
 
-  /* Client testimonials. Reuses .platform-card so the cards match the platform
+  figure.platform-card{ /* Client testimonials. Reuses .platform-card so the cards match the platform
      grid above; only the inner typography differs. Tokens only.
      figure carries a default UA margin (~40px each side) that .platform-card
      never reset, because every other card on this page is an <a> — without this
-     the testimonial card rendered 291px inside a 370px grid column. */
-  figure.platform-card { margin: 0; }
+     the testimonial card rendered 291px inside a 370px grid column. */  margin: 0; }
   .testimonial-quote {
     margin: 0;
     color: var(--fg);

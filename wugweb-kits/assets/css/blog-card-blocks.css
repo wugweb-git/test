@@ -1,9 +1,8 @@
-/* Blog card built from core blocks. Same layout and UI as the existing card (post-card.css + blog-card/style.css).
+.wugweb-bc{ /* Blog card built from core blocks. Same layout and UI as the existing card (post-card.css + blog-card/style.css).
    Card = Group with class wugweb-bc; style in its Styles panel: Default (Standard), Blog card: Row / Featured / Landscape left / Landscape right.
    Site Editor > Styles > Blocks > Card · Blog post controls the card (background, text colour, border, radius, padding, shadow) and its title typography, per style variation (block.json selectors + theme.json).
    Inside: Group .bc-media (Post Featured Image + Post Terms .bc-chip), Group .bc-body (Post Date .bc-date, Post Title .bc-title, Post Excerpt .bc-excerpt).
-   Motion values: theme.json custom.card (card-states.css). */
-.wugweb-bc{
+   Motion values: theme.json custom.card (card-states.css). */ 
   --bc-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='5' y1='19' x2='19' y2='5'/%3E%3Cpolyline points='9 5 19 5 19 15'/%3E%3C/svg%3E");
   --bc-cal:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='18' rx='2'/%3E%3Cpath d='M16 2v4M8 2v4M3 10h18'/%3E%3C/svg%3E");
   --bc-plus:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1.5v13M1.5 8h13' stroke='%23000' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
@@ -12,23 +11,19 @@
 }
 .wugweb-bc > *,.wugweb-bc .bc-media > *,.wugweb-bc .bc-body > *{margin-block:0}
 
-/* Media: 4:3, rounded, chip top-left, arrow top-right on hover (Standard) */
-.wugweb-bc .bc-media{position:relative;overflow:hidden;aspect-ratio:4/3;flex-shrink:0;border-radius:var(--radius-lg)}
+.wugweb-bc .bc-media{ /* Media: 4:3, rounded, chip top-left, arrow top-right on hover (Standard) */ position:relative;overflow:hidden;aspect-ratio:4/3;flex-shrink:0;border-radius:var(--radius-lg)}
 .wugweb-bc .bc-media .wp-block-post-featured-image{position:absolute;inset:0;width:100%;height:100%}
 .wugweb-bc .bc-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform var(--card-media-dur) var(--card-ease)}
 .wugweb-bc:not([class*="is-style-"]) .bc-media::before,.wugweb-bc:not([class*="is-style-"]) .bc-media::after{content:"";position:absolute;top:var(--gap-3);right:var(--gap-3);z-index:2;width:30px;height:30px;border-radius:50%;opacity:0;transform:scale(.7) translateY(4px);transition:opacity var(--duration-normal) ease,transform var(--duration-normal) var(--card-ease);pointer-events:none}
 .wugweb-bc:not([class*="is-style-"]) .bc-media::before{background:var(--fg)}
 .wugweb-bc:not([class*="is-style-"]) .bc-media::after{background:var(--color-surface-page);-webkit-mask:var(--bc-arrow) center/14px no-repeat;mask:var(--bc-arrow) center/14px no-repeat}
 
-/* Category chip on the image */
-.wugweb-bc .bc-chip{position:absolute;top:var(--gap-3);left:var(--gap-3);z-index:2;display:inline-flex;align-items:center;max-width:calc(100% - var(--gap-6));padding:var(--gap-1) var(--gap-2);border-radius:var(--radius-sm);background:rgb(255 255 255 / .06);-webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2);border:0;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background-color var(--card-dur) ease;text-shadow:0 0 6px rgb(0 0 0 / .55),0 1px 2px rgb(0 0 0 / .75)}
+.wugweb-bc .bc-chip{ /* Category chip on the image */ position:absolute;top:var(--gap-3);left:var(--gap-3);z-index:2;display:inline-flex;align-items:center;max-width:calc(100% - var(--gap-6));padding:var(--gap-1) var(--gap-2);border-radius:var(--radius-sm);background:rgb(255 255 255 / .06);-webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2);border:0;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background-color var(--card-dur) ease;text-shadow:0 0 6px rgb(0 0 0 / .55),0 1px 2px rgb(0 0 0 / .75)}
 .wugweb-bc .bc-chip a{text-decoration:none}
 .wugweb-bc .bc-chip a:not(:first-of-type),.wugweb-bc .bc-chip .wp-block-post-terms__separator{display:none}
 
-/* Text: date (calendar icon) above title, title, 2-line excerpt */
-.wugweb-bc .bc-body{display:flex;flex-direction:column;flex:1;gap:var(--gap-2);padding:var(--gap-5) var(--gap-1) 0}
-/* Meta row: date (calendar icon) | read time */
-.wugweb-bc .bc-meta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3);margin-bottom:var(--gap-1)}
+.wugweb-bc .bc-body{ /* Text: date (calendar icon) above title, title, 2-line excerpt */ display:flex;flex-direction:column;flex:1;gap:var(--gap-2);padding:var(--gap-5) var(--gap-1) 0}
+.wugweb-bc .bc-meta{ /* Meta row: date (calendar icon) | read time */ display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3);margin-bottom:var(--gap-1)}
 .wugweb-bc .bc-meta > *{margin:0}
 .wugweb-bc .bc-meta > :not(:last-child)::after{content:"";display:inline-block;width:1px;height:.85em;background:var(--line-strong);margin-left:var(--gap-3);vertical-align:-.1em}
 .wugweb-bc .wp-block-post-date :is(a,time){text-decoration:none}
@@ -38,8 +33,4 @@
 .wugweb-bc .bc-excerpt p{margin:0;font-size:var(--t-sm);line-height:var(--lh-s);color:var(--fg-muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .wugweb-bc .wp-block-post-excerpt__more-text{display:none}
 
-/* Variations (Row, Featured, Landscape left/right) and states (hover, focus, press): Site Editor > Styles > Additional CSS, section "Card · Blog post". */
-
-
-/* Editor: no stretched link, so every inner block stays clickable */
-.editor-styles-wrapper .wugweb-bc .bc-title a::after{display:none}
+.editor-styles-wrapper .wugweb-bc .bc-title a::after{ /* Variations (Row, Featured, Landscape left/right) and states (hover, focus, press): Site Editor > Styles > Additional CSS, section ”Card · Blog post”. */  /* Editor: no stretched link, so every inner block stays clickable */ display:none}

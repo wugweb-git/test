@@ -2,32 +2,28 @@
   height: 100%;
   transition: border-color var(--duration-normal) ease, transform var(--duration-normal) ease;
 }
-/* These cards sit on --neutral-1 (#F4F4F4), a LIGHT surface on a dark-theme
+.stat-n{ /* These cards sit on --neutral-1 (#F4F4F4), a LIGHT surface on a dark-theme
    site, so they cannot use --fg / --fg-muted. Same --color-ash pairing
-   BentoBlock applies to its light tiles. */
-.stat-n { font-family: var(--font-body); font-size: var(--fluid-h2); font-weight: var(--font-weight-bold); color: var(--color-ash); display: block; }
+   BentoBlock applies to its light tiles. */  font-family: var(--font-body); font-size: var(--fluid-h2); font-weight: var(--font-weight-bold); color: var(--color-ash); display: block; }
 .stat-label { color: var(--color-ash); font-size: var(--fluid-body-md); font-weight: var(--font-weight-medium); margin-top: var(--gap-3); display: block; }
 .stat-copy { margin-top: var(--gap-2); font-size: var(--fluid-body-sm); color: color-mix(in srgb, var(--color-ash) 72%, transparent); line-height: var(--core-line-height-relaxed); }
 
 .stat-card-wrap .stat-suffix{color:var(--color-ash);font-size:1em}
 .stat-n .stat-num{font-variant-numeric:tabular-nums}
-/* Dark (about counters) */
-.stat-card-wrap.is-style-dark{background:color-mix(in srgb,var(--neutral-8) 55%,transparent);border:var(--stroke-thin) solid var(--line);padding:var(--gap-6);display:flex;flex-direction:column}
+.stat-card-wrap.is-style-dark{ /* Dark (about counters) */ background:color-mix(in srgb,var(--neutral-8) 55%,transparent);border:var(--stroke-thin) solid var(--line);padding:var(--gap-6);display:flex;flex-direction:column}
 .stat-card-wrap.is-style-dark:hover{transform:none;border-color:color-mix(in srgb,var(--neutral-0) 22%,transparent);background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--shadow-md)}
 .is-style-dark .stat-n{display:flex;align-items:baseline;gap:.02em;font-family:var(--font-body);font-size:var(--fluid-h1);line-height:1;letter-spacing:-.03em;color:var(--fg)}
 .is-style-dark .stat-suffix{color:var(--fg-muted);font-size:var(--fluid-h3);font-weight:var(--font-weight-semibold)}
 .is-style-dark .stat-label{margin-top:var(--gap-4);padding-top:var(--gap-4);border-top:var(--stroke-thin) solid color-mix(in srgb,var(--line) 80%,transparent);color:var(--fg);font-weight:var(--font-weight-semibold)}
 .is-style-dark .stat-copy{color:var(--fg-muted)}
-/* Value card */
-.value-card{position:relative;z-index:var(--layer-base);background:color-mix(in srgb,var(--neutral-8) 55%,transparent);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg);padding:var(--gap-6);height:100%;transition:border-color var(--duration-normal) var(--easing-smooth),background-color var(--duration-normal) var(--easing-smooth),box-shadow var(--duration-normal) var(--easing-smooth)}
+.value-card{ /* Value card */ position:relative;z-index:var(--layer-base);background:color-mix(in srgb,var(--neutral-8) 55%,transparent);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg);padding:var(--gap-6);height:100%;transition:border-color var(--duration-normal) var(--easing-smooth),background-color var(--duration-normal) var(--easing-smooth),box-shadow var(--duration-normal) var(--easing-smooth)}
 .value-card:hover{border-color:color-mix(in srgb,var(--neutral-0) 22%,transparent);background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--shadow-md)}
 .value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:.06em}
 .value-card h3{font-size:var(--fluid-h4);font-weight:var(--font-weight-semibold);color:var(--fg);margin:0}
 .value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--core-line-height-relaxed)}
 
-/* Counter card (styles dark and inverse; About counters, layout as on wugweb.com About, values from the theme tokens):
-   label and index on top, the number, the line and the plus icon at the bottom. Inverse: the light card. */
-.stat-card-wrap.is-counter{position:relative;z-index:var(--layer-base);display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-6);height:100%;min-height:14rem;padding:var(--gap-6);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg);background:var(--neutral-8);color:var(--color-grey);transition:background-color var(--duration-ms-700) var(--easing-smooth),border-color var(--duration-ms-700) var(--easing-smooth),color var(--duration-ms-700) var(--easing-smooth)}
+.stat-card-wrap.is-counter{ /* Counter card (styles dark and inverse; About counters, layout as on wugweb.com About, values from the theme tokens):
+   label and index on top, the number, the line and the plus icon at the bottom. Inverse: the light card. */ position:relative;z-index:var(--layer-base);display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-6);height:100%;min-height:14rem;padding:var(--gap-6);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg);background:var(--neutral-8);color:var(--color-grey);transition:background-color var(--duration-ms-700) var(--easing-smooth),border-color var(--duration-ms-700) var(--easing-smooth),color var(--duration-ms-700) var(--easing-smooth)}
 .stat-card-wrap.is-counter .stat-top,.stat-card-wrap.is-counter .stat-bottom{display:flex;justify-content:space-between;gap:var(--gap-3)}
 .stat-card-wrap.is-counter .stat-top{align-items:baseline}
 .stat-card-wrap.is-counter .stat-bottom{align-items:flex-end}
@@ -46,10 +42,9 @@
 }
 @media (prefers-reduced-motion:reduce){.stat-card-wrap.is-counter,.stat-card-wrap.is-counter .stat-plus{transition:none}}
 
-/* Counters straight under a page hero (About, Services; owner 8 Dec 2026: less space between the title, the line and
+.wp-block-wugweb-page-hero:has(+.stats-wrap)>section,.wp-block-wugweb-page-hero:has(+.wp-block-wugweb-about-section.stats)>section{ /* Counters straight under a page hero (About, Services; owner 8 Dec 2026: less space between the title, the line and
    the cards): the hero keeps a smaller bottom space and the counters section adds none of its own, no rule between.
-   !important to match the shell's section padding rule. */
-.wp-block-wugweb-page-hero:has(+.stats-wrap)>section,.wp-block-wugweb-page-hero:has(+.wp-block-wugweb-about-section.stats)>section{padding-bottom:var(--gap-8) !important}
+   !important to match the shell’s section padding rule. */ padding-bottom:var(--gap-8) !important}
 .wp-block-wugweb-page-hero+.stats-wrap,.wp-block-wugweb-page-hero+.wp-block-wugweb-about-section.stats{margin-top:0;padding-top:0 !important;border-top:0}
 @media (min-width:768px){.wp-block-wugweb-page-hero:has(+.stats-wrap)>section,.wp-block-wugweb-page-hero:has(+.wp-block-wugweb-about-section.stats)>section{padding-bottom:var(--gap-12) !important}}
 .is-style-hero-service:has(+.wp-block-wugweb-about-section.stats){padding-bottom:var(--gap-8) !important}

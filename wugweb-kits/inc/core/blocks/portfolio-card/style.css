@@ -1,7 +1,6 @@
 
 
-/* Variants. Compact: tighter text and spacing. Row: image left, text right (stacks under 640px). */
-.wp-block-wugweb-portfolio-card.is-style-compact :is(.work-content,.work-client,h3){gap:var(--gap-1)}
+.wp-block-wugweb-portfolio-card.is-style-compact :is(.work-content,.work-client,h3){ /* Variants. Compact: tighter text and spacing. Row: image left, text right (stacks under 640px). */ gap:var(--gap-1)}
 .wp-block-wugweb-portfolio-card.is-style-compact h3{font-size:var(--fluid-body-md);margin-top:var(--gap-1)}
 .wp-block-wugweb-portfolio-card.is-style-compact .work-client{margin-top:var(--gap-2)}
 .wp-block-wugweb-portfolio-card.is-style-compact :is(img,video){aspect-ratio:16/9}
@@ -12,5 +11,4 @@
   .wp-block-wugweb-portfolio-card.is-style-row :is(.work-content,.work-client,h3){grid-column:2}
 }
 
-/* Inside a Query Loop each card is its own one-item list: no extra top margin. */
-.wp-block-post-template .wp-block-wugweb-portfolio-card.work-grid{margin:0;padding:0;list-style:none}
+.wp-block-post-template .wp-block-wugweb-portfolio-card.work-grid{ /* Inside a Query Loop each card is its own one-item list: no extra top margin. */ margin:0;padding:0;list-style:none}

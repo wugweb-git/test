@@ -24,8 +24,7 @@
     margin-top: var(--gap-4);
   }
 
-  /* Venn: three overlapping circles, the team where they meet. */
-  .venn { margin: 0; display: grid; place-items: center; }
+  .venn{ /* Venn: three overlapping circles, the team where they meet. */  margin: 0; display: grid; place-items: center; }
   .venn-stage {
     --d: min(100%, 26rem);
     position: relative;
@@ -50,8 +49,7 @@
   .venn-c1 { left: 21%; top: 0; --k: -.5; }
   .venn-c2 { left: 0; top: 36%; --k: .7; }
   .venn-c3 { left: 42%; top: 36%; --k: .4; }
-  /* Before the section scrolls in, the circles sit apart; they slide together. */
-  .venn:not(.is-in) .venn-c1 { --oy: -18%; --s: .7; opacity: 0; }
+  .venn:not(.is-in) .venn-c1{ /* Before the section scrolls in, the circles sit apart; they slide together. */  --oy: -18%; --s: .7; opacity: 0; }
   .venn:not(.is-in) .venn-c2 { --ox: -18%; --s: .7; opacity: 0; }
   .venn:not(.is-in) .venn-c3 { --ox: 18%; --s: .7; opacity: 0; }
   .venn-l {
@@ -86,8 +84,7 @@
     0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--fg) 40%, transparent); }
     50% { box-shadow: 0 0 0 .9em color-mix(in srgb, var(--fg) 0%, transparent); }
   }
-  /* Hovering or tapping one circle brings it forward and quiets the others. */
-  .venn[data-active] .venn-c { opacity: .38; }
+  .venn[data-active] .venn-c{ /* Hovering or tapping one circle brings it forward and quiets the others. */  opacity: .38; }
   .venn[data-active="1"] .venn-c1, .venn[data-active="2"] .venn-c2, .venn[data-active="3"] .venn-c3 {
     opacity: 1; --s: 1.08; background: color-mix(in srgb, var(--h) 52%, transparent); mix-blend-mode: normal; z-index: 1;
   }

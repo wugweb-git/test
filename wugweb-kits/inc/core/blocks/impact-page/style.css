@@ -1,17 +1,14 @@
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .impact-page{ /* ─────────────────────────────────────────────────────────────────────
      LAYOUT & THEME INTEGRATION
-     ───────────────────────────────────────────────────────────────────── */
-  
-  .impact-page {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-bottom: var(--space-section-xl);
     
     
     overflow-x: hidden;
   }
 
-  /* Shared Typography & Spacing */
-  .eyebrow {
+  .eyebrow{ /* Shared Typography & Spacing */ 
     display: inline-block;
     font-family: var(--font-body);
     font-size: var(--fluid-caption);
@@ -34,8 +31,7 @@
     line-height: var(--lh-h2);
   }
 
-  /* Reusable Visual Slot / Placeholder Containers */
-  .visual-container {
+  .visual-container{ /* Reusable Visual Slot / Placeholder Containers */ 
     position: relative;
     width: 100%;
     background-color: var(--neutral-8);
@@ -77,22 +73,19 @@
     line-height: var(--lh-caption);
   }
 
-  /* Light Theme / Inverse lines for banner diagram */
-  .placeholder-graphic.light-lines .placeholder-tag {
+  .placeholder-graphic.light-lines .placeholder-tag{ /* Light Theme / Inverse lines for banner diagram */ 
     color: var(--neutral-9);
   }
   .placeholder-graphic.light-lines .placeholder-desc {
     color: rgba(0, 0, 0, 0.6);
   }
 
-  /* Hover states for slots */
-  .visual-container:hover {
+  .visual-container:hover{ /* Hover states for slots */ 
     border-color: color-mix(in srgb, var(--color-accent-primary) 30%, transparent);
     transform: scale(1.01);
   }
 
-  /* CTA Links */
-  .link-cta {
+  .link-cta{ /* CTA Links */ 
     display: inline-flex;
     align-items: center;
     font-family: var(--font-body);
@@ -108,10 +101,9 @@
     transform: translateX(3px);
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .hero-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 1 — HERO
-     ───────────────────────────────────────────────────────────────────── */
-  .hero-section {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-top: calc(var(--space-section-xl) * 1.5);
     padding-bottom: var(--space-section-lg);
     display: grid;
@@ -150,10 +142,9 @@
     max-width: 50ch;
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .approach-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 2 — OUR APPROACH
-     ───────────────────────────────────────────────────────────────────── */
-  .approach-section {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
     border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
@@ -179,8 +170,7 @@
     max-width: 45ch;
   }
 
-  /* Typographic connection diagram */
-  .capability-sequence {
+  .capability-sequence{ /* Typographic connection diagram */ 
     display: grid;
     grid-template-columns: 1fr;
     gap: var(--gap-4);
@@ -240,10 +230,9 @@
     }
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .request-banner-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 3 — REQUEST SUPPORT (Banner)
-     ───────────────────────────────────────────────────────────────────── */
-  .request-banner-section {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-md);
   }
 
@@ -296,10 +285,9 @@
     border-color: var(--neutral-2);
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .advocacy-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 4 — ADVOCACY & GIVING (Featured)
-     ───────────────────────────────────────────────────────────────────── */
-  .advocacy-section {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
     border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
@@ -361,10 +349,9 @@
     margin-bottom: var(--gap-6);
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .other-contributions-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 5 — OTHER CONTRIBUTIONS (List)
-     ───────────────────────────────────────────────────────────────────── */
-  .other-contributions-section {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-bottom: var(--space-section-xl);
   }
 
@@ -411,10 +398,9 @@
     width: 100%;
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .mentorship-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 6 — MENTORSHIP
-     ───────────────────────────────────────────────────────────────────── */
-  .mentorship-section {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
     border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
@@ -447,10 +433,9 @@
     max-width: 48ch;
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .support-work-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 7 — SUPPORT THE WORK (Action Cards)
-     ───────────────────────────────────────────────────────────────────── */
-  .support-work-section {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
     border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
@@ -528,10 +513,9 @@
     justify-content: center;
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .recognised-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 8 — RECOGNISED (Quiet Credential)
-     ───────────────────────────────────────────────────────────────────── */
-  .recognised-section {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
     border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
@@ -581,10 +565,9 @@
     align-self: flex-start;
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .final-cta-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 9 — FINAL CTA
-     ───────────────────────────────────────────────────────────────────── */
-  .final-cta-section {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-top: var(--space-section-xl);
     padding-bottom: var(--space-section-md);
   }

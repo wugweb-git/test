@@ -35,8 +35,7 @@
     content: ''; display: inline-block; width: 1px; height: 0.85em; background: var(--line-strong); margin-left: var(--gap-3); vertical-align: -0.1em;
   }
 
-  /* No-cover state: its own visual, not a broken image */
-  .pc-thumb-fallback {
+  .pc-thumb-fallback{ /* No-cover state: its own visual, not a broken image */ 
     position: relative; display: flex; align-items: flex-end; padding: var(--gap-4); width: 100%; height: 100%;
     background:
       radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--card-accent) 32%, transparent), transparent 55%),
@@ -102,9 +101,7 @@
     }
   }
 
-/* Row variation (block style): the mobile stacked-row card at every width */
-
-    .is-style-row .post-card--row {
+.is-style-row .post-card--row{ /* Row variation (block style): the mobile stacked-row card at every width */ 
       flex-direction: row;
       align-items: flex-start;
       gap: var(--gap-4);
@@ -149,10 +146,9 @@
     }
   
 
-/* ── Featured / Landscape variants (Blog Card block styles).
+.wp-block-wugweb-blog-card .featured-card{ /* ── Featured / Landscape variants (Blog Card block styles).
    Featured = image on top, large. Landscape = image left, text right from 768px; Landscape (image right) swaps sides.
-   Phones (under 768px): every variant stacks, image first (16:10), text below. ── */
-.wp-block-wugweb-blog-card .featured-card {
+   Phones (under 768px): every variant stacks, image first (16:10), text below. ── */ 
   display: grid; grid-template-columns: 1fr; gap: var(--gap-6);
   text-decoration: none; border-radius: var(--radius-xl); overflow: hidden;
   background: var(--color-surface-elevated); border: 0;
@@ -199,15 +195,14 @@
   .wp-block-wugweb-blog-card.is-style-landscape-right .featured-visual { order: 2; }
 }
 
-/* ── States, every Blog Card style. Values: theme.json custom.card (see card-states.css).
+.wp-block-wugweb-blog-card :is(.post-card,.featured-card){ /* ── States, every Blog Card style. Values: theme.json custom.card (see card-states.css).
    Rest → Hover (mouse) → Focus (keyboard) → Press (touch) → Reduced motion.
    | Style           | Hover                          | Focus      | Press        |
    | Standard        | lift, image zoom, arrow in     | ring       | scale .98    |
    | Row             | surface tint, image zoom       | ring       | scale .98, tint, title warm |
    | Featured        | lift, image zoom               | ring       | scale .98    |
    | Landscape L / R | lift, image zoom               | ring       | scale .98    |
-   ── */
-.wp-block-wugweb-blog-card :is(.post-card,.featured-card){transition:transform var(--card-dur) var(--card-ease),background-color var(--card-dur) ease}
+   ── */ transition:transform var(--card-dur) var(--card-ease),background-color var(--card-dur) ease}
 .wp-block-wugweb-blog-card :is(.pc-thumb,.featured-visual img){transition:transform var(--card-media-dur) var(--card-ease)}
 @media (hover:hover) and (prefers-reduced-motion:no-preference){
   .wp-block-wugweb-blog-card :is(.post-card:not(.post-card--row),.featured-card):hover{transform:translateY(var(--card-lift))}

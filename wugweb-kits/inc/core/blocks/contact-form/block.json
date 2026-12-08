@@ -124,6 +124,14 @@
           "text": "Dedicated squad, bi-weekly sprints, and direct Slack communication."
         }
       ]
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "sections",
+        "sentence"
+      ],
+      "default": "sections"
     }
   },
   "icon": "email",

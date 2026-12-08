@@ -144,21 +144,25 @@ add_action( 'init', function () {
 }, 0 );
 
 function wugweb_contact_handle() {
+	// Sent in the background by the form's script (wg_inline=1): answer with JSON and the block shows the result in place.
+	$inline = ! empty( $_POST['wg_inline'] ); // phpcs:ignore WordPress.Security.NonceVerification
+	$done = function ( $state, $redirect, $extra = array() ) use ( $inline ) { if ( $inline ) { wp_send_json( array_merge( array( 'state' => $state ), $extra ), 200 ); } wp_safe_redirect( $redirect ); exit; };
 	$home = home_url( '/' );
 	$back = home_url( '/contact-us/' );
 	// Bots fill the hidden field; answer as if it worked so they learn nothing.
-	if ( ! empty( $_POST['website'] ) ) { wp_safe_redirect( home_url( '/thank-you/' ) ); exit; }
+	if ( ! empty( $_POST['website'] ) ) { $done( 'success', home_url( '/thank-you/' ) ); }
 	// Fast scripted posts (the page stamps the load time; no stamp = no JS, allowed).
 	$ts = isset( $_POST['wg_ts'] ) ? (int) $_POST['wg_ts'] : 0;
-	if ( $ts && ( time() * 1000 - $ts ) < 2500 ) { wp_safe_redirect( home_url( '/thank-you/' ) ); exit; }
+	if ( $ts && ( time() * 1000 - $ts ) < 2500 ) { $done( 'success', home_url( '/thank-you/' ) ); }
 	// Five a day per address is plenty for a real person.
 	$ip  = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
 	$key = 'wg_cf_' . md5( $ip );
 	$n   = (int) get_transient( $key );
-	if ( $n >= 5 ) { wp_safe_redirect( add_query_arg( 'cf', 'rate', $back ) . '#enquiry' ); exit; }
+	if ( $n >= 5 ) { $done( 'rate', add_query_arg( 'cf', 'rate', $back ) . '#enquiry' ); }
 
 	list( $f, $problems ) = wugweb_contact_read( $_POST ); // phpcs:ignore WordPress.Security.NonceVerification -- public form on a cached page; honeypot, timing and rate limit instead
 	if ( $problems ) {
+		if ( $inline ) { wp_send_json( array( 'state' => 'invalid', 'problems' => $problems ), 200 ); }
 		$token = wp_generate_password( 12, false );
 		set_transient( 'wg_cfv_' . $token, $f, 15 * MINUTE_IN_SECONDS );
 		wp_safe_redirect( add_query_arg( array( 'cf' => implode( ',', $problems ), 'cft' => $token ), $back ) . '#enquiry' );
@@ -170,10 +174,9 @@ function wugweb_contact_handle() {
 		'name' => $f['name'], 'company' => $f['company'], 'email' => $f['email'], 'phone' => $f['phone'], 'topic' => $f['topic'],
 		'budget' => $f['budget'], 'timeline' => $f['timeline'], 'interests' => $f['interests'], 'newsletter' => $f['newsletter'] ? array( 'yes' ) : array(),
 	) );
-	if ( ! $ok ) { wp_safe_redirect( home_url( '/contact-error/' ) ); exit; }
+	if ( ! $ok ) { $done( 'error', home_url( '/contact-error/' ) ); }
 	do_action( 'wugweb_contact_submitted', $f, 0 );
-	wp_safe_redirect( home_url( '/thank-you/' ) );
-	exit;
+	$done( 'success', home_url( '/thank-you/' ) );
 }
 add_action( 'admin_post_nopriv_wugweb_contact', 'wugweb_contact_handle' );
 add_action( 'admin_post_wugweb_contact', 'wugweb_contact_handle' );

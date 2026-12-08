@@ -141,6 +141,10 @@
         "media"
       ],
       "default": "all"
+    },
+    "card": {
+      "type": "array",
+      "default": []
     }
   },
   "keywords": [
