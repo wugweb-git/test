@@ -4,7 +4,7 @@
  * from services/[slug].astro). Data: service-data.json `bentoTitle` + `bento`.
  */
 defined('ABSPATH') || exit;
-$variant = in_array(($attributes['variant'] ?? 'pillar'), array('why', 'about', 'values'), true) ? $attributes['variant'] : 'pillar';
+$variant = in_array(($attributes['variant'] ?? 'pillar'), array('why', 'about', 'values', 'services'), true) ? $attributes['variant'] : 'pillar';
 $lede = '';
 $media_image = isset($attributes['mediaImage']) ? esc_url($attributes['mediaImage']) : '';
 // Natural size of mediaImage, so the browser reserves its box before it loads.
@@ -22,6 +22,22 @@ if ($variant === 'about') {
     array('col'=>1,'span'=>'mid','title'=>'Products built to scale','body'=>'We build digital products designed to perform, scale and evolve, and hand over systems your team can run.','video'=>wugweb_r2_url('assets/site/home/web-app-development.mp4'),'fit'=>'inset'),
     array('col'=>2,'span'=>'slim','kind'=>'stack','items'=>array_map(function ($n) { return array('name' => $n); }, $tools)),
     array('col'=>2,'span'=>'tall','title'=>'Growth and care after launch','body'=>'We turn attention into customers, then keep the product secure, reliable and improving long after it ships.','image'=>wugweb_r2_url('assets/site/about/about_5.webp'),'fit'=>'cover'),
+  );
+} elseif ($variant === 'services') {
+  // Services "Why Wugweb?" (owner, 8 Dec 2026: the wugweb.com Services bento, its copy, media and arrangement, on this
+  // block's tiles): a light tile with the chat picture and the CTA strip, two text tiles, the tool stack and a tall
+  // picture tile. Pictures are media library copies of the wugweb.com files.
+  $heading = 'Why Wugweb?';
+  $lede = 'In a world clamouring for attention, your brand deserves more than fleeting visibility. It requires a strategic partner that architects compelling narratives, cultivates authentic connections, and engineers brand experiences designed to stand the test of time.';
+  $s_img = function ($title) { $q = get_posts(array('post_type' => 'attachment', 'title' => $title, 'numberposts' => 1, 'fields' => 'ids')); return $q ? (string) wp_get_attachment_url($q[0]) : ''; };
+  $tools = array('Figma', 'Notion', 'Slack', 'X', 'Zapier', 'Discord');
+  $tiles = array(
+    array('col'=>0,'span'=>'tall','title'=>'Strategic brand vision','body'=>'Resonant brand foundations are architected through the synthesis of strategic insight and creative brilliance, driving measurable business growth.','tone'=>'light','image'=>$s_img('Services why: chat'),'fit'=>'inset','ph'=>$s_img('Services why: chat') === ''),
+    array('col'=>0,'span'=>'strip','kind'=>'cta','href'=>'/contact-us/','linkLabel'=>"Let's talk"),
+    array('col'=>1,'span'=>'mid','title'=>'Data-driven brand evolution','body'=>'Data and analytics inform brand strategy, optimising brand performance and fuelling sustainable brand evolution.','align'=>'start'),
+    array('col'=>1,'span'=>'tall','note'=>array('Reviewed','New','Latest design','Today, 11:50'),'title'=>'Authentic brand storytelling','body'=>"Brand's core essence is unearthed, crafting authentic narratives that forge emotional connections and inspire unwavering loyalty."),
+    array('col'=>2,'span'=>'slim','kind'=>'stack','items'=>array_map(function ($n) { return array('name' => $n); }, $tools)),
+    array('col'=>2,'span'=>'tall','title'=>'Holistic brand experience design','body'=>'Cohesive brand experiences are engineered across all touchpoints, ensuring consistency, impact, and a seamless customer journey.','image'=>$s_img('Services why: stairs'),'fit'=>'cover','align'=>'start'),
   );
 } elseif ($variant === 'values') {
   // About values (owner, 8 Dec 2026: the wugweb.com About values section, its arrangement only, every look from this
@@ -175,6 +191,12 @@ $wrap = get_block_wrapper_attributes($wrap_args);
           <span class="bento-top">
             <?php if (!empty($t['tag'])) : ?><span class="bento-tag"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use($t['tag'][0]); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><?php echo esc_html($t['tag'][1]); ?></span><?php endif; ?>
             <?php if (!empty($t['n'])) : ?><span class="bento-top-n" aria-hidden="true"><?php echo esc_html($t['n']); ?></span><?php endif; ?>
+          </span>
+        <?php endif; ?>
+        <?php if (!empty($t['note'])) : ?>
+          <span class="bento-note" aria-hidden="true">
+            <span class="bento-note-back"><?php echo esc_html($t['note'][0]); ?></span>
+            <span class="bento-note-card"><span class="bento-note-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('zap'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg></span><span class="bento-note-text"><em><?php echo esc_html($t['note'][1]); ?></em><strong><?php echo esc_html($t['note'][2]); ?></strong><small><?php echo esc_html($t['note'][3]); ?></small></span></span>
           </span>
         <?php endif; ?>
         <?php if (!empty($t['eyebrow'])) : ?><span class="bento-eyebrow"><?php echo esc_html($t['eyebrow']); ?></span><?php endif; ?>

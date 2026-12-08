@@ -66,3 +66,4 @@
 .reviews-more a{color:var(--fg-muted);font-size:var(--fluid-body-sm)}
 @media (min-width:768px){.reviews-platforms{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:1024px){.reviews-band{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
+

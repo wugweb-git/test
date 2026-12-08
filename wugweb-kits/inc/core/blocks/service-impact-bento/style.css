@@ -386,3 +386,14 @@
 .bento-values-grid .bento-tile{min-height:17rem}
 @media (min-width:768px){.bento-values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:1024px){.bento-values-intro{grid-template-columns:5fr 7fr}.bento-values-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.bento-values-grid .bento-tile{min-height:20rem}}
+
+/* Notification card on a text tile (services variant, owner 8 Dec 2026: the wugweb.com storytelling tile's card, in
+   this block's tokens): a dimmed card behind, the live one in front, at the top of the tile. */
+.bento-note{position:relative;z-index:var(--layer-base);display:grid;margin-bottom:auto;padding-top:var(--gap-4);padding-bottom:var(--gap-6)}
+.bento-note-back{justify-self:center;width:85%;padding:var(--gap-2) var(--gap-4) var(--gap-6);border-radius:var(--radius-lg) var(--radius-lg) 0 0;background:var(--surface-2);font-size:var(--fluid-caption);letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--fg-subtle)}
+.bento-note-card{display:flex;align-items:center;gap:var(--gap-4);margin-top:calc(var(--gap-4) * -1);padding:var(--gap-3);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-lg);background:var(--neutral-9);box-shadow:var(--shadow-lg)}
+.bento-note-icon{display:grid;place-items:center;inline-size:var(--gap-12);block-size:var(--gap-12);border-radius:var(--radius-md);background:var(--neutral-10);color:var(--color-yellow)}
+.bento-note-text{display:grid;gap:var(--gap-1)}
+.bento-note-text em{font-style:normal;font-size:var(--fluid-caption);color:var(--color-yellow)}
+.bento-note-text strong{font-weight:var(--font-weight-regular);font-size:var(--fluid-body-lg);color:var(--fg)}
+.bento-note-text small{font-size:var(--fluid-body-sm);color:var(--fg-subtle)}

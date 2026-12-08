@@ -9,6 +9,8 @@ Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 ## 8 Dec 2026: About page synced to wugweb.com (done on test, checked)
+- Hero to counters space (About, Services): one rule in stat-card/style.css; the hero keeps gap-12 (gap-8 on mobile) below it, the counters add no padding or rule.
+- Services (page 19) synced to wugweb.com: the About counters (about-section stats), the About video card (page-hero about, part media) with the wugweb.com Services video (media 3927) and statement, and bento variant `services` (wugweb.com Why copy, chat and stairs pictures as media 3929 and 3930, tool stack, notification card in tokens). Copy kept, spelling British and titles in sentence case. Backups: services-19-20261208-precounters.html, block-663-20261208-precounters.html.
 - Values section: service-impact-bento variant `values`, wugweb.com's arrangement on the block's own tiles (picture beside the heading card, four dark value cards with a feather tag and number, the last a full video, about-7.mp4, played by view.js, still under reduced motion). The Why bento's scale tile now uses home/web-app-development.mp4 so no video repeats.
 - RankWeb CSS pruner: a comment inside a media block, or pruning the block's last rule, drops its closing brace and pulls later rules into that media query. Keep comments outside media blocks.
 - Order now as on wugweb.com: title, counters, video with statement, values, culture, Booking new partnerships, team, reviews band, partners logo marquee, FAQ, impact bento. Page 18 backup: ~/wugweb-test-backups/about-18-20261208-pre.html; theme files: about-20261208-pre.tgz.
