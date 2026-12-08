@@ -5,11 +5,12 @@
 .wugweb-marquee.is-logos{display:grid;gap:var(--gap-6)}
 .wugweb-marquee__head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--gap-6);margin-bottom:var(--gap-6)}
 .wugweb-marquee__head h2{margin:0;font-size:var(--t-h3);max-width:22ch}
-.wugweb-marquee__rows{display:grid;gap:var(--grid-gap);overflow:hidden;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%)}
-.wugweb-marquee.is-logos .wugweb-marquee__track{gap:var(--grid-gap);animation-duration:60s}
+.wugweb-marquee__rows{display:grid;gap:var(--gap-2);overflow:hidden;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%)}
+.wugweb-marquee.is-logos .wugweb-marquee__track{gap:var(--gap-5);animation-duration:60s}
 .wugweb-marquee.is-logos .wugweb-marquee__track.is-reverse{animation-direction:reverse}
-.wugweb-marquee.is-logos .logo-tile{flex:0 0 clamp(9rem,18vw,13rem)}
+/* Tile size and spacing as measured on wugweb.com About: 138px cards, about 22px apart, rows 8px apart (ten in view at 1440). */
+.wugweb-marquee.is-logos .logo-tile{flex:0 0 8.625rem;border-radius:var(--radius-sm)}
 .wugweb-marquee.is-logos .wugweb-marquee__toggle{justify-self:start;margin:0}
 .wugweb-marquee.is-logos .wugweb-marquee__track{animation-name:wugweb-marquee-logos}
-@keyframes wugweb-marquee-logos{to{transform:translateX(calc(-50% - var(--grid-gap) / 2))}}
+@keyframes wugweb-marquee-logos{to{transform:translateX(calc(-50% - var(--gap-5) / 2))}}
 @media(prefers-reduced-motion:reduce){.wugweb-marquee.is-logos .wugweb-marquee__track{animation:none;flex-wrap:wrap;width:auto}.wugweb-marquee__rows{-webkit-mask-image:none;mask-image:none}.wugweb-marquee.is-logos .logo-tile[aria-hidden]{display:none}.wugweb-marquee.is-logos .wugweb-marquee__track{justify-content:flex-start}}
