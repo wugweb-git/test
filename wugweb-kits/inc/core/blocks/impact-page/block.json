@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/impact-page",
   "version": "3.0.0",
-  "title": "Impact Page",
-  "category": "wugweb-pages",
+  "title": "Impact page",
+  "category": "wugweb-unused",
   "supports": {
     "html": false,
     "autoRegister": true,

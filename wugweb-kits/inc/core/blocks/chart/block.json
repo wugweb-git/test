@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/chart",
   "version": "1.0.0",
-  "title": "Chart / graph",
-  "category": "wugweb-charts",
+  "title": "Chart card",
+  "category": "wugweb-cards",
   "icon": "chart-bar",
   "description": "Dependency-free animated chart: count-up, horizontal/vertical bars, progress bars, line, area, sparkline, donut, ring, before/after. Final state always rendered; draws on when it enters the viewport.",
   "supports": {

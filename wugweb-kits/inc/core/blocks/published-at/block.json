@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/published-at",
   "version": "1.0.0",
-  "title": "Also Published On",
-  "category": "wugweb-blog-work",
+  "title": "Platforms_Also published on",
+  "category": "wugweb-components",
   "supports": {
     "html": false,
     "autoRegister": true,

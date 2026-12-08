@@ -3,8 +3,8 @@
   "apiVersion": 3,
   "name": "wugweb/article-share-newsletter",
   "version": "1.6.0",
-  "title": "Article Share & Newsletter",
-  "category": "wugweb-blog-work",
+  "title": "Share and newsletter",
+  "category": "wugweb-page-parts",
   "supports": {
     "html": false,
     "autoRegister": true,

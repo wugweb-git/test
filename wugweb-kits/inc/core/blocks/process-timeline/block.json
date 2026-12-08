@@ -3,8 +3,8 @@
   "apiVersion": 3,
   "name": "wugweb/process-timeline",
   "version": "1.4.0",
-  "title": "Process Timeline",
-  "category": "wugweb-service",
+  "title": "Process timeline",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "align": [

@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/source-note",
   "version": "1.0.0",
-  "title": "Source",
-  "category": "wugweb-blog-work",
+  "title": "Source note",
+  "category": "wugweb-unused",
   "supports": {
     "html": false,
     "anchor": true,

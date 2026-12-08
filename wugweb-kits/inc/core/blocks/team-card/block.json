@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/team-card",
   "version": "1.5.0",
-  "title": "Card · Team member",
+  "title": "Team card",
   "category": "wugweb-cards",
   "keywords": [
     "card",
@@ -78,7 +78,7 @@
   "styles": [
     {
       "name": "default",
-      "label": "Default",
+      "label": "Team card_Default",
       "isDefault": true
     }
   ],

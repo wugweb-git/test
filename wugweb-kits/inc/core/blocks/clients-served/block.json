@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/clients-served",
   "version": "1.4.0",
-  "title": "Client Logos",
-  "category": "wugweb-content",
+  "title": "Clients_Wall",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "autoRegister": true,

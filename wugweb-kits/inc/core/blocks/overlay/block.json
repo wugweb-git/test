@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/overlay",
   "version": "1.0.1",
-  "title": "Overlay (modal / drawer)",
-  "category": "wugweb-overlays",
+  "title": "Overlay",
+  "category": "wugweb-components",
   "icon": "welcome-widgets-menus",
   "description": "Reusable native <dialog> overlay: modal, side drawers, bottom drawer or bottom banner. Open it from any button or link with data-overlay-target=\"<anchor>\" or a #anchor link.",
   "supports": {

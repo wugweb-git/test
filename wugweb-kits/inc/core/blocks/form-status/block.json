@@ -3,8 +3,8 @@
   "apiVersion": 3,
   "name": "wugweb/form-status",
   "version": "1.0.0",
-  "title": "Form Status",
-  "category": "wugweb-pages",
+  "title": "Contact form_Status",
+  "category": "wugweb-components",
   "supports": {
     "html": false,
     "autoRegister": true,

@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/media-card",
   "version": "1.1.0",
-  "title": "Card · Media (image + text)",
+  "title": "Media card",
   "category": "wugweb-cards",
   "keywords": [
     "card",
@@ -83,20 +83,20 @@
   "styles": [
     {
       "name": "default",
-      "label": "Default",
+      "label": "Media card_Default",
       "isDefault": true
     },
     {
       "name": "compact",
-      "label": "Compact"
+      "label": "Media card_Compact"
     },
     {
       "name": "stacked",
-      "label": "Stacked"
+      "label": "Media card_Stacked"
     },
     {
       "name": "wide",
-      "label": "Wide (16:9 image)"
+      "label": "Media card_Wide (16:9 image)"
     }
   ],
   "render": "file:./render.php",

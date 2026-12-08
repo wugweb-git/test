@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/page-hero",
   "version": "1.1.0",
-  "title": "Page Hero",
-  "category": "wugweb-layout",
+  "title": "Hero",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "autoRegister": true,

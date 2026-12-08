@@ -3,8 +3,8 @@
   "apiVersion": 3,
   "name": "wugweb/framework-loop",
   "version": "1.4.0",
-  "title": "Framework Loop",
-  "category": "wugweb-service",
+  "title": "Framework loop",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "align": [

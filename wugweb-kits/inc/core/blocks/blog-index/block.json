@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/blog-index",
   "version": "3.0.0",
-  "title": "Blog Index",
-  "category": "wugweb-blog-work",
+  "title": "Blog_Index",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "autoRegister": true,

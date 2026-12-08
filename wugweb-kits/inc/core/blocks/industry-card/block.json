@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/industry-card",
   "version": "1.4.0",
-  "title": "Card · Industry",
+  "title": "Industry card",
   "category": "wugweb-cards",
   "keywords": [
     "card",
@@ -78,7 +78,7 @@
   "styles": [
     {
       "name": "default",
-      "label": "Default",
+      "label": "Industry card_Default",
       "isDefault": true
     }
   ],

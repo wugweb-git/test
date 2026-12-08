@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/subscription-page",
   "version": "3.0.0",
-  "title": "Subscription Page",
-  "category": "wugweb-pages",
+  "title": "Subscription page",
+  "category": "wugweb-unused",
   "supports": {
     "html": false,
     "autoRegister": true,

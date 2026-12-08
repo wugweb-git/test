@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/work-index",
   "version": "3.0.0",
-  "title": "Work Index",
-  "category": "wugweb-blog-work",
+  "title": "Portfolio_Index",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "autoRegister": true,

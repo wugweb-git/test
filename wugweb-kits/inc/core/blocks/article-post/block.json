@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/article-post",
   "version": "3.0.0",
-  "title": "Article Post",
-  "category": "wugweb-blog-work",
+  "title": "Article",
+  "category": "wugweb-page-parts",
   "supports": {
     "html": false,
     "autoRegister": true,

@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/reviews-page",
   "version": "3.0.0",
-  "title": "Reviews Page",
-  "category": "wugweb-pages",
+  "title": "Reviews",
+  "category": "wugweb-page-parts",
   "supports": {
     "html": false,
     "autoRegister": true,
