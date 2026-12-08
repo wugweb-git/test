@@ -16,6 +16,7 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 - Brand page rebuilt to the wugweb.com Brand & Strategy page, section for section: hero copy, About counters, statement card, the nine services (names, lines and clips from wugweb.com; three clips and posters added to the media library, 3937 to 3942), work, trust band, Why us bento, approach (five steps and intro line), tools, the ten wugweb.com FAQs, partners, industries, recent thoughts, closing band. The framework loop and the 306% stats row are off the page. Backup ~/wugweb-test-backups/brand-21-20261208-pre-prodsync.html.
 - wugweb.com's last FAQ answer is cut off on the live site ("We spearhead brand activation,"); ours reads "We spearhead brand activation." until the owner gives the full line.
 - cta-band ids: a second band on a page gets `global-final-cta-2`, so two bands no longer clash.
+- Framer canvas "All Clients" (project Wugweb, node cxgDlE0s1): its 62 media files are in the test media library for use in other bentos. 56 are new, titled "Framer canvas NN" (attachments up to 4000); 6 were already there (3929, 3930, 3932 to 3935). The canvas also uses about_7.mp4, which is already on R2 as about-7.mp4.
 
 ## 8 Dec 2026: About page synced to wugweb.com (done on test, checked)
 - Hero to counters space (About, Services): one rule in stat-card/style.css; the hero keeps gap-12 (gap-8 on mobile) below it, the counters add no padding or rule.
