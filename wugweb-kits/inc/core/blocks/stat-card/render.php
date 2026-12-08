@@ -18,4 +18,13 @@ if ($is_value) {
   return;
 }
 $m = null; preg_match('/^(\d[\d,.]*)(.*)$/', $n, $m);
+// Counter card (styles dark and inverse; About counters): label and index on top, the number, then the line and the
+// plus icon (assets/icons, wugweb_icon_use). Inverse is the light card on the dark page.
+if (preg_match('/is-style-(dark|inverse)/', $cls)) {
+  $idx = trim((string) ($attributes['index'] ?? ''));
+  $num = $m ? '<span class="stat-num" data-count-to="' . esc_attr(str_replace(',', '', $m[1])) . '">' . esc_html($m[1]) . '</span><span class="stat-suffix">' . esc_html($m[2]) . '</span>' : '<span class="stat-num is-blank">' . esc_html($n) . '</span>';
+  $plus = function_exists('wugweb_icon_use') ? '<span class="stat-plus" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">' . wugweb_icon_use('plus') . '</svg></span>' : '';
+  echo '<div ' . get_block_wrapper_attributes(array('class' => 'stat-card-wrap is-counter', 'data-reveal' => '')) . '><div class="stat-top"><p class="stat-label">' . esc_html($label) . '</p>' . ($idx !== '' ? '<span class="stat-index" aria-hidden="true">' . esc_html($idx) . '</span>' : '') . '</div><span class="stat-n">' . $num . '</span><div class="stat-bottom">' . ($copy !== '' ? '<p class="stat-copy">' . esc_html($copy) . '</p>' : '<span></span>') . $plus . '</div></div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts; wrapper escaped by core
+  return;
+}
  // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?><div <?php echo get_block_wrapper_attributes(array('class' => 'stat-card-wrap', 'data-reveal' => '')); ?>><span class="stat-n"><?php if ($m): ?><span class="stat-num" data-count-to="<?php echo esc_attr(str_replace(',', '', $m[1])); ?>"><?php echo esc_html($m[1]); ?></span><span class="stat-suffix"><?php echo esc_html($m[2]); ?></span><?php else: ?><span class="stat-num is-blank"><?php echo esc_html($n); ?></span><?php endif; ?></span><p class="stat-label"><?php echo esc_html($label); ?></p><?php if ($copy !== ''): ?><p class="stat-copy"><?php echo esc_html($copy); ?></p><?php endif; ?></div>

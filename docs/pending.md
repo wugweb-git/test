@@ -15,6 +15,9 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 - Reviews band: wugweb.com shows template ratings ("4.98/5 from 500+ reviews", "Another Review Site", "Best Startup in Year"). Not copied: the band names Clutch, DesignRush and GoodFirms and links to each profile. Owner: give real ratings if you want numbers there.
 - Counters stay on real data (years, published case studies, industries, clients). wugweb.com shows "Client Retention Rate 45%", which has no source here.
 - Partnership picture: imported from the wugweb.com page as media 3922; it shows two people meeting, not the team. Swap it for a real team photo if there is one.
+- Counters: the About cards are now the Card · Stat block (stat-card) with the counter layout and a new Inverse style (third card), plus icon from assets/icons; About's own stat card CSS removed. Saved pattern Stats Counter (dark) updated to match.
+- Culture: title, line and the eight values only (picture removed). New saved patterns: About · Culture reigns supreme, About · Engage visitors (reviews band), Partners logo marquee.
+- RankWeb CSS trimming (plugin speed pipeline) dropped a rule that sat after a multi-line comment (.culture-grid li). Fixed here by moving the comment; the same can hit other blocks. Worth a look in the plugin.
 
 ## 8 Dec 2026: five issues and dashboard items (done on test, checked)
 

@@ -4,19 +4,9 @@
   .culture-head h2 { font-size: var(--t-h3); }
   .culture-head p { margin-top: var(--gap-5); max-width: 60ch; color: var(--fg-muted); }
   .culture-visual { width: min(var(--culture-visual), 100%); aspect-ratio: 1/1.1; object-fit: cover; border-radius: var(--radius-md); border: var(--stroke-thin) solid var(--line); }
-  .culture-grid { list-style: none; margin: var(--gap-12) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-3); }
-  /* Light surface on a dark-theme site: --fg-muted (#bababa) measured 1.76:1
-     against this #F4F4F4 background. Same --color-ash pairing used elsewhere
-     for light tiles. */
-  .culture-grid li {
-    background: var(--neutral-1);
-    border: var(--stroke-thin) solid var(--line);
-    border-radius: var(--radius-sm);
-    padding: var(--gap-3) var(--gap-6);
-    font-family: var(--font-body);
-    font-size: var(--fluid-label);
-    color: color-mix(in srgb, var(--color-ash) 82%, transparent);
-    transition: border-color var(--duration-normal) ease, color var(--duration-normal) ease;  }
+  .culture-grid { list-style: none; margin: var(--gap-8) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-3); }
+  /* Culture values: light pills. On the light surface use --color-ash (--fg-muted measured 1.76:1 against #F4F4F4). */
+  .culture-grid li { background: var(--neutral-1); border: var(--stroke-thin) solid var(--line); border-radius: var(--radius-sm); padding: var(--gap-3) var(--gap-6); font-family: var(--font-body); font-size: var(--fluid-label); color: color-mix(in srgb, var(--color-ash) 82%, transparent); transition: border-color var(--duration-normal) ease, color var(--duration-normal) ease; }
   .culture-grid li:hover { border-color: var(--line-strong); color: var(--fg); }
 
   .reviews {  }
@@ -40,48 +30,29 @@
 
 .wp-block-wugweb-about-section.stats,.wp-block-wugweb-about-section.values{padding-block:var(--space-section-xl);border-top:var(--stroke-thin) solid var(--line)}
 .stats ul,.values-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-6)}
+@media (min-width:1024px){.stats ul{gap:var(--gap-8)}}
 .values-list{margin-top:var(--gap-12)}
 @media (min-width:768px){.stats ul,.values-list{grid-template-columns:repeat(4,1fr)}}
 .stats li,.values-list li{list-style:none}
-.stat-card,.value-card{position:relative;z-index:var(--layer-base);height:100%;background:color-mix(in srgb,var(--neutral-8) 55%,transparent);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg);padding:var(--gap-6);transition:border-color var(--duration-normal) var(--easing-smooth),background-color var(--duration-normal) var(--easing-smooth),box-shadow var(--duration-normal) var(--easing-smooth),filter var(--duration-normal) var(--easing-smooth)}
-.stat-card{display:flex;flex-direction:column}
-.stats ul:hover .stat-card,.values-list:hover .value-card{filter:brightness(.7)}
-.stats ul:hover .stat-card:hover,.values-list:hover .value-card:hover{filter:none}
-.stat-card:hover,.value-card:hover{border-color:color-mix(in srgb,var(--neutral-0) 22%,transparent);background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--shadow-md);z-index:var(--layer-card)}
-.stat-n{display:flex;align-items:baseline;gap:.02em;font-family:var(--font-body);font-size:var(--fluid-h1);font-weight:var(--font-weight-bold);line-height:1;letter-spacing:-.03em;color:var(--fg);font-variant-numeric:tabular-nums}
-.stat-suffix{color:var(--fg-muted);font-size:var(--fluid-h3);font-weight:var(--font-weight-semibold)}
-.stat-num.is-blank{color:var(--fg-subtle)}
-.stats .stat-label{margin-top:var(--gap-4);padding-top:var(--gap-4);border-top:var(--stroke-thin) solid color-mix(in srgb,var(--line) 80%,transparent);color:var(--fg);font-size:var(--fluid-body-md);font-weight:var(--font-weight-semibold)}
-.stats .stat-copy{margin-top:var(--gap-2);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--core-line-height-relaxed)}
+.value-card{position:relative;z-index:var(--layer-base);height:100%;background:color-mix(in srgb,var(--neutral-8) 55%,transparent);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg);padding:var(--gap-6);transition:border-color var(--duration-normal) var(--easing-smooth),background-color var(--duration-normal) var(--easing-smooth),box-shadow var(--duration-normal) var(--easing-smooth),filter var(--duration-normal) var(--easing-smooth)}
+.values-list:hover .value-card{filter:brightness(.7)}
+.values-list:hover .value-card:hover{filter:none}
+.value-card:hover{border-color:color-mix(in srgb,var(--neutral-0) 22%,transparent);background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--shadow-md);z-index:var(--layer-card)}
 .values-lede{margin-top:var(--gap-5);max-width:60ch;font-size:var(--fluid-body-lg);line-height:var(--lh-xl,1.6);color:var(--fg-muted)}
 .value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:.06em}
 .value-card h3{font-size:var(--fluid-h4);font-weight:var(--font-weight-semibold);color:var(--fg)}
 .value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--core-line-height-relaxed)}
 /* wugweb.com About look: stat cards with label and 01–04 on top, big light number, short line at the bottom; slow light flip on hover. */
-.stat-card{justify-content:space-between;gap:var(--gap-6);min-height:16rem;transition-duration:var(--duration-ms-700)}
-.stat-top{display:flex;justify-content:space-between;align-items:baseline;gap:var(--gap-3)}
-.stats .stat-label{margin:0;padding:0;border:0;color:var(--fg);font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);line-height:1.3}
-.stat-index,.value-n{color:var(--fg-muted);font-size:var(--fluid-label);font-variant-numeric:tabular-nums;letter-spacing:0}
-.stat-n{font-size:var(--fluid-display);font-weight:var(--font-weight-regular);letter-spacing:-.02em}
-.stat-suffix{color:inherit;font-size:1em;font-weight:inherit}
-.stats .stat-copy{margin:0;max-width:24ch;font-size:var(--fluid-body-md)}
+.value-n{color:var(--fg-muted);font-size:var(--fluid-label);font-variant-numeric:tabular-nums;letter-spacing:0}
 /* Value cards: index top right, title and line at the bottom of a tall card. */
 .value-card{display:flex;flex-direction:column;justify-content:flex-end;min-height:20rem;transition-duration:var(--duration-ms-700)}
 .value-n{position:absolute;top:var(--gap-6);right:var(--gap-6);margin:0}
 .value-card p{font-size:var(--fluid-body-md)}
 @media (hover:hover){
-  .stats ul:hover .stat-card:hover,.values-list:hover .value-card:hover{background:var(--neutral-1);border-color:var(--neutral-1)}
-  .stat-card:hover :is(.stat-label,.stat-n,.stat-suffix,.stat-copy,.stat-index),.value-card:hover :is(h3,p,.value-n){color:var(--neutral-9)}
+  .values-list:hover .value-card:hover{background:var(--neutral-1);border-color:var(--neutral-1)}
+  .value-card:hover :is(h3,p,.value-n){color:var(--neutral-9)}
 }
-@media (prefers-reduced-motion:reduce){.stat-card,.value-card{transition:none}}
-/* Counter cards as on wugweb.com About (owner, 8 Dec 2026): softer number, a round plus mark beside the short line. */
-.stat-n{color:var(--color-grey)}
-.stat-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--gap-3)}
-.stat-plus{position:relative;flex:0 0 auto;inline-size:var(--gap-6);block-size:var(--gap-6);border-radius:var(--radius-full);background:color-mix(in srgb,var(--neutral-1) 80%,transparent)}
-.stat-plus::before,.stat-plus::after{content:'';position:absolute;inset:50% auto auto 50%;inline-size:50%;block-size:var(--stroke-thin);background:var(--neutral-9);translate:-50% -50%}
-.stat-plus::after{rotate:90deg}
-@media (hover:hover) and (pointer:fine){.stat-card:hover .stat-n{color:var(--neutral-9)}.stat-card .stat-plus{transition:rotate var(--duration-ms-700) var(--appear-ease)}.stat-card:hover .stat-plus{rotate:90deg;background:color-mix(in srgb,var(--neutral-9) 12%,transparent)}}
-@media (prefers-reduced-motion:reduce){.stat-card .stat-plus{transition:none}}
+@media (prefers-reduced-motion:reduce){.value-card{transition:none}}
 /* Reviews band (wugweb.com About layout): heading on the left, the review platforms on the right, on the elevated surface. */
 .reviews-band{display:grid;gap:var(--gap-8);align-items:center;padding:var(--space-page-lg);border-radius:var(--radius-lg);background:var(--color-surface-elevated)}
 .reviews-band h2{margin:0;font-size:var(--t-h3);max-width:20ch;color:var(--fg)}

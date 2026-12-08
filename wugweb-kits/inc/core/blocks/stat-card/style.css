@@ -24,3 +24,24 @@
 .value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:.06em}
 .value-card h3{font-size:var(--fluid-h4);font-weight:var(--font-weight-semibold);color:var(--fg);margin:0}
 .value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--core-line-height-relaxed)}
+
+/* Counter card (styles dark and inverse; About counters, layout as on wugweb.com About, values from the theme tokens):
+   label and index on top, the number, the line and the plus icon at the bottom. Inverse: the light card. */
+.stat-card-wrap.is-counter{position:relative;z-index:var(--layer-base);display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-6);height:100%;min-height:14rem;padding:var(--gap-6);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg);background:var(--neutral-8);color:var(--color-grey);transition:background-color var(--duration-ms-700) var(--easing-smooth),border-color var(--duration-ms-700) var(--easing-smooth),color var(--duration-ms-700) var(--easing-smooth)}
+.stat-card-wrap.is-counter .stat-top,.stat-card-wrap.is-counter .stat-bottom{display:flex;justify-content:space-between;gap:var(--gap-3)}
+.stat-card-wrap.is-counter .stat-top{align-items:baseline}
+.stat-card-wrap.is-counter .stat-bottom{align-items:flex-end}
+.stat-card-wrap.is-counter .stat-label{margin:0;padding:0;border:0;color:inherit;font-size:var(--fluid-body-lg);font-weight:var(--font-weight-medium);line-height:var(--lh-snug)}
+.stat-card-wrap.is-counter .stat-index{color:inherit;font-size:var(--fluid-body-md);font-variant-numeric:tabular-nums}
+.stat-card-wrap.is-counter .stat-n{display:flex;align-items:baseline;margin:0;color:inherit;font-size:var(--fluid-h1);font-weight:var(--font-weight-regular);line-height:var(--lh-tight);letter-spacing:-.02em}
+.stat-card-wrap.is-counter .stat-suffix{color:inherit;font-size:1em;font-weight:inherit}
+.stat-card-wrap.is-counter .stat-copy{margin:0;max-width:24ch;color:inherit;font-size:var(--fluid-body-md);line-height:var(--lh-body)}
+.stat-card-wrap.is-counter .stat-plus{display:grid;place-items:center;flex:0 0 auto;inline-size:var(--gap-6);block-size:var(--gap-6);border-radius:var(--radius-full);background:var(--neutral-1);color:var(--neutral-9);transition:rotate var(--duration-ms-700) var(--easing-smooth)}
+.stat-card-wrap.is-counter .stat-plus svg{inline-size:var(--gap-4);block-size:var(--gap-4)}
+.stat-card-wrap.is-style-inverse{background:var(--neutral-1);border-color:var(--neutral-1);color:var(--neutral-9)}
+.stat-card-wrap.is-style-inverse .stat-plus{background:var(--neutral-9);color:var(--neutral-1)}
+@media (hover:hover) and (pointer:fine){
+  .stat-card-wrap.is-counter:hover .stat-plus{rotate:90deg}
+  .stat-card-wrap.is-style-dark:hover{border-color:color-mix(in srgb,var(--neutral-0) 22%,transparent);color:var(--neutral-1)}
+}
+@media (prefers-reduced-motion:reduce){.stat-card-wrap.is-counter,.stat-card-wrap.is-counter .stat-plus{transition:none}}
