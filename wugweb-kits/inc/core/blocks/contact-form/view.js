@@ -35,6 +35,14 @@
     panel.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     return true;
   }
+  /* Offline or a stalled connection is not our failure: keep the form and the answers, say what happened, and let the
+     visitor send again (installed app included; the service worker never handles this POST). */
+  var note = null;
+  function notice(msg) {
+    if (!note) { note = document.createElement('div'); note.className = 'form-alert'; note.setAttribute('role', 'alert'); note.tabIndex = -1; note.appendChild(document.createElement('p')); f.parentNode.insertBefore(note, f); }
+    note.firstChild.textContent = msg; note.hidden = false; note.focus();
+  }
+  window.addEventListener('online', function () { if (note && !note.hidden) { note.firstChild.textContent = M.online || ''; } });
   function lead() {
     /* Lead event: once, after a real send (GTM sends it to GA4 as generate_lead). No personal data: pillars, budget, timeline. */
     var pick = function (n) { var x = f.querySelector('input[name="' + n + '"]:checked'); return x ? x.value : ''; };
@@ -53,9 +61,12 @@
     if (!window.fetch || !window.FormData || !panels.success) return; /* plain post: the server redirects */
     e.preventDefault();
     busy(true);
+    if (navigator.onLine === false) { busy(false); notice(M.offline); return; }
+    if (note) note.hidden = true;
     var data = new FormData(f); data.append('wg_inline', '1');
-    fetch(f.getAttribute('action'), { /* not f.action: the hidden input named action shadows it */ method: 'POST', body: data, credentials: 'same-origin', headers: { 'Accept': 'application/json' } })
-      .then(function (res) { return res.json(); })
+    var ctl = window.AbortController ? new AbortController() : null, timer = ctl ? setTimeout(function () { ctl.abort(); }, 25000) : 0;
+    fetch(f.getAttribute('action'), { /* not f.action: the hidden input named action shadows it */ method: 'POST', body: data, credentials: 'same-origin', headers: { 'Accept': 'application/json' }, signal: ctl ? ctl.signal : undefined })
+      .then(function (res) { clearTimeout(timer); return res.json(); })
       .then(function (j) {
         var s = j && j.state;
         if (s === 'success') { lead(); result('success'); return; }
@@ -65,9 +76,14 @@
           if (firstBad) firstBad.focus();
           return;
         }
-        if (s === 'rate') { busy(false); var a = document.createElement('div'); a.className = 'form-alert'; a.setAttribute('role', 'alert'); a.tabIndex = -1; a.innerHTML = '<p></p>'; a.firstChild.textContent = M.rate; f.parentNode.insertBefore(a, f); a.focus(); return; }
+        if (s === 'rate') { busy(false); notice(M.rate); return; }
         result('error');
       })
-      .catch(function () { result('error'); });
+      .catch(function (err) {
+        clearTimeout(timer);
+        if (navigator.onLine === false) { busy(false); notice(M.offline); return; }
+        if (err && (err.name === 'AbortError' || err.name === 'TypeError')) { busy(false); notice(M.timeout); return; } /* no answer: unknown, not our failure */
+        result('error');
+      });
   });
 })();
