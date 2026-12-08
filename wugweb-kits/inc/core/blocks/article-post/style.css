@@ -1,6 +1,5 @@
-/* Layout: one grid, areas and columns from the --article-* sm/md/lg tokens
-     (global.css). A post without a cover never splits. */
-  .post-layout {
+.post-layout{ /* Layout: one grid, areas and columns from the --article-* sm/md/lg tokens
+     (global.css). A post without a cover never splits. */ 
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "hero" "body";
@@ -25,8 +24,7 @@
     .post-layout:not(.has-cover) .post-hero, .post-layout:not(.has-cover) .post-body { max-width: 720px; }
   }
 
-  /* Hero */
-  .post-hero h1 { color: var(--fg); overflow-wrap: break-word; }
+  .post-hero h1{ /* Hero */  color: var(--fg); overflow-wrap: break-word; }
   .article-tags { list-style: none; margin: var(--gap-6) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-2); }
   .article-meta { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap-4) var(--gap-8); margin: var(--gap-10) 0 0; border-top: var(--stroke-thin) solid var(--line); padding-top: var(--gap-6); }
   @media (min-width: 768px) { .article-meta { grid-template-columns: repeat(5, max-content); } }
@@ -36,9 +34,8 @@
   .meta-author { display: flex; align-items: center; gap: var(--gap-2); }
   .meta-avatar { width: 24px; height: 24px; object-fit: cover; flex-shrink: 0; }
 
-  /* Cover: under the title at sm/md (4:3, then 16:9); at lg a sticky panel
-     the height of the viewport below the header, beside the reading column. */
-  .post-cover {
+  .post-cover{ /* Cover: under the title at sm/md (4:3, then 16:9); at lg a sticky panel
+     the height of the viewport below the header, beside the reading column. */ 
     grid-area: cover;
     margin: 0;
     position: var(--article-cover-position);
@@ -63,8 +60,7 @@
   .author-role { font-size: var(--t-sm); color: var(--fg-muted); }
 
 
-  /* ── TOC: light marginalia, not a boxed component ── */
-  .article-toc { margin-bottom: var(--gap-9); }
+  .article-toc{ /* ── TOC: light marginalia, not a boxed component ── */  margin-bottom: var(--gap-9); }
   .toc-title { font-family: var(--font-body); font-size: var(--t-micro); text-transform: uppercase; letter-spacing: .06em; color: var(--fg-muted); margin-bottom: var(--gap-3); display: block; }
   .article-toc ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--gap-1); }
   .toc-item a { color: var(--fg-muted); text-decoration: none; font-size: var(--fluid-body-sm); line-height: var(--core-line-height-normal); padding: var(--gap-1) 0 var(--gap-1) var(--gap-3); border-left: var(--stroke-thin) solid var(--line); transition: color 0.2s ease, border-color 0.2s ease; display: block; }
@@ -95,11 +91,10 @@
   .pn-title { color: var(--fg); font-weight: var(--font-weight-medium); font-size: var(--fluid-body-md); line-height: var(--core-line-height-normal); }
   .pn-placeholder { visibility: hidden; }
 
-  /* Related — own sections at the 1200 content width. */
-  .related-head { display: flex; justify-content: space-between; align-items: center; gap: var(--gap-4); margin-bottom: var(--gap-6); }
+  .related-head{ /* Related — own sections at the 1200 content width. */  display: flex; justify-content: space-between; align-items: center; gap: var(--gap-4); margin-bottom: var(--gap-6); }
   .related-head h2 { font-size: var(--t-h3); margin: 0; color: var(--fg); }
   .related-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--grid-gap); grid-template-columns: 1fr; }
-  /* Posts: PostCard's own contract, 1 (row cards) / 2 at md / 3 at lg. */
+  /* Posts: PostCard’s own contract, 1 (row cards) / 2 at md / 3 at lg. */
   @media (min-width: 1200px) { .related-grid.is-posts { grid-template-columns: repeat(3, 1fr); } }
   .related-grid.is-posts > li { display: flex; min-width: 0; }
   .related-grid.is-posts > li > .post-card { flex: 1; }
@@ -125,8 +120,7 @@
     transition: width var(--duration-instant) linear;    pointer-events: none;
   }
 
-/* Body copy = PortableTextRenderer typography on core blocks */
-.wugweb-article-post .post-body :is(.wp-block-paragraph,.wp-block-heading,.wp-block-list,.wp-block-quote,.wp-block-image):not(:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){margin-block:0}
+.wugweb-article-post .post-body :is(.wp-block-paragraph,.wp-block-heading,.wp-block-list,.wp-block-quote,.wp-block-image):not(:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){ /* Body copy = PortableTextRenderer typography on core blocks */ margin-block:0}
 .wugweb-article-post .post-body :is(.wp-block-paragraph,.wp-block-heading,.wp-block-list,.wp-block-quote,.wp-block-image):not(:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *)+*{margin-top:var(--gap-6)}
 .wugweb-article-post .post-body .wp-block-paragraph{max-width:72ch}
 .wugweb-article-post .post-body .wp-block-heading:not(.is-style-tilted-stack,.is-style-counter,.is-style-chip,.is-style-spread,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){color:var(--color-text-primary);font-weight:var(--font-weight-semibold,600);letter-spacing:-.015em;margin-top:var(--gap-8);scroll-margin-top:6rem;max-width:72ch}
@@ -134,8 +128,7 @@
 .wugweb-article-post .post-body .wp-block-paragraph:not(:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *) a,.wugweb-article-post .post-body .wp-block-list:not(.is-style-tilted-stack,.is-style-counter,.is-style-chip,.is-style-spread,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *) a{color:var(--color-accent-primary);text-decoration:underline;text-underline-offset:3px}
 
 
-/* ── Blog detail (timeleft-style reference, our tokens) ── */
-.wugweb-article-post .post-layout,.wugweb-article-post .post-layout.has-cover{display:block}
+.wugweb-article-post .post-layout,.wugweb-article-post .post-layout.has-cover{ /* ── Blog detail (timeleft-style reference, our tokens) ── */ display:block}
 .wugweb-article-post .post-hero{max-width:860px;margin-inline:auto;text-align:left}
 .article-crumbs{display:flex;align-items:center;gap:var(--gap-2);font-size:var(--t-sm);color:var(--fg-muted);margin-bottom:var(--gap-6)}
 .article-crumbs a{color:var(--fg-muted);text-decoration:none}.article-crumbs a:hover{color:var(--fg)}
@@ -172,8 +165,7 @@
 .share-link{background:none;cursor:pointer;padding:0;font:inherit}
 .share-link.is-copied{border-color:var(--accent);color:var(--fg)}
 
-/* Reading column */
-.wugweb-article-post .article-body{max-width:616px;margin-inline:auto}
+.wugweb-article-post .article-body{ /* Reading column */ max-width:616px;margin-inline:auto}
 .wugweb-article-post .post-body{max-width:680px;margin-inline:auto;padding-inline:0}
 .wugweb-article-post .article-body p,.wugweb-article-post .post-body .wp-block-paragraph{max-width:none}
 .wugweb-article-post .article-body :is(h2,h2.wp-block-heading){max-width:none}
@@ -186,8 +178,7 @@
 .article-summary{background:var(--color-surface-elevated);border-radius:var(--radius-xl);padding:var(--gap-6);margin:0 0 var(--gap-8)}
 .article-summary h2{margin-top:0!important}
 .article-summary li a{text-decoration:underline}
-.table-scroll{overflow-x:auto;margin:var(--gap-6) 0;-webkit-overflow-scrolling:touch} /* tables: assets/css/content-blocks.css */
-.article-faq{margin-top:var(--gap-10)}
+.table-scroll{overflow-x:auto;margin:var(--gap-6) 0;-webkit-overflow-scrolling:touch} .article-faq{ /* tables: assets/css/content-blocks.css */ margin-top:var(--gap-10)}
 .article-faq>h2{margin-top:0!important}
 .faq-item{border-bottom:var(--stroke-thin) solid var(--line)}
 .faq-item summary{cursor:pointer;list-style:none;padding:var(--gap-4) 0;font-size:18px;font-weight:500;color:var(--fg);display:flex;justify-content:space-between;gap:var(--gap-4)}
@@ -214,28 +205,23 @@
   .wugweb-article-post .post-body{padding-inline:0}
 }
 
-/* Old split-layout grid areas must not leak into the new grid. */
-.wugweb-article-post :is(.post-hero,.post-cover,.post-body){grid-area:auto}
+.wugweb-article-post :is(.post-hero,.post-cover,.post-body){ /* Old split-layout grid areas must not leak into the new grid. */ grid-area:auto}
 
-/* Bigger banner: full content width, like the case-study hero. */
-.wugweb-article-post .post-hero{max-width:none}
+.wugweb-article-post .post-hero{ /* Bigger banner: full content width, like the case-study hero. */ max-width:none}
 .wugweb-article-post .post-cover{max-width:none;border-radius:var(--radius-2xl)}
 .wugweb-article-post .post-cover img{aspect-ratio:16/9}
 @media (min-width:1200px){.wugweb-article-post .post-cover img{aspect-ratio:21/9}}
 
-/* Byline: black shaped pills (author, updated, read time). */
-.article-byline{gap:var(--gap-3)}
+.article-byline{ /* Byline: black shaped pills (author, updated, read time). */ gap:var(--gap-3)}
 .article-byline .byline-pill{display:inline-flex;align-items:center;gap:var(--gap-2);min-height:40px;padding:0 var(--gap-4);background:var(--neutral-10);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-sm);color:var(--fg);font-size:var(--t-sm);line-height:1}
 .article-byline .meta-author{padding-left:var(--gap-1);font-weight:var(--font-weight-medium)}
 .article-byline .meta-avatar{width:32px;height:32px;background:var(--neutral-10);object-fit:cover}
 .article-byline .byline-dot{display:none}
 
-/* Old no-cover 720 cap must not narrow the header or body of the new layout. */
-.wugweb-article-post .post-layout:not(.has-cover) .post-hero{max-width:none;margin-inline:0}
+.wugweb-article-post .post-layout:not(.has-cover) .post-hero{ /* Old no-cover 720 cap must not narrow the header or body of the new layout. */ max-width:none;margin-inline:0}
 .wugweb-article-post .post-layout:not(.has-cover) .post-body{max-width:680px;margin-inline:auto}
 
-/* Byline as two cards: author (photo, name, role) and date (calendar, date, categories, read time). */
-.wugweb-article-post .article-byline{display:grid;grid-template-columns:1fr;gap:var(--gap-3);margin-top:var(--gap-6);max-width:760px}
+.wugweb-article-post .article-byline{ /* Byline as two cards: author (photo, name, role) and date (calendar, date, categories, read time). */ display:grid;grid-template-columns:1fr;gap:var(--gap-3);margin-top:var(--gap-6);max-width:760px}
 @media (min-width:768px){.wugweb-article-post .article-byline{grid-template-columns:1fr 1fr;align-items:stretch}}
 .byline-card{display:flex;align-items:center;gap:var(--gap-5);background:var(--color-surface-elevated);border-radius:var(--radius-md);padding:var(--gap-2);min-height:72px}
 .byline-date{padding:var(--gap-4) var(--gap-5)}
@@ -246,18 +232,14 @@
 .byline-main{font-size:var(--fluid-body-lg);font-weight:var(--font-weight-semibold);color:var(--fg);line-height:1.3}
 .byline-sub{font-size:var(--fluid-body-md);color:var(--fg-muted);line-height:1.4;margin-top:var(--gap-1)!important}
 
-/* One H1 system: same scale tokens and treatment as .page-title (uat: --article-title-size = display below 1200, h1 from 1200). */
-
-/* Meta row: spans the cover width, two equal cards, texts start on the same line. */
-.wugweb-article-post .article-byline{max-width:none}
+.wugweb-article-post .article-byline{ /* One H1 system: same scale tokens and treatment as .page-title (uat: --article-title-size = display below 1200, h1 from 1200). */  /* Meta row: spans the cover width, two equal cards, texts start on the same line. */ max-width:none}
 .byline-date{padding:var(--gap-2)}
 .byline-icon{width:94px;height:94px;padding:31px;box-sizing:border-box;flex:0 0 94px}
 .byline-card{min-height:110px}
 .byline-text{align-self:center}
 .byline-sub:empty{display:none}
 
-/* Left-align everything to the cover's left edge: rail, reading column, author, newsletter, prev/next. */
-.wugweb-article-post .post-grid{justify-content:start}
+.wugweb-article-post .post-grid{ /* Left-align everything to the cover’s left edge: rail, reading column, author, newsletter, prev/next. */ justify-content:start}
 .wugweb-article-post .post-layout .post-body,
 .wugweb-article-post .post-layout:not(.has-cover) .post-body{margin-inline:0}
 .wugweb-article-post .article-body,
@@ -265,16 +247,14 @@
 .wugweb-article-post .article-newsletter{text-align:left}
 .wugweb-article-post .article-newsletter h2,.wugweb-article-post .nl-form{margin-inline:0}
 
-/* Compact meta cards: 72px tall, 56px photo/icon, 15px text. */
-.byline-card{min-height:72px;gap:var(--gap-4);padding:var(--gap-2)}
+.byline-card{ /* Compact meta cards: 72px tall, 56px photo/icon, 15px text. */ min-height:72px;gap:var(--gap-4);padding:var(--gap-2)}
 .byline-card .meta-avatar{width:56px;height:56px}
 .byline-icon{width:56px;height:56px;padding:12px;flex:0 0 56px}
 .byline-main{font-size:15px;line-height:1.3}
 .byline-sub{font-size:13px;line-height:1.35;margin-top:2px!important}
 .wugweb-article-post .article-byline{max-width:620px}
 
-/* Slim meta row: smaller than the title and lede; one line per card. */
-.wugweb-article-post .article-byline{display:flex;flex-wrap:wrap;gap:var(--gap-2);max-width:none;margin-top:var(--gap-5)}
+.wugweb-article-post .article-byline{ /* Slim meta row: smaller than the title and lede; one line per card. */ display:flex;flex-wrap:wrap;gap:var(--gap-2);max-width:none;margin-top:var(--gap-5)}
 .byline-card{min-height:0;width:auto;padding:6px 14px 6px 6px;gap:var(--gap-3);border-radius:var(--radius-sm)}
 .byline-card .meta-avatar{width:32px;height:32px;}
 .byline-date{padding:6px 14px}
@@ -284,8 +264,7 @@
 .byline-sub{font-size:13px;line-height:1.3;margin-top:0!important}
 .byline-date .byline-sub::before{content:"\00b7";margin-right:var(--gap-2);color:var(--fg-muted)}
 
-/* Reading column 720 (text fills it), tighter gap to the sidebar. */
-.wugweb-article-post .post-body,.wugweb-article-post .post-layout .post-body,.wugweb-article-post .post-layout:not(.has-cover) .post-body{max-width:720px}
+.wugweb-article-post .post-body,.wugweb-article-post .post-layout .post-body,.wugweb-article-post .post-layout:not(.has-cover) .post-body{ /* Reading column 720 (text fills it), tighter gap to the sidebar. */ max-width:720px}
 .wugweb-article-post .article-body,
 .wugweb-article-post :is(.article-author,.article-newsletter,.article-prevnext,.article-share-newsletter){max-width:720px}
 @media (min-width:1200px){.wugweb-article-post .post-grid{grid-template-columns:230px minmax(0,720px);column-gap:var(--gap-8)}}
@@ -295,20 +274,19 @@
 
 .byline-main,.byline-sub{font-size:var(--fluid-body-sm)}
 
-/* === Article type scale. Values live in theme.json settings.custom.article (Site Editor source); fallbacks match. === */
-.wugweb-article-post{--article-body-size:var(--wp--custom--article--body-size,16px);--article-body-lh:var(--wp--custom--article--line-height,1.7);--article-lede-size:var(--wp--custom--article--lede-size,17px);--article-h1-size:var(--wp--custom--article--title-size,32px)}
+.wugweb-article-post{ /* === Article type scale. Values live in theme.json settings.custom.article (Site Editor source); fallbacks match. === */ --article-body-size:var(--wp--custom--article--body-size,16px);--article-body-lh:var(--wp--custom--article--line-height,1.7);--article-lede-size:var(--wp--custom--article--lede-size,17px);--article-h1-size:var(--wp--custom--article--title-size,32px)}
 @media (min-width:768px){.wugweb-article-post{--article-body-size:var(--wp--custom--article--body-size-wide,17px);--article-lede-size:var(--wp--custom--article--lede-size-wide,18px);--article-h1-size:var(--wp--custom--article--title-size-mid,40px)}}
 @media (min-width:1200px){.wugweb-article-post{--article-h1-size:var(--wp--custom--article--title-size-wide,48px)}}
 .wugweb-article-post .post-hero h1{font-size:var(--article-h1-size);line-height:1.2;letter-spacing:normal;text-wrap:wrap}
 .wugweb-article-post .article-intro{font-size:var(--article-lede-size);line-height:1.5}
 .wugweb-article-post .article-body{display:flex;flex-direction:column;gap:var(--gap-6);color:var(--color-text-secondary);line-height:var(--article-body-lh);font-size:var(--article-body-size)}
 .wugweb-article-post .article-body p:not(.is-style-counter,.is-style-chip,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *),
-.wugweb-article-post .post-body .wp-block-paragraph:not(.is-style-counter,.is-style-chip,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){margin:0;color:var(--color-text-primary);font-size:var(--article-body-size);line-height:var(--article-body-lh)}
+.wugweb-article-post .post-body .wp-block-paragraph:not(.is-style-counter,.is-style-chip,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){margin:0;color:var(--color-text-secondary);font-size:var(--article-body-size);line-height:var(--article-body-lh)} /* paragraph colour from Styles (neutral-3), owner 8 Dec 2026 */
 .wugweb-article-post .article-body :is(h2,h3,h4,h2.wp-block-heading,h3.wp-block-heading,h4.wp-block-heading):not(.is-style-counter,.is-style-spread,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){color:var(--color-text-primary);font-weight:var(--font-weight-semibold,600);letter-spacing:-.015em;margin:var(--gap-8) 0 0;scroll-margin-top:6rem}
 .wugweb-article-post .article-body :is(h2,h2.wp-block-heading):not(.is-style-counter,.is-style-spread,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){font-size:var(--fluid-h2);line-height:1.25;border-top:var(--stroke-thin) solid var(--color-border-subtle);padding-top:var(--gap-8)}
 .wugweb-article-post .article-body :is(h3,h3.wp-block-heading):not(.is-style-counter,.is-style-spread,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){font-size:var(--fluid-h3);line-height:1.3}
 .wugweb-article-post .article-body :is(h4,h4.wp-block-heading):not(.is-style-counter,.is-style-spread,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){font-size:var(--fluid-h4);line-height:1.4}
-.wugweb-article-post .article-body :is(ul,ol,.wp-block-list):not(.is-style-tilted-stack,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){margin:0;padding-left:var(--p-6);display:flex;flex-direction:column;gap:.625rem;color:var(--color-text-primary);font-size:var(--article-body-size);line-height:var(--article-body-lh)}
+.wugweb-article-post .article-body :is(ul,ol,.wp-block-list):not(.is-style-tilted-stack,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){margin:0;padding-left:var(--p-6);display:flex;flex-direction:column;gap:.625rem;color:var(--color-text-secondary);font-size:var(--article-body-size);line-height:var(--article-body-lh)}
 .wugweb-article-post .article-body li:not(.is-style-tilted-stack *){margin:0;line-height:var(--article-body-lh)}
 .wugweb-article-post .article-body blockquote:not(.is-style-statement,.is-style-testimonial){margin:var(--gap-6) 0;padding:var(--gap-4) var(--gap-6);border-left:var(--stroke-medium) solid var(--color-accent-primary);background:color-mix(in srgb,var(--color-accent-primary) 3%,transparent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-style:italic;color:var(--color-text-primary);font-size:var(--fluid-body-lg);line-height:var(--lh-body)}
 .wugweb-article-post .article-body a:not(.wp-element-button,.wp-block-button__link,:is(.is-style-link-card,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-tilted-stack,.is-style-glass,.is-style-tile) a){color:var(--color-accent-primary);text-decoration:underline;text-underline-offset:3px}
@@ -316,16 +294,13 @@
 .wugweb-article-post .article-body code{font-family:var(--font-body);background:rgba(255,255,255,.07);color:var(--color-accent-primary);padding:.15em .45em;border-radius:var(--radius-xs);font-size:var(--fluid-body-sm);border:var(--stroke-thin) solid rgba(255,255,255,.08)}
 .wugweb-article-post .article-body :is(figure,.wp-block-image){margin:var(--gap-8) 0}
 .wugweb-article-post .article-body :is(figure,.wp-block-image) img{border-radius:var(--radius-md)}
-/* lede colour */
-.wugweb-article-post .article-intro{color:var(--color-text-secondary)}
+.wugweb-article-post .article-intro{ /* lede colour */ color:var(--color-text-secondary)}
 .article-faq>h2,.article-summary h2{margin-top:0}
 
-/* Radii from tokens, matching uat: cover/banner radius-xl (20), newsletter input radius-sm (8). */
-.wugweb-article-post .post-cover{border-radius:var(--radius-xl)}
+.wugweb-article-post .post-cover{ /* Radii from tokens, matching uat: cover/banner radius-xl (20), newsletter input radius-sm (8). */ border-radius:var(--radius-xl)}
 .wugweb-article-post .article-newsletter .nl-input{border-radius:var(--radius-sm)}
 
-/* Meta row: separate slim pills (author, date, read time, category/tags). */
-.wugweb-article-post .article-byline{display:flex;flex-wrap:wrap;gap:var(--gap-2);max-width:none}
+.wugweb-article-post .article-byline{ /* Meta row: separate slim pills (author, date, read time, category/tags). */ display:flex;flex-wrap:wrap;gap:var(--gap-2);max-width:none}
 .article-byline .byline-card{display:inline-flex;align-items:center;gap:var(--gap-2);min-height:36px;width:auto;padding:4px 14px;border-radius:var(--radius-sm);background:var(--color-surface-elevated);color:var(--fg);font-size:var(--fluid-body-sm);line-height:1.2;text-decoration:none}
 .article-byline .byline-author{padding:4px 14px 4px 4px}
 .article-byline .byline-author .meta-avatar{width:28px;height:28px;}
@@ -334,15 +309,13 @@
 .article-byline a.byline-tag:hover{color:var(--fg)}
 .article-byline span.byline-tag{border:var(--stroke-thin) solid var(--line-strong);background:transparent;color:var(--fg-muted)}
 
-/* Linked pills: hover / focus-visible, larger hit area without larger pills. */
-.article-byline a.byline-card{position:relative;transition:background var(--duration-fast,.2s) var(--easing-out,ease-out),color var(--duration-fast,.2s) var(--easing-out,ease-out),border-color var(--duration-fast,.2s) var(--easing-out,ease-out)}
+.article-byline a.byline-card{ /* Linked pills: hover / focus-visible, larger hit area without larger pills. */ position:relative;transition:background var(--duration-fast,.2s) var(--easing-out,ease-out),color var(--duration-fast,.2s) var(--easing-out,ease-out),border-color var(--duration-fast,.2s) var(--easing-out,ease-out)}
 .article-byline a.byline-card::after{content:"";position:absolute;inset:-4px}
 .article-byline a.byline-card:hover{background:color-mix(in srgb,var(--neutral-0) 10%,var(--color-surface-elevated));color:var(--color-text-primary);border-color:var(--line-strong)}
 .article-byline a.byline-card:hover .byline-icon{color:var(--color-text-primary)}
 .article-byline a.byline-card:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
 
-/* Meta: under the lede below 1200, first item of the sticky rail at 1200+ (never both). */
-.article-byline.is-rail{display:none}
+.article-byline.is-rail{ /* Meta: under the lede below 1200, first item of the sticky rail at 1200+ (never both). */ display:none}
 @media (min-width:1200px){
   .article-byline.is-hero{display:none}
   .article-byline.is-rail{display:flex;flex-direction:column;align-items:flex-start;gap:var(--gap-2);margin:0 0 var(--gap-2)}
@@ -359,8 +332,7 @@
   .post-rail .rail-share .share-label{font-family:var(--font-body);font-size:var(--fluid-body-lg);font-weight:var(--font-weight-medium);text-transform:none;letter-spacing:0;color:var(--fg-muted)}
 }
 
-/* Newsletter lives in the rail (promo card removed). */
-.post-rail .rail-newsletter{order:3}
+.post-rail .rail-newsletter{ /* Newsletter lives in the rail (promo card removed). */ order:3}
 .rail-newsletter .article-newsletter{margin:0;padding:var(--gap-5);text-align:left;background:var(--color-surface-elevated);border-radius:var(--radius-lg);max-width:none}
 .rail-newsletter .article-newsletter .eyebrow{display:none}
 .rail-newsletter .article-newsletter h2,.rail-newsletter .article-newsletter h3{font-size:var(--fluid-body-lg);font-weight:var(--font-weight-semibold);line-height:var(--core-line-height-normal);margin:0;max-width:none}
@@ -384,8 +356,7 @@
   .article-byline.is-rail a.byline-author:hover{background:transparent;color:var(--color-accent-primary)}
 }
 
-/* Meta = author + date only, plain rows (Webflow-light). Rail-to-body gap 96px (Webflow is ~11% of its container; ours = 2 x gap-12). */
-.article-byline .byline-author,.article-byline .byline-date{background:transparent;border:0;border-radius:0;padding:0;min-height:0;gap:var(--gap-3)}
+.article-byline .byline-author,.article-byline .byline-date{ /* Meta = author + date only, plain rows (Webflow-light). Rail-to-body gap 96px (Webflow is ~11% of its container; ours = 2 x gap-12). */ background:transparent;border:0;border-radius:0;padding:0;min-height:0;gap:var(--gap-3)}
 .article-byline .byline-author .meta-avatar{width:40px;height:40px}
 .article-byline .byline-date{font-size:var(--fluid-body-sm);color:var(--fg-muted)}
 .article-byline.is-hero{gap:var(--gap-3) var(--gap-8);align-items:center}
@@ -396,8 +367,7 @@
   .article-byline.is-rail .byline-author{margin-bottom:0}
 }
 
-/* Next-article panel: kicker + wide media-card; previous is a quiet text link. */
-.wugweb-article-post .article-prevnext{display:block;margin-top:var(--gap-10);max-width:720px;margin-inline:0}
+.wugweb-article-post .article-prevnext{ /* Next-article panel: kicker + wide media-card; previous is a quiet text link. */ display:block;margin-top:var(--gap-10);max-width:720px;margin-inline:0}
 .pn-kicker{margin:0 0 var(--gap-3);font-size:var(--fluid-label);color:var(--fg-muted);text-transform:uppercase;letter-spacing:var(--tracking-label)}
 .wugweb-article-post .article-prevnext .media-card{border-radius:var(--radius-lg)}
 .pn-prev-link{display:inline-block;margin-top:var(--gap-4);font-size:var(--fluid-body-sm);color:var(--fg-muted);text-decoration:none}
@@ -409,9 +379,8 @@
   .wugweb-article-post .post-grid{grid-template-columns:300px minmax(0,720px);column-gap:calc(var(--gap-10) * 2)}
 }
 
-/* Author + date = one card, same box as the contents panel (radius-lg, 1px line, gap-5 padding, full column/rail width). */
 .wugweb-article-post .article-byline.is-hero,
-.wugweb-article-post .article-byline.is-rail{display:flex;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:var(--gap-3);padding:var(--gap-5);margin:var(--gap-6) 0 0;background:var(--color-surface-elevated);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg);max-width:none;width:100%;box-sizing:border-box}
+.wugweb-article-post .article-byline.is-rail{ /* Author + date = one card, same box as the contents panel (radius-lg, 1px line, gap-5 padding, full column/rail width). */ display:flex;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:var(--gap-3);padding:var(--gap-5);margin:var(--gap-6) 0 0;background:var(--color-surface-elevated);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg);max-width:none;width:100%;box-sizing:border-box}
 .wugweb-article-post .article-byline.is-hero .byline-author,.wugweb-article-post .article-byline.is-hero .byline-date,
 .wugweb-article-post .article-byline.is-rail .byline-author,.wugweb-article-post .article-byline.is-rail .byline-date{flex:0 0 auto;margin:0;width:100%}
 .wugweb-article-post .article-byline .byline-author .meta-avatar{width:44px;height:44px}
@@ -421,10 +390,7 @@
 }
 @media (max-width:1199.98px){.wugweb-article-post .article-byline.is-rail{display:none}}
 
-/* Focus ring + shared chip style live in wugweb-blocks.css */
-
-/* Chips (breadcrumb category, extra categories, foot tags), one shape. */
-.wugweb-article-post .tag-chip{display:inline-flex;align-items:center;min-height:32px;padding:0 var(--gap-3);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-sm);background:transparent;color:var(--fg);font-size:var(--t-sm);line-height:1;text-decoration:none;transition:background var(--duration-fast,.2s) var(--easing-out,ease-out),border-color var(--duration-fast,.2s) var(--easing-out,ease-out)}
+.wugweb-article-post .tag-chip{ /* Focus ring + shared chip style live in wugweb-blocks.css */  /* Chips (breadcrumb category, extra categories, foot tags), one shape. */ display:inline-flex;align-items:center;min-height:32px;padding:0 var(--gap-3);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-sm);background:transparent;color:var(--fg);font-size:var(--t-sm);line-height:1;text-decoration:none;transition:background var(--duration-fast,.2s) var(--easing-out,ease-out),border-color var(--duration-fast,.2s) var(--easing-out,ease-out)}
 .wugweb-article-post a.tag-chip:hover{background:var(--color-surface-elevated);border-color:var(--fg-muted)}
 .wugweb-article-post a.tag-chip:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
 @media (pointer:coarse){.wugweb-article-post a.tag-chip{min-height:44px}}
@@ -434,18 +400,13 @@
 .wugweb-article-post .article-cats,.wugweb-article-post .article-tags ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--gap-2)}
 .wugweb-article-post .article-cats{margin-top:var(--gap-4)}
 
-/* Read time sits in the date card. */
-.wugweb-article-post .byline-read{display:inline-flex;align-items:center;gap:var(--gap-2);color:var(--fg-muted)}
+.wugweb-article-post .byline-read{ /* Read time sits in the date card. */ display:inline-flex;align-items:center;gap:var(--gap-2);color:var(--fg-muted)}
 .wugweb-article-post .article-byline .byline-dot{display:inline}
 
-/* Tags at the foot of the article. */
-.wugweb-article-post .article-tags{display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3);margin-top:var(--gap-8);padding-top:var(--gap-6);border-top:var(--stroke-thin) solid var(--line);max-width:720px}
+.wugweb-article-post .article-tags{ /* Tags at the foot of the article. */ display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3);margin-top:var(--gap-8);padding-top:var(--gap-6);border-top:var(--stroke-thin) solid var(--line);max-width:720px}
 .wugweb-article-post .tags-label{font-size:var(--t-sm);color:var(--fg-muted)}
 
-/* Get summary on: ChatGPT / Perplexity / Claude. */
-
-/* Code blocks: dark card, scrolls sideways, copy button (view.js wraps each pre). */
-.wugweb-article-post .article-body pre:not(.is-style-terminal){margin:0;padding:var(--gap-5);background:var(--color-surface-elevated);color:var(--fg);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-md);overflow-x:auto;font-size:var(--t-sm);line-height:1.6;tab-size:2;white-space:pre}
+.wugweb-article-post .article-body pre:not(.is-style-terminal){ /* Get summary on: ChatGPT / Perplexity / Claude. */  /* Code blocks: dark card, scrolls sideways, copy button (view.js wraps each pre). */ margin:0;padding:var(--gap-5);background:var(--color-surface-elevated);color:var(--fg);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-md);overflow-x:auto;font-size:var(--t-sm);line-height:1.6;tab-size:2;white-space:pre}
 .wugweb-article-post .article-body pre code{background:none;border:0;padding:0;color:inherit;font-size:inherit}
 .wugweb-article-post .article-body .code-wrap{position:relative}
 .wugweb-article-post .article-body .code-wrap pre{padding-right:calc(var(--gap-5) + 64px)}
@@ -471,16 +432,13 @@
 .rail-share .share-native{flex:1 0 100%;justify-content:center}
 .rail-share .share-link{width:38px;height:38px;border-radius:var(--radius-md)}
 
-/* Hero and body as two blocks (part "hero" / "body"): together they space exactly like the single block. */
-.wugweb-article-post.is-part-hero .post-layout.wrap{padding-bottom:0}
+.wugweb-article-post.is-part-hero .post-layout.wrap{ /* Hero and body as two blocks (part ”hero” / ”body”): together they space exactly like the single block. */ padding-bottom:0}
 .wugweb-article-post.is-part-body .post-layout.wrap{padding-top:0}
 
-/* More part: next and previous articles in their own section below the article */
-.post-more { padding-block: 0 var(--space-section-md); }
+.post-more{ /* More part: next and previous articles in their own section below the article */  padding-block: 0 var(--space-section-md); }
 .post-more .article-prevnext { margin-top: 0; }
 
-/* Resources style for blog template 2: each list in the article becomes a set of resource cards */
-.is-style-resources .article-body > :is(ul, ol) { list-style: none; margin-inline: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap-4); }
+.is-style-resources .article-body > :is(ul, ol){ /* Resources style for blog template 2: each list in the article becomes a set of resource cards */  list-style: none; margin-inline: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap-4); }
 .is-style-resources .article-body > :is(ul, ol) > li { margin: 0; padding: var(--gap-6); background: var(--color-surface-elevated); border: var(--stroke-thin) solid var(--line); border-radius: var(--radius-lg); font-size: var(--fluid-body-md); line-height: var(--core-line-height-normal); color: var(--fg-muted); }
 .is-style-resources .article-body > :is(ul, ol) > li > :is(a, strong):first-child { display: block; margin-block-end: var(--gap-2); font-size: var(--fluid-h5); font-weight: var(--font-weight-semibold); line-height: var(--core-line-height-snug); color: var(--fg); }
 .is-style-resources .article-body > :is(ul, ol) > li > a:first-child:hover { text-decoration: underline; text-underline-offset: .2em; }
@@ -489,4 +447,82 @@
 /* --breakpoint-md */
 @media (min-width: 768px) {
   .is-style-resources .article-body > :is(ul, ol) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.wugweb-article-post .article-crumbs a{ /* Article top (owner, 8 Dec 2026, reference animation-addons.com blog post) */  /* Breadcrumb: a gap between the back mark and "Blog" (the link is flex, so the space collapsed). */ gap:var(--gap-1)}
+.wugweb-article-post:not(.is-part-body) section.post-layout{ /* The article starts higher: breadcrumb 48px under the header, not 96. */ padding-top:var(--wp--preset--spacing--s-sm)!important}
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail){ /* Author card holds the author only, no wider than the sidebar (300px). Date and read time sit outside it, plain, below. */ gap:var(--gap-3);padding:0;background:transparent;border:0;border-radius:0}
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-author{width:100%;max-width:300px;box-sizing:border-box;padding:var(--gap-4);background:var(--color-surface-elevated);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg)}
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-date{padding:0 var(--gap-1)}
+@media (min-width:1200px){.wugweb-article-post .article-byline.is-rail{padding:0 0 var(--gap-5);border-bottom:var(--stroke-thin) solid var(--line)}}
+.wugweb-article-post.is-part-hero section.post-layout{ /* Hero and body parts meet with no section gap: the global section rule (padding-block !important) was adding 96 + 96px between the cover and the text (owner, 8 Dec 2026). */ padding-bottom:0!important}
+.wugweb-article-post.is-part-body section.post-layout{padding-top:var(--gap-10)!important}
+.pn-prev-link{ /* Previous link: a space after the arrow, no underline on hover. */ display:inline-flex;align-items:center;gap:var(--gap-2)}
+.pn-prev-link:hover{text-decoration:none}
+.pn-prev-link > span[aria-hidden]{transition:transform var(--duration-fast) var(--easing-out)}
+.pn-prev-link:hover > span[aria-hidden]{transform:translateX(-3px)}
+
+/* Phones: no "In this article" box (owner, 8 Dec 2026). */
+@media (max-width:767.98px){.wugweb-article-post .article-toc{display:none}}
+/* Author card compact: smaller photo and padding (owner, 8 Dec 2026). */
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-author{padding:var(--gap-2) var(--gap-3) var(--gap-2) var(--gap-2);gap:var(--gap-3)}
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-author .meta-avatar{width:36px;height:36px}
+
+/* In this article: scrollable list inside a clip mask, so the sidebar keeps the newsletter in view (owner, 8 Dec 2026) */
+.wugweb-article-post .article-toc ol{max-height:min(280px,36vh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-bottom:var(--gap-4);-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - var(--gap-8)),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - var(--gap-8)),transparent)}
+
+/* One meta row under the intro (owner, 8 Dec 2026): date, read time, Get summary on and Markdown together; the bylines keep the author only. */
+.wugweb-article-post .article-byline .byline-date{display:none}
+.wugweb-article-post .article-meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3) var(--gap-6);margin-top:var(--gap-5);padding-top:var(--gap-4);border-top:var(--stroke-thin) solid var(--line)}
+.wugweb-article-post .article-meta-row .byline-date{display:flex;flex-wrap:nowrap;align-items:center;gap:var(--gap-2);margin:0;padding:0;background:transparent;border:0;font-size:var(--fluid-body-sm);color:var(--fg-muted);white-space:nowrap}
+.wugweb-article-post .article-meta-row .article-ai{margin:0;padding:0;border:0;max-width:none}
+/* Author card: hugs the name (no empty space on the right), and sits at the bottom of the sidebar (owner, 8 Dec 2026). */
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-author{width:fit-content;max-width:300px}
+.wugweb-article-post .post-rail .article-byline.is-rail{order:9}
+/* Meta row stretches the full width: date and read time left, Get summary on and Markdown right (owner, 8 Dec 2026). */
+.wugweb-article-post .article-meta-row{width:100%;max-width:none;justify-content:space-between}
+.wugweb-article-post .article-meta-row .article-ai{margin-left:auto}
+
+/* Author joins the meta row, first, as in the reference: photo and name, then date and read time, then summary and Markdown (owner, 8 Dec 2026). The separate author cards go. */
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail){display:none}
+.wugweb-article-post .article-meta-row .byline-author{display:inline-flex;align-items:center;gap:var(--gap-2);width:auto;max-width:none;margin:0 var(--gap-2) 0 0;padding:0;background:transparent;border:0;border-radius:0;color:var(--fg);text-decoration:none}
+.wugweb-article-post .article-meta-row .byline-author .meta-avatar{width:28px;height:28px;border-radius:50%}
+.wugweb-article-post .article-meta-row .byline-author .wp-block-post-author-name{margin:0;font-size:var(--fluid-body-sm);font-weight:var(--font-weight-medium);color:var(--fg)}
+.wugweb-article-post .article-meta-row .byline-author .byline-sub{display:none}
+.wugweb-article-post .article-meta-row .byline-author:hover .wp-block-post-author-name{color:var(--color-accent-primary)}
+/* Meta row: a mild separator above and below, as in the reference (owner, 8 Dec 2026). */
+.wugweb-article-post .article-meta-row{padding-block:var(--gap-4);border-top:var(--stroke-thin) solid var(--color-border-subtle);border-bottom:var(--stroke-thin) solid var(--color-border-subtle)}
+/* In this article: desktop sidebar only; hidden on phones and tablets (below 1200px) (owner, 8 Dec 2026). */
+@media (max-width:1199.98px){.wugweb-article-post .article-toc{display:none}}
+/* Sidebar fits the screen (owner, 8 Dec 2026): the In this article list is clipped under the mask to the height left over, and the blocks sit closer together, so Share and the newsletter stay visible. */
+@media (min-width:1200px){
+  .wugweb-article-post .post-rail{gap:var(--gap-4)}
+  .wugweb-article-post .post-rail .article-toc ol{max-height:clamp(120px,calc(100vh - 594px),240px)}
+}
+/* Share: the one Share button only (native share sheet, or copies the link); the X, LinkedIn, Facebook, WhatsApp and copy icons are hidden (owner, 8 Dec 2026). */
+.wugweb-article-post .rail-share .share-link{display:none}
+
+/* In this article, sidebar (owner, 8 Dec 2026): the clipped list scrolls inside, the active section follows the reader, and every state uses theme colours. */
+@media (min-width:1200px){
+  .wugweb-article-post .post-rail .article-toc ol{position:relative;scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent;scroll-padding-block:var(--gap-6)}
+  .wugweb-article-post .post-rail .article-toc ol::-webkit-scrollbar{width:4px}
+  .wugweb-article-post .post-rail .article-toc ol::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:var(--radius-pill,999px)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a{position:relative;padding:var(--gap-1) var(--gap-2) var(--gap-1) var(--gap-3);border-radius:var(--radius-sm);color:var(--fg-muted);transition:color var(--duration-fast) var(--easing-out),background-color var(--duration-fast) var(--easing-out)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a::before{content:"";position:absolute;left:0;top:var(--gap-1);bottom:var(--gap-1);width:2px;border-radius:2px;background:transparent;transition:background-color var(--duration-fast) var(--easing-out)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a:hover{color:var(--fg);background:color-mix(in srgb,var(--fg) 5%,transparent)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a.is-active{color:var(--fg);font-weight:var(--font-weight-medium)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a.is-active::before{background:var(--color-accent-primary)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:-2px}
+  .wugweb-article-post .post-rail .article-toc ::selection{background:var(--selection-brand);color:var(--wp--preset--color--neutral-9)}
+}
+@media (prefers-reduced-motion:reduce){.wugweb-article-post .post-rail .article-toc .toc-item a,.wugweb-article-post .post-rail .article-toc .toc-item a::before{transition:none}}
+
+/* Meta row on phones and tablets (owner, 8 Dec 2026): the date stays beside the author, left-aligned, never pushed to the right edge; the summary group starts on its own line at the left. */
+.wugweb-article-post .article-meta-row{justify-content:flex-start}
+@media (max-width:1199.98px){.wugweb-article-post .article-meta-row .article-ai{margin-left:0;flex-basis:100%}}
+/* Phones (owner, 8 Dec 2026): date and read time first, the author on the line below, then Get summary on and Markdown. */
+@media (max-width:767.98px){
+  .wugweb-article-post .article-meta-row .byline-date{order:0;flex-basis:100%}
+  .wugweb-article-post .article-meta-row .byline-author{order:1}
+  .wugweb-article-post .article-meta-row .article-ai{order:2}
 }

@@ -293,3 +293,15 @@ Services tree audit, offline page font (`system-ui`), admin bar font, contact fo
 - One font family: Inter Tight.
 - Every FAQ uses `wugweb/faq-list`; FAQ schema comes from the theme into Rank Math's graph.
 - `acf-json`: repo and server level since 7 Dec (31 files: 27, the 2 atomic service files, the 2 Also published on groups). Deploys send it, skipping files SCF has edited more recently on the server.
+
+## Blog index toolbar (8 Dec 2026, owner)
+- Search box now uses the theme's Search block input (Styles > Blocks > Search vars: input background, border, radius, padding; icon inside; no underline). Input carries `wp-block-search__input`.
+- Responsive: @375 and @768 search on top at full width, chips in one row that scrolls sideways with a fade edge; @1200 chips wrap on the left, search on the right. No chip is clipped; no page overflow at any width.
+- Hero to filters gap 192px → 40px. The cause: `section:not(section section)` in wugweb-blocks.css forces `--section-y` with `!important`; overridden for the blog hero and blog-main only.
+- Deployed: blog-index/style.css, blog-index/render.php, page-hero/style.css (that last one also ships e4ee3ba's two lede line-heights, which had not reached the server). Backup `~/wugweb-test-backups/blog-toolbar-*.tar`. Search filtering checked ("agency" → 1 article).
+- Toolbar change above reverted the same day (owner): /blog/ back to its state before it, from `blog-toolbar-20261208-095221.tar`.
+
+## Spacing reads theme.json (8 Dec 2026, owner: "fix it")
+- `assets/css/site-shell.css`: section rhythm reads the theme.json presets `s-sm`/`s-md`/`s-lg` (48/70/96), gutters read `custom.spacePage` (16/32/48), grid gap reads `g-4`/`g-6`/`g-8` (16/24/32), `--p-*` read `--gap-*`. Same values as before; checked live at 375, 768, 1200 and 1440 on Home, Blog, About (sections 48/16, 70/32, 96/48, gap 16/24/32).
+- `blog-index/style.css`: three block rules that borrowed section spacing now use `--gap-10` (layout-shell.md: section padding is for sections only). Two of them style markup that no longer exists; the third was already overridden to `--gap-10`. No visible change.
+- Still open: 139 other uses of section spacing in 23 block stylesheets (page hero 12, case study layouts 21, and others); each needs its own value decision. Backup `~/wugweb-test-backups/spacing-presets-before-*.tar`.

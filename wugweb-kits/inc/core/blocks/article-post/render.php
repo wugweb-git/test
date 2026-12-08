@@ -93,8 +93,17 @@ $wrap = get_block_wrapper_attributes(array('class' => 'wugweb-article-post is-pa
 <?php
 $share_news = do_blocks('<!-- wp:wugweb/article-share-newsletter /-->');
 $news_html = '';
-if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $nm)) { $news_html = $nm[0]; /* stays an h2: the rail follows the h1 directly (no h1 to h3 skip) */ $share_news = str_replace($nm[0], '', $share_news); }
+if (preg_match('#<aside\b[^>]*class="article-newsletter"[^>]*>.*?</aside>#s', $share_news, $nm)) { $news_html = $nm[0]; /* stays an h2: the rail follows the h1 directly (no h1 to h3 skip) */ $share_news = str_replace($nm[0], '', $share_news); }
 ?>
+<?php ob_start(); ?>
+      <div class="rail-share" role="group" aria-label="Share this article"><div class="share-links">
+        <button type="button" class="share-native" data-share-url="<?php echo esc_url($permalink); ?>" data-share-title="<?php echo esc_attr(get_the_title($id)); ?>"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('share-2'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><span>Share</span></button>
+        <?php foreach ($share as $l) : ?><a href="<?php echo esc_url($l[1]); ?>" target="_blank" rel="noopener noreferrer" class="share-link" aria-label="<?php echo esc_attr($l[0]); ?>"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><?php echo $icons[$l[2]]; // phpcs:ignore WordPress.Security.EscapeOutput ?></svg></a><?php endforeach; ?>
+        <button type="button" class="share-link" data-copy-link="<?php echo esc_url($permalink); ?>" aria-label="Copy link"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('link'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg></button>
+      </div></div>
+<?php $share_icons_html = ob_get_clean();
+/* One share row everywhere (owner, 8 Dec 2026): below 1200px the Share & Newsletter block shows the same icons as the sidebar, not text labels. */
+$share_news = preg_replace('#<div class="article-share" role="group".*?</div></div>#s', str_replace('class="rail-share"', 'class="article-share rail-share"', $share_icons_html), $share_news, 1); ?>
 <?php ob_start(); ?>
     <div class="article-byline %CLS%">
       <?php if ($author) : ?><<?php echo $uid ? 'a href="' . esc_url(get_author_posts_url($uid)) . '"' : 'div'; ?> class="byline-card byline-author"><?php if ($photo) : ?><span class="wp-block-avatar"><img src="<?php echo esc_url($photo); ?>" alt="" class="avatar meta-avatar" width="94" height="94"></span><?php else : ?><span class="wugweb-ph meta-avatar" aria-hidden="true"></span><?php endif; ?><div class="byline-text"><p class="wp-block-post-author-name"><?php echo esc_html($author); ?></p><?php if ($role !== '') : ?><p class="byline-sub"><?php echo esc_html($role); ?></p><?php endif; ?></div></<?php echo $uid ? 'a' : 'div'; ?>><?php endif; ?>
@@ -131,7 +140,9 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
     <?php if ($excerpt) : ?><p class="article-intro" data-reveal><?php echo esc_html(wp_strip_all_tags($excerpt)); ?></p><?php endif; ?>
     <?php echo str_replace('%CLS%', 'is-hero', $byline_tpl); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>
     <?php if (count($cats) > 1) : ?><?php echo wugweb_tags_html(array_slice($cats, 1), 'chip', array('taxonomy' => 'category', 'label' => 'Categories', 'class' => 'article-cats')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside ?><?php endif; ?>
-    <?php echo wugweb_ai_summary_html($id); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+    <?php /* One meta row (owner, 8 Dec 2026): date, read time, Get summary on, Markdown. */ $date_html = preg_match('#<div class="byline-card byline-date">.*?</div>#s', $byline_tpl, $dm) ? $dm[0] : ''; ?>
+    <?php $author_html = preg_match('#<(a|div)\b[^>]*class="byline-card byline-author">.*?</p></div></\1>#s', $byline_tpl, $am) ? $am[0] : ''; ?>
+    <div class="article-meta-row"><?php echo $author_html . $date_html; echo wugweb_ai_summary_html($id); // phpcs:ignore WordPress.Security.EscapeOutput ?></div>
   </header>
   <?php if ($cover) : ?>
   <figure class="post-cover" id="article-cover" data-reveal><img src="<?php echo esc_url($cover); ?>" alt="<?php echo esc_attr(get_the_title($id)); ?>" loading="eager" fetchpriority="high" decoding="async"></figure>
@@ -146,11 +157,7 @@ if (preg_match('#<aside class="article-newsletter".*?</aside>#s', $share_news, $
         <?php foreach ($toc as $t) : if ($t['level'] !== 2) { continue; } ?><li class="toc-item"><a href="#<?php echo esc_attr($t['id']); ?>"><?php echo esc_html($t['text']); ?></a></li><?php endforeach; ?>
       </ol></details></nav>
       <?php endif; ?>
-      <div class="rail-share" role="group" aria-label="Share this article"><div class="share-links">
-        <button type="button" class="share-native" data-share-url="<?php echo esc_url($permalink); ?>" data-share-title="<?php echo esc_attr(get_the_title($id)); ?>"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('share-2'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><span>Share</span></button>
-        <?php foreach ($share as $l) : ?><a href="<?php echo esc_url($l[1]); ?>" target="_blank" rel="noopener noreferrer" class="share-link" aria-label="<?php echo esc_attr($l[0]); ?>"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><?php echo $icons[$l[2]]; // phpcs:ignore WordPress.Security.EscapeOutput ?></svg></a><?php endforeach; ?>
-        <button type="button" class="share-link" data-copy-link="<?php echo esc_url($permalink); ?>" aria-label="Copy link"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('link'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg></button>
-      </div></div>
+      <?php echo $share_icons_html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>
       <?php if ($news_html !== '') : ?><div class="rail-newsletter"><?php echo $news_html; // phpcs:ignore WordPress.Security.EscapeOutput ?></div><?php endif; ?>
     </aside>
     <div class="post-body">
