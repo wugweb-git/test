@@ -62,7 +62,8 @@
         "why",
         "about",
         "values",
-        "services"
+        "services",
+        "brand-why"
       ],
       "default": "pillar"
     },

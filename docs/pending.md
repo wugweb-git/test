@@ -8,6 +8,12 @@ Struck out lines (~~like this~~) were done or closed on 7 Dec by the cohort sess
 Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1 pending and enhancements, 2 content, 3 hygiene); one session per cohort, logs in `docs/cohorts/`.
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
+## 8 Dec 2026: Brand page and Services bento synced to wugweb.com (done on test, checked)
+
+- Brand page (21): section 2 is the wugweb.com statement card (lead line in heading weight, paragraph under it, both from the left; `p.is-lead` rule in site-shell.css). The pillar bento is replaced by `service-impact-bento` variant `brand-why`: wugweb.com copy and media (attachments 3932 to 3935), feather tags Vision, Experience, Storytelling, Evolution with 01 to 04. Backup ~/wugweb-test-backups/brand-21-20261208-pre.html.
+- Services bento: tools tile is now round logo icons (names kept for screen readers), the chat picture is square and fills the light tile's width. X and Discord logos taken from the wugweb.com tile into `assets/images/tools/`.
+- Checked at 390 and 1440: no overflow, one h1, no script errors.
+
 ## 8 Dec 2026: About page synced to wugweb.com (done on test, checked)
 - Hero to counters space (About, Services): one rule in stat-card/style.css; the hero keeps gap-12 (gap-8 on mobile) below it, the counters add no padding or rule.
 - Services (page 19) synced to wugweb.com: the About counters (about-section stats), the About video card (page-hero about, part media) with the wugweb.com Services video (media 3927) and statement, and bento variant `services` (wugweb.com Why copy, chat and stairs pictures as media 3929 and 3930, tool stack, notification card in tokens). Copy kept, spelling British and titles in sentence case. Backups: services-19-20261208-precounters.html, block-663-20261208-precounters.html.

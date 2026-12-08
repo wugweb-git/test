@@ -397,3 +397,10 @@
 .bento-note-text em{font-style:normal;font-size:var(--fluid-caption);color:var(--color-yellow)}
 .bento-note-text strong{font-weight:var(--font-weight-regular);font-size:var(--fluid-body-lg);color:var(--fg)}
 .bento-note-text small{font-size:var(--fluid-body-sm);color:var(--fg-subtle)}
+
+/* Services "Why Wugweb?" (owner, 8 Dec 2026, as on wugweb.com): the tool stack as round logo icons, names kept for screen readers only, and the light tile's picture square, filling the tile's width. */
+.bento-tile.stack-icons .bento-stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap-3);max-height:none;overflow:visible;justify-items:center}
+.bento-tile.stack-icons .bento-stack li{inline-size:calc(var(--gap-12) + var(--gap-4));block-size:calc(var(--gap-12) + var(--gap-4));padding:0;justify-content:center;border-radius:50%;background:var(--surface-2);border-color:color-mix(in srgb,var(--neutral-0) 10%,transparent)}
+.bento-tile.stack-icons .bento-stack li img{inline-size:var(--gap-8);block-size:var(--gap-8)}
+.bento-tile.stack-icons .bento-stack-name{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.bento-tile.media-square .bento-media.is-inset img{aspect-ratio:1/1;object-fit:cover;object-position:top}

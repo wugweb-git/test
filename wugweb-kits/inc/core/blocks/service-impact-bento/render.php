@@ -4,7 +4,7 @@
  * from services/[slug].astro). Data: service-data.json `bentoTitle` + `bento`.
  */
 defined('ABSPATH') || exit;
-$variant = in_array(($attributes['variant'] ?? 'pillar'), array('why', 'about', 'values', 'services'), true) ? $attributes['variant'] : 'pillar';
+$variant = in_array(($attributes['variant'] ?? 'pillar'), array('why', 'about', 'values', 'services', 'brand-why'), true) ? $attributes['variant'] : 'pillar';
 $lede = '';
 $media_image = isset($attributes['mediaImage']) ? esc_url($attributes['mediaImage']) : '';
 // Natural size of mediaImage, so the browser reserves its box before it loads.
@@ -23,6 +23,21 @@ if ($variant === 'about') {
     array('col'=>2,'span'=>'slim','kind'=>'stack','items'=>array_map(function ($n) { return array('name' => $n); }, $tools)),
     array('col'=>2,'span'=>'tall','title'=>'Growth and care after launch','body'=>'We turn attention into customers, then keep the product secure, reliable and improving long after it ships.','image'=>wugweb_r2_url('assets/site/about/about_5.webp'),'fit'=>'cover'),
   );
+} elseif ($variant === 'brand-why') {
+  // Brand "Why us?" (owner, 8 Dec 2026: the wugweb.com Framer Brand & Strategy bento, its copy, media and arrangement, on
+  // this block's tiles): the brand wheel and the CTA strip, the mockup tile and the storytelling tile, the reel and a tall
+  // picture tile. Each value carries a feather tag and its number. Media are media library copies of the Framer files.
+  $heading = 'Why us?';
+  $lede = 'In a world overflowing with noise, your brand deserves more than attention. It needs lasting relevance. As a trusted brand strategy agency, Wugweb architects powerful narratives, cultivates real connections, and builds brand experiences that grow with time.';
+  $b_m = function ($title) { $q = get_posts(array('post_type' => 'attachment', 'title' => $title, 'numberposts' => 1, 'fields' => 'ids')); return $q ? (string) wp_get_attachment_url($q[0]) : ''; };
+  $tiles = array(
+    array('col'=>0,'span'=>'tall','title'=>'Strategic brand vision','body'=>'Brands are built on clarity and creativity. As a B2B brand strategy agency, we define foundations that drive measurable business impact.','image'=>$b_m('Brand why: vision'),'fit'=>'inset','tag'=>array('feather','Vision'),'n'=>'01'),
+    array('col'=>0,'span'=>'strip','kind'=>'cta','href'=>'/contact-us/','linkLabel'=>"Let's talk"),
+    array('col'=>1,'span'=>'tall','title'=>'Holistic brand experience design','body'=>'Every touchpoint matters. Our work ensures consistent and immersive brand presence from start to scale.','image'=>$b_m('Brand why: experience'),'fit'=>'inset','tag'=>array('feather','Experience'),'n'=>'02'),
+    array('col'=>1,'span'=>'mid','title'=>'Authentic brand storytelling','body'=>'We uncover the core of your brand to craft stories that resonate, connect, and inspire loyalty.','tag'=>array('feather','Storytelling'),'n'=>'03'),
+    array('col'=>2,'span'=>'slim','kind'=>'media','video'=>$b_m('Brand why: video'),'fit'=>'cover'),
+    array('col'=>2,'span'=>'tall','title'=>'Data-driven brand evolution','body'=>'As a forward-thinking brand strategy consulting agency, we use analytics to shape decisions, optimise brand value, and evolve with purpose.','image'=>$b_m('Brand why: evolution'),'fit'=>'cover','tag'=>array('feather','Evolution'),'n'=>'04'),
+  );
 } elseif ($variant === 'services') {
   // Services "Why Wugweb?" (owner, 8 Dec 2026: the wugweb.com Services bento, its copy, media and arrangement, on this
   // block's tiles): a light tile with the chat picture and the CTA strip, two text tiles, the tool stack and a tall
@@ -32,11 +47,11 @@ if ($variant === 'about') {
   $s_img = function ($title) { $q = get_posts(array('post_type' => 'attachment', 'title' => $title, 'numberposts' => 1, 'fields' => 'ids')); return $q ? (string) wp_get_attachment_url($q[0]) : ''; };
   $tools = array('Figma', 'Notion', 'Slack', 'X', 'Zapier', 'Discord');
   $tiles = array(
-    array('col'=>0,'span'=>'tall','title'=>'Strategic brand vision','body'=>'Resonant brand foundations are architected through the synthesis of strategic insight and creative brilliance, driving measurable business growth.','tone'=>'light','image'=>$s_img('Services why: chat'),'fit'=>'inset','ph'=>$s_img('Services why: chat') === ''),
+    array('col'=>0,'span'=>'tall','title'=>'Strategic brand vision','body'=>'Resonant brand foundations are architected through the synthesis of strategic insight and creative brilliance, driving measurable business growth.','tone'=>'light','image'=>$s_img('Services why: chat'),'fit'=>'inset','mod'=>'media-square','ph'=>$s_img('Services why: chat') === ''),
     array('col'=>0,'span'=>'strip','kind'=>'cta','href'=>'/contact-us/','linkLabel'=>"Let's talk"),
     array('col'=>1,'span'=>'mid','title'=>'Data-driven brand evolution','body'=>'Data and analytics inform brand strategy, optimising brand performance and fuelling sustainable brand evolution.','align'=>'start'),
     array('col'=>1,'span'=>'tall','note'=>array('Reviewed','New','Latest design','Today, 11:50'),'title'=>'Authentic brand storytelling','body'=>"Brand's core essence is unearthed, crafting authentic narratives that forge emotional connections and inspire unwavering loyalty."),
-    array('col'=>2,'span'=>'slim','kind'=>'stack','items'=>array_map(function ($n) { return array('name' => $n); }, $tools)),
+    array('col'=>2,'span'=>'slim','kind'=>'stack','mod'=>'stack-icons','items'=>array_map(function ($n) { $f = get_theme_file_path('assets/images/tools/' . strtolower($n) . '.svg'); return array('name' => $n, 'iconPath' => is_file($f) ? get_theme_file_uri('assets/images/tools/' . strtolower($n) . '.svg') : ''); }, $tools)),
     array('col'=>2,'span'=>'tall','title'=>'Holistic brand experience design','body'=>'Cohesive brand experiences are engineered across all touchpoints, ensuring consistency, impact, and a seamless customer journey.','image'=>$s_img('Services why: stairs'),'fit'=>'cover','align'=>'start'),
   );
 } elseif ($variant === 'values') {
@@ -185,11 +200,12 @@ $wrap = get_block_wrapper_attributes($wrap_args);
         if (($t['align'] ?? '') === 'start') { $cls[] = 'align-start'; }
         if (!empty($t['headline'])) { $cls[] = 'has-headline'; }
         if ($media) { $cls[] = 'media-' . $fit; }
+        if (!empty($t['mod'])) { $cls[] = $t['mod']; }
       ?>
       <<?php echo $tag; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- tag name is a fixed a/div choice; attributes escaped ?><?php echo !empty($t['href']) ? ' href="' . esc_url($t['href']) . '"' : ''; ?> class="<?php echo esc_attr(implode(' ', $cls)); ?>">
         <?php if (!empty($t['tag']) || !empty($t['n'])) : ?>
           <span class="bento-top">
-            <?php if (!empty($t['tag'])) : ?><span class="bento-tag"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use($t['tag'][0]); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><?php echo esc_html($t['tag'][1]); ?></span><?php endif; ?>
+            <?php if (!empty($t['tag'])) : ?><span class="bento-tag"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo $t['tag'][0] === 'feather' ? '<path d="M14.086 18.412A2 2 0 0112.67 19H5v-7.672a2 2 0 01.586-1.414L11.75 3.75a6 6 0 118.49 8.49z"/><path d="M16 8 2 22"/><path d="M17.488 15H9"/>' : wugweb_icon_use($t['tag'][0]); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed markup (Lucide feather, ISC) or the sprite ?></svg><?php echo esc_html($t['tag'][1]); ?></span><?php endif; ?>
             <?php if (!empty($t['n'])) : ?><span class="bento-top-n" aria-hidden="true"><?php echo esc_html($t['n']); ?></span><?php endif; ?>
           </span>
         <?php endif; ?>
@@ -234,7 +250,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
           <?php elseif ($kind === 'stack') : ?>
             <ul class="bento-stack">
               <?php foreach (($t['items'] ?? array()) as $s) : ?>
-                <li><?php $s_icon = wugweb_tool_icon_by_name($s['name'] ?? '') ?: ($s['iconPath'] ?? ''); if (!empty($s_icon)) : ?><img src="<?php echo esc_url($s_icon); ?>" alt="" width="18" height="18" loading="lazy" /><?php endif; ?><?php echo esc_html($s['name']); ?></li>
+                <li><?php $s_icon = wugweb_tool_icon_by_name($s['name'] ?? '') ?: ($s['iconPath'] ?? ''); if (!empty($s_icon)) : ?><img src="<?php echo esc_url($s_icon); ?>" alt="" width="18" height="18" loading="lazy" /><?php endif; ?><span class="bento-stack-name"><?php echo esc_html($s['name']); ?></span></li>
               <?php endforeach; ?>
             </ul>
           <?php elseif ($kind === 'cta') : ?>

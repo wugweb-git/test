@@ -1001,6 +1001,10 @@ header.wp-block-template-part{position:sticky;top:calc(-1 * var(--ann-h, 0px));z
 :is(.is-style-service-body > .wp-block-group,.service-stat,.service-tools-cat):hover{border-color:color-mix(in srgb,var(--neutral-0) 22%,transparent)}
 /* Body panel */
 .is-style-service-body p{max-width:75ch;margin-inline:auto;text-align:center;font-size:var(--t-l);line-height:var(--lh-l);color:var(--fg-muted)}
+/* Service body with a lead line (Brand page, owner 8 Dec 2026, from the wugweb.com Framer service page): the lead in heading weight, the line under it, both from the left. */
+.is-style-service-body .wp-block-group:has(> p.is-lead) p{max-width:none;margin-inline:0;text-align:left}
+.is-style-service-body p.is-lead{font-size:var(--t-h3);line-height:var(--lh-h3);font-weight:var(--font-weight-semibold);color:var(--fg)}
+.is-style-service-body p.is-lead + p{margin-block-start:var(--gap-6)}
 /* Stats */
 .is-style-service-stats .service-stats-grid{display:grid;gap:var(--gap-6);grid-template-columns:1fr}
 @media (min-width:768px){.is-style-service-stats .service-stats-grid{grid-template-columns:repeat(3,1fr)}}
