@@ -8,6 +8,14 @@ Struck out lines (~~like this~~) were done or closed on 7 Dec by the cohort sess
 Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1 pending and enhancements, 2 content, 3 hygiene); one session per cohort, logs in `docs/cohorts/`.
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
+## 8 Dec 2026: About page synced to wugweb.com (done on test, checked)
+- Order now as on wugweb.com: title, counters, video with statement, values, culture, Booking new partnerships, team, reviews band, partners logo marquee, FAQ, impact bento. Page 18 backup: ~/wugweb-test-backups/about-18-20261208-pre.html; theme files: about-20261208-pre.tgz.
+- Theme blocks only: page-hero gains part (intro, media); counters gain the plus mark and the grey number token; inline-cta gains a picture and an h2 section mode; marquee gains a logos mode (two rows of the shared logo card, opposite directions, edge fade, pause button, still under reduced motion).
+- Video statement: light type on a dark wash with the Wugweb logo, word by word; the old difference blend made it dark on light frames.
+- Reviews band: wugweb.com shows template ratings ("4.98/5 from 500+ reviews", "Another Review Site", "Best Startup in Year"). Not copied: the band names Clutch, DesignRush and GoodFirms and links to each profile. Owner: give real ratings if you want numbers there.
+- Counters stay on real data (years, published case studies, industries, clients). wugweb.com shows "Client Retention Rate 45%", which has no source here.
+- Partnership picture: imported from the wugweb.com page as media 3922; it shows two people meeting, not the team. Swap it for a real team photo if there is one.
+
 ## 8 Dec 2026: five issues and dashboard items (done on test, checked)
 
 - Cloudflare: SSL Full (strict); DNSSEC on (DS 2371, alg 13, on all .com servers, validating at 1.1.1.1, 8.8.8.8, 9.9.9.9); DMARC `p=none` with Cloudflare and dmarc-reports@ reports (first report in about 24 hours); visitor IP recorded by Fluent Forms (entry 4 on form 3, "IP test (please ignore)", left for you to delete).

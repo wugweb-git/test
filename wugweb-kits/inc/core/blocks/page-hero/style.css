@@ -135,3 +135,11 @@
 }
 /* Archive, search and taxonomy pages: the results section under the page hero (section rhythm at the bottom; the hero carries the top). */
 .archive-body{padding-bottom:var(--space-section-md)}
+/* About video (owner, 8 Dec 2026: as on wugweb.com): the Wugweb logo top left, the statement in light type on a dark wash
+   so it reads over any frame, revealed word by word. Replaces the difference blend, which turned the type dark on light frames. */
+.about-hero--media{padding-block:0}
+.about-hero-frame::after{inset:0;height:auto;background:linear-gradient(to top,color-mix(in srgb,var(--neutral-10) 72%,transparent) 0%,color-mix(in srgb,var(--neutral-10) 35%,transparent) 60%,color-mix(in srgb,var(--neutral-10) 20%,transparent) 100%)}
+.about-hero-frame .about-hero-statement{mix-blend-mode:normal;color:var(--neutral-1);z-index:var(--layer-card)}
+.about-hero-frame .about-hero-statement.is-sub{color:color-mix(in srgb,var(--neutral-1) 78%,transparent);opacity:1}
+.about-hero-logo{position:absolute;top:var(--gap-6);left:var(--gap-6);z-index:var(--layer-card);width:clamp(6rem,10vw,9.3rem);height:auto}
+@media (min-width:768px){.about-hero-logo{top:var(--gap-8);left:var(--gap-8)}}

@@ -132,6 +132,15 @@
     "showGame": {
       "type": "boolean",
       "default": false
+    },
+    "part": {
+      "type": "string",
+      "enum": [
+        "all",
+        "intro",
+        "media"
+      ],
+      "default": "all"
     }
   },
   "keywords": [

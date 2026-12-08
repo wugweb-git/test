@@ -19,3 +19,10 @@
 .wugweb-article-post .article-body .wugweb-inline-cta :is(.inline-cta-title,.inline-cta-text){max-width:56ch}
 .wugweb-inline-cta .inline-cta-btn:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .wugweb-article-post .article-body .wugweb-inline-cta .inline-cta-title{color:inherit}
+/* With a picture: text and button on the left, picture on the right from 768 (template 2 breakpoint), stacked below. */
+.wugweb-inline-cta.has-media{display:grid;gap:var(--gap-6);align-items:center}
+.wugweb-inline-cta .inline-cta-body{display:flex;flex-direction:column;align-items:flex-start;gap:var(--gap-3)}
+.wugweb-inline-cta .inline-cta-media{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-md)}
+@media (min-width:768px){.wugweb-inline-cta.has-media{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap-8)}}
+/* As a page section (headingTag h2): the heading takes the section heading size, as the other About sections. */
+.wugweb-inline-cta-band .inline-cta-title{font-size:var(--t-h3);line-height:var(--lh-h3)}

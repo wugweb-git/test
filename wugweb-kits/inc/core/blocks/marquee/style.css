@@ -1,1 +1,15 @@
 .wugweb-marquee{overflow:hidden;position:relative}.wugweb-marquee__track{display:flex;gap:var(--wp--preset--spacing--50);width:max-content;margin:0;padding:0;list-style:none;animation:wugweb-marquee 28s linear infinite}.wugweb-marquee__track:hover,.wugweb-marquee:focus-within .wugweb-marquee__track,.wugweb-marquee.is-paused .wugweb-marquee__track{animation-play-state:paused}.wugweb-marquee__item{font-family:var(--wp--preset--font-family--body);font-size:var(--wp--preset--font-size--caption);letter-spacing:.04em;font-weight:400;white-space:nowrap;opacity:.7}.wugweb-marquee__toggle{min-height:44px;min-width:44px;margin-top:.5rem;padding:0 16px;border:0;border-radius:var(--radius-sm);background:var(--wp--preset--color--neutral-6);color:var(--wp--preset--color--neutral-1);font:inherit;cursor:pointer}@keyframes wugweb-marquee{to{transform:translateX(calc(-50% - 1rem))}}@media(prefers-reduced-motion:reduce){.wugweb-marquee__track{animation:none;flex-wrap:wrap;width:auto}.wugweb-marquee__item[aria-hidden]{display:none}.wugweb-marquee__toggle{display:none}}
+
+/* Logos mode: the theme's section head (as .work-head) over two rows of logo cards (client-card/style.css),
+   moving in opposite directions, faded at both edges. Paused on hover, focus or the button; still under reduced motion. */
+.wugweb-marquee.is-logos{display:grid;gap:var(--gap-6)}
+.wugweb-marquee__head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--gap-6);margin-bottom:var(--gap-6)}
+.wugweb-marquee__head h2{margin:0;font-size:var(--t-h3);max-width:22ch}
+.wugweb-marquee__rows{display:grid;gap:var(--grid-gap);overflow:hidden;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%)}
+.wugweb-marquee.is-logos .wugweb-marquee__track{gap:var(--grid-gap);animation-duration:60s}
+.wugweb-marquee.is-logos .wugweb-marquee__track.is-reverse{animation-direction:reverse}
+.wugweb-marquee.is-logos .logo-tile{flex:0 0 clamp(9rem,18vw,13rem)}
+.wugweb-marquee.is-logos .wugweb-marquee__toggle{justify-self:start;margin:0}
+.wugweb-marquee.is-logos .wugweb-marquee__track{animation-name:wugweb-marquee-logos}
+@keyframes wugweb-marquee-logos{to{transform:translateX(calc(-50% - var(--grid-gap) / 2))}}
+@media(prefers-reduced-motion:reduce){.wugweb-marquee.is-logos .wugweb-marquee__track{animation:none;flex-wrap:wrap;width:auto}.wugweb-marquee__rows{-webkit-mask-image:none;mask-image:none}.wugweb-marquee.is-logos .logo-tile[aria-hidden]{display:none}.wugweb-marquee.is-logos .wugweb-marquee__track{justify-content:flex-start}}

@@ -1,13 +1,16 @@
 {
   "apiVersion": 3,
   "name": "wugweb/marquee",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "title": "Wugweb Logo Marquee",
   "category": "wugweb-layout",
   "icon": "slides",
-  "description": "Accessible pauseable text/logo track.",
+  "description": "Accessible pauseable track: brand names, or two rows of client logo cards with a heading and a button.",
   "render": "file:./render.php",
-  "style": "file:./style.css",
+  "style": [
+    "file:./style.css",
+    "wugweb-client-card-style"
+  ],
   "viewScriptModule": "file:./view.js",
   "supports": {
     "align": [
@@ -43,7 +46,28 @@
     },
     "shadow": true
   },
-  "attributes": {},
+  "attributes": {
+    "source": {
+      "type": "string",
+      "enum": [
+        "text",
+        "logos"
+      ],
+      "default": "text"
+    },
+    "heading": {
+      "type": "string",
+      "default": "Our partners in experience innovation"
+    },
+    "buttonLabel": {
+      "type": "string",
+      "default": "Let's talk"
+    },
+    "buttonUrl": {
+      "type": "string",
+      "default": "/contact-us/"
+    }
+  },
   "textdomain": "wugweb-kits",
   "keywords": [
     "marquee",

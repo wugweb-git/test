@@ -74,3 +74,24 @@
   .stat-card:hover :is(.stat-label,.stat-n,.stat-suffix,.stat-copy,.stat-index),.value-card:hover :is(h3,p,.value-n){color:var(--neutral-9)}
 }
 @media (prefers-reduced-motion:reduce){.stat-card,.value-card{transition:none}}
+/* Counter cards as on wugweb.com About (owner, 8 Dec 2026): softer number, a round plus mark beside the short line. */
+.stat-n{color:var(--color-grey)}
+.stat-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--gap-3)}
+.stat-plus{position:relative;flex:0 0 auto;inline-size:var(--gap-6);block-size:var(--gap-6);border-radius:var(--radius-full);background:color-mix(in srgb,var(--neutral-1) 80%,transparent)}
+.stat-plus::before,.stat-plus::after{content:'';position:absolute;inset:50% auto auto 50%;inline-size:50%;block-size:var(--stroke-thin);background:var(--neutral-9);translate:-50% -50%}
+.stat-plus::after{rotate:90deg}
+@media (hover:hover) and (pointer:fine){.stat-card:hover .stat-n{color:var(--neutral-9)}.stat-card .stat-plus{transition:rotate var(--duration-ms-700) var(--appear-ease)}.stat-card:hover .stat-plus{rotate:90deg;background:color-mix(in srgb,var(--neutral-9) 12%,transparent)}}
+@media (prefers-reduced-motion:reduce){.stat-card .stat-plus{transition:none}}
+/* Reviews band (wugweb.com About layout): heading on the left, the review platforms on the right, on the elevated surface. */
+.reviews-band{display:grid;gap:var(--gap-8);align-items:center;padding:var(--space-page-lg);border-radius:var(--radius-lg);background:var(--color-surface-elevated)}
+.reviews-band h2{margin:0;font-size:var(--t-h3);max-width:20ch;color:var(--fg)}
+.reviews-platforms{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-6)}
+.reviews-platforms a{display:flex;flex-direction:column;gap:var(--gap-2);color:var(--fg);text-decoration:none}
+.reviews-platform{font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);line-height:var(--lh-tight)}
+.reviews-platform-cta{font-size:var(--fluid-body-sm);color:var(--fg-muted);text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--line-strong);transition:color var(--duration-fast) var(--easing-out)}
+.reviews-platforms a:hover .reviews-platform-cta{color:var(--fg)}
+.reviews-platforms a:focus-visible{outline:var(--focus-primary);outline-offset:var(--focus-offset)}
+.reviews-more{margin:var(--gap-6) 0 0}
+.reviews-more a{color:var(--fg-muted);font-size:var(--fluid-body-sm)}
+@media (min-width:768px){.reviews-platforms{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1024px){.reviews-band{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
