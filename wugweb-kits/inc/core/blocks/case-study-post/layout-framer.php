@@ -15,7 +15,8 @@
  *   Strategic Insights & Design Philosophy: summary, three columns of a point and an image, one wide closing video
  * The page has no visible title on the Framer site; the h1 is kept for search and screen readers only.
  * Layout shell and tokens as the theme guide (docs/layout-shell.md); entrances as on wugweb.com through data-appear
- * (headings word by word, text 40px, cards and media 80px; assets/js/wugweb-appear.js). No hover or scroll-linked motion on prod.
+ * (headings word by word, text 40px, cards and media 80px; assets/js/wugweb-appear.js). Added (owner, reference kyrik.studio):
+ * media scale with the scroll (layout-framer.js, GSAP) and a 1.05 image zoom on hover; both off under reduced motion.
  * Included from render.php ($id, $part).
  */
 defined('ABSPATH') || exit;
@@ -27,6 +28,11 @@ if (!is_array($fr) || empty($fr['secs'])) { return; }
 $fr_uri = get_theme_file_uri('inc/core/blocks/case-study-post');
 $fr_css = __DIR__ . '/layout-framer.css';
 wp_enqueue_style('wugweb-case-layout-framer', $fr_uri . '/layout-framer.css', array(), (string) (is_readable($fr_css) ? filemtime($fr_css) : '1'));
+// Media scale with the scroll (layout-framer.js), on the theme's own GSAP 3.15 and ScrollTrigger (assets/js/vendor).
+$fr_js = __DIR__ . '/layout-framer.js'; $fr_v = get_theme_file_uri('assets/js/vendor/');
+wp_enqueue_script('gsap', $fr_v . 'gsap.min.js', array(), '3.15.0', true);
+wp_enqueue_script('gsap-ScrollTrigger', $fr_v . 'ScrollTrigger.min.js', array('gsap'), '3.15.0', true);
+wp_enqueue_script('wugweb-case-layout-framer', $fr_uri . '/layout-framer.js', array('gsap', 'gsap-ScrollTrigger'), (string) (is_readable($fr_js) ? filemtime($fr_js) : '1'), true);
 
 $fr_brand = function_exists('wugweb_cs_client') ? wugweb_cs_client($id) : '';
 $fr_brand = $fr_brand !== '' ? $fr_brand : get_the_title($id);

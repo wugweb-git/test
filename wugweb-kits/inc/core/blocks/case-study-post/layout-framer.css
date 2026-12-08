@@ -1,7 +1,8 @@
 /* Case study layout "framer" (layout-framer.php): the www.wugweb.com case study page, on the theme's layout shell
    (docs/layout-shell.md): each part is a full-width section that owns the gutter (16 / 32 / 48) and the vertical
    rhythm (48 / 70 / 96); its content is capped at 1200. Breakpoints 768 and 1200, gaps --grid-gap (16 / 24 / 32).
-   Sizes, colours and radii are theme tokens; proportions (fact cards three a row, heading beside its lead over
+   Type, weights, line heights, colours, radii, spacing and timing are theme tokens, with headings and leads styled as template 2
+   (case-chapter-title: h2 size, semibold; case-chapter-lead: body-lg, secondary); proportions (fact cards three a row, heading beside its lead over
    3 of 12 columns, the 506 : 822 styles pair, the two stacked images beside a tall one, three insight columns)
    follow the Framer page measured 8 Dec 2026. Entrances: data-appear in the markup (assets/js/wugweb-appear.js). */
 .wugweb-cs-framer { color: var(--color-text-primary); }
@@ -20,22 +21,22 @@
 /* Hero: six fact cards, three a row from 1200. */
 .fr-facts { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--grid-gap); margin: 0; }
 .fr-fact { background: var(--color-surface-elevated); border-radius: var(--radius-2xl); padding: var(--space-page-xs); }
-.fr-fact dt { font-size: var(--fluid-body-md); line-height: 1.4; color: var(--color-text-primary); margin: 0 0 var(--space-page-xs); }
-.fr-fact dd { font-size: var(--fluid-body-lg); line-height: 1.5; margin: 0; color: var(--color-text-primary); }
-.fr-fact:first-child dd { font-size: var(--fluid-h4); font-weight: 600; line-height: 1.2; }
+.fr-fact dt { font-size: var(--fluid-body-md); line-height: var(--lh-body); color: var(--color-text-primary); margin: 0 0 var(--space-page-xs); }
+.fr-fact dd { font-size: var(--fluid-body-lg); line-height: var(--lh-body); margin: 0; color: var(--color-text-primary); }
+.fr-fact:first-child dd { font-size: var(--fluid-h4); font-weight: var(--font-weight-semibold); line-height: var(--lh-tight); }
 
 /* Sections: heading beside its lead (3 of 12 columns), then points and media. */
 .fr-sec { display: grid; gap: var(--grid-gap); align-content: start; }
 .fr-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--grid-gap); align-items: start; }
-.fr-sec-title { font-size: var(--fluid-h3); line-height: 1.2; font-weight: 400; margin: 0; }
-.fr-lead { font-size: var(--fluid-body-lg); line-height: 1.5; color: var(--color-text-secondary); display: grid; gap: 1em; }
+.fr-sec-title { font-size: var(--fluid-h2); line-height: var(--lh-tight); font-weight: var(--font-weight-semibold); color: var(--color-text-primary); margin: 0; overflow-wrap: break-word; }
+.fr-lead { font-size: var(--fluid-body-lg); line-height: var(--lh-l); color: var(--color-text-secondary); display: grid; gap: var(--space-page-xs); max-inline-size: 65ch; }
 .fr-lead p { margin: 0; }
 
 /* Points: one ruled panel. */
 .fr-points { --fr-cols: 1; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--fr-cols), minmax(0, 1fr)); background: var(--color-surface-elevated); border: var(--stroke-thin) solid var(--color-border-subtle); border-radius: var(--radius-2xl); overflow: hidden; }
 .fr-point { padding: var(--space-page-md) var(--space-page-sm); border-inline-start: var(--stroke-thin) solid var(--color-border-subtle); border-block-start: var(--stroke-thin) solid var(--color-border-subtle); margin: calc(-1 * var(--stroke-thin)) 0 0 calc(-1 * var(--stroke-thin)); }
-.fr-point-title { font-size: var(--fluid-body-md); line-height: 1.5; font-weight: 400; margin: 0 0 var(--space-page-sm); color: var(--color-text-primary); }
-.fr-point-text { font-size: var(--fluid-body-md); line-height: 1.5; margin: 0; color: var(--color-text-secondary); }
+.fr-point-title { font-size: var(--fluid-body-md); line-height: var(--lh-body); font-weight: var(--font-weight-semibold); margin: 0 0 var(--space-page-sm); color: var(--color-text-primary); }
+.fr-point-text { font-size: var(--fluid-body-md); line-height: var(--lh-body); margin: 0; color: var(--color-text-secondary); }
 
 /* Media. */
 .fr-media { margin: 0; overflow: hidden; background: var(--color-surface-elevated); }
@@ -72,3 +73,10 @@
   .fr-points { --fr-cols: var(--fr-cols-lg, 4) !important; }
   .fr-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* Hover: the picture zooms to 1.05 inside its frame (reference kyrik.studio). Off without a pointer or under reduced motion. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .fr-media img, .fr-media video { transition: scale var(--duration-ms-700) var(--appear-ease); }
+  .fr-media:hover img, .fr-media:hover video { scale: 1.05; }
+}
+.fr-media--full, .fr-pair, .fr-mosaic { scale: var(--fr-scale, 1); }
