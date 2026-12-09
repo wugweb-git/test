@@ -60,9 +60,7 @@
     }
   }
   .case-related--next .case-related-list { grid-template-columns: 1fr; }
-/* work grid card: pages/work/index.astro */
-
-.work-grid-section{padding-block:var(--space-section-md) var(--space-section-xl)}
+.work-grid-section{ /* work grid card: pages/work/index.astro */ padding-block:var(--space-section-md) var(--space-section-xl)}
 .work-grid-section .work-grid{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-6)}
 @media (min-width:768px){.work-grid-section .work-grid{grid-template-columns:repeat(2,1fr)}}
 .work-grid-section .work-grid video{background:var(--neutral-5)}

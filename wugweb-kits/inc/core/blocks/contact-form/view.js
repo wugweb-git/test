@@ -1,15 +1,23 @@
-/* Contact form: stamps the load time (bot check), shows clear field errors before sending, stops double sends. */
+/* Contact form: stamps the load time (bot check), checks fields before sending with the server's own rules and wording
+   (data-min, data-messages from render.php), sends in the background and shows the result in place: the Form Status
+   success or failure panel replaces the form, no page change (owner, 8 Dec 2026). Without JavaScript the form posts
+   normally and the server redirects to /thank-you/ or /contact-error/. */
 (function () {
   var f = document.querySelector('[data-contact-form]');
   if (!f) return;
   var ts = f.querySelector('[data-ts]'); if (ts) ts.value = String(Date.now());
   var alertBox = document.querySelector('[data-form-alert]'); if (alertBox) alertBox.focus();
-  var MIN = 20;
+  var MIN = parseInt(f.getAttribute('data-min'), 10) || 20;
+  var M = {}; try { M = JSON.parse(f.getAttribute('data-messages') || '{}'); } catch (e) {}
+  var card = f.closest('.form-card') || f.parentNode;
+  var panels = { success: card.querySelector('[data-cf-result="success"]'), error: card.querySelector('[data-cf-result="error"]') };
+  var btn = f.querySelector('.submit-btn'), btnLabel = btn ? btn.querySelector('span') : null, btnText = btnLabel ? btnLabel.textContent : '';
   var rules = [
-    ['cf-name', function (v) { return v.trim() ? '' : 'Enter your name.'; }],
-    ['cf-email', function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Enter a work email, like name@company.com.'; }],
-    ['cf-topic', function (v) { return v.trim().length >= MIN ? '' : 'Tell us a little more: at least ' + MIN + ' characters.'; }]
+    ['cf-name', 'missing-name', function (v) { return !!v.trim(); }],
+    ['cf-email', 'invalid-email', function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); }],
+    ['cf-topic', 'message-too-short', function (v) { return v.trim().length >= MIN; }]
   ];
+  var byProblem = { 'missing-name': 'cf-name', 'invalid-email': 'cf-email', 'message-too-short': 'cf-topic' };
   function show(el, msg) {
     var id = 'err-' + el.name, old = document.getElementById(id);
     if (old) old.remove();
@@ -17,17 +25,65 @@
     var p = document.createElement('p'); p.className = 'field-error'; p.id = id; p.textContent = msg;
     el.parentNode.appendChild(p); el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', id);
   }
-  rules.forEach(function (r) { var el = document.getElementById(r[0]); if (el) el.addEventListener('blur', function () { show(el, r[1](el.value)); }); });
+  function check(r) { var el = document.getElementById(r[0]); if (!el) return null; var ok = r[2](el.value); show(el, ok ? '' : M[r[1]]); return ok ? null : el; }
+  rules.forEach(function (r) { var el = document.getElementById(r[0]); if (el) el.addEventListener('blur', function () { check(r); }); });
+  function busy(on) { if (!btn) return; btn.disabled = on; if (btnLabel) btnLabel.textContent = on ? (M.sending || 'Sending…') : btnText; }
+  function result(state) {
+    var panel = panels[state]; if (!panel) return false;
+    f.hidden = true; panel.hidden = false;
+    var c = panel.querySelector('[data-form-result]'); if (c) c.focus({ preventScroll: true });
+    panel.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    return true;
+  }
+  /* Offline or a stalled connection is not our failure: keep the form and the answers, say what happened, and let the
+     visitor send again (installed app included; the service worker never handles this POST). */
+  var note = null;
+  function notice(msg) {
+    if (!note) { note = document.createElement('div'); note.className = 'form-alert'; note.setAttribute('role', 'alert'); note.tabIndex = -1; note.appendChild(document.createElement('p')); f.parentNode.insertBefore(note, f); }
+    note.firstChild.textContent = msg; note.hidden = false; note.focus();
+  }
+  window.addEventListener('online', function () { if (note && !note.hidden) { note.firstChild.textContent = M.online || ''; } });
+  function lead() {
+    /* Lead event: once, after a real send (GTM sends it to GA4 as generate_lead). No personal data: pillars, budget, timeline. */
+    var pick = function (n) { var x = f.querySelector('input[name="' + n + '"]:checked'); return x ? x.value : ''; };
+    var ints = Array.prototype.map.call(f.querySelectorAll('input[name="interests[]"]:checked'), function (x) { return x.value; }).join(',');
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'wugweb_lead', form_name: 'contact', lead_interests: ints, lead_budget: pick('budget'), lead_timeline: pick('timeline') });
+  }
+  if (panels.error) {
+    var retry = panels.error.querySelector('[data-form-retry]');
+    if (retry) retry.addEventListener('click', function () { panels.error.hidden = true; f.hidden = false; busy(false); var n = document.getElementById('cf-name'); if (n) n.focus(); });
+  }
   f.addEventListener('submit', function (e) {
     var first = null;
-    rules.forEach(function (r) { var el = document.getElementById(r[0]); if (!el) return; var m = r[1](el.value); show(el, m); if (m && !first) first = el; });
+    rules.forEach(function (r) { var el = check(r); if (el && !first) first = el; });
     if (first) { e.preventDefault(); first.focus(); return; }
-    /* One-time lead flag: the thank-you page pushes wugweb_lead only when this is set (no PII: pillars, budget, timeline). */
-    try {
-      var pick = function (n) { var x = f.querySelector('input[name="' + n + '"]:checked'); return x ? x.value : ''; };
-      var ints = Array.prototype.map.call(f.querySelectorAll('input[name="interests[]"]:checked'), function (x) { return x.value; }).join(',');
-      sessionStorage.setItem('wugweb_lead_pending', JSON.stringify({ interests: ints, budget: pick('budget'), timeline: pick('timeline') }));
-    } catch (err) {}
-    var b = f.querySelector('.submit-btn'); if (b) { b.disabled = true; b.querySelector('span').textContent = 'Sending…'; }
+    if (!window.fetch || !window.FormData || !panels.success) return; /* plain post: the server redirects */
+    e.preventDefault();
+    busy(true);
+    if (navigator.onLine === false) { busy(false); notice(M.offline); return; }
+    if (note) note.hidden = true;
+    var data = new FormData(f); data.append('wg_inline', '1');
+    var ctl = window.AbortController ? new AbortController() : null, timer = ctl ? setTimeout(function () { ctl.abort(); }, 25000) : 0;
+    fetch(f.getAttribute('action'), { /* not f.action: the hidden input named action shadows it */ method: 'POST', body: data, credentials: 'same-origin', headers: { 'Accept': 'application/json' }, signal: ctl ? ctl.signal : undefined })
+      .then(function (res) { clearTimeout(timer); return res.json(); })
+      .then(function (j) {
+        var s = j && j.state;
+        if (s === 'success') { lead(); result('success'); return; }
+        if (s === 'invalid') {
+          busy(false); var firstBad = null;
+          (j.problems || []).forEach(function (p) { var id = byProblem[p] || ('cf-' + p.replace(/^missing-/, '')); var el = document.getElementById(id); if (el) { show(el, M[p] || M.required); if (!firstBad) firstBad = el; } });
+          if (firstBad) firstBad.focus();
+          return;
+        }
+        if (s === 'rate') { busy(false); notice(M.rate); return; }
+        result('error');
+      })
+      .catch(function (err) {
+        clearTimeout(timer);
+        if (navigator.onLine === false) { busy(false); notice(M.offline); return; }
+        if (err && (err.name === 'AbortError' || err.name === 'TypeError')) { busy(false); notice(M.timeout); return; } /* no answer: unknown, not our failure */
+        result('error');
+      });
   });
 })();

@@ -1,13 +1,9 @@
-/* Case study card (the Portfolio card) and its grid: one sheet for /work/, the home work grid and the service pages.
-   Hover lift, image zoom, press and focus come from card-states.css. Variants (Compact, Row) are in the Portfolio card block. */
-
-/* Grid: the blog grid rule. One column, two from 768px, three from 1200px. */
-.work-grid{list-style:none;margin:0;padding:0;display:grid;gap:var(--grid-gap,var(--gap-6));grid-template-columns:minmax(0,1fr)}
+.work-grid{ /* Case study card (the Portfolio card) and its grid: one sheet for /work/, the home work grid and the service pages.
+   Hover lift, image zoom, press and focus come from card-states.css. Variants (Compact, Row) are in the Portfolio card block. */  /* Grid: the blog grid rule. One column, two from 768px, three from 1200px. */ list-style:none;margin:0;padding:0;display:grid;gap:var(--grid-gap,var(--gap-6));grid-template-columns:minmax(0,1fr)}
 @media (min-width:768px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:1200px){.work-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
-/* Card */
-.work-grid a{text-decoration:none;display:block;height:100%;position:relative;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-sm);background:var(--color-surface-elevated);transition:box-shadow var(--duration-normal) ease}
+.work-grid a{ /* Card */ text-decoration:none;display:block;height:100%;position:relative;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-sm);background:var(--color-surface-elevated);transition:box-shadow var(--duration-normal) ease}
 .work-grid a:hover{box-shadow:var(--shadow-lg)}
 .work-grid :is(img,video){width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
 .work-grid video{background:var(--neutral-5)}
@@ -17,11 +13,8 @@
 .work-category{font-family:var(--font-body);font-size:var(--t-micro);color:var(--color-accent-primary);display:inline-block;margin-top:var(--gap-3);padding:var(--gap-1) var(--gap-3);border:var(--stroke-thin) solid color-mix(in srgb,var(--color-accent-primary) 40%,transparent);border-radius:var(--radius-sm)}
 .work-grid li.hidden{display:none}
 
-/* Section head above a card grid (home and service pages): title left, button right. */
-:is(.work-head,.svc-work-head){display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--gap-6);margin-bottom:var(--gap-12)}
+:is(.work-head,.svc-work-head){ /* Section head above a card grid (home and service pages): title left, button right. */ display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--gap-6);margin-bottom:var(--gap-12)}
 :is(.work-head,.svc-work-head) h2{font-size:var(--t-h3);max-width:22ch}
-/* Disciplines on the Portfolio card are Tag_Chip (wugweb-blocks.css "Tag"); this only spaces the row under the title. */
-.work-content .wp-block-post-terms.work-category{margin-top:var(--gap-3);padding:0;border:0;font-size:inherit;color:inherit}
+.work-content .wp-block-post-terms.work-category{ /* Disciplines on the Portfolio card are Tag_Chip (wugweb-blocks.css "Tag"); this only spaces the row under the title. */ margin-top:var(--gap-3);padding:0;border:0;font-size:inherit;color:inherit}
 
-/* Tags over the thumbnail (owner, 8 Dec 2026): Tag_Blend chips, top left of the media, every Portfolio card. */
-.work-grid a > .work-card-tags{position:absolute;top:var(--gap-3);left:var(--gap-3);right:var(--gap-3);z-index:2;margin:0;pointer-events:none}
+.work-grid a > .work-card-tags{ /* Tags over the thumbnail (owner, 8 Dec 2026): Tag_Blend chips, top left of the media, every Portfolio card. */ position:absolute;top:var(--gap-3);left:var(--gap-3);right:var(--gap-3);z-index:2;margin:0;pointer-events:none}

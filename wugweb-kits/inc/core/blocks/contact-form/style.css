@@ -68,17 +68,15 @@
   color: var(--fg-muted);
 }
 
-/* Form Card */
-.form-card {
+.form-card{ /* Form Card */ 
   background: var(--surface-elevated);
   border: var(--stroke-thin) solid var(--line);
   border-radius: var(--radius-sm);
   padding: var(--gap-8);
 }
 
-/* Adapted: the source's .field-group / .submit-btn / .checkbox-optin rules,
-   applied to the Fluent Forms classes that render inside .form-card. */
-.form-card .ff-el-group { margin-bottom: var(--gap-4); }
+.form-card .ff-el-group{ /* Adapted: the source’s .field-group / .submit-btn / .checkbox-optin rules,
+   applied to the Fluent Forms classes that render inside .form-card. */  margin-bottom: var(--gap-4); }
 .form-card .ff-el-input--label label {
   font-family: var(--font-body);
   font-size: var(--fluid-label);
@@ -149,8 +147,7 @@
     .info-addresses .info-item { flex: 1; min-width: 0; }
   }
 
-/* Native enquiry form (pages/contact-us.astro) */
-.contact-v2-body{padding-block:0 var(--space-section-xl)}
+.contact-v2-body{ /* Native enquiry form (pages/contact-us.astro) */ padding-block:0 var(--space-section-xl)}
 .contact-v2-grid{display:grid;gap:var(--gap-10)}
 @media (min-width:1024px){.contact-v2-grid{grid-template-columns:1.8fr 1fr;align-items:start}}
 .contact-form-v2{display:flex;flex-direction:column;gap:var(--gap-8)}
@@ -192,7 +189,7 @@
 .hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
 .sidebar-cards{display:flex;flex-direction:column;gap:var(--gap-6)}
 .glass-panel{background:var(--surface-elevated);box-shadow:var(--shadow-sm);border-radius:var(--radius-sm);padding:var(--gap-6)}
-.card-title{font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);text-transform:uppercase;letter-spacing:.08em;margin:0 0 var(--gap-4);font-weight:var(--font-weight-semibold)}
+.card-title{font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);text-transform:uppercase;letter-spacing:.08em;margin:0 0 var(--gap-4);font-weight:400}
 .info-list,.info-addresses{display:flex;flex-direction:column;gap:var(--gap-4)}
 @media (min-width:640px){.info-addresses{flex-direction:row;gap:var(--gap-6)}.info-addresses .info-item{flex:1;min-width:0}}
 .info-item{display:flex;flex-direction:column;gap:var(--gap-1)}
@@ -209,3 +206,21 @@
 .step-num{font-family:var(--font-body);font-weight:700;color:var(--accent-warm)}
 .collab-steps strong{display:block;color:var(--fg);font-size:var(--t-body)}
 .collab-steps p{font-size:var(--t-sm);color:var(--fg-muted);margin:var(--gap-1) 0 0}
+.contact-v2-body.is-sentence .contact-v2-grid{grid-template-columns:minmax(0,1fr)}
+.is-sentence .form-card{background:var(--surface-elevated);border:var(--stroke-thin) solid var(--line-strong);border-radius:var(--radius-xl);padding:var(--gap-6)}
+.cf-sentence{display:flex;flex-direction:column;gap:var(--gap-8)}
+.cf-line{display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3) var(--gap-4);margin:0;border:0;padding:0;min-width:0;font-size:var(--fluid-body-lg);color:var(--fg-muted)}
+.cf-line>label,.cf-legend{font-size:var(--fluid-body-lg);color:var(--fg-muted);padding:0;margin:0;float:left}
+fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
+.cf-field{display:flex;flex-direction:column;gap:var(--gap-1);flex:1 1 12rem;min-width:0}
+.cf-field-wide{flex-basis:16rem}
+.cf-field-full{flex-basis:20rem}
+.wp-site-blocks .cf-sentence .cf-field :is(input,textarea){inline-size:100%;min-height:48px;padding:var(--gap-2) 0;background:transparent;border:0;border-bottom:var(--stroke-thin) solid var(--line-strong);border-radius:0;color:var(--fg);font-family:var(--font-body);font-size:var(--fluid-h4);font-weight:var(--font-weight-medium);resize:none;field-sizing:content}
+.wp-site-blocks .cf-sentence .cf-field :is(input,textarea)::placeholder{color:var(--fg-subtle)}
+.wp-site-blocks .cf-sentence .cf-field :is(input,textarea):focus-visible{outline:none;border-bottom-color:var(--color-yellow);box-shadow:0 var(--stroke-thin) 0 var(--color-yellow)}
+.wp-site-blocks .cf-sentence .cf-field [aria-invalid=true]{border-bottom-color:var(--color-feedback-error)}
+.is-sentence .radio-chip input:checked+span{background:var(--color-yellow);border-color:var(--color-yellow);color:var(--neutral-9)}
+.is-sentence .form-footer{margin-top:var(--gap-8)}
+.is-sentence .submit-btn{background:var(--color-yellow)}
+/* --breakpoint-md */ @media (min-width:768px){.is-sentence .form-card{padding:var(--gap-12)}}
+.wp-site-blocks .contact-form-v2 .field-error{ /* Error wording in the theme’s error colour: a site-wide paragraph colour outranks the single class above. */ color:var(--color-feedback-error)}

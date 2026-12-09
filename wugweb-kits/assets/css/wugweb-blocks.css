@@ -1,16 +1,13 @@
-/* Wugweb block layer — mirrors wugweb.com / uat.wugweb.com (global.css, SiteHeader, SiteFooter, buttons). */
-:root{--wugweb-line:var(--line);--wugweb-line-strong:var(--line-strong);--wugweb-surface-hover:var(--color-surface-hover);--wugweb-out:cubic-bezier(0,0,.2,1)}
+:root{ /* Wugweb block layer — mirrors wugweb.com / uat.wugweb.com (global.css, SiteHeader, SiteFooter, buttons). */ --wugweb-line:var(--line);--wugweb-line-strong:var(--line-strong);--wugweb-surface-hover:var(--color-surface-hover);--wugweb-out:cubic-bezier(0,0,.2,1)}
 
-/* WordPress kebab-cases digit slugs (h2 -> h-2); alias them so has-h2-font-size and var(--...--h2) resolve. */
-:root{--wp--preset--font-size--h1:var(--wp--preset--font-size--h-1);--wp--preset--font-size--h2:var(--wp--preset--font-size--h-2);--wp--preset--font-size--h3:var(--wp--preset--font-size--h-3);--wp--preset--font-size--h4:var(--wp--preset--font-size--h-4);--wp--preset--font-size--h5:var(--wp--preset--font-size--h-5);}
+:root{ /* WordPress kebab-cases digit slugs (h2 -> h-2); alias them so has-h2-font-size and var(--...--h2) resolve. */ --wp--preset--font-size--h1:var(--wp--preset--font-size--h-1);--wp--preset--font-size--h2:var(--wp--preset--font-size--h-2);--wp--preset--font-size--h3:var(--wp--preset--font-size--h-3);--wp--preset--font-size--h4:var(--wp--preset--font-size--h-4);--wp--preset--font-size--h5:var(--wp--preset--font-size--h-5);}
 .has-h1-font-size{font-size:var(--wp--preset--font-size--h-1)!important}
 .has-h2-font-size{font-size:var(--wp--preset--font-size--h-2)!important}
 .has-h3-font-size{font-size:var(--wp--preset--font-size--h-3)!important}
 .has-h4-font-size{font-size:var(--wp--preset--font-size--h-4)!important}
 .has-h5-font-size{font-size:var(--wp--preset--font-size--h-5)!important}
 
-/* Buttons (.btn): neutral-6 surface, 8px radius, no stroke, press scale */
-.wp-block-button__link,.wp-element-button{border:0;text-decoration:none;transition:background var(--duration-fast,200ms) var(--wugweb-out),color var(--duration-fast,200ms) var(--wugweb-out),transform 100ms var(--wugweb-out),filter var(--duration-fast,200ms) var(--wugweb-out)}
+.wp-block-button__link,.wp-element-button{ /* Buttons (.btn): neutral-6 surface, 8px radius, no stroke, press scale */ border:0;text-decoration:none;transition:background var(--duration-fast,200ms) var(--wugweb-out),color var(--duration-fast,200ms) var(--wugweb-out),transform 100ms var(--wugweb-out),filter var(--duration-fast,200ms) var(--wugweb-out)}
 .wp-block-button__link:hover,.wp-element-button:hover{background:var(--wugweb-surface-hover);color:var(--wp--preset--color--neutral-1)}
 .wp-block-button__link:active{transform:scale(.97)}
 .wp-block-button__link.has-yellow-background-color:hover{background:var(--wp--preset--color--yellow);filter:brightness(1.05);color:var(--wp--preset--color--ash)}
@@ -19,27 +16,22 @@
 .wp-block-button.is-style-outline .wp-block-button__link{background:transparent}
 a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--wp--preset--color--yellow);outline-offset:3px;border-radius:var(--radius-sm)}
 
-/* Surface card (.is-style-surface) and existing ash cards */
-.wp-block-group.is-style-surface{background:var(--surface-bg,var(--wp--preset--color--ash));border-radius:var(--surface-radius,var(--radius-lg));padding:var(--surface-pad,var(--wp--preset--spacing--40));transition:background var(--duration-normal,300ms) var(--wugweb-out)}
+.wp-block-group.is-style-surface{ /* Surface card (.is-style-surface) and existing ash cards */ background:var(--surface-bg,var(--wp--preset--color--ash));border-radius:var(--surface-radius,var(--radius-lg));padding:var(--surface-pad,var(--wp--preset--spacing--40));transition:background var(--duration-normal,300ms) var(--wugweb-out)}
 .wp-block-group.is-style-surface:hover{background:var(--surface-hover,var(--wp--preset--color--neutral-7))}
 .wp-block-post-template .wp-block-group.has-ash-background-color{transition:background var(--duration-normal,300ms) var(--wugweb-out),transform var(--duration-normal,300ms) cubic-bezier(.22,1,.36,1)}
 .wp-block-post-template .wp-block-group.has-ash-background-color:hover{background:var(--wp--preset--color--neutral-7);transform:translateY(-2px)}
 .wp-block-post-template .wp-block-post-featured-image img{aspect-ratio:16/10;object-fit:cover;border-radius:var(--radius-sm)}
 
-/* Mono eyebrow labels (design: .work-client / .intro-tags) */
-.wp-block-post-terms,.wp-block-post-date{font-family:var(--wp--preset--font-family--body);font-size:var(--wp--preset--font-size--caption);letter-spacing:var(--tracking-label);text-transform:uppercase}
+.wp-block-post-terms,.wp-block-post-date{ /* Mono eyebrow labels (design: .work-client / .intro-tags) */ font-family:var(--wp--preset--font-family--body);font-size:var(--wp--preset--font-size--caption);letter-spacing:var(--tracking-label);text-transform:uppercase}
 
-/* Details / FAQ */
-.wp-block-details summary{cursor:pointer;font-weight:600;transition:color var(--duration-fast,200ms) var(--wugweb-out)}
+.wp-block-details summary{ /* Details / FAQ */ cursor:pointer;font-weight:600;transition:color var(--duration-fast,200ms) var(--wugweb-out)}
 .wp-block-details summary:hover{color:var(--wp--preset--color--yellow)}
 .wp-block-details[open]{background:var(--wp--preset--color--ash)}
 
-/* Sections: 48 / 70 / 96 rhythm and hairline dividers */
-.wp-block-separator{border:0;border-top:1px solid var(--wugweb-line);opacity:1}
+.wp-block-separator{ /* Sections: 48 / 70 / 96 rhythm and hairline dividers */ border:0;border-top:1px solid var(--wugweb-line);opacity:1}
 main>.wp-block-group.alignwide+.wp-block-group.alignwide,.wugweb-canvas>.wp-block-group.alignwide+.wp-block-group.alignwide{margin-block-start:var(--section-y);padding-block-start:var(--section-y);border-top:1px solid var(--wugweb-line)}
 
-/* Header bar: floating inset 68px bar, neutral-7, radius 12px, nav shadow */
-.wugweb-site-header{position:relative;top:0;z-index:var(--layer-nav,40);padding:calc(var(--safe-top,0px) + var(--header-pad-block,16px)) calc(var(--safe-right,0px) + 16px) var(--header-pad-block,16px) calc(var(--safe-left,0px) + 16px);background:transparent}
+.wugweb-site-header{ /* Header bar: floating inset 68px bar, neutral-7, radius 12px, nav shadow */ position:relative;top:0;z-index:var(--layer-nav,40);padding:calc(var(--safe-top,0px) + var(--header-pad-block,16px)) calc(var(--safe-right,0px) + 16px) var(--header-pad-block,16px) calc(var(--safe-left,0px) + 16px);background:transparent}
 .wugweb-site-header .wugweb-pill-bar{max-width:1280px;margin-inline:auto;min-height:var(--nav-height,68px);padding-inline:var(--nav-bar-pad,12px);border-radius:var(--radius-md);background:var(--wp--preset--color--neutral-7);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);box-shadow:0 5px 10px rgba(0,0,0,.25);gap:var(--wp--preset--spacing--30)}
 .wugweb-site-header .wugweb-pill-bar.is-scrolled{background:rgba(43,43,43,.88);border-radius:var(--radius-md)}
 .wugweb-site-header .wp-block-site-logo img{height:var(--nav-logo-height,40px);width:auto}
@@ -49,8 +41,7 @@ main>.wp-block-group.alignwide+.wp-block-group.alignwide,.wugweb-canvas>.wp-bloc
 .wugweb-site-header .wp-block-navigation .wp-block-navigation-item__content:hover,.wugweb-site-header .wp-block-navigation .current-menu-item>.wp-block-navigation-item__content{background:var(--wugweb-surface-hover)}
 .wugweb-site-header .wp-block-navigation__submenu-container{background:var(--wp--preset--color--neutral-7);border:1px solid var(--wugweb-line-strong);border-radius:var(--radius-md);padding:8px;box-shadow:0 5px 10px rgba(0,0,0,.25)}
 .wugweb-site-header .wugweb-desktop-cta .wp-block-button__link{padding:10px 12px;font-size:1rem;font-weight:400}
-/* Mobile toggle chip: light 44px chip, black bars (Nav Bar 04X) */
-.wugweb-site-header .wp-block-navigation__responsive-container-open{width:44px;height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center;border-radius:var(--radius-sm);background:var(--wp--preset--color--neutral-3);color:var(--wp--preset--color--neutral-9)}
+.wugweb-site-header .wp-block-navigation__responsive-container-open{ /* Mobile toggle chip: light 44px chip, black bars (Nav Bar 04X) */ width:44px;height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center;border-radius:var(--radius-sm);background:var(--wp--preset--color--neutral-3);color:var(--wp--preset--color--neutral-9)}
 .wugweb-site-header .wp-block-navigation__responsive-container-open svg{fill:currentColor}
 .wp-block-navigation__responsive-container.is-menu-open{background:var(--wp--preset--color--neutral-7);color:var(--wp--preset--color--neutral-1);animation:wugweb-sheet var(--duration-spring,400ms) cubic-bezier(.22,1,.36,1)}
 .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content{font-size:var(--wp--preset--font-size--body-lg);padding:10px 16px;border-radius:var(--radius-sm);background:var(--wp--preset--color--neutral-6);color:var(--wp--preset--color--neutral-1)}
@@ -60,8 +51,7 @@ main>.wp-block-group.alignwide+.wp-block-group.alignwide,.wugweb-canvas>.wp-bloc
 @media(max-width:781px){.wugweb-site-header .wugweb-desktop-cta{display:none}.wugweb-site-header .wp-block-site-title{display:none}}
 @media(min-width:782px){.wugweb-site-header .wp-block-navigation__responsive-container-open{display:none}}
 
-/* Footer: hairline top, mono 12px row, wipe underline links (SiteFooter) */
-.wugweb-site-footer{border-top:1px solid var(--wugweb-line);font-family:var(--wp--preset--font-family--body);font-size:var(--wp--preset--font-size--caption)}
+.wugweb-site-footer{ /* Footer: hairline top, mono 12px row, wipe underline links (SiteFooter) */ border-top:1px solid var(--wugweb-line);font-family:var(--wp--preset--font-family--body);font-size:var(--wp--preset--font-size--caption)}
 .wugweb-site-footer .wugweb-footer-inner{gap:var(--wp--preset--spacing--40);align-items:center;justify-content:space-between;padding-block:var(--section-y)}
 .wugweb-site-footer .wp-block-site-title,.wugweb-site-footer .wp-block-site-title a{font-family:var(--wp--preset--font-family--body);font-size:var(--wp--preset--font-size--body-sm);color:var(--wp--preset--color--neutral-1);text-decoration:none}
 .wugweb-site-footer p{color:var(--wp--preset--color--neutral-3);margin:0}
@@ -78,64 +68,49 @@ main>.wp-block-group.alignwide+.wp-block-group.alignwide,.wugweb-canvas>.wp-bloc
 .wugweb-site-footer .wugweb-footer-inner>.wp-block-group{flex:0 0 auto;width:auto;max-width:none;margin:0}
 .wugweb-site-footer .wugweb-footer-inner>.wp-block-group>*{margin-inline:0}
 .wugweb-site-footer .wugweb-footer-inner>.wp-block-navigation{flex:1 1 auto;width:auto;justify-content:flex-end}
-/* Patterns */
-.wugweb-kpi-strip strong{font-weight:800;letter-spacing:normal}
+.wugweb-kpi-strip strong{ /* Patterns */ font-weight:800;letter-spacing:normal}
 .wugweb-form-shell .ff-btn-submit{border-radius:var(--radius-sm)!important;font-weight:500!important}
 .wp-block-image img,.wp-block-post-featured-image img{border-radius:var(--radius-lg)}
 @media(prefers-reduced-motion:reduce){.wp-block-navigation__responsive-container.is-menu-open{animation:none}.wp-block-post-template .wp-block-group.has-ash-background-color{transition:none}.wp-block-post-template .wp-block-group.has-ash-background-color:hover{transform:none}.wugweb-site-footer .wp-block-navigation-item__content,.wugweb-site-footer .wp-block-navigation-item__content::after{transition:none}}
 
-/* Smallest-object rules, driven by layout-shell tokens (--section-y, --grid-gap, --shell-gutter). */
-/* Surfaces: uat is dark end to end, so white/black section fills resolve to the page surface. */
-.wp-block-group.alignfull.has-neutral-0-background-color,.wp-block-group.alignfull.has-neutral-10-background-color{background-color:transparent!important;color:var(--wp--preset--color--neutral-1)!important}
+.wp-block-group.alignfull.has-neutral-0-background-color,.wp-block-group.alignfull.has-neutral-10-background-color{ /* Smallest-object rules, driven by layout-shell tokens (--section-y, --grid-gap, --shell-gutter). */  /* Surfaces: uat is dark end to end, so white/black section fills resolve to the page surface. */ background-color:transparent!important;color:var(--wp--preset--color--neutral-1)!important}
 .wp-block-group.has-neutral-0-background-color .has-neutral-10-color{color:var(--wp--preset--color--neutral-1)}
 .has-neutral-1-background-color{background-color:var(--wp--preset--color--ash)!important;color:var(--wp--preset--color--neutral-1)!important}
-/* Section rhythm: one token, hairline between full-width sections */
-.wp-block-group.alignfull{padding-block:var(--section-y)}.wp-block-group.alignfull.service-page-stack{padding-block:0}
+.wp-block-group.alignfull{ /* Section rhythm: one token, hairline between full-width sections */ padding-block:var(--section-y)}.wp-block-group.alignfull.service-page-stack{padding-block:0}
 .wp-block-group.alignfull+.wp-block-group.alignfull:not(.has-yellow-background-color){border-top:1px solid var(--wugweb-line)}
-/* Spacers between rows follow the grid gap */
-.wp-block-columns+.wp-block-spacer{height:var(--grid-gap)!important}
-/* Cards: any bordered group is a card */
-.wp-block-group.has-border-color{border-color:var(--wugweb-line-strong)!important;background-color:var(--wp--preset--color--ash);padding:var(--grid-gap);transition:background var(--duration-normal,300ms) var(--wugweb-out)}
+.wp-block-columns+.wp-block-spacer{ /* Spacers between rows follow the grid gap */ height:var(--grid-gap)!important}
+.wp-block-group.has-border-color{ /* Cards: any bordered group is a card */ border-color:var(--wugweb-line-strong)!important;background-color:var(--wp--preset--color--ash);padding:var(--grid-gap);transition:background var(--duration-normal,300ms) var(--wugweb-out)}
 .wp-block-group.has-border-color:hover{background-color:var(--wp--preset--color--neutral-7)}
-/* Headings: display marketing axis */
-h1.wp-block-heading{max-width:16ch;letter-spacing:normal;margin-inline:0!important;line-height:1.2!important}
+h1.wp-block-heading{ /* Headings: display marketing axis */ max-width:16ch;letter-spacing:normal;margin-inline:0!important;line-height:1.2!important}
 .wp-block-heading,h1,h2,h3,h4,h5,h6{letter-spacing:normal}
-/* Links that leave the block get the uat trailing arrow */
-.wp-block-buttons .wp-block-button__link[href]:not(.wugweb-desktop-cta *)::after{content:"\2192";margin-left:8px;display:inline-block;transition:transform var(--duration-fast,200ms) var(--wugweb-out)}
+.wp-block-buttons .wp-block-button__link[href]:not(.wugweb-desktop-cta *):not(.site-header *)::after{ /* Links that leave the block get the uat trailing arrow */ content:"\2192";margin-left:8px;display:inline-block;transition:transform var(--duration-fast,200ms) var(--wugweb-out)}
 .wp-block-buttons .wp-block-button__link[href]:hover::after{transform:translateX(3px)}
-/* Equal-height cards in a row */
-.wp-block-columns{align-items:stretch}
+.wp-block-columns{ /* Equal-height cards in a row */ align-items:stretch}
 .wp-block-column>.wp-block-group.has-border-color{height:100%}
-/* Outline buttons read as uat ghost buttons on the dark surface */
-.wp-block-button.is-style-outline .wp-block-button__link{color:var(--wp--preset--color--neutral-1)!important;background:color-mix(in srgb,var(--wp--preset--color--neutral-0) 14%,transparent);border:0}
+.wp-block-button.is-style-outline .wp-block-button__link{ /* Outline buttons read as uat ghost buttons on the dark surface */ color:var(--wp--preset--color--neutral-1)!important;background:color-mix(in srgb,var(--wp--preset--color--neutral-0) 14%,transparent);border:0}
 .wp-block-button.is-style-outline .wp-block-button__link:hover{background:color-mix(in srgb,var(--wp--preset--color--neutral-0) 22%,transparent)}
 
-/* uat: all button links are 8px, text 16px; footer links BABABA */
-.wp-block-button .wp-block-button__link{border-radius:var(--radius-sm)!important}
+.wp-block-button .wp-block-button__link{ /* uat: all button links are 8px, text 16px; footer links BABABA */ border-radius:var(--radius-sm)!important}
 .wugweb-site-footer .wp-block-navigation .wp-block-navigation-item__content{color:var(--wp--preset--color--neutral-3)}
 .wugweb-site-footer .wp-block-navigation .wp-block-navigation-item__content:hover,.wugweb-site-footer .wp-block-navigation .wp-block-navigation-item__content:focus-visible{color:var(--wp--preset--color--neutral-1)}
 
-/* Section blocks are full-bleed like the Astro .wrap sections: the .wrap padding-inline carves the 1200 content box, so WP's constrained max-width must not apply. */
-.wp-block-wugweb-hero-section,.wp-block-wugweb-intro-statement,.wp-block-wugweb-service-tags,.wp-block-wugweb-case-studies-grid,.wp-block-wugweb-clients-served,.wp-block-wugweb-industries-served,.wp-block-wugweb-recent-thoughts,.wp-block-wugweb-faq-list.wrap,.wp-block-wugweb-service-page,.wp-block-wugweb-cta-band{max-width:none !important;width:100%}
+.wp-block-wugweb-hero-section,.wp-block-wugweb-intro-statement,.wp-block-wugweb-service-tags,.wp-block-wugweb-case-studies-grid,.wp-block-wugweb-clients-served,.wp-block-wugweb-industries-served,.wp-block-wugweb-recent-thoughts,.wp-block-wugweb-faq-list.wrap,.wp-block-wugweb-service-page,.wp-block-wugweb-cta-band{ /* Section blocks are full-bleed like the Astro .wrap sections: the .wrap padding-inline carves the 1200 content box, so WP’s constrained max-width must not apply. */ max-width:none !important;width:100%}
 body.page-template-page-landing .wugweb-canvas{max-width:none !important;padding-inline:0 !important}
 body.page-template-page-landing .entry-content{max-width:none}
 
-/* global.css base: body line-height 1.5 (a plugin sets 1.6), p muted, a inherits — scoped to wugweb blocks so core content keeps theme.json. */
-body.wugweb-tenant-wugweb{line-height:var(--core-line-height-normal)}
-/*w*/:where([class*="wp-block-wugweb-"]) :where(p){margin:0;color:var(--fg-muted);font-size:var(--fluid-body-md);font-weight:var(--font-weight-regular);line-height:var(--core-line-height-normal)}
+body.wugweb-tenant-wugweb{ /* global.css base: body line-height 1.5 (a plugin sets 1.6), p muted, a inherits — scoped to wugweb blocks so core content keeps theme.json. */ line-height:var(--core-line-height-normal)}
+:where([class*="wp-block-wugweb-"]) :where(p){ /*w*/ margin:0;color:var(--fg-muted);font-size:var(--fluid-body-md);font-weight:var(--font-weight-regular);line-height:var(--core-line-height-normal)}
 :where([class*="wp-block-wugweb-"]) :where(a:not(.btn):not(.wp-element-button)){color:inherit}
 :where([class*="wp-block-wugweb-"]) :where(h1,h2,h3,h4,h5,h6){margin:0;letter-spacing:0}
 
-/* Image placeholder: grey box until the R2 URL meta is filled (neutral-5, 16px radius, ratio from --ph-ar). */
-.wugweb-ph{display:block;box-sizing:border-box;width:100%;background:var(--neutral-5);border-radius:var(--radius-lg);aspect-ratio:var(--ph-ar,16/10);overflow:hidden}
+.wugweb-ph{ /* Image placeholder: grey box until the R2 URL meta is filled (neutral-5, 16px radius, ratio from --ph-ar). */ display:block;box-sizing:border-box;width:100%;background:var(--neutral-5);border-radius:var(--radius-lg);aspect-ratio:var(--ph-ar,16/10);overflow:hidden}
 .pc-thumb-wrap .wugweb-ph{height:100%;aspect-ratio:auto;border-radius:0}
 .team-photo .wugweb-ph{border-radius:var(--radius-lg)}
 .pt-quote-avatar.wugweb-ph,.meta-avatar.wugweb-ph{aspect-ratio:1;border-radius:50%;display:inline-block}
 .case-related-media.wugweb-ph{aspect-ratio:16/10}
 .logo-tile .wugweb-ph{height:100%;aspect-ratio:auto}
 
-/* Group style variations replacing the stats/values/team-grid blocks (compose stat-card + team-card inside). */
-.wp-block-group.is-style-stats-row,.wp-block-group.is-style-values-row,.wp-block-group.is-style-team-cards{display:grid;gap:var(--row-gap,var(--gap-6));list-style:none;padding:0}
+.wp-block-group.is-style-stats-row,.wp-block-group.is-style-values-row,.wp-block-group.is-style-team-cards{ /* Group style variations replacing the stats/values/team-grid blocks (compose stat-card + team-card inside). */ display:grid;gap:var(--row-gap,var(--gap-6));list-style:none;padding:0}
 .wp-block-group.is-style-stats-row,.wp-block-group.is-style-values-row{margin-top:var(--row-top,var(--gap-12))}
 @media (min-width:768px){.wp-block-group.is-style-stats-row,.wp-block-group.is-style-values-row{grid-template-columns:repeat(4,1fr)}}
 .wp-block-group.is-style-team-cards{margin-top:var(--row-top,var(--gap-12));gap:var(--row-gap,var(--gap-5));grid-template-columns:repeat(2,1fr)}
@@ -149,37 +124,31 @@ body.wugweb-tenant-wugweb{line-height:var(--core-line-height-normal)}
 .wp-block-group.stats-wrap,.wp-block-group.values-wrap{padding-block:var(--space-section-xl);border-top:var(--stroke-thin) solid var(--line)}
 .values-lede{margin-top:var(--gap-5);max-width:65ch;color:var(--fg-muted)}
 
-/* Section rhythm (global.css "Section rhythm"): every top-level section takes --section-y, one enforcement point. */
-.wp-site-blocks>*{margin-block:0}
+.wp-site-blocks>*{ /* Section rhythm (global.css ”Section rhythm”): every top-level section takes --section-y, one enforcement point. */ margin-block:0}
 section:not(section section):not(.global-final-cta){padding-block:var(--section-y)!important;margin-block:0!important;width:100%;isolation:isolate;scroll-margin-top:var(--header-height)}
 section:not(section section)>.wrap{padding-block:0!important}
 .wp-site-blocks h1.page-title:not(.wp-block-wugweb-page-hero h1){font-size:var(--t-display);line-height:var(--lh-h1);letter-spacing:-.03em;text-wrap:balance}
 
-/* Base text (global.css): paragraphs carry no margin and the muted colour; links inherit. */
-body p{margin:0;color:var(--fg-muted);font-size:var(--fluid-body-md);font-weight:var(--font-weight-regular);line-height:var(--core-line-height-normal)}
+body p{ /* Base text (global.css): paragraphs carry no margin and the muted colour; links inherit. */ margin:0;color:var(--fg-muted);font-size:var(--fluid-body-md);font-weight:var(--font-weight-regular);line-height:var(--core-line-height-normal)}
 body a{color:inherit}
 .wp-site-blocks .svc-panel .svc-btn{font-size:var(--fluid-label);padding:var(--gap-3) var(--gap-5)}
 
-/* Meta rows (global.css) */
-.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3) var(--gap-6);font-family:var(--font-body);font-size:var(--t-sm);color:var(--fg-muted)}
+.meta-row{ /* Meta rows (global.css) */ display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3) var(--gap-6);font-family:var(--font-body);font-size:var(--t-sm);color:var(--fg-muted)}
 .meta-item{display:inline-flex;align-items:center;gap:var(--gap-2)}
 .meta-icon{color:var(--fg-muted);opacity:.6;flex-shrink:0}
 
-/* Small text-label pill (global.css .u-tag) */
-.u-tag{display:inline-flex;align-self:flex-start;font-size:var(--fluid-body-sm);color:var(--fg-muted);background:color-mix(in srgb,var(--neutral-0) 8%,transparent);padding:.1875rem .375rem;border-radius:var(--radius-sm);transition:background var(--duration-fast) var(--easing-out),color var(--duration-fast) var(--easing-out)}
+.u-tag{ /* Small text-label pill (global.css .u-tag) */ display:inline-flex;align-self:flex-start;font-size:var(--fluid-body-sm);color:var(--fg-muted);background:color-mix(in srgb,var(--neutral-0) 8%,transparent);padding:.1875rem .375rem;border-radius:var(--radius-sm);transition:background var(--duration-fast) var(--easing-out),color var(--duration-fast) var(--easing-out)}
 .u-tag:hover{background:color-mix(in srgb,var(--neutral-0) 16%,transparent);color:var(--fg)}
 
 .eyebrow{font-family:var(--font-body);font-size:var(--fluid-caption);font-weight:var(--font-weight-medium);line-height:var(--core-line-height-normal);letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--accent)}
 .wugweb-case-study .more-cases-head{flex-wrap:nowrap}
 
-/* Specificity fixes found in the uat computed-style diff */
-.wp-site-blocks :is(.services-hero-content,.work-hero-content,.blog-hero-content) h1.page-title{margin-bottom:var(--gap-5)}
+.wp-site-blocks :is(.services-hero-content,.work-hero-content,.blog-hero-content) h1.page-title{ /* Specificity fixes found in the uat computed-style diff */ margin-bottom:var(--gap-5)}
 .wp-site-blocks .stat-card-wrap{padding:var(--gap-8)}
 .wp-site-blocks .team-heading{color:var(--fg);margin-top:var(--gap-3)}
 .wp-site-blocks .faq-lede{margin-top:0}
 
-/* Form controls: 16px floor, because iOS Safari zooms the page into any field under 16px. Source contact-us .field-group input/textarea; values from settings.custom.input (theme.json). */
-.wp-site-blocks :is(input:not([type=checkbox],[type=radio],[type=range],[type=submit],[type=button],[type=reset],[type=file],[type=color],[type=hidden],[type=image]),textarea,select),.wp-site-blocks .ff-el-form-control{background:var(--wp--custom--input--background);color:var(--fg);border:var(--stroke-thin) solid var(--wp--custom--input--border);border-radius:var(--radius-xs);padding:var(--gap-3) var(--gap-4);font-family:var(--font-body);font-size:max(1rem,var(--fluid-body-md));transition:var(--transition-fast);box-sizing:border-box;max-width:100%}
+.wp-site-blocks :is(input:not([type=checkbox],[type=radio],[type=range],[type=submit],[type=button],[type=reset],[type=file],[type=color],[type=hidden],[type=image]),textarea,select),.wp-site-blocks .ff-el-form-control{ /* Form controls: 16px floor, because iOS Safari zooms the page into any field under 16px. Source contact-us .field-group input/textarea; values from settings.custom.input (theme.json). */ background:var(--wp--custom--input--background);color:var(--fg);border:var(--stroke-thin) solid var(--wp--custom--input--border);border-radius:var(--radius-xs);padding:var(--gap-3) var(--gap-4);font-family:var(--font-body);font-size:max(1rem,var(--fluid-body-md));transition:var(--transition-fast);box-sizing:border-box;max-width:100%}
 .wp-site-blocks :is(input,textarea,select):not([type=checkbox],[type=radio],[type=submit],[type=button],[type=hidden]):hover{border-color:var(--wp--custom--input--borderHover)}
 .wp-site-blocks :is(input,textarea,select):not([type=checkbox],[type=radio],[type=submit],[type=button],[type=hidden]):focus,.wp-site-blocks .ff-el-form-control:focus{outline:none;border-color:var(--wp--custom--input--borderFocus);background:var(--wp--custom--input--backgroundFocus)}
 .wp-site-blocks :is(input,textarea,select):not([type=checkbox],[type=radio],[type=submit],[type=button],[type=hidden]):focus-visible{outline:var(--focus-input);outline-offset:2px}
@@ -187,48 +156,39 @@ body a{color:inherit}
 .wp-site-blocks :is(input,textarea,select):disabled{opacity:var(--wp--custom--input--disabledOpacity);cursor:not-allowed}
 .wp-site-blocks :is(input,textarea,select)[aria-invalid=true],.wp-site-blocks .ff-el-is-error .ff-el-form-control{border-color:var(--wp--custom--input--error)}
 
-/* Review fixes: one chip style for blog + work (readable selected state, 40px hit area), accent focus ring, tighter page-head spacing. */
-.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--gap-4);font-family:var(--font-body);font-size:var(--t-sm);line-height:1.2;color:var(--fg-muted);background:transparent;border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-sm);white-space:nowrap;cursor:pointer;text-decoration:none}
+.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip{ /* Review fixes: one chip style for blog + work (readable selected state, 40px hit area), accent focus ring, tighter page-head spacing. */ display:inline-flex;align-items:center;min-height:44px;padding:0 var(--gap-4);font-family:var(--font-body);font-size:var(--t-sm);line-height:1.2;color:var(--fg-muted);background:transparent;border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-sm);white-space:nowrap;cursor:pointer;text-decoration:none}
 .wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip:hover{color:var(--fg);border-color:var(--line-strong)}
 .wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip.active,.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip[aria-current=page]{background:var(--fg);color:var(--bg);border-color:transparent}
 .wp-site-blocks :is(.wugweb-blog-index,.work-grid-section,.wugweb-article-post,.wugweb-case-study,.wp-block-wugweb-work-index) :is(a,button,summary,[tabindex],.filter-chip):focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:3px;border-radius:var(--radius-sm)}
 .wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip:focus-visible{border-radius:var(--radius-sm)}
 .wp-site-blocks :is(.services-hero,.work-hero,.blog-hero){padding-bottom:var(--gap-6)}
 
-/* Form controls never fall back to the browser font: one typeface everywhere. */
-button,input,select,textarea,optgroup{font-family:var(--font-body)}
+button,input,select,textarea,optgroup{ /* Form controls never fall back to the browser font: one typeface everywhere. */ font-family:var(--font-body)}
 
-/* Newsletter form status line after signup. */
-.nl-status{margin:var(--gap-3, 12px) 0 0;font-size:var(--t-sm, 14px);color:var(--fg-muted)}
+.nl-status{ /* Newsletter form status line after signup. */ margin:var(--gap-3, 12px) 0 0;font-size:var(--t-sm, 14px);color:var(--fg-muted)}
 
-/* ── Tag: core Post Terms (Styles > Blocks > Post Terms). One term = one tag.
+.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend){ /* ── Tag: core Post Terms (Styles > Blocks > Post Terms). One term = one tag.
    Tag_Chip (is-style-chip): a faint line. Tag_Pill (is-style-pill): filled. Tag_Blend (is-style-blend): see-through fill with a blur, for tags over images and video.
    States: default, hover (links only), focus-visible, @coarse pointer the tap target grows to 44px.
-   Hand-built tag lists print the same markup through wugweb_tags_html() (inc/core/includes/tags.php). ── */
-.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend){display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-2);margin:0;padding:0;border:0;list-style:none;text-transform:none;letter-spacing:normal}
+   Hand-built tag lists print the same markup through wugweb_tags_html() (inc/core/includes/tags.php). ── */ display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-2);margin:0;padding:0;border:0;list-style:none;text-transform:none;letter-spacing:normal}
 .wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend) .wp-block-post-terms__separator{display:none}
 .wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend) .wp-block-post-terms__prefix{margin-inline-end:var(--gap-1);color:var(--fg-muted);font-size:var(--t-sm)}
 .wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend)>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){display:inline-flex;align-items:center;min-height:var(--chip-size);padding:0 var(--gap-3);border:0;border-radius:var(--radius-sm);font-size:var(--t-sm);line-height:var(--core-line-height-none);text-decoration:none;transition:background-color var(--duration-fast) var(--easing-out),color var(--duration-fast) var(--easing-out)}
-/* Tag_Chip: the one tag with a line. The line is --line (low opacity), never a full-strength outline. */
-.wp-block-post-terms.is-style-chip>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){box-shadow:inset 0 0 0 var(--stroke-thin) var(--line);background:transparent;color:var(--fg)}
+.wp-block-post-terms.is-style-chip>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){ /* Tag_Chip: the one tag with a line. The line is --line (low opacity), never a full-strength outline. */ box-shadow:inset 0 0 0 var(--stroke-thin) var(--line);background:transparent;color:var(--fg)}
 .wp-block-post-terms.is-style-chip>a:hover{background:var(--color-surface-elevated)}
-/* Tag_Pill: a tone up from the page, no line. Hover goes one tone further up. */
-.wp-block-post-terms.is-style-pill>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){background:var(--color-surface-elevated);color:var(--fg-muted)}
+.wp-block-post-terms.is-style-pill>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){ /* Tag_Pill: a tone up from the page, no line. Hover goes one tone further up. */ background:var(--color-surface-elevated);color:var(--fg-muted)}
 .wp-block-post-terms.is-style-pill>a:hover{background:var(--surface-2);color:var(--fg)}
-/* Tag_Blend: the page colour at half opacity with the glass blur, for tags over images and video. No line. */
-.wp-block-post-terms.is-style-blend>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-50) * 100%),transparent);color:var(--fg);-webkit-backdrop-filter:var(--glass-light);backdrop-filter:var(--glass-light)}
+.wp-block-post-terms.is-style-blend>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){ /* Tag_Blend: the page colour at half opacity with the glass blur, for tags over images and video. No line. */ background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-50) * 100%),transparent);color:var(--fg);-webkit-backdrop-filter:var(--glass-light);backdrop-filter:var(--glass-light)}
 .wp-block-post-terms.is-style-blend>a:hover{background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-70) * 100%),transparent)}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.wp-block-post-terms.is-style-blend>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-90) * 100%),transparent)}}
-/* Keyboard focus only (focus-visible): the one ring the tag has, needed so keyboard users can see where they are. */
-.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend)>a:focus-visible{outline:var(--stroke-focus) solid var(--color-accent-primary);outline-offset:var(--stroke-focus)}
+.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend)>a:focus-visible{ /* Keyboard focus only (focus-visible): the one ring the tag has, needed so keyboard users can see where they are. */ outline:var(--stroke-focus) solid var(--color-accent-primary);outline-offset:var(--stroke-focus)}
 @media (pointer:coarse){.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend)>a{min-height:var(--control-size)}}
 
-/* ==========================================================================
+:where(.wp-block-image,.wp-block-post-featured-image,.wp-block-media-text__media,.wp-block-gallery) img{ /* ==========================================================================
    Media and icons (core Image, Gallery, Featured Image, Cover, Media & Text, Icon, Social Icons). Tokens only.
    States: loading (surface until the file arrives), default (faint edge so media holds on the dark page),
    hover and focus-visible on linked media, reduced motion. Low specificity (:where) so block styles win.
-   ========================================================================== */
-:where(.wp-block-image,.wp-block-post-featured-image,.wp-block-media-text__media,.wp-block-gallery) img{background:var(--color-surface-elevated);outline:var(--stroke-hairline) solid var(--line);outline-offset:calc(var(--stroke-hairline) * -1)}
+   ========================================================================== */ background:var(--color-surface-elevated);outline:var(--stroke-hairline) solid var(--line);outline-offset:calc(var(--stroke-hairline) * -1)}
 :where(.wp-block-image,.wp-block-post-featured-image,.wp-block-gallery figure) a{display:block;border-radius:inherit;outline:none}
 :where(.wp-block-image,.wp-block-post-featured-image,.wp-block-gallery figure) a img{transition:opacity var(--duration-fast) var(--easing-out),filter var(--duration-fast) var(--easing-out)}
 @media (hover:hover){:where(.wp-block-image,.wp-block-gallery figure) a:hover img{opacity:var(--opacity-hover)}}
@@ -238,8 +198,7 @@ button,input,select,textarea,optgroup{font-family:var(--font-body)}
 .wp-block-gallery.has-nested-images figure.wp-block-image figcaption{padding:var(--gap-3);font-size:var(--t-micro);line-height:var(--lh-caption);color:var(--fg);background:linear-gradient(0deg,color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-overlay) * 100%),transparent),transparent);border-radius:0 0 var(--radius-lg) var(--radius-lg)}
 .wp-block-gallery.has-nested-images figure.wp-block-image figcaption a{color:inherit}
 
-/* Icon: size, colour and the three tag looks (Chip line, Pill fill, Blend glass), as on Tags. */
-.wp-block-icon{color:var(--fg);line-height:var(--core-line-height-none)}
+.wp-block-icon{ /* Icon: size, colour and the three tag looks (Chip line, Pill fill, Blend glass), as on Tags. */ color:var(--fg);line-height:var(--core-line-height-none)}
 .wp-block-icon svg{display:block;width:var(--icon-size,var(--chip-glyph));height:auto;fill:currentColor;transition:color var(--duration-fast) var(--easing-out)}
 .wp-block-icon:is(.is-style-chip,.is-style-pill,.is-style-blend){display:inline-grid;place-items:center;width:var(--chip-size);height:var(--chip-size);border-radius:var(--radius-sm);transition:background-color var(--duration-fast) var(--easing-out)}
 .wp-block-icon:is(.is-style-chip,.is-style-pill,.is-style-blend) svg{width:var(--chip-glyph)}
@@ -248,8 +207,7 @@ button,input,select,textarea,optgroup{font-family:var(--font-body)}
 .wp-block-icon.is-style-blend{background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-50) * 100%),transparent);-webkit-backdrop-filter:var(--glass-light);backdrop-filter:var(--glass-light)}
 @media (hover:hover){a:hover>.wp-block-icon.is-style-chip,a:hover .wp-block-icon.is-style-chip{background:var(--color-surface-elevated)}a:hover .wp-block-icon.is-style-pill{background:var(--surface-2);color:var(--fg)}}
 
-/* Social Icons: theme look unless the editor picks colours (has-icon-color / has-icon-background-color) or Logos only. */
-.wp-block-social-links:not(.is-style-logos-only) .wp-social-link{border-radius:var(--radius-sm);transition:background-color var(--duration-fast) var(--easing-out),color var(--duration-fast) var(--easing-out),transform var(--duration-fast) var(--easing-out)}
+.wp-block-social-links:not(.is-style-logos-only) .wp-social-link{ /* Social Icons: theme look unless the editor picks colours (has-icon-color / has-icon-background-color) or Logos only. */ border-radius:var(--radius-sm);transition:background-color var(--duration-fast) var(--easing-out),color var(--duration-fast) var(--easing-out),transform var(--duration-fast) var(--easing-out)}
 .wp-block-social-links:not(.is-style-logos-only,.has-icon-background-color) .wp-social-link{background:var(--color-surface-elevated)}
 .wp-block-social-links:not(.is-style-logos-only,.has-icon-color) .wp-social-link{color:var(--fg-muted)}
 .wp-block-social-links.is-style-pill-shape .wp-social-link{border-radius:var(--radius-full)}
@@ -259,8 +217,7 @@ button,input,select,textarea,optgroup{font-family:var(--font-body)}
 @media (hover:hover){.wp-block-social-links:not(.is-style-logos-only,.has-icon-background-color) .wp-social-link:hover{background:var(--surface-2)}.wp-block-social-links:not(.has-icon-color) .wp-social-link:hover{color:var(--fg)}.wp-block-social-links .wp-social-link:hover{transform:none}}
 .wp-block-social-links .wp-social-link a:focus-visible{outline:var(--stroke-focus) solid var(--color-accent-primary);outline-offset:var(--stroke-focus);border-radius:inherit}
 @media (pointer:coarse){.wp-block-social-links:not(.is-style-logos-only) .wp-social-link a{min-width:var(--control-size);min-height:var(--control-size)}}
-/* Video (inc/core/includes/video.php): muted loop, no controls, cover frame, pause control */
-.wp-block-video{position:relative}
+.wp-block-video{ /* Video (inc/core/includes/video.php): muted loop, no controls, cover frame, pause control */ position:relative}
 .wp-block-video video{display:block;width:100%;height:auto;object-fit:cover;border-radius:var(--radius-lg);background:var(--color-surface-elevated);outline:var(--stroke-hairline) solid var(--line);outline-offset:calc(var(--stroke-hairline) * -1)}
 .wp-block-video .wugweb-video-toggle{position:absolute;inset-inline-start:var(--space-page-xs);inset-block-end:var(--space-page-xs);display:grid;place-items:center;width:var(--control-size);height:var(--control-size);min-width:44px;min-height:44px;padding:0;border:0;border-radius:var(--radius-full);background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-70) * 100%),transparent);color:var(--fg);cursor:pointer;opacity:0;transition:opacity var(--duration-fast) var(--easing-out);-webkit-backdrop-filter:blur(var(--blur-sm));backdrop-filter:blur(var(--blur-sm))}
 .wp-block-video .wugweb-video-toggle svg{width:var(--chip-glyph);height:var(--chip-glyph);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}

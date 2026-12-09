@@ -10,9 +10,8 @@
   }
   @media (min-width: 1024px) { .team-card { margin-top: calc(var(--stagger, 0) * var(--gap-10)); } }
 
-  /* Ratio fixed at every breakpoint; only the image scales inside it, and
-     uniformly, so nothing is ever skewed (governance §8). */
-  .team-photo {
+  .team-photo{ /* Ratio fixed at every breakpoint; only the image scales inside it, and
+     uniformly, so nothing is ever skewed (governance §8). */ 
     position: relative;
     aspect-ratio: 3 / 4;
     background: color-mix(in srgb, var(--neutral-8) 70%, transparent);
@@ -32,8 +31,7 @@
     color: var(--fg-subtle);
   }
 
-  /* Scrim only where the type sits, so the photo stays a photo. */
-  .team-photo::after {
+  .team-photo::after{ /* Scrim only where the type sits, so the photo stays a photo. */ 
     content: '';
     position: absolute; inset: auto 0 0 0; height: 62%;
     background: linear-gradient(to top,
@@ -68,9 +66,8 @@
     color: color-mix(in srgb, var(--neutral-0) 52%, transparent);
   }
 
-  /* Interaction as hierarchy, same language as the FAQ and the Bento: hovering
-     the set pushes everything back and brings one card forward, in colour. */
-  .team-cards:hover .team-card { filter: brightness(0.62); }
+  .team-cards:hover .team-card{ /* Interaction as hierarchy, same language as the FAQ and the Bento: hovering
+     the set pushes everything back and brings one card forward, in colour. */  filter: brightness(0.62); }
   .team-cards:hover .team-card:hover { filter: none; }
   .team-card:hover {
     z-index: var(--layer-card);

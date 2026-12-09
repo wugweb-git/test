@@ -1,11 +1,8 @@
-/*
+.case-page{ /*
  * Case-study layout v2. Ported from wugweb_site src/components/work/Case*astro (every selector is case-*).
  * Loaded only when v2 is on. Breakpoints are the site: 375 base; 768; 1440 (Astro 720/900 -> 768; 1100 -> 1440).
  * Tokens are the shared design-system names; --text-xs / --text-sm do not exist in this theme; so they map to --fluid-caption / --fluid-body-sm.
- */
-
-/* Page: the section owns the gutter and the 1200 container (CaseBlocksastro + the page templates wrap). */
-.case-page {
+ */  /* Page: the section owns the gutter and the 1200 container (CaseBlocksastro + the page templates wrap). */ 
   display: grid;
   grid-template-columns: minmax(0, 1200px);
   justify-content: center;
@@ -24,8 +21,7 @@
 }
 .case-chapter-wrap { display: contents; }
 
-/* Hero (CaseHeroastro) */
-.case-hero {
+.case-hero{ /* Hero (CaseHeroastro) */ 
   display: grid;
   gap: var(--space-page-lg);
   padding-block-end: var(--space-section-md);
@@ -79,8 +75,7 @@
 }
 .case-hero-meta dt { color: var(--color-text-muted); font-weight: 400; }
 .case-hero-meta dd { margin: 0; color: var(--color-text-primary); overflow-wrap: anywhere; }
-/* The cover keeps its own ratio: the box takes the files shape; nothing is cropped. */
-.case-hero-cover {
+.case-hero-cover{ /* The cover keeps its own ratio: the box takes the files shape; nothing is cropped. */ 
   position: relative;
   border-radius: var(--radius-md);
   overflow: hidden;
@@ -95,8 +90,7 @@
   }
 }
 
-/* Chapter (CaseChapterastro) */
-.case-chapter {
+.case-chapter{ /* Chapter (CaseChapterastro) */ 
   scroll-margin-top: var(--header-height, 72px);
   padding-block: var(--space-section-md);
 }
@@ -126,8 +120,7 @@
   line-height:var(--lh-body);
 }
 
-/* Points (CasePointsastro) */
-.case-points {
+.case-points{ /* Points (CasePointsastro) */ 
   display: grid;
   gap: var(--space-page-md);
   list-style: none;
@@ -155,8 +148,7 @@
 /* --breakpoint-md */ @media (min-width: 768px) { .case-points { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* --breakpoint-lg */ @media (min-width: 1024px) { .case-points { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
-/* Figure (CaseFigureastro) */
-.case-figure { margin: var(--space-page-lg) 0; display: grid; gap: var(--space-page-sm); }
+.case-figure{ /* Figure (CaseFigureastro) */  margin: var(--space-page-lg) 0; display: grid; gap: var(--space-page-sm); }
 .case-figure-media {
   inline-size: 100%;
   block-size: auto;
@@ -165,8 +157,7 @@
   background: var(--color-surface-elevated);
 }
 
-/* Pair (CasePairastro) */
-.case-pair { display: grid; gap: var(--space-page-md); margin: var(--space-page-lg) 0; }
+.case-pair{ /* Pair (CasePairastro) */  display: grid; gap: var(--space-page-md); margin: var(--space-page-lg) 0; }
 .case-pair-item { margin: 0; display: grid; gap: var(--space-page-sm); }
 .case-pair-media {
   inline-size: 100%;
@@ -177,8 +168,7 @@
 }
 /* --breakpoint-md */ @media (min-width: 768px) { .case-pair { grid-template-columns: 1fr 1fr; } }
 
-/* Video (CaseVideoastro): muted; click to play; one button. 16/9 until the file reports its real ratio (layout-v2js); so nothing jumps. */
-.case-video { margin: var(--space-page-lg) 0; display: grid; gap: var(--space-page-sm); }
+.case-video{ /* Video (CaseVideoastro): muted; click to play; one button. 16/9 until the file reports its real ratio (layout-v2js); so nothing jumps. */  margin: var(--space-page-lg) 0; display: grid; gap: var(--space-page-sm); }
 .case-video-frame { position: relative; }
 .case-video-media {
   inline-size: 100%;
@@ -218,8 +208,7 @@
 .case-video-toggle:focus-visible,
 .case-video-media:focus-visible { outline: var(--focus-primary); outline-offset: 2px; }
 
-/* Stats and results (CaseStatsastro) */
-.case-stats { margin: var(--space-section-sm) 0; display: grid; gap: var(--space-page-md); }
+.case-stats{ /* Stats and results (CaseStatsastro) */  margin: var(--space-section-sm) 0; display: grid; gap: var(--space-page-md); }
 .case-stats-head {
   margin: 0;
   color: var(--color-text-muted);
@@ -265,8 +254,7 @@
 .case-stat-sep { margin-inline: var(--gap-1); }
 /* --breakpoint-md */ @media (min-width: 768px) { .case-stats-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
-/* Credits (CaseCreditsastro) */
-.case-credits { margin: var(--space-section-sm) 0; display: grid; gap: var(--space-page-md); }
+.case-credits{ /* Credits (CaseCreditsastro) */  margin: var(--space-section-sm) 0; display: grid; gap: var(--space-page-md); }
 .case-credits-head {
   margin: 0;
   color: var(--color-text-muted);
@@ -287,8 +275,7 @@
 .case-credits-list dt { color: var(--color-text-muted); font-weight: 400; }
 .case-credits-list dd { margin: 0; color: var(--color-text-primary); overflow-wrap: anywhere; }
 
-/* Presence (CasePresenceastro) */
-.case-presence { margin: var(--space-section-sm) 0; display: grid; gap: var(--space-page-md); }
+.case-presence{ /* Presence (CasePresenceastro) */  margin: var(--space-section-sm) 0; display: grid; gap: var(--space-page-md); }
 .case-presence-head {
   margin: 0;
   color: var(--color-text-muted);
@@ -321,8 +308,7 @@
   font-size: var(--fluid-caption);
 }
 
-/* Related and next (CaseRelatedastro) */
-.case-related { margin: var(--space-section-md) 0; display: grid; gap: var(--space-page-md); }
+.case-related{ /* Related and next (CaseRelatedastro) */  margin: var(--space-section-md) 0; display: grid; gap: var(--space-page-md); }
 .case-related-head {
   margin: 0;
   color: var(--color-text-muted);
@@ -372,8 +358,7 @@
 /* --breakpoint-lg */ @media (min-width: 1024px) { .case-related:not(.case-related--next) .case-related-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .case-related--next .case-related-list { grid-template-columns: 1fr; }
 
-/* Closing media: WordPress stand-in for the Astro All screens block (files no chapter claimed; plain figures; no viewer). */
-.case-closing { margin: var(--space-section-sm) 0; display: grid; gap: var(--space-page-md); }
+.case-closing{ /* Closing media: WordPress stand-in for the Astro All screens block (files no chapter claimed; plain figures; no viewer). */  margin: var(--space-section-sm) 0; display: grid; gap: var(--space-page-md); }
 .case-closing-grid { display: grid; gap: var(--space-page-md); grid-template-columns: minmax(0, 1fr); }
 .case-closing .case-figure,
 .case-closing .case-video { margin: 0; }
@@ -390,19 +375,15 @@
 /* --breakpoint-md */ @media (min-width: 768px) { .case-closing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* --breakpoint-lg */ @media (min-width: 1024px) { .case-closing-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
-/* A broken image is removed by layout-v2js; never shown as a broken icon. */
 .case-figure[hidden],
 .case-pair-item[hidden],
-.case-video[hidden] { display: none; }
+.case-video[hidden]{ /* A broken image is removed by layout-v2js; never shown as a broken icon. */  display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .case-related-link { transition: none; }
 }
 
-/* ===== Media blocks (layout-v2-mediaphp): only on a page rendered with the switch on. Ported from CaseSplit / CaseMosaic / CaseWall / CaseRail / CaseLoop / CaseFigure / CaseScreens. ===== */
-
-/* Split (CaseSplitastro): two files side by side; each at its own ratio. */
-.case-split { display: grid; gap: var(--space-page-md); margin: var(--space-page-lg) 0; align-items: start; }
+.case-split{ /* ===== Media blocks (layout-v2-mediaphp): only on a page rendered with the switch on. Ported from CaseSplit / CaseMosaic / CaseWall / CaseRail / CaseLoop / CaseFigure / CaseScreens. ===== */  /* Split (CaseSplitastro): two files side by side; each at its own ratio. */  display: grid; gap: var(--space-page-md); margin: var(--space-page-lg) 0; align-items: start; }
 .case-split-item { margin: 0; display: grid; gap: var(--space-page-sm); min-inline-size: 0; }
 .case-split-media {
   inline-size: 100%;
@@ -413,8 +394,7 @@
 }
 /* --breakpoint-md */ @media (min-width: 768px) { .case-split { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-/* Mosaic (CaseMosaicastro): 3 to 6 files; each at its own ratio. */
-.case-mosaic { display: grid; gap: var(--space-page-md); margin: var(--space-page-lg) 0; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.case-mosaic{ /* Mosaic (CaseMosaicastro): 3 to 6 files; each at its own ratio. */  display: grid; gap: var(--space-page-md); margin: var(--space-page-lg) 0; grid-template-columns: minmax(0, 1fr); align-items: start; }
 .case-mosaic-item { margin: 0; display: grid; gap: var(--space-page-xs); min-inline-size: 0; }
 .case-mosaic-media {
   inline-size: 100%;
@@ -426,8 +406,7 @@
 /* --breakpoint-md */ @media (min-width: 768px) { .case-mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* --breakpoint-lg */ @media (min-width: 1024px) { .case-mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
-/* Wall (CaseWallastro): 7 or more files in fixed 4/3 frames. The file is shown whole (contain); never cropped. */
-.case-wall { display: grid; gap: var(--space-page-sm); margin: var(--space-page-lg) 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.case-wall{ /* Wall (CaseWallastro): 7 or more files in fixed 4/3 frames. The file is shown whole (contain); never cropped. */  display: grid; gap: var(--space-page-sm); margin: var(--space-page-lg) 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .case-wall-item { margin: 0; min-inline-size: 0; }
 .case-wall-link { display: block; border-radius: var(--radius-sm); cursor: zoom-in; }
 .case-wall-link:focus-visible { outline: var(--focus-primary); outline-offset: 2px; }
@@ -442,8 +421,7 @@
 /* --breakpoint-md */ @media (min-width: 768px) { .case-wall { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 /* --breakpoint-lg */ @media (min-width: 1024px) { .case-wall { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
-/* Loop (CaseLoopastro): the box takes the files own ratio (inline aspect-ratio from the manifest); so nothing jumps when it starts. */
-.case-loop { margin: var(--space-page-lg) 0; display: grid; gap: var(--space-page-sm); }
+.case-loop{ /* Loop (CaseLoopastro): the box takes the files own ratio (inline aspect-ratio from the manifest); so nothing jumps when it starts. */  margin: var(--space-page-lg) 0; display: grid; gap: var(--space-page-sm); }
 .case-loop-media {
   inline-size: 100%;
   block-size: auto;
@@ -453,8 +431,7 @@
   background: var(--color-surface-elevated);
 }
 
-/* Scrollshot (CaseFigureastro; tall): a fixed-height window on the top of a long page; View full page opens the whole file. */
-.case-figure--tall .case-figure-media {
+.case-figure--tall .case-figure-media{ /* Scrollshot (CaseFigureastro; tall): a fixed-height window on the top of a long page; View full page opens the whole file. */ 
   max-block-size: 80vh;
   object-fit: cover;
   object-position: top;
@@ -475,8 +452,7 @@
 .case-figure-full:hover { border-color: var(--color-text-secondary); }
 .case-figure-full:focus-visible { outline: var(--focus-primary); outline-offset: 2px; }
 
-/* Rail (CaseRailastro): W3C carousel. The scroller scrolls inside itself; never the page. */
-.case-rail { margin: var(--space-page-lg) 0; display: grid; gap: var(--space-page-md); min-inline-size: 0; max-inline-size: 100%; }
+.case-rail{ /* Rail (CaseRailastro): W3C carousel. The scroller scrolls inside itself; never the page. */  margin: var(--space-page-lg) 0; display: grid; gap: var(--space-page-md); min-inline-size: 0; max-inline-size: 100%; }
 .case-rail:focus-visible { outline: var(--focus-primary); outline-offset: 4px; border-radius: var(--radius-md); }
 .case-rail-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-page-sm); }
 .case-rail-title { margin: 0; color: var(--color-text-primary); font-size: 1.125rem; font-weight: var(--font-weight-semibold); }
@@ -526,8 +502,7 @@
   background: var(--color-surface-elevated);
 }
 
-/* All screens (CaseScreensastro): chips with counts; one set of thumbnails at a time. Thumbnails keep their own ratio. */
-.case-screens {
+.case-screens{ /* All screens (CaseScreensastro): chips with counts; one set of thumbnails at a time. Thumbnails keep their own ratio. */ 
   margin: var(--space-section-md) 0;
   display: grid;
   gap: var(--space-page-md);
@@ -575,8 +550,7 @@
 .case-screens-set[hidden] { display: none; }
 .case-screens-set-head { margin: 0; display: flex; align-items: baseline; gap: var(--space-page-xs); color: var(--color-text-primary); font-size: 1.125rem; font-weight: var(--font-weight-semibold); }
 .case-screens-set-count { color: var(--color-text-secondary); font-weight: 400; font-variant-numeric: tabular-nums; }
-/* With the chips running; the selected chip is the sets visible name. */
-.case-screens[data-enhanced='true'] .case-screens-set-head { display: none; }
+.case-screens[data-enhanced='true'] .case-screens-set-head{ /* With the chips running; the selected chip is the sets visible name. */  display: none; }
 .case-screens-grid {
   list-style: none;
   margin: 0;
@@ -609,8 +583,7 @@
   .case-screens-set[data-shape='wide'] .case-screens-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
-/* Viewer: the <dialog> is created by layout-v2-blocksjs and sits outside the case page. Whole file; never above its natural size. */
-.case-lightbox {
+.case-lightbox{ /* Viewer: the <dialog> is created by layout-v2-blocksjs and sits outside the case page. Whole file; never above its natural size. */ 
   position: fixed;
   inset: 0;
   inline-size: 100vw;
@@ -678,8 +651,7 @@
 .case-lightbox-btn:focus-visible { outline: var(--focus-primary); outline-offset: 2px; }
 .case-lightbox-btn[disabled] { opacity: 0.4; cursor: not-allowed; }
 .case-lightbox-close { inset-block-start: var(--space-page-xs); inset-inline-end: var(--space-page-xs); }
-/* On a phone; previous and next sit beside the counter; under the thumb. */
-.case-lightbox-prev { inset-block-end: var(--space-page-xs); inset-inline-start: var(--space-page-xs); }
+.case-lightbox-prev{ /* On a phone; previous and next sit beside the counter; under the thumb. */  inset-block-end: var(--space-page-xs); inset-inline-start: var(--space-page-xs); }
 .case-lightbox-next { inset-block-end: var(--space-page-xs); inset-inline-end: var(--space-page-xs); }
 /* --breakpoint-md */ @media (min-width: 768px) {
   .case-lightbox { padding: var(--space-page-md); }
@@ -700,8 +672,7 @@
   .case-rail-track { scroll-behavior: auto; }
 }
 
-/* ── Type synced with blog posts: same Styles settings (customarticle) drive both pages. ── */
-.wugweb-case-study-v2{--article-body-size:var(--wp--custom--article--body-size,16px);--article-body-lh:var(--wp--custom--article--line-height,1.7);--article-lede-size:var(--wp--custom--article--lede-size,17px);--article-h1-size:var(--wp--custom--article--title-size,32px)}
+.wugweb-case-study-v2{ /* ── Type synced with blog posts: same Styles settings (customarticle) drive both pages. ── */ --article-body-size:var(--wp--custom--article--body-size,16px);--article-body-lh:var(--wp--custom--article--line-height,1.7);--article-lede-size:var(--wp--custom--article--lede-size,17px);--article-h1-size:var(--wp--custom--article--title-size,32px)}
 /* --breakpoint-md */ @media (min-width:768px){.wugweb-case-study-v2{--article-body-size:var(--wp--custom--article--body-size-wide,17px);--article-lede-size:var(--wp--custom--article--lede-size-wide,18px);--article-h1-size:var(--wp--custom--article--title-size-mid,40px)}}
 /* --breakpoint-xl */ @media (min-width:1200px){.wugweb-case-study-v2{--article-h1-size:var(--wp--custom--article--title-size-wide,48px)}}
 .wugweb-case-study-v2 .case-hero-title{font-size:var(--article-h1-size);line-height:1.2}
@@ -712,12 +683,10 @@
 .wugweb-case-study-v2 :is(.case-hero-client,.case-stats-head,.case-credits-head,.case-related-head,.case-presence-head,.case-hero-meta,.case-hero-meta :is(dt,dd)){font-size:var(--fluid-label)}
 .wugweb-case-study-v2 :is(.case-hero-tag,.case-related-industry){font-size:var(--fluid-label)}
 
-/* Blocks placed between chapters in the editor (tables; quotes; bento; counters; CTA cards) or the site-wide case-study-insert pattern. */
-.case-inserted { margin: var(--space-page-lg) 0; display: flex; flex-direction: column; gap: var(--space-page-md); }
+.case-inserted{ /* Blocks placed between chapters in the editor (tables; quotes; bento; counters; CTA cards) or the site-wide case-study-insert pattern. */  margin: var(--space-page-lg) 0; display: flex; flex-direction: column; gap: var(--space-page-md); }
 .case-inserted > * { margin: 0; max-width: 100%; }
 
-/* Stats and results as numbered stat cards (same look as the About page stat cards and the Stat card group style). */
-.case-stats-list { counter-reset: case-stat; }
+.case-stats-list{ /* Stats and results as numbered stat cards (same look as the About page stat cards and the Stat card group style). */  counter-reset: case-stat; }
 /* --breakpoint-lg */ @media (min-width: 1024px) { .case-stats-list:has(> :nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .case-stat { counter-increment: case-stat; position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: var(--gap-6); min-block-size: 15rem; padding: var(--gap-6); border-color: var(--line); border-radius: var(--radius-lg); transition: background-color var(--duration-ms-700) var(--easing-out), color var(--duration-ms-700) var(--easing-out); }
 .case-stat::before { content: counter(case-stat, decimal-leading-zero); position: absolute; top: var(--gap-6); right: var(--gap-6); color: var(--fg-muted); font-size: var(--fluid-label); font-variant-numeric: tabular-nums; }
@@ -729,16 +698,14 @@
 }
 @media (prefers-reduced-motion: reduce) { .case-stat { transition: none; } }
 
-/* Hero and body as two blocks (part hero / body): together they space exactly like the single block. */
-.case-page--hero { padding-block-end: 0; }
+.case-page--hero{ /* Hero and body as two blocks (part hero / body): together they space exactly like the single block. */  padding-block-end: 0; }
 .case-page--body { padding-block: 0; }
 .case-page--more { padding-block-start: 0; }
 
 /* Hero arrangements: block styles on the hero part (styles/case-study/*json); used by the case study templates.
    Default (no style) is the split hero: text left; cover right from 1024px. */
 /* --breakpoint-md */ @media (min-width: 768px) {
-  /* Facts as one row of columns: label above value. */
-  .wugweb-case-study-v2:is(.is-style-stacked, .is-style-centred) .case-hero-meta {
+  .wugweb-case-study-v2:is(.is-style-stacked, .is-style-centred) .case-hero-meta{ /* Facts as one row of columns: label above value. */ 
     grid-template-columns: none;
     grid-template-rows: auto auto;
     grid-auto-flow: column;
@@ -750,26 +717,22 @@
   }
 }
 /* --breakpoint-lg */ @media (min-width: 1024px) {
-  /* Stacked: text across the full width; cover full width below. */
-  .wugweb-case-study-v2.is-style-stacked .case-hero { grid-template-columns: minmax(0, 1fr); gap: var(--space-page-xl); }
+  .wugweb-case-study-v2.is-style-stacked .case-hero{ /* Stacked: text across the full width; cover full width below. */  grid-template-columns: minmax(0, 1fr); gap: var(--space-page-xl); }
   .wugweb-case-study-v2.is-style-stacked .case-hero-title { max-inline-size: 20ch; }
 
-  /* Cover first: the cover leads; below it the title column on the left; the facts on the right. */
-  .wugweb-case-study-v2.is-style-cover-first .case-hero { grid-template-columns: minmax(0, 1fr); gap: var(--space-page-xl); }
+  .wugweb-case-study-v2.is-style-cover-first .case-hero{ /* Cover first: the cover leads; below it the title column on the left; the facts on the right. */  grid-template-columns: minmax(0, 1fr); gap: var(--space-page-xl); }
   .wugweb-case-study-v2.is-style-cover-first .case-hero-cover { order: -1; }
   .wugweb-case-study-v2.is-style-cover-first .case-hero-text { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); column-gap: var(--space-page-xl); align-items: start; }
   .wugweb-case-study-v2.is-style-cover-first .case-hero-text > * { grid-column: 1; }
   .wugweb-case-study-v2.is-style-cover-first .case-hero-text > .case-hero-meta { grid-column: 2; grid-row: 1 / span 6; margin-block-start: 0; }
 
-  /* Centred: a centred title block; the cover full width below. */
-  .wugweb-case-study-v2.is-style-centred .case-hero { grid-template-columns: minmax(0, 1fr); gap: var(--space-page-xl); }
+  .wugweb-case-study-v2.is-style-centred .case-hero{ /* Centred: a centred title block; the cover full width below. */  grid-template-columns: minmax(0, 1fr); gap: var(--space-page-xl); }
 }
 .wugweb-case-study-v2.is-style-centred .case-hero-text { text-align: center; max-inline-size: 960px; margin-inline: auto; inline-size: 100%; }
 .wugweb-case-study-v2.is-style-centred :is(.case-hero-title, .case-hero-subtitle) { margin-inline: auto; }
 .wugweb-case-study-v2.is-style-centred .case-hero-tags { justify-content: center; }
 
-/* Body at reading width (block style Reading width on the body part). */
-.wugweb-case-study-v2.is-style-narrow .case-page { grid-template-columns: minmax(0, 880px); }
+.wugweb-case-study-v2.is-style-narrow .case-page{ /* Body at reading width (block style Reading width on the body part). */  grid-template-columns: minmax(0, 880px); }
 /* --breakpoint-md */ @media (min-width:768px){:is(.wugweb-case-study-v2.is-style-stacked,.wugweb-case-study-v2.is-style-centred) .case-hero :is(.article-ai){max-width:none}}
 .wugweb-case-study-v2.is-style-centred .case-hero :is(.article-ai){justify-content:center}
 /* --breakpoint-lg */ @media (min-width:1024px){.wugweb-case-study-v2.is-style-reverse .case-hero{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.wugweb-case-study-v2.is-style-reverse .case-hero-cover{order:-1}}
@@ -779,8 +742,7 @@
   .wugweb-case-study-v2:is(.is-style-stacked,.is-style-centred) .case-hero-meta:has(dt:nth-of-type(8)) dd{break-before:avoid;margin-block:var(--space-page-2xs,4px) var(--space-page-md)}
 }
 
-/* Case study end (owner, 8 Dec 2026): More from the project (parts/case-study-more.html), then portfolio cards two per row from 768. */
-.case-project-more { display: grid; gap: var(--space-page-sm); }
+.case-project-more{ /* Case study end (owner, 8 Dec 2026): More from the project (parts/case-study-more.html), then portfolio cards two per row from 768. */  display: grid; gap: var(--space-page-sm); }
 .case-project-more .published-at { padding: 0; margin: 0; }
 .case-related--pair .work-grid { grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 768px) { .case-related--pair .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

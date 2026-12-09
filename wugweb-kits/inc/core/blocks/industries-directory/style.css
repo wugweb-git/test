@@ -1,7 +1,6 @@
 
-  /* Vertical padding comes from the global top-level section rule
-     (--section-y); a local padding-block here would be overridden. */
-  .ind-hero {
+  .ind-hero{ /* Vertical padding comes from the global top-level section rule
+     (--section-y); a local padding-block here would be overridden. */ 
     display: grid;
     gap: var(--gap-8);
     align-items: center;
@@ -22,8 +21,7 @@
     max-width: 46ch;
   }
 
-  /* x < 480: no diagram. */
-  .ind-hero-visual { display: none; }
+  .ind-hero-visual{ /* x < 480: no diagram. */  display: none; }
 
   .ind-diagram {
     position: relative;
@@ -181,10 +179,9 @@
     .dir-row-label { border: var(--stroke-thin) solid CanvasText; }
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .industries-page{ /* ─────────────────────────────────────────────────────────────────────
      LAYOUT & THEME INTEGRATION
-     ───────────────────────────────────────────────────────────────────── */
-  .industries-page {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-bottom: var(--space-section-xl);
     
     
@@ -211,10 +208,9 @@
     max-width: 50ch;
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .directory-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 02: SECTOR DIRECTORY (rows: SectorRow.astro)
-     ───────────────────────────────────────────────────────────────────── */
-  .directory-section {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
   }
 
@@ -223,10 +219,9 @@
     gap: var(--gap-4);
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .cross-experience-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 03: CROSS INDUSTRY EXPERIENCE
-     ───────────────────────────────────────────────────────────────────── */
-  .cross-experience-section {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
     border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
@@ -262,8 +257,7 @@
     max-width: 48ch;
   }
 
-  /* Diagram styles */
-  .transfer-diagram {
+  .transfer-diagram{ /* Diagram styles */ 
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
     padding: var(--p-8);
@@ -328,10 +322,9 @@
     z-index: 2;
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
-     SECTION 04: DON'T SEE YOUR INDUSTRY?
-     ───────────────────────────────────────────────────────────────────── */
-  .missing-industry-section {
+  .missing-industry-section{ /* ─────────────────────────────────────────────────────────────────────
+     SECTION 04: DON’T SEE YOUR INDUSTRY?
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-md);
     border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
@@ -397,10 +390,9 @@
     white-space: nowrap;
   }
 
-  /* ─────────────────────────────────────────────────────────────────────
+  .final-cta{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 05: FINAL CTA
-     ───────────────────────────────────────────────────────────────────── */
-  .final-cta {
+     ───────────────────────────────────────────────────────────────────── */ 
     padding-top: var(--space-section-xl);
     padding-bottom: var(--space-section-md);
   }

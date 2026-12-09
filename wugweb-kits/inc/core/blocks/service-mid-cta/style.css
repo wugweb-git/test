@@ -1,5 +1,4 @@
-  /* ---- second column ---- */
-  .approach-cta {
+  .approach-cta{ /* ---- second column ---- */ 
     position: relative;
     overflow: hidden;
     border-radius: var(--radius-lg);
@@ -8,15 +7,14 @@
     box-shadow: inset 0 1px 0 color-mix(in srgb, var(--neutral-0) 7%, transparent);
     padding: var(--gap-6);
   }
-  /* Art-directed, not a background fill.
+  .approach-cta-bg{ /* Art-directed, not a background fill.
      The picture holds the top two-thirds at full strength and is cut away
      underneath by a scrim shaped to the copy, so the image is *seen* and the
      type still reads at AA. Duotone rather than plain grayscale: the image is
-     desaturated and then warmed slightly, which sits it in the brand's own
+     desaturated and then warmed slightly, which sits it in the brand’s own
      temperature instead of leaving it a grey rectangle.
      Ratio is never touched — `cover` fills, and nothing animates the box
-     (governance §8). Only a slow uniform scale runs on hover. */
-  .approach-cta-bg {
+     (governance §8). Only a slow uniform scale runs on hover. */ 
     position: absolute;
     inset: 0;
     width: 100%; height: 100%;
@@ -30,10 +28,9 @@
     transform: scale(1.06);
     filter: grayscale(0.85) contrast(1.16) brightness(0.78) sepia(0.14);
   }
-  /* Scrim: transparent over the picture, opaque under the copy. Two stops do
+  .approach-cta::after{ /* Scrim: transparent over the picture, opaque under the copy. Two stops do
      the work — a soft top veil so the mark reads, then a hard ramp from 55%
-     down so the heading, body and button sit on near-solid ground. */
-  .approach-cta::after {
+     down so the heading, body and button sit on near-solid ground. */ 
     content: '';
     position: absolute; inset: 0;
     background:
@@ -45,9 +42,8 @@
         color-mix(in srgb, var(--neutral-10) 96%, transparent) 100%
       );
   }
-  /* A single hairline of light along the top edge — the same bevel the Bento
-     tiles and the Process Map panel carry, so the ad belongs to the set. */
-  .approach-cta {
+  .approach-cta{ /* A single hairline of light along the top edge — the same bevel the Bento
+     tiles and the Process Map panel carry, so the ad belongs to the set. */ 
     box-shadow:
       inset 0 1px 0 color-mix(in srgb, var(--neutral-0) 12%, transparent),
       var(--shadow-md);
@@ -61,16 +57,14 @@
   }
   @media (min-width: 1024px) {
     .approach-cta { padding: var(--gap-8); }
-    /* Copy sits at the foot of the full-height panel, so the picture has room
-       above it and the button lands level with the last card. */
-    .approach-cta-inner {
+    .approach-cta-inner{ /* Copy sits at the foot of the full-height panel, so the picture has room
+       above it and the button lands level with the last card. */ 
       height: 100%;
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
     }
-    /* The mark stays at the top while the copy holds the bottom. */
-    .approach-cta-mark { margin-bottom: auto; }
+    .approach-cta-mark{ /* The mark stays at the top while the copy holds the bottom. */  margin-bottom: auto; }
   }
   .approach-cta h3 {
     font-size: var(--fluid-h3);
