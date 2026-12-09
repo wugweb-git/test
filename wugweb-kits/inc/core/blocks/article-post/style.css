@@ -526,3 +526,20 @@
   .wugweb-article-post .article-meta-row .byline-author{order:1}
   .wugweb-article-post .article-meta-row .article-ai{order:2}
 }
+
+/* Next and previous: Blog card blocks, one per row (owner, 9 Dec 2026). */
+.wugweb-article-post .article-prevnext{display:flex;flex-direction:column;gap:var(--gap-8);max-width:720px}
+.wugweb-article-post .article-prevnext .pn-item > .wugweb-bc{width:100%}
+.wugweb-article-post .article-prevnext .pn-prev > .wugweb-bc{max-width:480px}
+
+/* Also published on, inside the article: one line, right-aligned, under the tags (owner, 9 Dec 2026). The standalone section after the article is hidden on posts. */
+body.single-post .published-at:not(.is-inline){display:none}
+.wugweb-article-post section.published-at.is-inline{display:flex;align-items:center;justify-content:flex-end;gap:var(--gap-3);margin:var(--gap-6) 0 0;padding:0!important;max-width:none}
+.wugweb-article-post .published-at.is-inline .published-at-title{margin:0;font-size:var(--fluid-body-sm);font-weight:var(--font-weight-regular,400);line-height:var(--core-line-height-normal);color:var(--fg-muted)}
+.wugweb-article-post .published-at.is-inline .published-at-list{gap:var(--gap-2)}
+.wugweb-article-post .published-at.is-inline .published-at-tile{padding:var(--gap-2)}
+.wugweb-article-post .published-at.is-inline .published-at-icon{width:1.25rem;height:1.25rem}
+.wugweb-article-post .article-prevnext .pn-item{text-align:start}
+.wugweb-article-post .article-prevnext .pn-item > .wugweb-bc{margin-inline:0}
+/* Sidebar fit (owner, 9 Dec 2026): Share in the sidebar has no below-article spacing or line; the contents list may shrink to 96px so the newsletter stays on screen at 1200x700. */
+@media (min-width:1200px){.wugweb-article-post .post-rail .article-share.rail-share{margin:0;padding:0;border:0}.wugweb-article-post .post-rail .article-toc ol{max-height:clamp(96px,calc(100vh - 594px),240px)}}

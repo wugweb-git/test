@@ -95,15 +95,9 @@ $share_news = do_blocks('<!-- wp:wugweb/article-share-newsletter /-->');
 $news_html = '';
 if (preg_match('#<aside\b[^>]*class="article-newsletter"[^>]*>.*?</aside>#s', $share_news, $nm)) { $news_html = $nm[0]; /* stays an h2: the rail follows the h1 directly (no h1 to h3 skip) */ $share_news = str_replace($nm[0], '', $share_news); }
 ?>
-<?php ob_start(); ?>
-      <div class="rail-share" role="group" aria-label="Share this article"><div class="share-links">
-        <button type="button" class="share-native" data-share-url="<?php echo esc_url($permalink); ?>" data-share-title="<?php echo esc_attr(get_the_title($id)); ?>"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('share-2'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><span>Share</span></button>
-        <?php foreach ($share as $l) : ?><a href="<?php echo esc_url($l[1]); ?>" target="_blank" rel="noopener noreferrer" class="share-link" aria-label="<?php echo esc_attr($l[0]); ?>"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><?php echo $icons[$l[2]]; // phpcs:ignore WordPress.Security.EscapeOutput ?></svg></a><?php endforeach; ?>
-        <button type="button" class="share-link" data-copy-link="<?php echo esc_url($permalink); ?>" aria-label="Copy link"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('link'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg></button>
-      </div></div>
-<?php $share_icons_html = ob_get_clean();
-/* One share row everywhere (owner, 8 Dec 2026): below 1200px the Share & Newsletter block shows the same icons as the sidebar, not text labels. */
-$share_news = preg_replace('#<div class="article-share" role="group".*?</div></div>#s', str_replace('class="rail-share"', 'class="article-share rail-share"', $share_icons_html), $share_news, 1); ?>
+<?php /* One Share everywhere (owner, 9 Dec 2026): the Share button comes from the Article Share & Newsletter block; the sidebar and the copy below the article both use it. */
+$share_icons_html = preg_match('#<div class="article-share" role="group".*?</div></div>#s', $share_news, $sm) ? $sm[0] : '';
+if ($share_icons_html !== '') { $share_rail = str_replace('class="article-share"', 'class="article-share rail-share"', $share_icons_html); $share_news = str_replace($share_icons_html, $share_rail, $share_news); $share_icons_html = $share_rail; } ?>
 <?php ob_start(); ?>
     <div class="article-byline %CLS%">
       <?php if ($author) : ?><<?php echo $uid ? 'a href="' . esc_url(get_author_posts_url($uid)) . '"' : 'div'; ?> class="byline-card byline-author"><?php if ($photo) : ?><span class="wp-block-avatar"><img src="<?php echo esc_url($photo); ?>" alt="" class="avatar meta-avatar" width="94" height="94"></span><?php else : ?><span class="wugweb-ph meta-avatar" aria-hidden="true"></span><?php endif; ?><div class="byline-text"><p class="wp-block-post-author-name"><?php echo esc_html($author); ?></p><?php if ($role !== '') : ?><p class="byline-sub"><?php echo esc_html($role); ?></p><?php endif; ?></div></<?php echo $uid ? 'a' : 'div'; ?>><?php endif; ?>
@@ -113,12 +107,9 @@ $share_news = preg_replace('#<div class="article-share" role="group".*?</div></d
 <?php ob_start(); ?>
     <?php if ($prev || $next) : ?>
     <nav class="article-prevnext" aria-label="Previous and next articles">
-      <?php if ($next) :
-        $nc = wugweb_post_card_data($next->ID);
-        echo '<p class="pn-kicker">Next article</p>';
-        echo do_blocks('<!-- wp:wugweb/media-card ' . wp_json_encode(array('className' => 'is-style-wide', 'title' => get_the_title($next), 'text' => wp_trim_words(get_the_excerpt($next), 24), 'url' => get_permalink($next), 'imageUrl' => (string) ($nc['cover'] ?? ''), 'imageAlt' => (string) ($nc['alt'] ?? ''), 'cta' => 'Read next')) . ' /-->'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block markup; every block escapes its own output 
-      endif; ?>
-      <?php if ($prev) : ?><a href="<?php echo esc_url(get_permalink($prev)); ?>" class="pn-prev-link"><span aria-hidden="true">&larr;</span> Previous: <?php echo esc_html(get_the_title($prev)); ?></a><?php endif; ?>
+      <?php /* Next and previous are the Blog card block (owner, 9 Dec 2026): Landscape for the next article, Row for the previous one; one card per row. */ ?>
+      <?php if ($next) : ?><div class="pn-item pn-next"><p class="pn-kicker">Next article</p><?php echo wugweb_bc_render($next->ID, 'landscape'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core block output ?></div><?php endif; ?>
+      <?php if ($prev) : ?><div class="pn-item pn-prev"><p class="pn-kicker">Previous article</p><?php echo wugweb_bc_render($prev->ID, 'row'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- core block output ?></div><?php endif; ?>
     </nav>
     <?php endif; ?>
 <?php $pn_html = ob_get_clean(); ?>
@@ -166,9 +157,11 @@ $share_news = preg_replace('#<div class="article-share" role="group".*?</div></d
       <?php else : ?>
       <div class="article-empty"><p>Full article coming soon. Browse more <a href="<?php echo esc_url(home_url('/blog/')); ?>">insights</a>.</p></div>
       <?php endif; ?>
+    <?php /* Also published on: one line under the article, right-aligned (owner, 9 Dec 2026). The Also Published On block, rendered here; the separate section is hidden on posts. */ $pub_html = do_blocks('<!-- wp:wugweb/published-at {"className":"is-inline"} /-->'); ?>
     <?php if ($tag_list) : ?>
     <nav class="article-tags" aria-label="Tags"><span class="tags-label">Tags</span><?php echo wugweb_tags_html($tag_list, 'chip'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside ?></nav>
     <?php endif; ?>
+    <?php echo $pub_html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block output ?>
     <?php if ($bio !== '') : ?>
     <aside class="article-author" aria-label="About the author">
       <?php if ($photo) : ?><div class="wp-block-avatar"><img src="<?php echo esc_url($photo); ?>" alt="<?php echo esc_attr($author); ?>" class="avatar author-photo" width="80" height="80"></div><?php else : ?><span class="wugweb-ph author-photo" aria-hidden="true"></span><?php endif; ?>

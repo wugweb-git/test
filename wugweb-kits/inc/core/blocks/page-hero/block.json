@@ -132,6 +132,19 @@
     "showGame": {
       "type": "boolean",
       "default": false
+    },
+    "part": {
+      "type": "string",
+      "enum": [
+        "all",
+        "intro",
+        "media"
+      ],
+      "default": "all"
+    },
+    "card": {
+      "type": "array",
+      "default": []
     }
   },
   "keywords": [

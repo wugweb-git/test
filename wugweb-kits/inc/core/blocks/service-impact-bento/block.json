@@ -60,7 +60,14 @@
       "enum": [
         "pillar",
         "why",
-        "about"
+        "about",
+        "values",
+        "services",
+        "brand-why",
+        "experience-why",
+        "engineering-why",
+        "growth-why",
+        "operations-why"
       ],
       "default": "pillar"
     },
