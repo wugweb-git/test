@@ -127,3 +127,6 @@
     .sector-card:focus-visible { outline: var(--stroke-medium) solid Highlight; }
     .sector-icon-tile { color: CanvasText; }
   }
+
+/* Desktop 1200 and up: 6 per row (owner, 9 Dec 2026). */
+@media (min-width: 1200px) { .sectors-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
