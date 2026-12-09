@@ -22,5 +22,5 @@
 .value-card{position:relative;z-index:var(--layer-base);background:color-mix(in srgb,var(--neutral-8) 55%,transparent);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg);padding:var(--gap-6);height:100%;transition:border-color var(--duration-normal) var(--easing-smooth),background-color var(--duration-normal) var(--easing-smooth),box-shadow var(--duration-normal) var(--easing-smooth)}
 .value-card:hover{border-color:color-mix(in srgb,var(--neutral-0) 22%,transparent);background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--shadow-md)}
 .value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:.06em}
-.value-card h3{font-size:var(--fluid-h4);font-weight:var(--font-weight-semibold);color:var(--fg);margin:0}
+.value-card h3{font-size:var(--fluid-h4);color:var(--fg);margin:0}
 .value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--lh-body)}

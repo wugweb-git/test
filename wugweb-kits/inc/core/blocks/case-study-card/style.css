@@ -7,7 +7,6 @@
     margin: 0;
     color: var(--color-text-muted);
     font-size: var(--text-sm, 0.875rem);
-    font-weight:var(--font-weight-semibold);
     text-transform: uppercase;
     letter-spacing: 0.08em;
   }
@@ -44,7 +43,6 @@
     margin: 0;
     color: var(--color-text-primary);
     font-size: 1.125rem;
-    font-weight: 600;
   }
   .case-related-industry {
     margin: var(--space-page-xs) 0 0;

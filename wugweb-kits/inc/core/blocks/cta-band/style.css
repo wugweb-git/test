@@ -137,8 +137,6 @@
     font-size: var(--fluid-h2);
     max-width: 20ch;
     color: var(--neutral-9);
-    font-weight:var(--font-weight-semibold);
-    line-height:var(--core-line-height-snug);
     letter-spacing: -0.02em;
   }
   .global-final-cta p {

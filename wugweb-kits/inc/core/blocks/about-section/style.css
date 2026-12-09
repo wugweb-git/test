@@ -55,7 +55,7 @@
 .stats .stat-copy{margin-top:var(--gap-2);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--lh-body)}
 .values-lede{margin-top:var(--gap-5);max-width:60ch;font-size:var(--fluid-body-lg);line-height:var(--lh-xl,1.6);color:var(--fg-muted)}
 .value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:.06em}
-.value-card h3{font-size:var(--fluid-h4);font-weight:var(--font-weight-semibold);color:var(--fg)}
+.value-card h3{font-size:var(--fluid-h4);color:var(--fg)}
 .value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--lh-body)}
 /* wugweb.com About look: stat cards with label and 01–04 on top, big light number, short line at the bottom; slow light flip on hover. */
 .stat-card{justify-content:space-between;gap:var(--gap-6);min-height:16rem;transition-duration:var(--duration-ms-700)}
