@@ -1,3 +1,5 @@
+> **Not from the owner's Kits set** (wugweb_site/kits_design_system/docs); added in this repo.
+
 # Wugweb Kits — Design System
 
 The Wugweb design system. **Single source of truth for design documentation, component specifications, reusable UI widgets, tokens, and motion triggers.**

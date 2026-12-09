@@ -1,3 +1,5 @@
+> **Not from the owner's Kits set** (wugweb_site/kits_design_system/docs); added in this repo.
+
 # Shared icons
 
 Built 2026-12-03. One icon set, Lucide (ISC licence, `wugweb-kits/assets/icons/LICENSE-lucide.txt`), kept in one place.

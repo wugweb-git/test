@@ -1,5 +1,8 @@
 # Blog Post Layout
 
+> **Owner decision, 9 Dec 2026:** the blog post follows the timeleft layout below, not the Fabrica layout of the 19 Nov doc.
+
+
 **Status:** built, awaiting sign-off · **Last verified:** 2026-10-19
 **Source:** `src/pages/blog/[slug].astro` · tokens `--article-*` in `src/styles/global.css` · related cards `src/components/PostCard.astro`
 

@@ -1,5 +1,8 @@
 # Z-Index / Layers
 
+> **Owner decision, 9 Dec 2026:** `--layer-nav` is 40 and `--layer-sticky` 20 (below), not 10 as in the 19 Nov doc.
+
+
 Source of truth: `src/styles/global.css` `:root`. Never hardcode z-index.
 
 ## Layer Tokens (`--layer-*`)

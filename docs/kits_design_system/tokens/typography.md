@@ -1,5 +1,8 @@
 # Typography
 
+> **Owner decision, 9 Dec 2026:** type uses whole-pixel steps per breakpoint (below), not the fluid `clamp()` scale of the 19 Nov doc.
+
+
 Source of truth: `src/styles/global.css` `:root`. Inter Tight only · weights via tokens · whole-pixel steps per breakpoint.
 
 ## Font Families

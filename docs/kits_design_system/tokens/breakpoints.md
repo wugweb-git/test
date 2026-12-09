@@ -4,12 +4,12 @@ Documentation-only — CSS custom properties CANNOT be used inside `@media` quer
 
 | Name | Token | Value | Cols |
 |---|---|---|---|
-| Mobile S | `--breakpoint-xs` | `480px` | 4 (reference only, no media rule uses it) |
+| Mobile S | `--breakpoint-xs` | `480px` | 4 |
 | Mobile L | `--breakpoint-sm` | `640px` | 4 |
 | Tablet | `--breakpoint-md` | `768px` | 8 |
 | Desktop S | `--breakpoint-lg` | `1024px` | 12 |
 | Desktop M | `--breakpoint-xl` | `1200px` | 12 |
-| Desktop L | `--breakpoint-2xl` | `1440px` | 12 (reference only: the desktop check width) |
+| Desktop L | `--breakpoint-2xl` | `1440px` | 12 |
 
 ```css
 @media (min-width: 768px) { /* tablet+ */ }
@@ -35,7 +35,7 @@ matches **both** at exactly 640, which is a bug this codebase actually had in
 `ServiceTagField` and `ClientAssemblyGrid`: a 640px viewport got the tablet chip
 and the phone min-height at once, with source order picking the winner.
 
-## There is no step below 640, deliberately
+## There is no step below 480, deliberately
 
 The CSS is mobile-first, so 320px and 375px get the base styles with no media
 query at all. Adding a `min-width: 375px` would mean anything narrower gets
@@ -54,18 +54,3 @@ Bootstrap value with 13 uses; `1200` matched no token at all and is now 1280
 
 `--breakpoint-xl` is now **1200px**, matching the layout-shell desktop canvas.
 Both gutter rules that I had moved to 1280 on 2026-09-29 are back on 1200.
-
-## Synced 2026-12-03: four steps only
-
-Every `@media`, `matchMedia` and image `sizes` in the theme now uses one of four steps: **640, 768, 1024, 1200** (with `max-width` at .98 below each). The admin-bar rule at 782 / 781 is WordPress's own and stays.
-
-| Was | Now | Where |
-|---|---|---|
-| `min-width:480px` | 640 | contact form, process timeline, subscription page, industries blocks, case-study screens |
-| `max-width:480px` | 639.98 | chart bars, blog newsletter form |
-| `min-width:720px` | 768 | form status, case-study card |
-| `min-width:900px` | 1024 | case-study layout, blog work grid |
-| `min-width:1100px` | 1024 | blog card, case-study post and layout, case-study card, blog index |
-| `max-width:767px`, `1023px`, `1024px`, `639px`, `1199px` | the .98 form | layout shell, content blocks, footer, service and content grids, image `sizes` |
-
-Type uses three of these steps: phone, 768 up and 1200 up (see `typography.md`).
