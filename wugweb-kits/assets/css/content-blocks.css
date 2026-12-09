@@ -14,59 +14,46 @@
 :where(.wp-block-code,.wp-block-preformatted){border-radius:var(--radius-lg);background:var(--wp--preset--color--neutral-9);border:1px solid var(--line-strong)}
 @media(max-width:767.98px){.wugweb-kpi-strip .wp-block-columns{flex-direction:column}.wugweb-form-shell{margin-inline:var(--shell-gutter,16px)}}
 
-/* Group style: Callout (key takeaways, notes). */
-.wp-block-group.is-style-callout{padding:var(--callout-pad,var(--gap-6));border-radius:var(--callout-radius,var(--radius-lg));background:var(--callout-bg,var(--color-surface-elevated));border:var(--stroke-thin,1px) solid var(--line);border-left:4px solid var(--callout-accent,var(--color-yellow))}
+.wp-block-group.is-style-callout{ /* Group style: Callout (key takeaways, notes). */ padding:var(--callout-pad,var(--gap-6));border-radius:var(--callout-radius,var(--radius-lg));background:var(--callout-bg,var(--color-surface-elevated));border:var(--stroke-thin,1px) solid var(--line);border-left:4px solid var(--callout-accent,var(--color-yellow))}
 .wp-block-group.is-style-callout>:first-child{margin-top:0}
 .wp-block-group.is-style-callout>:last-child{margin-bottom:0}
 
 
-/* ══ Post and data block styles ═════════════════════════════════════════════════
-   Values live in Styles: Site Editor → Styles → Blocks → <block> → style (theme.json "variations").
+:root{ /* ══ Post and data block styles ═════════════════════════════════════════════════
+   Values live in Styles: Site Editor → Styles → Blocks → <block> → style (theme.json ”variations”).
    Each style sets its surface there (background, text colour, border, radius, padding, type size) and,
    under Additional CSS, the --variables this file reads (tile colours, hover colours, tilt, notch size).
-   This file holds layout, shapes and motion only. Text inside a styled block inherits from the block. */
+   This file holds layout, shapes and motion only. Text inside a styled block inherits from the block. */ --wb-ease:var(--easing-smooth,cubic-bezier(.22,1,.36,1));--wb-spring:var(--easing-spring,cubic-bezier(.34,1.56,.64,1));--wb-fast:var(--duration-fast,200ms);--wb-mid:var(--duration-ms-500,500ms);--wb-slow:var(--duration-ms-700,700ms);--wb-lift:var(--wp--custom--card--lift,-3px);--wb-press:var(--wp--custom--card--press,.98);--wb-muted:color-mix(in srgb,currentColor 68%,transparent)}
 
-:root{--wb-ease:var(--easing-smooth,cubic-bezier(.22,1,.36,1));--wb-spring:var(--easing-spring,cubic-bezier(.34,1.56,.64,1));--wb-fast:var(--duration-fast,200ms);--wb-mid:var(--duration-ms-500,500ms);--wb-slow:var(--duration-ms-700,700ms);--wb-lift:var(--wp--custom--card--lift,-3px);--wb-press:var(--wp--custom--card--press,.98);--wb-muted:color-mix(in srgb,currentColor 68%,transparent)}
+:where(.wp-block-group.is-style-bento>*,.wp-block-group.is-style-metric,.wp-block-group.is-style-link-card,.wp-block-group.is-style-stat-card,.wp-block-group.is-style-value-card,.wp-block-group.is-style-cta-split,.wp-block-group.is-style-notched,.wp-block-group.is-style-pinned-row>*,.wp-block-group.is-style-folder) :is(h1,h2,h3,h4,h5,h6,p,li,cite):not(.wb-x){ /* Cards pass their colour and type down: headings, paragraphs and cites inherit, muted text is a mix of the card’s own colour. */  /* Low priority on purpose: it only has to beat the Styles defaults for p and headings, so the muted-text rules below still win. */ color:inherit}
 
-/* Cards pass their colour and type down: headings, paragraphs and cites inherit, muted text is a mix of the card's own colour. */
-/* Low priority on purpose: it only has to beat the Styles defaults for p and headings, so the muted-text rules below still win. */
-:where(.wp-block-group.is-style-bento>*,.wp-block-group.is-style-metric,.wp-block-group.is-style-link-card,.wp-block-group.is-style-stat-card,.wp-block-group.is-style-value-card,.wp-block-group.is-style-cta-split,.wp-block-group.is-style-notched,.wp-block-group.is-style-pinned-row>*,.wp-block-group.is-style-folder) :is(h1,h2,h3,h4,h5,h6,p,li,cite):not(.wb-x){color:inherit}
-
-/* ── Tables ─────────────────────────────────────────────────────────
+.wp-block-table{ /* ── Tables ─────────────────────────────────────────────────────────
    One design for every table, content left-aligned (Wugweb reads left to right).
    Card surface, a header band, faint row lines, no outer outline; numbers tabular.
    Styles change only what they need: Comparison (= default), Data (compact),
-   Feature matrix and Pricing (picked column), Spec sheet (label and value), Minimal (no card), Bordered (column lines). */
-.wp-block-table{margin-block:var(--gap-6);overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border:0;border-radius:var(--radius-lg);background:var(--color-surface-elevated);font-variant-numeric:tabular-nums;line-height:var(--lh-body);color:var(--fg-muted)}
+   Feature matrix and Pricing (picked column), Spec sheet (label and value), Minimal (no card), Bordered (column lines). */ margin-block:var(--gap-6);overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border:0;border-radius:var(--radius-lg);background:var(--color-surface-elevated);font-variant-numeric:tabular-nums;line-height:var(--lh-body);color:var(--fg-muted)}
 .wp-block-table table{width:100%;min-width:32rem;background:none;font-size:inherit;line-height:inherit}
 .wp-block-table :is(th,td){color:inherit;text-align:left;vertical-align:top;overflow-wrap:normal;word-break:normal;hyphens:manual;transition:background-color var(--duration-fast) var(--easing-out)}
 .wp-block-table .table-scroll{margin:0;overflow:visible}
-/* Core "fixed width cells" squeezes columns and breaks words mid-word: columns size to their content and the table scrolls instead. */
-.wp-block-table table.has-fixed-layout{table-layout:auto}
+.wp-block-table table.has-fixed-layout{ /* Core ”fixed width cells” squeezes columns and breaks words mid-word: columns size to their content and the table scrolls instead. */ table-layout:auto}
 .wp-block-table .has-fixed-layout :is(th,td){word-break:normal;overflow-wrap:normal}
-/* Header band: a real thead, or a first body row made only of th cells. */
-.wp-block-table :is(thead :is(th,td),tbody tr:first-child:not(:has(td))>th){background:var(--head-bg,var(--wp--preset--color--ash));color:var(--head-fg,var(--fg));white-space:nowrap}
-/* Styles variables per table style (theme.json core/table variations): zebra rows, frame. */
-.wp-block-table tbody tr:nth-child(even) :is(td,th){background:var(--row-zebra,none)}
+.wp-block-table :is(thead :is(th,td),tbody tr:first-child:not(:has(td))>th){ /* Header band: a real thead, or a first body row made only of th cells. */ background:var(--head-bg,var(--wp--preset--color--ash));color:var(--head-fg,var(--fg));white-space:nowrap}
+.wp-block-table tbody tr:nth-child(even) :is(td,th){ /* Styles variables per table style (theme.json core/table variations): zebra rows, frame. */ background:var(--row-zebra,none)}
 .wp-block-table:is(.is-style-bordered,.is-style-pricing) table{border:var(--stroke-thin) solid var(--frame,var(--wp--custom--line-strong))}
 .wp-block-table tbody :is(th,td):first-child{color:var(--fg);font-weight:var(--font-weight-medium)}
 .wp-block-table tfoot td{color:var(--fg);font-weight:var(--font-weight-semibold)}
 .wp-block-table :is(td,th) a{color:var(--fg);text-decoration:underline;text-underline-offset:.2em}
 @media (hover:hover){.wp-block-table:not(.is-style-spec) tbody tr:hover :is(td,th){background:var(--row-hover,color-mix(in srgb,var(--fg) calc(var(--opacity-5) * 100%),transparent))}}
 .wp-block-table figcaption,.wp-block-table .wp-element-caption{margin:0;padding:var(--gap-3) var(--gap-4);line-height:var(--lh-caption);text-align:left}
-/* Data: compact rows, single-line cells. */
-.wp-block-table.is-style-data :is(th,td){padding-block:var(--gap-3);white-space:nowrap}
-/* Feature matrix and Pricing: the second column is the picked one. */
-.wp-block-table:is(.is-style-matrix,.is-style-pricing) :is(th,td):nth-child(2){background:var(--pick-bg,color-mix(in srgb,var(--color-yellow) calc(var(--opacity-10) * 100%),transparent))}
+.wp-block-table.is-style-data :is(th,td){ /* Data: compact rows, single-line cells. */ padding-block:var(--gap-3);white-space:nowrap}
+.wp-block-table:is(.is-style-matrix,.is-style-pricing) :is(th,td):nth-child(2){ /* Feature matrix and Pricing: the second column is the picked one. */ background:var(--pick-bg,color-mix(in srgb,var(--color-yellow) calc(var(--opacity-10) * 100%),transparent))}
 .wp-block-table:is(.is-style-matrix,.is-style-pricing) thead :is(th,td):nth-child(2){color:var(--pick-fg,var(--color-yellow))}
 .wp-block-table.is-style-pricing tbody tr:first-child td{color:var(--fg);font-size:var(--t-h4);font-weight:var(--font-weight-bold)}
-/* Spec sheet: label and value, no header band. */
-.wp-block-table.is-style-spec table{min-width:0}
+.wp-block-table.is-style-spec table{ /* Spec sheet: label and value, no header band. */ min-width:0}
 .wp-block-table.is-style-spec thead :is(th,td){color:var(--fg-muted)}
 .wp-block-table.is-style-spec tbody :is(th,td):first-child{width:35%;color:var(--fg-muted);font-size:var(--t-sm);font-weight:var(--font-weight-regular)}
 .wp-block-table.is-style-spec tbody :is(th,td)+td{color:var(--fg)}
-/* Minimal: no card, row lines only. */
-.wp-block-table.is-style-minimal{background:none;border-radius:0}
+.wp-block-table.is-style-minimal{ /* Minimal: no card, row lines only. */ background:none;border-radius:0}
 .wp-block-table.is-style-minimal thead :is(th,td){color:var(--fg-muted)}
 .wp-block-table.is-style-minimal :is(th,td):first-child{padding-left:0}
 /* Bordered: faint column lines. */
@@ -81,41 +68,33 @@
 }
 @media (prefers-reduced-motion:reduce){.wp-block-table :is(th,td){transition:none}}
 
-/* ── Quotes ─────────────────────────────────────────────────────────── */
-/* Statement: one big line, no box. Size, weight and colour come from Styles; the mark uses --mark-color. */
-.wp-block-quote.is-style-statement{position:relative;margin-block:var(--gap-10)}
+.wp-block-quote.is-style-statement{ /* ── Quotes ─────────────────────────────────────────────────────────── */  /* Statement: one big line, no box. Size, weight and colour come from Styles; the mark uses --mark-color. */ position:relative;margin-block:var(--gap-10)}
 .wp-block-quote.is-style-statement::before{content:"\201C";position:absolute;left:0;top:-.12em;font-size:2.2em;line-height:1;font-weight:var(--font-weight-bold);color:var(--mark-color,var(--color-yellow))}
 .wp-block-quote:is(.is-style-statement,.is-style-testimonial) p{font-size:inherit;line-height:inherit;font-weight:inherit;letter-spacing:inherit;color:inherit;font-style:normal;margin:0}
 .wp-block-quote.is-style-statement cite{display:block;margin-top:var(--gap-4);font-size:var(--fluid-label);font-weight:var(--font-weight-regular);letter-spacing:0;font-style:normal;color:var(--fg-muted)}
-/* Testimonial: card with the person underneath. */
-.wp-block-quote.is-style-testimonial cite{display:flex;align-items:center;gap:var(--gap-2);margin-top:var(--gap-5);padding-top:var(--gap-4);border-top:var(--stroke-thin) solid var(--line);font-size:var(--fluid-body-md);font-style:normal;font-weight:var(--font-weight-semibold);color:inherit}
-/* Pullquote: editorial, rules above and below (rule colour and width in Styles → Border). */
-.wp-block-pullquote.is-style-editorial{text-align:left}
+.wp-block-quote.is-style-testimonial cite{ /* Testimonial: card with the person underneath. */ display:flex;align-items:center;gap:var(--gap-2);margin-top:var(--gap-5);padding-top:var(--gap-4);border-top:var(--stroke-thin) solid var(--line);font-size:var(--fluid-body-md);font-style:normal;font-weight:var(--font-weight-semibold);color:inherit}
+.wp-block-pullquote.is-style-editorial{ /* Pullquote: editorial, rules above and below (rule colour and width in Styles → Border). */ text-align:left}
 .wp-block-pullquote.is-style-editorial blockquote{margin:0}
 .wp-block-pullquote.is-style-editorial p{font-size:inherit;line-height:inherit;font-weight:inherit;letter-spacing:inherit;color:inherit;margin:0}
 .wp-block-pullquote.is-style-editorial cite{display:block;margin-top:var(--gap-4);font-style:normal;color:var(--fg-muted);font-size:var(--fluid-label);font-weight:var(--font-weight-regular);letter-spacing:0}
 
-/* ── Code: terminal window (dot colours: --dot-1, --dot-2, --dot-3) ─── */
-.wp-block-code.is-style-terminal{position:relative;overflow-x:auto}
+.wp-block-code.is-style-terminal{ /* ── Code: terminal window (dot colours: --dot-1, --dot-2, --dot-3) ─── */ position:relative;overflow-x:auto}
 .wp-block-code.is-style-terminal code{font-size:inherit;line-height:inherit;background:none;border:0;padding:0;color:inherit}
 .wp-block-code.is-style-terminal::before{content:"";position:absolute;left:var(--gap-4);top:var(--gap-3);width:52px;height:12px;background:radial-gradient(circle at 6px 6px,var(--dot-1,var(--color-peach)) 5px,transparent 5.5px),radial-gradient(circle at 26px 6px,var(--dot-2,var(--color-yellow)) 5px,transparent 5.5px),radial-gradient(circle at 46px 6px,var(--dot-3,var(--color-green)) 5px,transparent 5.5px)}
 .wp-block-code.is-style-terminal::after{content:"";position:absolute;left:0;right:0;top:calc(var(--gap-8) + var(--gap-1) - 1px);border-top:var(--stroke-thin) solid var(--line)}
 
-/* ── Embeds: framed (--frame-bg, --frame-pad, --frame-radius) ────────── */
-.wp-block-embed.is-style-framed .wp-block-embed__wrapper{padding:var(--frame-pad,var(--gap-2));background:var(--frame-bg,var(--color-surface-elevated));border:var(--stroke-thin) solid var(--line);border-radius:var(--frame-radius,var(--radius-lg));overflow:hidden}
+.wp-block-embed.is-style-framed .wp-block-embed__wrapper{ /* ── Embeds: framed (--frame-bg, --frame-pad, --frame-radius) ────────── */ padding:var(--frame-pad,var(--gap-2));background:var(--frame-bg,var(--color-surface-elevated));border:var(--stroke-thin) solid var(--line);border-radius:var(--frame-radius,var(--radius-lg));overflow:hidden}
 .wp-block-embed.is-style-framed iframe{display:block;width:100%;border-radius:calc(var(--frame-radius,var(--radius-lg)) - var(--frame-pad,var(--gap-2)))}
 .wp-block-embed figcaption{color:var(--fg-muted);font-size:var(--fluid-caption)}
 
-/* ── Gallery: slider (swipe, snaps, no script) ───────────────────────── */
-.wp-block-gallery.is-style-slider{display:flex!important;flex-wrap:nowrap!important;gap:var(--slide-gap,var(--gap-4))!important;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scroll-padding-inline:0;padding-bottom:var(--gap-3);scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent}
+.wp-block-gallery.is-style-slider{ /* ── Gallery: slider (swipe, snaps, no script) ───────────────────────── */ display:flex!important;flex-wrap:nowrap!important;gap:var(--slide-gap,var(--gap-4))!important;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scroll-padding-inline:0;padding-bottom:var(--gap-3);scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent}
 .wp-block-gallery.is-style-slider>figure.wp-block-image{flex:0 0 85%!important;width:auto!important;margin:0!important;scroll-snap-align:start;overflow:hidden;border-radius:var(--slide-radius,var(--radius-lg))}
 @media (min-width:768px){.wp-block-gallery.is-style-slider>figure.wp-block-image{flex-basis:calc((100% - var(--slide-gap,var(--gap-4))) / 2)!important}}
 @media (min-width:1024px){.wp-block-gallery.is-style-slider:is(.columns-3,.columns-default)>figure.wp-block-image{flex-basis:calc((100% - var(--slide-gap,var(--gap-4)) * 2) / 3)!important}}
 .wp-block-gallery.is-style-slider.has-nested-images figure.wp-block-image img{aspect-ratio:var(--slide-ratio,4/3);object-fit:cover;border-radius:var(--slide-radius,var(--radius-lg));transition:scale var(--wb-slow) var(--wb-ease)}
 @media (hover:hover){.wp-block-gallery.is-style-slider.has-nested-images figure.wp-block-image:hover img{scale:1.03}}
 
-/* ── Gallery: logo circles (--circle-size, --circle-bg, --circle-hover). Circles overlap a little; the one under the pointer lifts and fills. ── */
-.wp-block-gallery.is-style-circles{display:flex!important;flex-wrap:wrap!important;justify-content:center;gap:var(--gap-2) 0!important;padding-inline:calc(var(--circle-size,7.5rem) * .06)}
+.wp-block-gallery.is-style-circles{ /* ── Gallery: logo circles (--circle-size, --circle-bg, --circle-hover). Circles overlap a little; the one under the pointer lifts and fills. ── */ display:flex!important;flex-wrap:wrap!important;justify-content:center;gap:var(--gap-2) 0!important;padding-inline:calc(var(--circle-size,7.5rem) * .06)}
 .wp-block-gallery.is-style-circles.has-nested-images figure.wp-block-image{position:relative;flex:0 0 var(--circle-size,7.5rem)!important;width:var(--circle-size,7.5rem)!important;height:var(--circle-size,7.5rem);margin:0 calc(var(--circle-size,7.5rem) * -.06)!important;padding:calc(var(--circle-size,7.5rem) * .24);display:grid;place-items:center;border-radius:50%;background:var(--circle-bg,var(--neutral-8));border:var(--stroke-thin) solid var(--line-strong);transition:background-color var(--wb-mid) var(--wb-ease),translate var(--wb-mid) var(--wb-spring)}
 .wp-block-gallery.is-style-circles.has-nested-images figure.wp-block-image img{width:100%!important;height:100%!important;object-fit:contain!important;border-radius:0;filter:grayscale(1) contrast(1.1);transition:filter var(--wb-mid) var(--wb-ease)}
 .wp-block-gallery.is-style-circles.has-nested-images figure.wp-block-image figcaption{display:none}
@@ -126,22 +105,18 @@
 .wp-block-gallery.is-style-circles.has-nested-images figure.wp-block-image:focus-within{z-index:1;outline:var(--stroke-regular) solid var(--color-accent-primary);outline-offset:3px}
 @media (max-width:639.98px){.wp-block-gallery.is-style-circles{--circle-size:5.25rem}}
 
-/* ── Images: circle and clover masks (square crop; the shape opens as it scrolls in) ── */
-.wp-block-image:is(.is-style-circle,.is-style-clover){overflow:visible}
+.wp-block-image:is(.is-style-circle,.is-style-clover){ /* ── Images: circle and clover masks (square crop; the shape opens as it scrolls in) ── */ overflow:visible}
 .wp-block-image:is(.is-style-circle,.is-style-clover) img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:0!important}
 .wp-block-image.is-style-circle img{clip-path:circle(50% at 50% 50%)}
 .wp-block-image.is-style-clover img{-webkit-mask:radial-gradient(circle closest-side at 30% 30%,#000 98%,#0000 100%),radial-gradient(circle closest-side at 70% 30%,#000 98%,#0000 100%),radial-gradient(circle closest-side at 30% 70%,#000 98%,#0000 100%),radial-gradient(circle closest-side at 70% 70%,#000 98%,#0000 100%);mask:radial-gradient(circle closest-side at 30% 30%,#000 98%,#0000 100%),radial-gradient(circle closest-side at 70% 30%,#000 98%,#0000 100%),radial-gradient(circle closest-side at 30% 70%,#000 98%,#0000 100%),radial-gradient(circle closest-side at 70% 70%,#000 98%,#0000 100%)}
 .wp-block-image:is(.is-style-circle,.is-style-clover) figcaption{text-align:center;color:var(--fg-muted);font-size:var(--fluid-caption)}
 
-/* ── Heading: spread words (words fill the line edge to edge) ─────────── */
-.wp-block-heading.is-style-spread{width:100%;text-align:justify;text-align-last:justify;hyphens:none}
+.wp-block-heading.is-style-spread{ /* ── Heading: spread words (words fill the line edge to edge) ─────────── */ width:100%;text-align:justify;text-align-last:justify;hyphens:none}
 
-/* ── Scroll row: cards side by side, swipe on phones (--row-gap, --row-item) ── */
-.wp-block-group.is-style-scroll-row{display:flex!important;flex-wrap:nowrap!important;gap:var(--row-gap,var(--gap-4));overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding-bottom:var(--gap-3);scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent}
+.wp-block-group.is-style-scroll-row{ /* ── Scroll row: cards side by side, swipe on phones (--row-gap, --row-item) ── */ display:flex!important;flex-wrap:nowrap!important;gap:var(--row-gap,var(--gap-4));overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding-bottom:var(--gap-3);scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent}
 .wp-block-group.is-style-scroll-row>:not(.block-list-appender){flex:0 0 var(--row-item,min(80%,320px));margin:0!important;scroll-snap-align:start}
 
-/* ── External link card: the whole card is the link ──────────────────── */
-.wp-block-group.is-style-link-card{position:relative;display:flex;flex-direction:column;gap:var(--gap-2);transition:border-color var(--wb-fast) var(--wb-ease),translate var(--wb-fast) var(--wb-ease),scale var(--wb-fast) var(--wb-ease)}
+.wp-block-group.is-style-link-card{ /* ── External link card: the whole card is the link ──────────────────── */ position:relative;display:flex;flex-direction:column;gap:var(--gap-2);transition:border-color var(--wb-fast) var(--wb-ease),translate var(--wb-fast) var(--wb-ease),scale var(--wb-fast) var(--wb-ease)}
 .wp-block-group.is-style-link-card>*{margin:0}
 .wp-block-group.is-style-link-card a{color:inherit;text-decoration:none}
 .wp-block-group.is-style-link-card a::after{content:"";position:absolute;inset:0;border-radius:inherit}
@@ -157,8 +132,7 @@
 }
 .wp-block-group.is-style-link-card:active{scale:var(--wb-press)}
 
-/* ── Bento: one style for 4, 5, 6 or 8 tiles; the layout follows the tile count (--bento-gap, --tile-*) ── */
-.wp-block-group.is-style-bento{display:grid!important;grid-template-columns:minmax(0,1fr);gap:var(--bento-gap,var(--grid-gap,16px))}
+.wp-block-group.is-style-bento{ /* ── Bento: one style for 4, 5, 6 or 8 tiles; the layout follows the tile count (--bento-gap, --tile-*) ── */ display:grid!important;grid-template-columns:minmax(0,1fr);gap:var(--bento-gap,var(--grid-gap,16px))}
 .wp-block-group.is-style-bento>:not(.block-list-appender){margin:0!important;min-height:10rem;padding:var(--tile-pad,var(--gap-6));background:var(--tile-bg,var(--color-surface-elevated));color:var(--tile-fg,var(--fg));border-radius:var(--tile-radius,var(--radius-lg));display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-3);overflow:hidden;transition:translate var(--wb-fast) var(--wb-ease)}
 .wp-block-group.is-style-bento>* p:not(.is-style-counter){color:var(--wb-muted)}
 .wp-block-group.is-style-bento>.wp-block-image{padding:0}
@@ -166,8 +140,7 @@
 .wp-block-group.is-style-bento :is(.wp-block-heading,p).is-style-counter{font-size:var(--tile-counter-size,var(--fluid-h1))}
 @media (hover:hover){.wp-block-group.is-style-bento>:has(a):hover{translate:0 var(--wb-lift)}}
 .wp-block-group.is-style-bento>.block-list-appender{grid-column:1/-1}
-/* Bento tile kinds: a photo (Cover, Rounded tile style) and the Yellow, Dark and Logo tile styles (--tile-*). */
-.wp-block-group.is-style-bento :is(.wp-block-heading,p).is-style-counter{color:var(--tile-counter-color,inherit)}
+.wp-block-group.is-style-bento :is(.wp-block-heading,p).is-style-counter{ /* Bento tile kinds: a photo (Cover, Rounded tile style) and the Yellow, Dark and Logo tile styles (--tile-*). */ color:var(--tile-counter-color,inherit)}
 .wp-block-group.is-style-bento>.wp-block-cover{--tile-min:10rem;min-height:var(--tile-min);height:100%;flex-direction:row;justify-content:flex-start;align-items:flex-end;color:var(--wp--preset--color--neutral-1)}
 .wp-block-group.is-style-bento>.wp-block-cover.is-position-bottom-right{justify-content:flex-end}
 .wp-block-group.is-style-bento>.wp-block-cover p:not(.is-style-counter){color:inherit}
@@ -182,12 +155,9 @@
 @media (min-width:1024px){
   .wp-block-group.is-style-bento{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(11rem,auto)}
   .wp-block-group.is-style-bento>:first-child{grid-column:span 2;grid-row:span 2}
-  /* 4 tiles: big, wide, two small */
-  .wp-block-group.is-style-bento:has(>:nth-child(4 of :not(.block-list-appender)):nth-last-child(1 of :not(.block-list-appender)))>:nth-child(2){grid-column:span 2}
-  /* 6 tiles: big, wide, two small, two wide */
-  .wp-block-group.is-style-bento:has(>:nth-child(6 of :not(.block-list-appender)):nth-last-child(1 of :not(.block-list-appender)))>:is(:nth-child(2),:nth-child(5),:nth-child(6)){grid-column:span 2}
-  /* 8 tiles: big, four small, one wide, two small */
-  .wp-block-group.is-style-bento:has(>:nth-child(8 of :not(.block-list-appender)):nth-last-child(1 of :not(.block-list-appender)))>:nth-child(6){grid-column:span 2}
+  .wp-block-group.is-style-bento:has(>:nth-child(4 of :not(.block-list-appender)):nth-last-child(1 of :not(.block-list-appender)))>:nth-child(2){ /* 4 tiles: big, wide, two small */ grid-column:span 2}
+  .wp-block-group.is-style-bento:has(>:nth-child(6 of :not(.block-list-appender)):nth-last-child(1 of :not(.block-list-appender)))>:is(:nth-child(2),:nth-child(5),:nth-child(6)){ /* 6 tiles: big, wide, two small, two wide */ grid-column:span 2}
+  .wp-block-group.is-style-bento:has(>:nth-child(8 of :not(.block-list-appender)):nth-last-child(1 of :not(.block-list-appender)))>:nth-child(6){ /* 8 tiles: big, four small, one wide, two small */ grid-column:span 2}
 }
 /* Phones: two small tiles share a row so long grids stay short. */
 @media (max-width:639.98px){
@@ -198,29 +168,23 @@
   .wp-block-group.is-style-bento>:is(:nth-child(3),:nth-child(4),:nth-child(7),:nth-child(8)) :is(.wp-block-heading,p).is-style-counter{font-size:var(--fluid-h2)}
 }
 
-/* ── Metric tile and count-up numbers (size, weight and colour in Styles) ── */
-.wp-block-group.is-style-metric{display:flex;flex-direction:column;gap:var(--gap-2)}
+.wp-block-group.is-style-metric{ /* ── Metric tile and count-up numbers (size, weight and colour in Styles) ── */ display:flex;flex-direction:column;gap:var(--gap-2)}
 .wp-block-group.is-style-metric>*{margin:0}
 .wp-block-group.is-style-metric p:last-child{color:var(--wb-muted);font-size:var(--fluid-body-sm)}
 :is(.wp-block-heading,p).is-style-counter{font-variant-numeric:tabular-nums;margin-block:0;border:0;padding:0}
-/* Counters never break across lines. When a card is narrower than its number, the number shrinks to fit; at normal widths the Styles size applies. */
-:is(.wp-block-group.is-style-stat-card,.wp-block-group.is-style-value-card,.wp-block-group.is-style-metric,.wp-block-group.is-style-bento>*,.wp-block-group.is-style-notched,.wp-block-group.is-style-folder,.wp-block-group.is-style-link-card){container:wb-card/inline-size}
+:is(.wp-block-group.is-style-stat-card,.wp-block-group.is-style-value-card,.wp-block-group.is-style-metric,.wp-block-group.is-style-bento>*,.wp-block-group.is-style-notched,.wp-block-group.is-style-folder,.wp-block-group.is-style-link-card){ /* Counters never break across lines. When a card is narrower than its number, the number shrinks to fit; at normal widths the Styles size applies. */ container:wb-card/inline-size}
 :is(.wp-block-heading,p).is-style-counter{white-space:nowrap}
-/* Card text breaks between words (with hyphens), never mid-word. */
-:is(.wp-block-group.is-style-stat-card,.wp-block-group.is-style-value-card,.wp-block-group.is-style-metric,.wp-block-group.is-style-bento>*,.wp-block-group.is-style-notched,.wp-block-group.is-style-folder,.wp-block-group.is-style-link-card) :is(h1,h2,h3,h4,h5,h6,p){word-break:normal;overflow-wrap:break-word;hyphens:auto}
+:is(.wp-block-group.is-style-stat-card,.wp-block-group.is-style-value-card,.wp-block-group.is-style-metric,.wp-block-group.is-style-bento>*,.wp-block-group.is-style-notched,.wp-block-group.is-style-folder,.wp-block-group.is-style-link-card) :is(h1,h2,h3,h4,h5,h6,p){ /* Card text breaks between words (with hyphens), never mid-word. */ word-break:normal;overflow-wrap:break-word;hyphens:auto}
 @container wb-card (max-width:18rem){:is(.wp-block-heading,p).is-style-counter{font-size:min(var(--wp--preset--font-size--display),38cqi)}}
 
-/* ── GenerateBlocks (imported layouts): follow the theme tokens ───────── */
-.gb-element,.gb-text{color:inherit}
+.gb-element,.gb-text{ /* ── GenerateBlocks (imported layouts): follow the theme tokens ───────── */ color:inherit}
 .gb-media{border-radius:var(--radius-lg)}
 a.gb-text{color:var(--fg);text-decoration-color:var(--line-strong);text-underline-offset:.2em}
 a.gb-text:hover{text-decoration-color:currentColor}
 
-/* ── Chip (paragraph): small rounded label (colours, radius, padding in Styles) ── */
-p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fit-content;margin:0}
+p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radius, padding in Styles) ── */ display:inline-flex;align-items:center;gap:var(--gap-2);width:fit-content;margin:0}
 
-/* ── Number card: label and index on top, big number, short line at the bottom. Flips to --card-hover-bg on hover. ── */
-.wp-block-group.is-style-stat-card{display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-6);min-height:15rem;height:100%;transition:background-color var(--wb-slow) var(--wb-ease),color var(--wb-slow) var(--wb-ease)}
+.wp-block-group.is-style-stat-card{ /* ── Number card: label and index on top, big number, short line at the bottom. Flips to --card-hover-bg on hover. ── */ display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-6);min-height:15rem;height:100%;transition:background-color var(--wb-slow) var(--wb-ease),color var(--wb-slow) var(--wb-ease)}
 .wp-block-group.is-style-stat-card>*{margin:0}
 .wp-block-group.is-style-stat-card>.wp-block-group:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:var(--gap-3)}
 .wp-block-group.is-style-stat-card>.wp-block-group:first-child>*{margin:0}
@@ -229,8 +193,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 .wp-block-group.is-style-stat-card .is-style-counter{font-weight:var(--font-weight-regular)}
 .wp-block-group.is-style-stat-card>:last-child{color:var(--wb-muted);max-width:28ch}
 
-/* ── Value card: chip and index on top, title and text at the bottom. A Cover block in the row becomes an image card. ── */
-.wp-block-group.is-style-value-card{display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-8);min-height:22rem;height:100%;transition:background-color var(--wb-slow) var(--wb-ease),color var(--wb-slow) var(--wb-ease)}
+.wp-block-group.is-style-value-card{ /* ── Value card: chip and index on top, title and text at the bottom. A Cover block in the row becomes an image card. ── */ display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-8);min-height:22rem;height:100%;transition:background-color var(--wb-slow) var(--wb-ease),color var(--wb-slow) var(--wb-ease)}
 .wp-block-group.is-style-value-card>*{margin:0}
 .wp-block-group.is-style-value-card>.wp-block-group:first-child{display:flex;justify-content:space-between;align-items:center;gap:var(--gap-3)}
 .wp-block-group.is-style-value-card>.wp-block-group:first-child>*{margin:0}
@@ -247,17 +210,15 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 }
 @media (max-width:781px){.wp-block-group.is-style-stat-card{min-height:11rem}.wp-block-group.is-style-value-card{min-height:15rem}.wp-block-columns:has(.is-style-value-card) .wp-block-cover{min-height:15rem}}
 
-/* ── CTA split card: text left, image right; stacks on phones (colours and padding in Styles) ── */
-.wp-block-group.is-style-cta-split .wp-block-columns{align-items:center;gap:var(--gap-8);margin:0}
+.wp-block-group.is-style-cta-split .wp-block-columns{ /* ── CTA split card: text left, image right; stacks on phones (colours and padding in Styles) ── */ align-items:center;gap:var(--gap-8);margin:0}
 .wp-block-group.is-style-cta-split :is(h2,h3){font-size:var(--fluid-h2);line-height:1.2;margin:var(--gap-5) 0 0}
 .wp-block-group.is-style-cta-split p:not(.is-style-chip){margin-top:var(--gap-4)}
 .wp-block-group.is-style-cta-split .wp-block-buttons{margin-top:var(--gap-6)}
 .wp-block-group.is-style-cta-split img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-md)}
 @media (max-width:781px){.wp-block-group.is-style-cta-split .wp-block-columns{gap:var(--gap-6)}}
 
-/* ── Notched tile: the bottom-left corner is cut out as a ring, with an arrow in the corner.
-   A link in the tile makes the whole tile clickable. Size: --notch. ── */
-.wp-block-group.is-style-notched{--notch-in:calc(var(--notch,4rem) - .55rem);position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-6);min-height:18rem;padding-bottom:calc(var(--notch,4rem) + var(--gap-4))!important;-webkit-mask:radial-gradient(circle at 0 100%,#000 var(--notch-in),#0000 calc(var(--notch-in) + .5px) var(--notch,4rem),#000 calc(var(--notch,4rem) + .5px));mask:radial-gradient(circle at 0 100%,#000 var(--notch-in),#0000 calc(var(--notch-in) + .5px) var(--notch,4rem),#000 calc(var(--notch,4rem) + .5px));transition:translate var(--wb-fast) var(--wb-ease)}
+.wp-block-group.is-style-notched{ /* ── Notched tile: the bottom-left corner is cut out as a ring, with an arrow in the corner.
+   A link in the tile makes the whole tile clickable. Size: --notch. ── */ --notch-in:calc(var(--notch,4rem) - .55rem);position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-6);min-height:18rem;padding-bottom:calc(var(--notch,4rem) + var(--gap-4))!important;-webkit-mask:radial-gradient(circle at 0 100%,#000 var(--notch-in),#0000 calc(var(--notch-in) + .5px) var(--notch,4rem),#000 calc(var(--notch,4rem) + .5px));mask:radial-gradient(circle at 0 100%,#000 var(--notch-in),#0000 calc(var(--notch-in) + .5px) var(--notch,4rem),#000 calc(var(--notch,4rem) + .5px));transition:translate var(--wb-fast) var(--wb-ease)}
 .wp-block-group.is-style-notched>*{margin:0}
 .wp-block-group.is-style-notched::after{content:"\2197";position:absolute;left:0;bottom:0;width:var(--notch-in);height:var(--notch-in);display:grid;place-items:center;padding:0 .9rem .9rem 0;box-sizing:border-box;font-size:1.375rem;line-height:1;color:var(--notch-icon-fg,var(--neutral-0));background:radial-gradient(circle at 0 100%,var(--notch-icon-bg,var(--neutral-9)) 0 calc(var(--notch-in) - .5px),#0000 var(--notch-in));transition:rotate var(--wb-mid) var(--wb-spring);transform-origin:0 100%}
 .wp-block-group.is-style-notched :is(h1,h2,h3){font-size:var(--fluid-h2);line-height:1.1;font-weight:var(--font-weight-extrabold);letter-spacing:-.02em;text-transform:uppercase}
@@ -270,9 +231,8 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 .wp-block-group.is-style-notched:has(a):active{scale:var(--wb-press)}
 @media (max-width:639.98px){.wp-block-group.is-style-notched{--notch:3.25rem;min-height:14rem}}
 
-/* ── Pinned cards: cards hang from a sagging line, each slightly tilted; they straighten under the pointer.
-   --pin-color, --line-color, --card-bg, --card-fg, --tilt. ── */
-.wp-block-group.is-style-pinned-row{position:relative;display:flex!important;flex-wrap:nowrap!important;align-items:flex-start;gap:var(--gap-6);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding:calc(var(--gap-10) + var(--gap-2)) var(--gap-4) var(--gap-10);scrollbar-width:none;view-timeline:--pins block}
+.wp-block-group.is-style-pinned-row{ /* ── Pinned cards: cards hang from a sagging line, each slightly tilted; they straighten under the pointer.
+   --pin-color, --line-color, --card-bg, --card-fg, --tilt. ── */ position:relative;display:flex!important;flex-wrap:nowrap!important;align-items:flex-start;gap:var(--gap-6);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding:calc(var(--gap-10) + var(--gap-2)) var(--gap-4) var(--gap-10);scrollbar-width:none;view-timeline:--pins block}
 .wp-block-group.is-style-pinned-row::-webkit-scrollbar{display:none}
 .wp-block-group.is-style-pinned-row::before{content:"";position:absolute;left:0;right:0;top:calc(var(--gap-5) - 1rem);height:2.5rem;border-bottom:var(--stroke-thin) solid var(--line-color,var(--line-strong));border-radius:0 0 50% 50% / 0 0 100% 100%;pointer-events:none}
 .wp-block-group.is-style-pinned-row>:not(.block-list-appender){position:relative;flex:0 0 min(72%,15.5rem);margin:0!important;padding:var(--gap-3) var(--gap-3) var(--gap-5);background:var(--card-bg,var(--neutral-0));color:var(--card-fg,var(--neutral-9));border-radius:var(--radius-lg);box-shadow:var(--shadow-md);scroll-snap-align:center;transform-origin:50% -.75rem;rotate:calc(var(--tilt,4deg) * -1);display:flex;flex-direction:column;gap:var(--gap-2);transition:rotate var(--wb-mid) var(--wb-spring),translate var(--wb-mid) var(--wb-spring)}
@@ -291,8 +251,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 @media (min-width:1024px){.wp-block-group.is-style-pinned-row{justify-content:safe center}}
 @media (max-width:639.98px){.wp-block-group.is-style-pinned-row{--tilt:2.5deg;gap:var(--gap-4);padding-inline:var(--gap-2)}}
 
-/* ── Folder card: a tab on the top-left edge, the body below (tab: --tab-width, --tab-height; colour follows the card) ── */
-.wp-block-group.is-style-folder{position:relative;margin-top:var(--tab-height,1.5rem)!important;border-top-left-radius:0!important;display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-4);min-height:12rem;transition:translate var(--wb-mid) var(--wb-spring)}
+.wp-block-group.is-style-folder{ /* ── Folder card: a tab on the top-left edge, the body below (tab: --tab-width, --tab-height; colour follows the card) ── */ position:relative;margin-top:var(--tab-height,1.5rem)!important;border-top-left-radius:0!important;display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-4);min-height:12rem;transition:translate var(--wb-mid) var(--wb-spring)}
 .wp-block-group.is-style-folder>*{margin:0}
 .wp-block-group.is-style-folder::before{content:"";position:absolute;left:0;bottom:100%;width:var(--tab-width,42%);height:var(--tab-height,1.5rem);background:inherit;border-radius:var(--radius-lg) var(--radius-lg) 0 0;transition:width var(--wb-mid) var(--wb-ease)}
 .wp-block-group.is-style-folder::after{content:"";position:absolute;bottom:100%;left:var(--tab-width,42%);width:var(--radius-lg);height:var(--radius-lg);background:inherit;-webkit-mask:radial-gradient(circle at 100% 0,#0000 calc(var(--radius-lg) - .5px),#000 var(--radius-lg));mask:radial-gradient(circle at 100% 0,#0000 calc(var(--radius-lg) - .5px),#000 var(--radius-lg));transition:left var(--wb-mid) var(--wb-ease)}
@@ -308,8 +267,7 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
   .wp-block-group.is-style-folder:has(a):hover{translate:0 var(--wb-lift)}
 }
 
-/* ── Rising folders (columns): each column's folder is taller than the one before, like a bar chart (--rise-base, --rise-step) ── */
-.wp-block-columns.is-style-rising{align-items:flex-end!important}
+.wp-block-columns.is-style-rising{ /* ── Rising folders (columns): each column’s folder is taller than the one before, like a bar chart (--rise-base, --rise-step) ── */ align-items:flex-end!important}
 .wp-block-columns.is-style-rising>.wp-block-column{display:flex;flex-direction:column;justify-content:flex-end}
 .wp-block-columns.is-style-rising .wp-block-group.is-style-folder{justify-content:flex-end;min-height:var(--rise-base,14rem)}
 @media (min-width:782px){
@@ -319,9 +277,8 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 }
 @media (max-width:781px){.wp-block-columns.is-style-rising .wp-block-group.is-style-folder{min-height:9rem}}
 
-/* ── Tilted stack (list): bars that lean left and right and overlap a little; a bar straightens and slides right on hover.
-   --bar-bg, --bar-bg-alt, --bar-fg, --tilt. Size and weight in Styles. ── */
-.wp-block-list.is-style-tilted-stack{list-style:none;margin:0;padding:var(--gap-4) 0;display:flex;flex-direction:column}
+.wp-block-list.is-style-tilted-stack{ /* ── Tilted stack (list): bars that lean left and right and overlap a little; a bar straightens and slides right on hover.
+   --bar-bg, --bar-bg-alt, --bar-fg, --tilt. Size and weight in Styles. ── */ list-style:none;margin:0;padding:var(--gap-4) 0;display:flex;flex-direction:column}
 .wp-block-list.is-style-tilted-stack>li{position:relative;margin:0 0 -.4rem;padding:var(--gap-4) var(--gap-6);background:var(--bar-bg,var(--neutral-7));color:var(--bar-fg,var(--neutral-0));rotate:calc(var(--tilt,1.5deg) * -1);box-shadow:0 .5rem 1.5rem color-mix(in srgb,var(--neutral-10) 35%,transparent);transition:rotate var(--wb-mid) var(--wb-spring),translate var(--wb-mid) var(--wb-spring),background-color var(--wb-fast) var(--wb-ease),color var(--wb-fast) var(--wb-ease)}
 .wp-block-list.is-style-tilted-stack>li:nth-child(even){background:var(--bar-bg-alt,var(--neutral-10));rotate:var(--tilt,1.5deg);margin-left:var(--gap-6);margin-right:calc(var(--gap-6) * -.5)}
 .wp-block-list.is-style-tilted-stack>li:nth-child(3n){margin-left:calc(var(--gap-6) * -.5);margin-right:var(--gap-6)}
@@ -333,18 +290,13 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 @media (hover:hover){.wp-block-list.is-style-tilted-stack>li:hover{z-index:1;rotate:0deg;translate:var(--gap-4) 0;background:var(--bar-hover-bg,var(--color-yellow));color:var(--bar-hover-fg,var(--neutral-10))}}
 @media (max-width:639.98px){.wp-block-list.is-style-tilted-stack{--tilt:1deg}.wp-block-list.is-style-tilted-stack>li{padding:var(--gap-3) var(--gap-4)}.wp-block-list.is-style-tilted-stack>li:nth-child(even){margin-left:var(--gap-3);margin-right:0}.wp-block-list.is-style-tilted-stack>li:nth-child(3n){margin-left:0;margin-right:var(--gap-3)}}
 
-/* ── Button: pill with a round icon at the end (--icon-bg, --icon-fg). The arrow turns on hover. ── */
-/* The theme forces an 8px button radius with !important (wugweb-blocks.css); this style stays round. Change it in Styles → Button → Pill with icon → --pill-radius. */
-.wp-block-button.is-style-icon-pill .wp-block-button__link{display:inline-flex;align-items:center;gap:var(--gap-3);border-radius:var(--pill-radius,9999px)!important;transition:scale var(--wb-fast) var(--wb-ease),filter var(--wb-fast) var(--wb-ease)}
-/* Beats the theme's "→" on every button link (wugweb-blocks.css). */
-/* :not(#wb-pill) lifts this above the site-wide button arrow (site-shell.css) */
-.wp-block-buttons .wp-block-button.is-style-icon-pill .wp-block-button__link.wp-element-button:not(#wb-pill)::after{content:"\2197";mask:none;-webkit-mask:none;vertical-align:middle;margin:0;transform:none;flex:none;display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:50%;background:var(--icon-bg,var(--neutral-9));color:var(--icon-fg,var(--neutral-0));font-size:1rem;line-height:1;transition:rotate var(--wb-mid) var(--wb-spring)}
+.wp-block-button.is-style-icon-pill .wp-block-button__link{ /* ── Button: pill with a round icon at the end (--icon-bg, --icon-fg). The arrow turns on hover. ── */  /* The theme forces an 8px button radius with !important (wugweb-blocks.css); this style stays round. Change it in Styles → Button → Pill with icon → --pill-radius. */ display:inline-flex;align-items:center;gap:var(--gap-3);border-radius:var(--pill-radius,9999px)!important;transition:scale var(--wb-fast) var(--wb-ease),filter var(--wb-fast) var(--wb-ease)}
+.wp-block-buttons .wp-block-button.is-style-icon-pill .wp-block-button__link.wp-element-button:not(#wb-pill)::after{ /* Beats the theme’s ”→” on every button link (wugweb-blocks.css). */  /* :not(#wb-pill) lifts this above the site-wide button arrow (site-shell.css) */ content:"\2197";mask:none;-webkit-mask:none;vertical-align:middle;margin:0;transform:none;flex:none;display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:50%;background:var(--icon-bg,var(--neutral-9));color:var(--icon-fg,var(--neutral-0));font-size:1rem;line-height:1;transition:rotate var(--wb-mid) var(--wb-spring)}
 @media (hover:hover){.wp-block-button.is-style-icon-pill .wp-block-button__link:hover{filter:brightness(.94)}.wp-block-buttons .wp-block-button.is-style-icon-pill .wp-block-button__link.wp-element-button:not(#wb-pill):hover::after{rotate:45deg;transform:none}}
 .wp-block-button.is-style-icon-pill .wp-block-button__link:active{scale:var(--wb-press)}
 .wp-block-button.is-style-icon-pill .wp-block-button__link:focus-visible{outline:var(--stroke-regular) solid var(--color-accent-primary);outline-offset:3px}
 
-/* ── Colour swatches: child groups stack as rounded, alternately tilted bars. Each bar's colour is set on the bar itself (Color panel). ── */
-.wp-block-group.is-style-swatches{display:flex!important;flex-direction:column;gap:0!important;width:100%;max-width:var(--swatch-width,34rem);margin-inline:auto;padding-block:var(--gap-6)}
+.wp-block-group.is-style-swatches{ /* ── Colour swatches: child groups stack as rounded, alternately tilted bars. Each bar’s colour is set on the bar itself (Color panel). ── */ display:flex!important;flex-direction:column;gap:0!important;width:100%;max-width:var(--swatch-width,34rem);margin-inline:auto;padding-block:var(--gap-6)}
 .wp-block-group.is-style-swatches>*{margin:calc(var(--swatch-overlap,.75rem) * -1) 0 0!important;padding:var(--gap-5) var(--gap-6);border-radius:var(--swatch-radius,2rem);background-color:var(--swatch-bg);color:var(--swatch-fg);rotate:var(--tilt,3deg);box-shadow:0 .75rem 2rem rgb(0 0 0 / .28);transition:rotate var(--wb-mid) var(--wb-spring),translate var(--wb-mid) var(--wb-spring)}
 .wp-block-group.is-style-swatches>:first-child{margin-top:0!important}
 .wp-block-group.is-style-swatches>:nth-child(even){rotate:calc(var(--tilt,3deg) * -1)}
@@ -355,15 +307,13 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 @media (hover:hover){.wp-block-group.is-style-swatches>:hover{rotate:0deg;translate:var(--gap-4) 0;z-index:1}}
 @media (max-width:639.98px){.wp-block-group.is-style-swatches{--tilt:2deg}.wp-block-group.is-style-swatches>*{padding:var(--gap-4) var(--gap-5)}}
 
-/* ── Glass bar: frosted, see-through pill for use over images (Cover). ── */
-.wp-block-group.is-style-glass{background:var(--glass-tint,rgb(255 255 255 / .12));border:var(--stroke-thin) solid var(--glass-edge,rgb(255 255 255 / .28));-webkit-backdrop-filter:blur(var(--glass-blur,16px)) saturate(1.2);backdrop-filter:blur(var(--glass-blur,16px)) saturate(1.2);box-shadow:inset 0 1px 0 rgb(255 255 255 / .18)}
+.wp-block-group.is-style-glass{ /* ── Glass bar: frosted, see-through pill for use over images (Cover). ── */ background:var(--glass-tint,rgb(255 255 255 / .12));border:var(--stroke-thin) solid var(--glass-edge,rgb(255 255 255 / .28));-webkit-backdrop-filter:blur(var(--glass-blur,16px)) saturate(1.2);backdrop-filter:blur(var(--glass-blur,16px)) saturate(1.2);box-shadow:inset 0 1px 0 rgb(255 255 255 / .18)}
 .wp-block-group.is-style-glass :is(p,a,h1,h2,h3,h4,h5,h6){color:inherit;margin:0}
 .wp-block-group.is-style-glass a{text-decoration:none}
 .wp-block-group.is-style-glass a:hover{text-decoration:underline;text-underline-offset:.25em}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.wp-block-group.is-style-glass{background:rgb(20 20 20 / .82)}}
 
-/* ── Layered: every child sits in the same spot, text over the image. ── */
-.wp-block-group.is-style-layered{display:grid!important;place-items:center;isolation:isolate;width:100%}
+.wp-block-group.is-style-layered{ /* ── Layered: every child sits in the same spot, text over the image. ── */ display:grid!important;place-items:center;isolation:isolate;width:100%}
 .wp-block-group.is-style-layered>*{grid-area:1/1;margin:0!important;max-width:100%}
 .wp-block-group.is-style-layered>.wp-block-image{width:var(--layer-media,56%);z-index:0}
 .wp-block-group.is-style-layered>.wp-block-image img{width:100%;height:auto}
@@ -373,14 +323,12 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 .wp-block-group.is-style-layered>.wp-block-heading:not(.is-style-spread){text-align:center}
 @media (max-width:639.98px){.wp-block-group.is-style-layered{--layer-media:78%}}
 
-/* ── Joined columns: a round "+" badge sits where the first two columns meet. ── */
-.wp-block-columns.is-style-joined{position:relative;gap:calc(var(--join-size,4.5rem) * .6)!important}
+.wp-block-columns.is-style-joined{ /* ── Joined columns: a round ”+” badge sits where the first two columns meet. ── */ position:relative;gap:calc(var(--join-size,4.5rem) * .6)!important}
 .wp-block-columns.is-style-joined::after{content:"+";position:absolute;z-index:2;left:50%;top:50%;translate:-50% -50%;width:var(--join-size,4.5rem);height:var(--join-size,4.5rem);display:grid;place-items:center;border-radius:50%;font-size:calc(var(--join-size,4.5rem) * .5);font-weight:300;line-height:1;background:var(--join-bg,var(--neutral-1));color:var(--join-fg,var(--neutral-9));box-shadow:0 0 0 var(--join-ring,.6rem) var(--join-ring-color,var(--neutral-9));pointer-events:none;transition:rotate var(--wb-mid) var(--wb-spring)}
 @media (hover:hover){.wp-block-columns.is-style-joined:hover::after{rotate:90deg}}
 @media (max-width:781px){.wp-block-columns.is-style-joined{--join-size:3.25rem}}
 
-/* ── Rounded tile (Cover): image tile with rounded corners; text sits at the bottom. ── */
-.wp-block-cover.is-style-tile{min-height:var(--tile-min,16rem);overflow:hidden;align-items:flex-end}
+.wp-block-cover.is-style-tile{ /* ── Rounded tile (Cover): image tile with rounded corners; text sits at the bottom. ── */ min-height:var(--tile-min,16rem);overflow:hidden;align-items:flex-end}
 .wp-block-cover.is-style-tile .wp-block-cover__image-background{transition:scale var(--wb-slow) var(--wb-ease)}
 @media (hover:hover){.wp-block-cover.is-style-tile:hover .wp-block-cover__image-background{scale:1.04}}
 .wp-block-cover.is-style-tile .wp-block-cover__inner-container>*{margin-block:0}
@@ -388,10 +336,8 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
 
 /* ── Layout helpers ──────────────────────────────────────────────────── */
 @media (min-width:782px){.wp-block-column:has(> .is-style-stat-card, > .is-style-value-card, > .is-style-folder){flex:1 1 0;min-width:0}}
-/* Fill the width even inside flex parents (the blog article body is a flex column, where auto margins would shrink these). */
-:is(.wp-block-group.is-style-bento,.wp-block-group.is-style-cta-split,.wp-block-group.is-style-scroll-row,.wp-block-group.is-style-pinned-row,.wp-block-gallery.is-style-slider,.wp-block-gallery.is-style-circles,.wp-block-list.is-style-tilted-stack,.wp-block-heading.is-style-spread,.wp-block-columns:has(.is-style-stat-card,.is-style-value-card,.is-style-metric,.is-style-folder)){width:100%;box-sizing:border-box}
-/* Children of tiles and cards sit flush left: a constrained layout's auto side margins would shrink and centre them inside these flex columns. */
-:is(.wp-block-group.is-style-bento>*,.wp-block-group.is-style-metric,.wp-block-group.is-style-link-card,.wp-block-group.is-style-stat-card,.wp-block-group.is-style-value-card,.wp-block-group.is-style-notched,.wp-block-group.is-style-folder,.wp-block-group.is-style-pinned-row>*)>*{margin-left:0!important;margin-right:0!important;max-width:100%}
+:is(.wp-block-group.is-style-bento,.wp-block-group.is-style-cta-split,.wp-block-group.is-style-scroll-row,.wp-block-group.is-style-pinned-row,.wp-block-gallery.is-style-slider,.wp-block-gallery.is-style-circles,.wp-block-list.is-style-tilted-stack,.wp-block-heading.is-style-spread,.wp-block-columns:has(.is-style-stat-card,.is-style-value-card,.is-style-metric,.is-style-folder)){ /* Fill the width even inside flex parents (the blog article body is a flex column, where auto margins would shrink these). */ width:100%;box-sizing:border-box}
+:is(.wp-block-group.is-style-bento>*,.wp-block-group.is-style-metric,.wp-block-group.is-style-link-card,.wp-block-group.is-style-stat-card,.wp-block-group.is-style-value-card,.wp-block-group.is-style-notched,.wp-block-group.is-style-folder,.wp-block-group.is-style-pinned-row>*)>*{ /* Children of tiles and cards sit flush left: a constrained layout’s auto side margins would shrink and centre them inside these flex columns. */ margin-left:0!important;margin-right:0!important;max-width:100%}
 
 /* ── Entrance: one quiet rise as each card or bar scrolls into view (CSS scroll timelines; browsers without them show everything at once) ── */
 @keyframes wb-rise{from{opacity:0;transform:translateY(1.25rem)}}
@@ -422,7 +368,6 @@ p.is-style-chip{display:inline-flex;align-items:center;gap:var(--gap-2);width:fi
   .wp-block-gallery.is-style-slider,.wp-block-group.is-style-scroll-row,.wp-block-group.is-style-pinned-row{scroll-behavior:auto}
 }
 
-/* ── Icons: one shared Lucide set in assets/icons/. In PHP use wugweb_icon_use(name). In the editor add a class to any block: wb-icon-before or wb-icon-after, plus wb-i-<name>. The icon takes the text colour; set its size with --icon-size. ── */
-.wb-icon-before::before,.wb-icon-after::after{content:"";display:inline-block;flex:none;width:var(--icon-size,1em);height:var(--icon-size,1em);vertical-align:-.125em;background-color:currentColor;-webkit-mask:var(--icon) center/contain no-repeat;mask:var(--icon) center/contain no-repeat}
+.wb-icon-before::before,.wb-icon-after::after{ /* ── Icons: one shared Lucide set in assets/icons/. In PHP use wugweb_icon_use(name). In the editor add a class to any block: wb-icon-before or wb-icon-after, plus wb-i-<name>. The icon takes the text colour; set its size with --icon-size. ── */ content:"";display:inline-block;flex:none;width:var(--icon-size,1em);height:var(--icon-size,1em);vertical-align:-.125em;background-color:currentColor;-webkit-mask:var(--icon) center/contain no-repeat;mask:var(--icon) center/contain no-repeat}
 .wb-icon-before::before{margin-inline-end:var(--icon-gap,.5em)}.wb-icon-after::after{margin-inline-start:var(--icon-gap,.5em)}
 .wb-i-arrow-left{--icon:url(../icons/arrow-left.svg)}.wb-i-arrow-right{--icon:url(../icons/arrow-right.svg)}.wb-i-arrow-up-right{--icon:url(../icons/arrow-up-right.svg)}.wb-i-briefcase{--icon:url(../icons/briefcase.svg)}.wb-i-building-2{--icon:url(../icons/building-2.svg)}.wb-i-calendar{--icon:url(../icons/calendar.svg)}.wb-i-car{--icon:url(../icons/car.svg)}.wb-i-chart-bar{--icon:url(../icons/chart-bar.svg)}.wb-i-check{--icon:url(../icons/check.svg)}.wb-i-chevron-down{--icon:url(../icons/chevron-down.svg)}.wb-i-chevron-right{--icon:url(../icons/chevron-right.svg)}.wb-i-circle-alert{--icon:url(../icons/circle-alert.svg)}.wb-i-circle-help{--icon:url(../icons/circle-help.svg)}.wb-i-clapperboard{--icon:url(../icons/clapperboard.svg)}.wb-i-clock{--icon:url(../icons/clock.svg)}.wb-i-cpu{--icon:url(../icons/cpu.svg)}.wb-i-external-link{--icon:url(../icons/external-link.svg)}.wb-i-graduation-cap{--icon:url(../icons/graduation-cap.svg)}.wb-i-hand-heart{--icon:url(../icons/hand-heart.svg)}.wb-i-heart-pulse{--icon:url(../icons/heart-pulse.svg)}.wb-i-house{--icon:url(../icons/house.svg)}.wb-i-landmark{--icon:url(../icons/landmark.svg)}.wb-i-link{--icon:url(../icons/link.svg)}.wb-i-mail{--icon:url(../icons/mail.svg)}.wb-i-map-pin{--icon:url(../icons/map-pin.svg)}.wb-i-menu{--icon:url(../icons/menu.svg)}.wb-i-message-circle{--icon:url(../icons/message-circle.svg)}.wb-i-minus{--icon:url(../icons/minus.svg)}.wb-i-pause{--icon:url(../icons/pause.svg)}.wb-i-phone{--icon:url(../icons/phone.svg)}.wb-i-plane{--icon:url(../icons/plane.svg)}.wb-i-play{--icon:url(../icons/play.svg)}.wb-i-plus{--icon:url(../icons/plus.svg)}.wb-i-radio-tower{--icon:url(../icons/radio-tower.svg)}.wb-i-search{--icon:url(../icons/search.svg)}.wb-i-share-2{--icon:url(../icons/share-2.svg)}.wb-i-shopping-bag{--icon:url(../icons/shopping-bag.svg)}.wb-i-truck{--icon:url(../icons/truck.svg)}.wb-i-users{--icon:url(../icons/users.svg)}.wb-i-wallet{--icon:url(../icons/wallet.svg)}.wb-i-x{--icon:url(../icons/x.svg)}.wb-i-zap{--icon:url(../icons/zap.svg)}

@@ -47,7 +47,7 @@
        radius once open, when it is holding media and copy. */
     border-radius: var(--radius-sm);
     /* Children must clip to whatever radius is current — without this the
-       media's square top corners poke outside the card's rounded ones. */
+       media’s square top corners poke outside the card’s rounded ones. */
     overflow: hidden;
     transition: border-radius var(--duration-normal) var(--easing-smooth);
     /* Pastel-ised pillar colour so dark text always clears contrast — the raw
@@ -73,8 +73,7 @@
   .tag.is-open { box-shadow: var(--shadow-xl); border-radius: var(--radius-2xl); }
   .tag.is-dragging { cursor: var(--cursor-dragging); box-shadow: var(--shadow-2xl); }
 
-  /* Drag trail — a fading silhouette left behind the moving tag. */
-  .tag-echo {
+  .tag-echo{ /* Drag trail — a fading silhouette left behind the moving tag. */ 
     position: absolute;
     border-radius: var(--radius-sm);
     pointer-events: none;
@@ -102,9 +101,8 @@
     outline-offset: var(--focus-offset);
     border-radius: var(--radius-2xl);
   }
-  /* The pillar's own index, in the same mono numbering the rest of the site
-     uses — secondary to the label, so it reads as an index not a heading. */
-  .tag-n {
+  .tag-n{ /* The pillar’s own index, in the same mono numbering the rest of the site
+     uses — secondary to the label, so it reads as an index not a heading. */ 
     font-family: var(--font-body);
     font-size: var(--fluid-label);
     letter-spacing: var(--tracking-label);
@@ -116,7 +114,7 @@
   .tag-label {
     font-family: var(--font-body);
     /* Was --fluid-h1, whose 32px floor is a reading size the pill cannot
-       hold on a phone — that, plus overflow-wrap, is what split "experience"
+       hold on a phone — that, plus overflow-wrap, is what split ”experience”
        across two lines. The graphic tier sizes to the field instead. */
     font-size: var(--type-graphic-s);
     font-weight: var(--font-weight-bold);
@@ -128,23 +126,20 @@
     color: var(--neutral-9);
   }
 
-  /* Collapsed to zero rows; opening animates grid-template-rows (no height tween, no layout thrash). */
   .tag-body,
-  .tag-media { display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--duration-slow, .45s) var(--easing-out, cubic-bezier(.22, 1, .36, 1)); }
+  .tag-media{ /* Collapsed to zero rows; opening animates grid-template-rows (no height tween, no layout thrash). */  display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--duration-slow, .45s) var(--easing-out, cubic-bezier(.22, 1, .36, 1)); }
   .tag.is-open .tag-body,
   .tag.is-open .tag-media { grid-template-rows: 1fr; }
   .tag-body-inner { min-height: 0; overflow: hidden; padding: 0 var(--gap-6); }
   .tag-body-inner::after { content: ''; display: block; height: var(--gap-6); }
-  /* The clip is taller than its collapsed row; without overflow:hidden on the
-     row it spilled over the whole pill and sank the label into it. */
-  .tag-body, .tag-media { overflow: hidden; }
+  .tag-body, .tag-media{ /* The clip is taller than its collapsed row; without overflow:hidden on the
+     row it spilled over the whole pill and sank the label into it. */  overflow: hidden; }
   .tag-media > * { min-height: 0; overflow: hidden; }
   @media (prefers-reduced-motion: reduce) { .tag-body, .tag-media { transition: none; } }
 
-  /* Collapses to zero height with the panel; JS animates both together.
+  .tag-media{ /* Collapses to zero height with the panel; JS animates both together.
      Poster-less by necessity (these clips have no stills yet), so it stays at
-     preload="none" and only loads when a tag is actually opened. */
-  .tag-media {
+     preload=”none” and only loads when a tag is actually opened. */ 
     background: color-mix(in srgb, var(--neutral-10) 10%, transparent);
   }
   .tag-media video {
@@ -154,8 +149,7 @@
     object-fit: cover;
   }
 
-  /* Full-bleed launch: the card grows to cover the viewport, then navigates. */
-  .tag.is-launching {
+  .tag.is-launching{ /* Full-bleed launch: the card grows to cover the viewport, then navigates. */ 
     position: fixed;
     inset: 0;
     width: auto;
@@ -167,10 +161,9 @@
   }
   .tag.is-launching .tag-face { padding: var(--gap-10) var(--gap-8); }
   .tag.is-launching .tag-toggle { opacity: var(--opacity-0); }
-  /* .tag .tag-desc, not .tag-desc: the Styles paragraph colour
+  .tag .tag-desc{ /* .tag .tag-desc, not .tag-desc: the Styles paragraph colour
      (:root :where(p)) has the same weight and prints later, so it painted
-     this text #BABABA on the pastel card (1.2:1). */
-  .tag .tag-desc {
+     this text #BABABA on the pastel card (1.2:1). */ 
     margin: 0;
     font-size: var(--fluid-body-md);
     line-height: var(--core-line-height-normal);
@@ -190,9 +183,8 @@
   .tag-link:hover { background: color-mix(in srgb, var(--neutral-0) 58%, transparent); }
   .tag-link:focus-visible { outline: var(--focus-brand); outline-offset: var(--focus-offset); }
 
-  /* Round chip that rotates 45° to a cross on open — the same affordance the
-     About page's stat cards use. */
-  .tag-toggle {
+  .tag-toggle{ /* Round chip that rotates 45° to a cross on open — the same affordance the
+     About page’s stat cards use. */ 
     flex: 0 0 auto;
     margin-left: auto;
     /* Chip size is mapped per breakpoint alongside the label, so the two always
@@ -206,21 +198,19 @@
     color: var(--neutral-9);
     transition: background var(--duration-fast) var(--easing-out), transform var(--duration-normal) var(--easing-out);
   }
-  /* The glyph fills ~55% of the chip at every tier — at --gap-4 in a 3.25rem
-     circle it read as a small mark floating in too much padding. */
-  .tag-toggle svg {
+  .tag-toggle svg{ /* The glyph fills ~55% of the chip at every tier — at --gap-4 in a 3.25rem
+     circle it read as a small mark floating in too much padding. */ 
     width: var(--tag-chip-glyph, var(--gap-6));
     height: var(--tag-chip-glyph, var(--gap-6));
     fill: none;
     display: block;
   }
 
-  /* ── + chip size map, per breakpoint ──
+  .tag-field{ /* ── + chip size map, per breakpoint ──
      phone   <640px   36px chip / 16px glyph  (44%)
      tablet  640–1023 40px chip / 20px glyph  (50%)
      desktop ≥1024px  44px chip / 24px glyph  (55%)
-     The tag field sets both, so the chip never drifts from the label size. */
-  .tag-field { --tag-chip: 2.25rem; --tag-chip-glyph: var(--gap-4); }
+     The tag field sets both, so the chip never drifts from the label size. */  --tag-chip: 2.25rem; --tag-chip-glyph: var(--gap-4); }
   @media (min-width: 640px) {
     .tag-field { --tag-chip: 2.5rem; --tag-chip-glyph: var(--gap-5); }
   }

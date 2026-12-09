@@ -1,4 +1,4 @@
-/* Landing UI (theme 0.9.272, 6 Dec 2026).
+:root{ /* Landing UI (theme 0.9.272, 6 Dec 2026).
    The look of each landing block lives in its block style variation, styles/landing/*.json (Window card, Price box,
    Step cards, Chip strip, Filter grid, Price card, Call-to-action panel, Display word, Tick list, Timeline,
    Underline tabs, Lines accordion, Light button). Each one shows under Styles > Blocks in the Site Editor and carries
@@ -6,9 +6,7 @@
    This file keeps only what a variation cannot hold: shared custom properties, keyframes, the request pop-up
    (a <dialog> built by assets/js/landing-ui.js) and an editor-only reveal.
    Selectors for parts the script builds are wrapped in :is() so RankWebs CSS pruning keeps them (it drops rules whose
-   class names are not in the page HTML, and keeps any selector with :is()). Borders are translucent only. */
-
-:root{
+   class names are not in the page HTML, and keeps any selector with :is()). Borders are translucent only. */ 
 	--lp-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E");
 	--lp-ease:cubic-bezier(.22,1,.36,1);
 }
@@ -18,14 +16,11 @@
 @keyframes lp-marquee{to{transform:translateX(calc(-50% - var(--wp--preset--spacing--g-1,4px)))}}
 @keyframes lp-fade{from{opacity:0}to{opacity:1}}
 
-/* Hero heading: keep the two-line measure of the reference */
-:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-hero-service h1.page-title{max-width:16ch}
+:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-hero-service h1.page-title{ /* Hero heading: keep the two-line measure of the reference */ max-width:16ch}
 
-/* Editor: show each request cards pop-up content so it can be edited in place */
-.editor-styles-wrapper .is-style-filter-grid .request-detail{display:block;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--wp--custom--line)}
+.editor-styles-wrapper .is-style-filter-grid .request-detail{ /* Editor: show each request cards pop-up content so it can be edited in place */ display:block;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--wp--custom--line)}
 
-/* Request pop-up: a native <dialog> filled from the cards hidden .request-detail group */
-:is(dialog.lp-dialog){width:min(560px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);margin:auto;padding:0;border:1px solid var(--wp--custom--line-strong);border-radius:var(--wp--custom--radius--xl);background:var(--wp--preset--color--neutral-8);color:var(--wp--preset--color--neutral-1);box-shadow:var(--wp--preset--shadow--xl);overflow:auto}
+:is(dialog.lp-dialog){ /* Request pop-up: a native <dialog> filled from the cards hidden .request-detail group */ width:min(560px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);margin:auto;padding:0;border:1px solid var(--wp--custom--line-strong);border-radius:var(--wp--custom--radius--xl);background:var(--wp--preset--color--neutral-8);color:var(--wp--preset--color--neutral-1);box-shadow:var(--wp--preset--shadow--xl);overflow:auto}
 :is(dialog.lp-dialog)::backdrop{background:color-mix(in srgb,var(--wp--preset--color--neutral-9) 72%,transparent);backdrop-filter:blur(6px)}
 :is(dialog.lp-dialog)[open]{animation:lp-rise var(--wp--custom--motion--normal,300ms) var(--lp-ease) both}
 :is(dialog.lp-dialog)[open]::backdrop{animation:lp-fade var(--wp--custom--motion--normal,300ms) var(--lp-ease) both}
@@ -100,5 +95,4 @@
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-window .wr-status::before{animation:none!important}
 }
 
-/* Screen-reader-only live regions added by the script */
-:is(.lp-live){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:is(.lp-live){ /* Screen-reader-only live regions added by the script */ position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

@@ -1,22 +1,19 @@
-/* ── Section ─────────────────────────────────────────────────────── */
-  .sectors-head { max-width: 55ch; }
+.sectors-head{ /* ── Section ─────────────────────────────────────────────────────── */  max-width: 55ch; }
   .sectors-head h2 { font-size: var(--t-h2); line-height: var(--lh-h2); }
   .sectors-intro { margin-top: var(--gap-4); font-size: var(--t-xl); line-height: var(--lh-xl); color: var(--fg-muted); }
   .sectors-cta { margin-top: var(--gap-8); }
 
-  /* ── Grid ────────────────────────────────────────────────────────────
+  .sectors-grid{ /* ── Grid ────────────────────────────────────────────────────────────
      Fixed column counts per tier with minmax(0, 1fr): a partial last row
      and a 1–3 card set stay left-aligned at normal card width (no auto-fit
-     stretching). Rows size to their tallest card. */
-  .sectors-grid {
+     stretching). Rows size to their tallest card. */ 
     list-style: none; margin: var(--gap-8) 0 0; padding: 0;
     display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); /* two across on phones */
     gap: var(--grid-gap);
   }
   .sectors-item { display: flex; min-width: 0; }
 
-  /* ── Card (phones: icon over text, two columns) ─────────────────── */
-  .sector-card {
+  .sector-card{ /* ── Card (phones: icon over text, two columns) ─────────────────── */ 
     --tile: var(--gap-12);           /* 48 */
     --glyph: var(--gap-8);           /* 32 */
     flex: 1; min-width: 0;

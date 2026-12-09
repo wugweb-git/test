@@ -1,9 +1,8 @@
-  /* `.glass-panel` is a base utility redefined per-page rather than in
+  .glass-panel{ /* `.glass-panel` is a base utility redefined per-page rather than in
      global.css (see services/[slug].astro, contact-us.astro, etc.) — Astro
      scopes styles per file, so this component needs its own copy for the
      class to actually apply to `.showcase-panel`, not just inherit one that
-     happens to share the name in whichever page renders it. */
-  .glass-panel {
+     happens to share the name in whichever page renders it. */ 
     background: color-mix(in srgb, var(--neutral-8) 60%, transparent);
     border: var(--stroke-thin) solid color-mix(in srgb, var(--neutral-0) 12%, transparent);
     backdrop-filter: var(--glass-medium);
@@ -23,9 +22,8 @@
     isolation: isolate;
   }
 
-  /* Full-bleed crossfading backdrop. Each layer is a 40px-wide WebP the browser
-     upscales, so the blur is free — no filter/backdrop-filter on this layer. */
-  .showcase-bg {
+  .showcase-bg{ /* Full-bleed crossfading backdrop. Each layer is a 40px-wide WebP the browser
+     upscales, so the blur is free — no filter/backdrop-filter on this layer. */ 
     position: absolute;
     top: 0;
     bottom: 0;
@@ -44,9 +42,8 @@
     object-fit: cover;
     opacity: var(--opacity-0);
     transition: opacity var(--duration-slow) var(--easing-smooth);  }
-  /* Sharp, full-bleed. The panel's own backdrop-filter does the blurring — the
-     reference does exactly this, which is why it carries no filter: blur(). */
-  .showcase-bg-img.is-visible { opacity: var(--opacity-100); }
+  .showcase-bg-img.is-visible{ /* Sharp, full-bleed. The panel’s own backdrop-filter does the blurring — the
+     reference does exactly this, which is why it carries no filter: blur(). */  opacity: var(--opacity-100); }
   .showcase-bg-scrim {
     position: absolute;
     inset: 0;
@@ -58,9 +55,8 @@
       var(--bg) 100%
     );
     transition: background var(--duration-slow) var(--easing-smooth);  }
-  /* With a row active the backdrop lifts toward light, as in the reference,
-     where the live photo washes the whole section. */
-  .showcase.is-active .showcase-bg-scrim {
+  .showcase.is-active .showcase-bg-scrim{ /* With a row active the backdrop lifts toward light, as in the reference,
+     where the live photo washes the whole section. */ 
     background:
       linear-gradient(
         to bottom,
@@ -76,8 +72,7 @@
       );
   }
 
-  /* The showcase itself: one wide glass panel of rows, floating on the backdrop. */
-  .showcase-panel {
+  .showcase-panel{ /* The showcase itself: one wide glass panel of rows, floating on the backdrop. */ 
     position: relative;
     z-index: var(--layer-base);
     max-width: 48rem;
@@ -87,7 +82,7 @@
     gap: var(--gap-2);
     border-radius: var(--radius-2xl);
   }
-  /* The shell's desktop tier (1200). Below it a dense list stays one column
+  /* The shell’s desktop tier (1200). Below it a dense list stays one column
      at 48rem, the same stacked layout every other pillar uses at 768 to 1199. */
   @media (min-width: 1200px) {
     .showcase-panel[data-dense] { max-width: 76rem; grid-template-columns: 1fr 1fr; gap: var(--gap-2) var(--gap-6); }
@@ -102,7 +97,7 @@
     align-items: center;
     column-gap: var(--gap-6);
     padding: var(--gap-2);
-    /* Reserve the expanded thumbnail's height so growing one row never shifts
+    /* Reserve the expanded thumbnail’s height so growing one row never shifts
        its neighbours — a vertical hover list that moves under the cursor
        re-triggers hover on the next row and flickers. */
     /* = expanded thumb (8.36rem) + expanded padding (2 × --gap-4). Anything less
@@ -114,9 +109,8 @@
       padding var(--duration-slow) var(--easing-editorial);
   }
 
-  /* aspect-ratio is fixed, so only the width is animated and the height follows
-     it proportionally. Media is never stretched on one axis — see governance.md. */
-  .showcase-media {
+  .showcase-media{ /* aspect-ratio is fixed, so only the width is animated and the height follows
+     it proportionally. Media is never stretched on one axis — see governance.md. */ 
     position: relative;
     grid-area: media;
     align-self: center;
@@ -134,11 +128,10 @@
     opacity: var(--opacity-90);
     transition: opacity var(--duration-slow) var(--easing-smooth);  }
 
-  /* Pause control for clips over 5s (kits-gsap-owns-motion). Rendered hidden;
-     the script reveals it once the clip's duration is known. It sits above
-     the row's overlay toggle so it takes its own clicks, and it only paints
-     on the active row, or while it has keyboard focus. */
-  .showcase-pause {
+  .showcase-pause{ /* Pause control for clips over 5s (kits-gsap-owns-motion). Rendered hidden;
+     the script reveals it once the clip’s duration is known. It sits above
+     the row’s overlay toggle so it takes its own clicks, and it only paints
+     on the active row, or while it has keyboard focus. */ 
     position: absolute;
     inset-inline-end: var(--gap-1);
     bottom: var(--gap-1);
@@ -202,10 +195,9 @@
     color: color-mix(in srgb, var(--theme-base) 60%, transparent);
   }
 
-  /* The supporting line lives in a 0fr track while hidden, so it takes up no
+  .showcase-meta{ /* The supporting line lives in a 0fr track while hidden, so it takes up no
      height at all and the title stays vertically centred in an idle row.
-     Animating the track to 1fr opens it without a layout jump. */
-  .showcase-meta {
+     Animating the track to 1fr opens it without a layout jump. */ 
     grid-area: meta;
     align-self: center;
     position: relative;
@@ -222,9 +214,8 @@
     color: var(--fg-muted);
     transition: color var(--duration-normal) var(--easing-smooth);  }
 
-  /* Decorative dwell indicator. Only paints while the showcase is advancing on
-     its own; it is the visible countdown to the next row. */
-  .showcase-progress {
+  .showcase-progress{ /* Decorative dwell indicator. Only paints while the showcase is advancing on
+     its own; it is the visible countdown to the next row. */ 
     position: absolute;
     inset-inline: 0;
     bottom: 0;
@@ -265,10 +256,9 @@
        its height either way (min-height), so this never shifts the layout. */
     opacity: var(--opacity-0);
     transition: opacity var(--duration-normal) var(--easing-smooth);  }
-  /* Transparent overlay covering the whole card: it is the hit area, the
+  .showcase-toggle{ /* Transparent overlay covering the whole card: it is the hit area, the
      keyboard target, and the focus ring. The title stays real text in the h3
-     above it and is borrowed as the accessible name via aria-labelledby. */
-  .showcase-toggle {
+     above it and is borrowed as the accessible name via aria-labelledby. */ 
     position: absolute;
     inset: 0;
     z-index: var(--layer-popover);
@@ -287,13 +277,11 @@
     outline-offset: calc(var(--focus-offset) * -1);
   }
 
-  /* Active state: pointer hover, keyboard focus, or a pinned tap. */
-  /* The active row inverts: light surface, dark text — the reference's
-     signature move. This is an explicit light-surface pair (never --neutral-1
-     left to inherit --fg, which is the site's live 1:1-contrast bug). */
   .showcase-card:hover,
   .showcase-card:focus-within,
-  .showcase-card.is-open {
+  .showcase-card.is-open{ /* Active state: pointer hover, keyboard focus, or a pinned tap. */  /* The active row inverts: light surface, dark text — the reference’s
+     signature move. This is an explicit light-surface pair (never --neutral-1
+     left to inherit --fg, which is the site’s live 1:1-contrast bug). */ 
     background-color: var(--neutral-1);
     padding: var(--gap-4);
   }
@@ -324,19 +312,17 @@
   @media (max-width: 639.98px) {
     .showcase { padding-block: var(--gap-8); }
     .showcase-panel { padding: var(--gap-3); }
-    /* No supporting copy on phones — thumbnail and title only. The title is
+    .showcase-card{ /* No supporting copy on phones — thumbnail and title only. The title is
        free to run to two lines; the row reserves enough height for that plus
-       the active state's larger thumbnail, so scroll-spotlighting a row never
-       nudges the ones below it. */
-    .showcase-card {
+       the active state’s larger thumbnail, so scroll-spotlighting a row never
+       nudges the ones below it. */ 
       column-gap: var(--gap-4);
       min-height: 7.5rem;
     }
     .showcase-media { width: 6rem; }
-    /* Visually removed, not deleted — `display: none` would also drop the copy
+    .showcase-blurb{ /* Visually removed, not deleted — `display: none` would also drop the copy
        out of the accessibility tree, so screen-reader users on a phone would
-       get less content than on a desktop. */
-    .showcase-blurb {
+       get less content than on a desktop. */ 
       position: absolute;
       width: 1px;
       height: 1px;
@@ -361,7 +347,5 @@
     .showcase-bg-img.is-visible { opacity: var(--opacity-0); }
   }
 
-  /* Capabilities — original grouped panels (every pillar except brand) */
-  .capabilities-section {  position: relative; overflow: clip; }
-  /* h2 carrying the eyebrow's look — reset the heading defaults it inherits. */
-  .caps-heading { margin: 0; font-weight: inherit; }
+  .capabilities-section{ /* Capabilities — original grouped panels (every pillar except brand) */   position: relative; overflow: clip; }
+  .caps-heading{ /* h2 carrying the eyebrow’s look — reset the heading defaults it inherits. */  margin: 0; font-weight: inherit; }

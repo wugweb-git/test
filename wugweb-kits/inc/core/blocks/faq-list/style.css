@@ -11,8 +11,7 @@
     display: grid; gap: var(--gap-3);
     max-width: 52rem;
   }
-  /* Bare mode: the host page supplies the heading and the wrapper. */
-  .faq-list.is-bare { margin-top: 0; max-width: none; }
+  .faq-list.is-bare{ /* Bare mode: the host page supplies the heading and the wrapper. */  margin-top: 0; max-width: none; }
 
   .faq-card {
     position: relative;
@@ -33,10 +32,9 @@
                 filter var(--duration-normal) var(--easing-smooth);
   }
 
-  /* Hovering the list pushes every card back and keeps only the one under the
+  .faq-list:hover .faq-card{ /* Hovering the list pushes every card back and keeps only the one under the
      pointer — and the open one — forward. Same interaction-as-hierarchy rule
-     the Bento Block and Process Map use. */
-  .faq-list:hover .faq-card { filter: brightness(0.72); }
+     the Bento Block and Process Map use. */  filter: brightness(0.72); }
   .faq-list:hover .faq-card:hover,
   .faq-list:hover .faq-card.is-open { filter: none; }
 
@@ -51,8 +49,7 @@
     box-shadow: var(--shadow-xl);
     z-index: var(--layer-card);
   }
-  /* The card actually under the pointer wins over a merely-open one. */
-  .faq-card:hover { z-index: var(--layer-popover); }
+  .faq-card:hover{ /* The card actually under the pointer wins over a merely-open one. */  z-index: var(--layer-popover); }
 
   .faq-q { margin: 0; }
   .faq-trigger {
@@ -69,24 +66,21 @@
   .faq-trigger:focus-visible { outline: var(--focus-primary); outline-offset: -2px; }
   .faq-q-text { min-width: 0; text-wrap: balance; }
 
-  /* Box, background and glyph size all come from the site-wide `.u-chip`.
-     Only the open state is local. */
-  .faq-trigger:hover .faq-toggle { background: color-mix(in srgb, var(--neutral-0) 16%, transparent); }
-  /* Open state steps up the neutral ramp rather than introducing a hue —
-     a light grey chip with dark ink, which reads as "active" without spending
-     the brand yellow on every FAQ row. */
-  .faq-card.is-open .faq-toggle {
+  .faq-trigger:hover .faq-toggle{ /* Box, background and glyph size all come from the site-wide `.u-chip`.
+     Only the open state is local. */  background: color-mix(in srgb, var(--neutral-0) 16%, transparent); }
+  .faq-card.is-open .faq-toggle{ /* Open state steps up the neutral ramp rather than introducing a hue —
+     a light grey chip with dark ink, which reads as ”active” without spending
+     the brand yellow on every FAQ row. */ 
     transform: rotate(45deg);
     background: var(--neutral-2);
     color: var(--neutral-9);
   }
 
   .faq-panel { padding: 0 var(--gap-6) var(--gap-5); }
-  /* The answer rises in *behind* the height rather than being revealed by it,
+  .faq-panel p{ /* The answer rises in *behind* the height rather than being revealed by it,
      so opening reads as the card making room for something arriving. On the
      way out it leaves quickly — a fade that lingers looks like a stall.
-     Safe to animate opacity/transform here: GSAP touches the card, not this. */
-  .faq-panel p {
+     Safe to animate opacity/transform here: GSAP touches the card, not this. */ 
     margin: 0; max-width: 62ch;
     color: var(--fg-muted);
     font-size: var(--fluid-body-sm);
@@ -104,7 +98,7 @@
     .faq-panel p { opacity: var(--opacity-100); transform: none; }
   }
 
-  /* Snapped to --breakpoint-md (768px, "Tablet") — the documented scale
+  /* Snapped to --breakpoint-md (768px, ”Tablet”) — the documented scale
      (tokens/breakpoints.md) is 480/640/768/1024/1280/1440; this was an
      off-scale 900px one-off. Just a padding-comfort bump, not a layout
      switch, so stepping it down to 768 only widens the range where the

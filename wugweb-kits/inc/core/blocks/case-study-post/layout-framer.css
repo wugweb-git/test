@@ -1,8 +1,7 @@
-/* Case study layout "framer" (layout-framer.php). Every look comes from template 2 (layout-v2.css); this file only
-   places the Framer page's arrangement on those components, at template 2's breakpoints (768, 1024):
+.wugweb-cs-framer .fr-facts dd{ /* Case study layout ”framer” (layout-framer.php). Every look comes from template 2 (layout-v2.css); this file only
+   places the Framer page’s arrangement on those components, at template 2’s breakpoints (768, 1024):
    four points in a row where a section has four, two stacked images beside a tall one, three insight columns.
-   Plus the motion hooks: the scale set by layout-framer.js and the hover zoom (owner, reference kyrik.studio). */
-.wugweb-cs-framer .fr-facts dd { margin: 0; }
+   Plus the motion hooks: the scale set by layout-framer.js and the hover zoom (owner, reference kyrik.studio). */  margin: 0; }
 
 /* --breakpoint-lg */ @media (min-width: 1024px) {
   .wugweb-cs-framer .case-points[data-count="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -15,16 +14,14 @@
   .wugweb-cs-framer .fr-mosaic .case-mosaic-media { block-size: 100%; object-fit: cover; }
 }
 
-/* Strategic insights: three columns of a point and an image. */
-.wugweb-cs-framer .fr-cols { display: grid; gap: var(--space-page-md); margin: var(--space-page-lg) 0 0; align-items: start; }
+.wugweb-cs-framer .fr-cols{ /* Strategic insights: three columns of a point and an image. */  display: grid; gap: var(--space-page-md); margin: var(--space-page-lg) 0 0; align-items: start; }
 .wugweb-cs-framer .fr-col { grid-template-columns: minmax(0, 1fr) !important; margin: 0; }
 .wugweb-cs-framer .fr-col .case-figure { margin: 0; }
 .wugweb-cs-framer .fr-col-media { list-style: none; }
 /* --breakpoint-lg */ @media (min-width: 1024px) { .wugweb-cs-framer .fr-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
-/* Motion: scale with the scroll (layout-framer.js sets --fr-scale) and a 1.05 zoom on hover, inside the picture's own
-   rounded frame. Both off under reduced motion. */
-.wugweb-cs-framer :is(.case-chapter > .case-figure, .case-chapter > .case-video, .case-pair, .fr-mosaic) { scale: var(--fr-scale, 1); }
+.wugweb-cs-framer :is(.case-chapter > .case-figure, .case-chapter > .case-video, .case-pair, .fr-mosaic){ /* Motion: scale with the scroll (layout-framer.js sets --fr-scale) and a 1.05 zoom on hover, inside the picture’s own
+   rounded frame. Both off under reduced motion. */  scale: var(--fr-scale, 1); }
 .wugweb-cs-framer :is(.case-figure, .case-pair-item, .case-mosaic-item) { overflow: hidden; border-radius: var(--radius-md); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .wugweb-cs-framer :is(.case-figure-media, .case-pair-media, .case-mosaic-media) { transition: scale var(--duration-ms-700) var(--appear-ease); }

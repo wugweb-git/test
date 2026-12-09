@@ -1,5 +1,4 @@
-/* Wugweb section objects — layout-shell tokens (--section-y, --grid-gap, --shell-gutter). */
-.wugweb-section,.wugweb-content-block{max-width:calc(1200px + 2 * var(--shell-gutter,16px));margin-inline:auto;padding-inline:var(--shell-gutter,16px);padding-block:var(--section-y,48px)}
+.wugweb-section,.wugweb-content-block{ /* Wugweb section objects — layout-shell tokens (--section-y, --grid-gap, --shell-gutter). */ max-width:calc(1200px + 2 * var(--shell-gutter,16px));margin-inline:auto;padding-inline:var(--shell-gutter,16px);padding-block:var(--section-y,48px)}
 .wugweb-section h2,.wugweb-content-block h2{margin:0 0 var(--wp--preset--spacing--30);font-size:var(--wp--preset--font-size--h3);letter-spacing:normal;max-width:22ch}
 .wugweb-section__intro{max-width:55ch;color:var(--wp--preset--color--neutral-3);font-size:var(--wp--preset--font-size--body-lg)}
 .wugweb-section__grid,.wugweb-content-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--grid-gap,16px)}

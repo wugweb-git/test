@@ -1,10 +1,6 @@
 .work-grid-section { padding-block: var(--space-section-md) var(--space-section-xl);  }
-/* The section owns its gutter (.wrap), so it must not also be capped at 1200 by the constrained layout: both together left a 960px column. */
-.is-layout-constrained > .work-grid-section.wrap { max-width: none; }
-  /* The card and its grid: assets/css/work-card.css (loaded by the Portfolio card). */
-
-  .work-filters { display: flex; gap: var(--gap-2); flex-wrap: wrap; margin-bottom: var(--gap-8); } /* top space comes from the section now */
-  .filter-chip {
+.is-layout-constrained > .work-grid-section.wrap{ /* The section owns its gutter (.wrap), so it must not also be capped at 1200 by the constrained layout: both together left a 960px column. */  max-width: none; }
+  .work-filters{ /* The card and its grid: assets/css/work-card.css (loaded by the Portfolio card). */  display: flex; gap: var(--gap-2); flex-wrap: wrap; margin-bottom: var(--gap-8); } .filter-chip{ /* top space comes from the section now */ 
     font-family: var(--font-body);
     font-size: var(--t-micro);
     padding: var(--gap-2) var(--gap-5);

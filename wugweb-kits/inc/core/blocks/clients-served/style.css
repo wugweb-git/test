@@ -1,8 +1,7 @@
-/* Trusted by wall (wugweb/clients-served). Logo card rules at the end (shared with Card · Client logo).
+.logos-band{ /* Trusted by wall (wugweb/clients-served). Logo card rules at the end (shared with Card · Client logo).
    Motion (assets/js/wugweb-appear.js, measured on wugweb.com): the band pins for a run of scroll while the
    tiles grow from half size, fade in and close on the centre; then it scrolls away as it is, with no exit fade.
-   Without the script, or with reduced motion, the band is a plain full-screen section. */
-.logos-band {
+   Without the script, or with reduced motion, the band is a plain full-screen section. */ 
   min-height: 100svh;
   min-height: 100dvh;
   width: 100%;
@@ -12,9 +11,7 @@
   overflow: clip;
 }
 .logos { width: 100%; display: flex; flex-direction: column; justify-content: center; }
-/* Pinned (class set by the script): the band is the stage plus the scroll run, the stage sticks to the top. */
-/* align-content and the section padding would centre the stage in the taller band and start the pin late. */
-.logos-band.is-pinned { display: block; align-content: start; padding-block: 0 !important; }
+.logos-band.is-pinned{ /* Pinned (class set by the script): the band is the stage plus the scroll run, the stage sticks to the top. */  /* align-content and the section padding would centre the stage in the taller band and start the pin late. */  display: block; align-content: start; padding-block: 0 !important; }
 .logos-band.is-pinned > .logos { position: sticky; top: 0; min-height: 100svh; min-height: 100dvh; }
 .logos-heading {
   margin: 0;
@@ -27,8 +24,7 @@
 }
 .logos-heading span { display: block; color: var(--fg-muted); }
 
-/* Title cell: two columns wide, one tile tall, mid-wall (6 x 5 grid with the title in the middle of row 3). */
-.logo-grid-title {
+.logo-grid-title{ /* Title cell: two columns wide, one tile tall, mid-wall (6 x 5 grid with the title in the middle of row 3). */ 
   flex: 0 0 calc(var(--logo-col) * 2 + var(--gap-3));
   height: calc(var(--logo-col) * 9 / 16);
   display: grid;
@@ -58,11 +54,10 @@
   .logo-grid > .logo-tile:nth-child(n+13) { order: 2; }
 }
 
-/* ── Logo card (shared: Trusted by wall and Card · Client logo; markup in includes/logo-mark.php) ──
+.logo-tile{ /* ── Logo card (shared: Trusted by wall and Card · Client logo; markup in includes/logo-mark.php) ──
    The tile is a fixed 16:9 surface. The mark inside is cropped to its visible pixels and given the same
    visual area as every other mark (inline width + aspect-ratio from the server), so a padded 1500x876 board
-   and a tight 300x150 crop read the same size, centred on both axes. */
-.logo-tile {
+   and a tight 300x150 crop read the same size, centred on both axes. */ 
   aspect-ratio: 16 / 9;
   display: grid;
   place-items: center;
@@ -80,8 +75,7 @@
   opacity: var(--opacity-80);
   transition: filter var(--duration-ms-700) var(--easing-smooth), opacity var(--duration-ms-700) var(--easing-smooth);
 }
-/* A file that could not be measured: plain contain inside the same box. */
-.logo-mark--plain { width: 70%; aspect-ratio: 3; }
+.logo-mark--plain{ /* A file that could not be measured: plain contain inside the same box. */  width: 70%; aspect-ratio: 3; }
 .logo-mark--plain img { position: static; width: 100%; height: 100%; object-fit: contain; }
 @media (hover: hover) and (pointer: fine) {
   .logo-tile:hover { background: var(--surface-2); }

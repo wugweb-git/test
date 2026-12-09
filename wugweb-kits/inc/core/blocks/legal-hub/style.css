@@ -12,14 +12,12 @@
   .legal-hub-crumb:hover { color: var(--fg); }
   .legal-hub-head .page-title { margin-top: var(--gap-3); }
 
-  /* A real container, not a plain muted line — the date is information
+  .legal-hub-updated{ /* A real container, not a plain muted line — the date is information
      someone scans for specifically (did this change since I last read
      it?), so it gets its own visual weight instead of blending into body
-     copy. */
-  /* .meta-row/.meta-item/.meta-icon (global.css) supply the icon + text
+     copy. */  /* .meta-row/.meta-item/.meta-icon (global.css) supply the icon + text
      pairing — this just wraps it in the pill container a date deserves
-     over blending into body copy. */
-  .legal-hub-updated {
+     over blending into body copy. */ 
     margin-top: var(--gap-4);
   }
   .legal-hub-updated .meta-item {
@@ -34,11 +32,10 @@
     gap: var(--grid-gap);
   }
   @media (min-width: 1024px) {
-    /* Nav column sized to its longest label ("Cookie Settings") plus
+    .legal-hub-grid{ /* Nav column sized to its longest label (”Cookie Settings”) plus
        breathing room, not a guessed fraction — content column takes the
-       rest, up to whatever max-width the page's own .legal/.static-page
-       content sets. */
-    .legal-hub-grid { grid-template-columns: 14rem 1fr; align-items: start; gap: var(--grid-gap); }
+       rest, up to whatever max-width the page’s own .legal/.static-page
+       content sets. */  grid-template-columns: 14rem 1fr; align-items: start; gap: var(--grid-gap); }
   }
 
   .legal-hub-nav {
@@ -85,7 +82,7 @@
       background: color-mix(in srgb, var(--neutral-0) 6%, transparent);
       border-radius: var(--radius-sm);
       /* The left accent bar is a desktop-rail affordance — in a wrapped
-         pill row there's no consistent "left edge" to read it against. */
+         pill row there’s no consistent ”left edge” to read it against. */
       border-left-color: transparent !important;
     }
   }
@@ -95,11 +92,10 @@
     color: var(--fg);
     background: color-mix(in srgb, var(--neutral-0) 8%, transparent);
   }
-  /* Selected state — three signals together (fill, left rail, weight), not
+  .legal-hub-nav a[aria-current='page']{ /* Selected state — three signals together (fill, left rail, weight), not
      just a faint background shift: the fill reads at a glance, the rail
      gives it a fixed anchor point scanning down the list, the weight
-     confirms it on closer look. */
-  .legal-hub-nav a[aria-current='page'] {
+     confirms it on closer look. */ 
     color: var(--fg);
     background: color-mix(in srgb, var(--neutral-0) 12%, transparent);
     border-left-color: var(--color-accent-primary);
@@ -112,18 +108,16 @@
   }
 
   .legal-hub-content { min-width: 0; }
-  /* The four pages each still set their own padding-block on .legal /
-     .static-page for their standalone route — cancel that here so the hub
-     controls vertical rhythm once, not twice. */
   .legal-hub-content .legal,
-  .legal-hub-content .static-page {
+  .legal-hub-content .static-page{ /* The four pages each still set their own padding-block on .legal /
+     .static-page for their standalone route — cancel that here so the hub
+     controls vertical rhythm once, not twice. */ 
     padding-block: 0;
   }
 
 .legal,.legal.legal-body{max-width:720px}
 
-/* Legal body = PortableTextRenderer styling on core blocks */
-.legal-body{display:flex;flex-direction:column;gap:var(--gap-6);color:var(--color-text-secondary);line-height:var(--lh-body);font-size:var(--fluid-body-md);width:100%;max-width:100%}
+.legal-body{ /* Legal body = PortableTextRenderer styling on core blocks */ display:flex;flex-direction:column;gap:var(--gap-6);color:var(--color-text-secondary);line-height:var(--lh-body);font-size:var(--fluid-body-md);width:100%;max-width:100%}
 .legal-body p{margin:0;color:var(--fg-muted);font-size:var(--fluid-body-md);line-height:var(--lh-body);max-width:72ch}
 .legal-body :is(h2,h3,h4){color:var(--color-text-primary);font-weight:var(--font-weight-semibold,600);letter-spacing:-.015em;margin:var(--gap-8) 0 0;scroll-margin-top:6rem;max-width:72ch}
 .legal-body h2{font-size:var(--fluid-h2);line-height:1.25;border-top:var(--stroke-thin) solid var(--color-border-subtle);padding-top:var(--gap-8)}

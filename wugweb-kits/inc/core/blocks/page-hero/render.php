@@ -29,11 +29,18 @@ $eb = $eyebrow !== '' ? '<p class="eyebrow">' . esc_html($eyebrow) . '</p>' : ''
 echo '<div ' . get_block_wrapper_attributes(array('class' => 'page-hero--' . $v)) . '>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core 
 switch ($v) {
 case 'about':
-  echo '<section class="about-hero" id="about-hero" aria-labelledby="page-hero-title"><div class="wrap about-hero-content">' . $h1 . ($lede !== '' ? '<p class="about-hero-lede" data-reveal>' . esc_html($lede) . '</p>' : '') . '</div><div class="wrap about-hero-media" data-reveal><div class="about-hero-frame">'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
+  // part: all (default), intro (title + lede) or media (the video with its statement), so the About page can place the
+  // counters between them as on wugweb.com. The statement reveals word by word (data-appear="words", wugweb-appear.js).
+  $ap = in_array(($a['part'] ?? 'all'), array('intro', 'media'), true) ? $a['part'] : 'all';
+  if ($ap !== 'media') { echo '<section class="about-hero" id="about-hero" aria-labelledby="page-hero-title"><div class="wrap about-hero-content">' . $h1 . ($lede !== '' ? '<p class="about-hero-lede" data-reveal>' . esc_html($lede) . '</p>' : '') . '</div>'; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()
+  if ($ap === 'intro') { echo '</section>'; break; }
+  if ($ap === 'media') { echo '<section class="about-hero about-hero--media" aria-label="' . esc_attr__('About Wugweb', 'wugweb-kits') . '">'; }
+  echo '<div class="wrap about-hero-media" data-reveal><div class="about-hero-frame">'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
   if ($is_vid) echo '<video aria-hidden="true" autoplay muted loop playsinline src="' . esc_url($media) . '"' . ($poster ? ' poster="' . esc_url($poster) . '"' : '') . '></video>';
   elseif ($media) echo '<img src="' . esc_url($media) . '" alt="" style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover">';
   else echo '<span class="wugweb-ph" style="--ph-ar:2/1" aria-hidden="true"></span>';
-  if (!empty($a['statement'])) echo '<p class="about-hero-statement is-lead">' . esc_html($a['statement']) . '</p>';
+  echo '<img class="about-hero-logo" src="' . esc_url(get_theme_file_uri('assets/brand/logo-large.svg')) . '" alt="" width="149" height="54" aria-hidden="true">';
+  if (!empty($a['statement'])) echo '<p class="about-hero-statement is-lead" data-appear="words">' . esc_html($a['statement']) . '</p>';
   if (!empty($a['statementSub'])) echo '<p class="about-hero-statement is-sub">' . esc_html($a['statementSub']) . '</p>';
   echo '</div></div></section>'; break;
 case 'services': case 'work': case 'blog':
@@ -42,8 +49,26 @@ case 'faq':
   echo '<section class="wrap faq" id="faq" aria-labelledby="page-hero-title">' . $h1 . ($lede !== '' ? '<p class="faq-lede" data-reveal>' . esc_html($lede) . '</p>' : '') . ($sub !== '' ? '<p class="faq-updated" data-reveal>' . esc_html($sub) . '</p>' : '') . '</section>'; break; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
 case 'contact':
   echo '<div class="contact-v2-container wrap"><header class="contact-v2-hero">' . (!empty($a['badge']) ? '<div class="hero-badge"><span class="pulse-dot"></span><span>' . esc_html($a['badge']) . '</span></div>' : '') . $h1 . ($lede !== '' ? '<p class="hero-statement">' . esc_html($lede) . '</p>' : '') . ($sub !== '' ? '<p class="hero-subtext">' . esc_html($sub) . '</p>' : '') . '<div class="hero-quick-actions">'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
-  foreach ((array) ($a['chips'] ?? array()) as $c) { if (empty($c['label'])) continue; $ext = !empty($c['href']) && strpos($c['href'], 'http') === 0; echo !empty($c['href']) ? '<a href="' . esc_url($c['href']) . '" class="quick-chip"' . ($ext ? ' target="_blank" rel="noopener noreferrer"' : '') . '>' . esc_html($c['label']) . '</a>' : '<span class="quick-sla">' . esc_html($c['label']) . '</span>'; }
-  echo '</div></header></div>'; break;
+  foreach ((array) ($a['chips'] ?? array()) as $c) { if (empty($c['label'])) continue; $ext = !empty($c['href']) && strpos($c['href'], 'http') === 0; $ci = in_array($c['icon'] ?? '', array('mail', 'phone', 'message-circle', 'clock'), true) ? '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . wugweb_icon_use($c['icon']) . '</svg>' : ''; echo !empty($c['href']) ? '<a href="' . esc_url($c['href']) . '" class="quick-chip"' . ($ext ? ' target="_blank" rel="noopener noreferrer"' : '') . '>' . $ci . esc_html($c['label']) . '</a>' : '<span class="quick-sla">' . $ci . esc_html($c['label']) . '</span>'; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- icon markup is fixed, names from an allowlist
+  echo '</div></header>';
+  /* Contact card beside the heading (owner, 8 Dec 2026: as wugweb.com/contact-us): email, phones, address. */
+  $cc = array_filter((array) ($a['card'] ?? array()), function ($c) { return !empty($c['value']); });
+  if ($cc) {
+    echo '<address class="contact-card">';
+    foreach ($cc as $c) {
+      $ic = in_array($c['icon'] ?? '', array('mail', 'phone', 'map-pin'), true) ? $c['icon'] : 'mail';
+      $lines = array_filter(array_map('trim', explode("\n", (string) $c['value'])));
+      echo '<div class="contact-card-item"><p class="contact-card-label"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . wugweb_icon_use($ic) . '</svg>' . esc_html($c['label'] ?? '') . '</p><p class="contact-card-value">'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+      $out = array();
+      foreach ($lines as $l) {
+        $href = 'mail' === $ic ? 'mailto:' . $l : ('phone' === $ic ? 'tel:' . preg_replace('/[^0-9+]/', '', $l) : '');
+        $out[] = $href ? '<a href="' . esc_url($href) . '">' . esc_html($l) . '</a>' : esc_html($l);
+      }
+      echo implode('<br>', $out) . '</p></div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+    }
+    echo '</address>';
+  }
+  echo '</div>'; break;
 case 'notfound':
   /* 404 (owner, 6 Dec 2026: the UAT 404 is the 404; design and functions enhanced). Game: view.js. */
   $nf_path = is_404() && isset($_SERVER['REQUEST_URI']) ? wp_parse_url(esc_url_raw(wp_unslash($_SERVER['REQUEST_URI'])), PHP_URL_PATH) : '';
@@ -72,15 +97,15 @@ case 'narrow':
   echo '<section class="hero-section is-narrow wrap" id="hero-section" aria-labelledby="page-hero-title">' . $h1 . ($lede !== '' ? '<p class="hero-lead" data-reveal>' . esc_html($lede) . '</p>' : '') . '</section>'; break; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
 case 'service':
   echo '<section class="detail-hero" id="detail-hero" aria-labelledby="page-hero-title"><div class="hero-glow" data-reveal></div><div class="wrap detail-hero-content">' . $eb . $h1 . ($sub !== '' ? '<p class="hero-sub" data-reveal>' . esc_html($sub) . '</p>' : '') . ($lede !== '' ? '<p class="hero-text" data-reveal>' . esc_html($lede) . '</p>' : ''); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
-  echo wugweb_tags_html($tags, 'chip', array('label' => 'Tags', 'class' => 'service-tags')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside
+  if ($tags) { echo '<ul class="service-tags" data-reveal>'; foreach ($tags as $t) echo '<li>' . esc_html($t) . '</li>'; echo '</ul>'; }
   echo ($b1 ? str_replace('class="btn', 'data-reveal class="btn', $b1) : '') . '</div></section>'; break; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
 case 'article':
   echo '<header class="post-hero" id="article-hero"><h1 id="page-hero-title" data-reveal>' . esc_html($title) . '</h1>' . ($lede !== '' ? '<p class="article-intro" data-reveal>' . esc_html($lede) . '</p>' : '');
-  echo wugweb_tags_html($tags, 'chip', array('label' => 'Tags', 'class' => 'article-tags')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside
+  if ($tags) { echo '<ul class="article-tags" aria-label="Tags" data-reveal>'; foreach ($tags as $t) echo '<li class="u-tag">' . esc_html($t) . '</li>'; echo '</ul>'; }
   echo '</header>'; break;
 case 'case':
   echo '<section class="work-detail-hero" id="work-detail-hero" aria-labelledby="page-hero-title"><div class="wrap">' . $eb . '<h1 id="page-hero-title">' . esc_html($title) . '</h1>' . ($lede !== '' ? '<p class="work-subtitle">' . esc_html($lede) . '</p>' : ''); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 
-  echo wugweb_tags_html($tags, 'chip', array('label' => 'Tags', 'class' => 'work-tags')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside
+  if ($tags) { echo '<div class="work-tags">'; foreach ($tags as $t) echo '<span class="u-tag">' . esc_html($t) . '</span>'; echo '</div>'; }
   echo '</div></section>'; break;
 default:
   echo '<section class="wrap" aria-labelledby="page-hero-title">' . $eb . $h1 . ($lede !== '' ? '<p data-reveal>' . esc_html($lede) . '</p>' : '') . '</section>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()/esc_url() or a sanitized variant key above 

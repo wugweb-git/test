@@ -32,3 +32,5 @@
   .form-status-actions .btn{flex:1 1 0;justify-content:center;padding-inline:var(--gap-3);font-size:var(--t-sm);white-space:nowrap}
   .is-error .form-status-actions .btn:first-child{flex-basis:100%}
 }
+.form-status.is-inline{padding:0}
+.form-status.is-inline .form-status-card{max-width:none;border:0;background:transparent;padding:var(--gap-6) 0}
