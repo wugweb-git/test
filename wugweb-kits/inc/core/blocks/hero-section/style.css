@@ -44,6 +44,15 @@
     max-width: 16ch;
   }
 
+  .hero-headline:has(+ .hero-sub) { margin-block-end: var(--gap-4); }
+  .hero-sub{ /* Hero subcopy (restored 9 Dec 2026; text from the first hero, 25 Nov). Line length 35 to 60 characters. */
+    margin: 0 0 var(--gap-8);
+    max-width: 52ch;
+    font-size: var(--fluid-body-lg);
+    line-height: var(--core-line-height-relaxed, 1.6);
+    color: var(--color-text-secondary);
+  }
+
   .hero-headline .word {
     display: inline-block;
     filter: blur(0px);

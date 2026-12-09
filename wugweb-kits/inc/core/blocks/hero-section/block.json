@@ -62,6 +62,10 @@
     },
     "posterUrl": {
       "type": "string"
+    },
+    "subcopy": {
+      "type": "string",
+      "default": "Wugweb is a digital experience company that turns complex challenges into clear, compelling outcomes."
     }
   },
   "icon": "cover-image",
