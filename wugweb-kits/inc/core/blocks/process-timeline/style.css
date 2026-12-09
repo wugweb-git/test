@@ -146,9 +146,7 @@
   }
   .approach-card h3 {
     font-size: var(--fluid-body-md);
-    font-weight: var(--font-weight-semibold);
     color: var(--fg);
-    line-height: var(--core-line-height-tight);
     text-wrap: balance;
   }
   .approach-card p {
