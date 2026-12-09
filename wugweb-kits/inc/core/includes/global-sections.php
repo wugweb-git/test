@@ -210,6 +210,13 @@ add_filter('wp_sitemaps_posts_entry', function ($entry, $post) {
     if ($post && $post->post_type === 'page' && $post->post_name === 'our-work') { $entry['loc'] = home_url('/work/'); }
     return $entry;
 }, 10, 2);
+/** Rank Math sitemap (the one robots.txt lists): same swap, so /work/ is listed and the redirecting /our-work/ is not. */
+add_filter('rank_math/sitemap/entry', function ($url, $type, $post) {
+    if (is_array($url) && !empty($url['loc']) && is_object($post) && ($post->post_type ?? '') === 'page' && ($post->post_name ?? '') === 'our-work') {
+        $url['loc'] = preg_replace('#/our-work/?$#', '/work/', (string) $url['loc']);
+    }
+    return $url;
+}, 10, 3);
 
 /** The footer template part is already a <footer> (the page's contentinfo); an inner role="contentinfo" would be a second landmark. */
 add_filter('render_block_core/template-part', function ($html) { return strpos($html, 'role="contentinfo"') === false ? $html : str_replace(' role="contentinfo"', '', $html); });
