@@ -49,7 +49,7 @@ body{ /* Page background, text colour, font, size, weight and line height come f
   line-height: var(--core-line-height-normal);
   letter-spacing: 0;
   text-decoration: none;
-  padding: 0.7rem 1.15rem;
+  padding: var(--wp--preset--spacing--g-3) var(--wp--preset--spacing--g-5); /* Styles button padding */
   
   max-width: 28rem;
   border-radius: var(--radius-sm);
@@ -760,8 +760,6 @@ section:not(section section) > .wrap{ padding-block: 0 !important; }
     font-size: var(--fluid-h2);
     max-width: 20ch;
     color: var(--neutral-9);
-    font-weight: var(--font-weight-semibold);
-    line-height: var(--core-line-height-tight);
     letter-spacing: -0.02em;
   }
   .global-final-cta p {
@@ -985,7 +983,7 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 .is-style-service-cta > .wp-block-group:hover .cta-sheen{opacity:.75}
 .is-style-service-cta .wp-block-image{margin-bottom:var(--gap-5)}
 .is-style-service-cta .wp-block-image img{ /* The block holds the wide wordmark (light file): sized so it reads, and drawn dark on yellow. */ width:6rem;height:auto;display:block;filter:brightness(0)}
-.is-style-service-cta h3{font-size:var(--fluid-h3);font-weight:var(--font-weight-semibold);line-height:var(--core-line-height-tight);letter-spacing:-.02em;text-wrap:balance;color:inherit}
+.is-style-service-cta h3{font-size:var(--fluid-h3);letter-spacing:-.02em;text-wrap:balance;color:inherit}
 .is-style-service-cta .wp-block-group > p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);line-height:var(--core-line-height-relaxed);color:inherit}
 .is-style-service-cta .wp-block-buttons{margin-top:var(--gap-6);display:flex;flex-direction:column;align-items:stretch;gap:var(--gap-4)}
 .is-style-service-cta .wp-block-button{max-width:28rem}
