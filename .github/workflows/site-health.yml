@@ -42,9 +42,11 @@ jobs:
       - name: Sitemap and robots
         run: |
           curl -sf "$BASE/robots.txt" | tee /dev/stderr | grep -qi '^Sitemap:' 
-          smap=$(curl -s "$BASE/robots.txt" | grep -i '^Sitemap:' | head -1 | awk '{print $2}')
-          curl -sf "$smap" | grep -q '<loc>'
-          echo "sitemap ok: $smap"
+          smap=$(curl -s "$BASE/robots.txt" | grep -i '^Sitemap:' | head -1 | awk '{print $2}' | tr -d '\r')
+          # robots.txt names the production address (www.wugweb.com) ahead of go-live; check the same path on this host.
+          path=$(printf '%s' "$smap" | sed -E 's#^https?://[^/]+##')
+          curl -sfL "$BASE$path" | grep -q '<loc>'
+          echo "sitemap ok: $BASE$path (robots.txt lists $smap)"
 
       - name: Media links resolve (R2 and local)
         # Warning only: missing R2 files show as grey boxes until they are uploaded.
