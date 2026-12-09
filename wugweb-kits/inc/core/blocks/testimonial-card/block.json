@@ -3,8 +3,8 @@
   "apiVersion": 3,
   "name": "wugweb/testimonial-card",
   "version": "1.6.0",
-  "title": "Card · Testimonial",
-  "category": "wugweb-cards",
+  "title": "Testimonial card",
+  "category": "wugweb-unused",
   "keywords": [
     "card",
     "wugweb"
@@ -74,7 +74,7 @@
   "styles": [
     {
       "name": "default",
-      "label": "Default",
+      "label": "Testimonial card_Default",
       "isDefault": true
     }
   ],

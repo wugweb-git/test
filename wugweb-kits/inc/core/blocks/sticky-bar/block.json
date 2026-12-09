@@ -3,8 +3,8 @@
   "apiVersion": 3,
   "name": "wugweb/sticky-bar",
   "version": "1.0.0",
-  "title": "Sticky mobile bar",
-  "category": "wugweb-layout",
+  "title": "Sticky bar",
+  "category": "wugweb-marketing",
   "icon": "megaphone",
   "description": "A one-line message and button pinned to the bottom of the screen on phones. Slides away while scrolling down, returns when scrolling up, and the reader can close it. Off until switched on.",
   "keywords": [

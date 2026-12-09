@@ -44,7 +44,7 @@
 .is-style-card-stat{ /* Stat */ height:100%}
 .is-style-card-stat .card-stat-number{font-size:var(--fluid-h2);font-weight:var(--font-weight-bold);font-variant-numeric:tabular-nums}
 .is-style-card-stat .card-stat-label{margin-top:var(--gap-3);font-size:var(--fluid-body-md);font-weight:var(--font-weight-medium)}
-.is-style-card-stat .card-stat-copy{margin-top:var(--gap-2);font-size:var(--fluid-body-sm);line-height:var(--core-line-height-relaxed);opacity:.72}
+.is-style-card-stat .card-stat-copy{margin-top:var(--gap-2);font-size:var(--fluid-body-sm);line-height:var(--lh-body);opacity:.72}
 
 .is-style-card-value{ /* Value */ height:100%}
 .is-style-card-value:hover{border-color:color-mix(in srgb,var(--neutral-0) 22%,transparent);box-shadow:var(--shadow-md)}
@@ -53,7 +53,7 @@
 .is-style-card-value h3 + p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);line-height:var(--core-line-height-relaxed);color:var(--fg-muted)}
 
 .is-style-card-testimonial{ /* Testimonial */ display:flex;flex-direction:column;gap:var(--gap-4)}
-.is-style-card-testimonial .card-quote{font-style:italic;font-size:var(--fluid-body-lg);line-height:1.6}
+.is-style-card-testimonial .card-quote{font-style:italic;font-size:var(--fluid-body-lg);line-height:var(--lh-body)}
 .is-style-card-testimonial .card-avatar img{width:40px;height:40px;border-radius:50%;object-fit:cover;display:block}
 .is-style-card-testimonial .card-quote-name{font-size:var(--fluid-body-sm);font-weight:var(--font-weight-semibold)}
 .is-style-card-testimonial .card-quote-role{font-size:var(--fluid-caption);color:var(--fg-muted)}

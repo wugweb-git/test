@@ -16,7 +16,7 @@
   margin: var(--space-page-lg) 0 0;
   color: var(--color-text-secondary);
   font-size: var(--fluid-body-lg);
-  line-height: 1.6;
+  line-height:var(--lh-body);
   max-inline-size: 65ch;
 }
 .case-chapter-wrap { display: contents; }
@@ -100,8 +100,8 @@
   margin: 0;
   color: var(--color-text-primary);
   font-size: var(--fluid-h2);
-  line-height: 1.2;
-  font-weight: var(--font-weight-semibold);
+  line-height:var(--core-line-height-snug);
+  font-weight:var(--font-weight-semibold);
   max-inline-size: 30ch;
   overflow-wrap: break-word;
 }
@@ -117,7 +117,7 @@
   margin: 0;
   color: var(--color-text-primary);
   font-size: var(--fluid-body-md);
-  line-height: 1.7;
+  line-height:var(--lh-body);
 }
 
 .case-points{ /* Points (CasePointsastro) */ 
@@ -143,7 +143,7 @@
   margin: 0;
   color: var(--color-text-secondary);
   font-size: var(--fluid-body-md);
-  line-height: 1.6;
+  line-height:var(--lh-body);
 }
 /* --breakpoint-md */ @media (min-width: 768px) { .case-points { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* --breakpoint-lg */ @media (min-width: 1024px) { .case-points { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -176,8 +176,10 @@
   aspect-ratio: 16 / 9;
   object-fit: contain;
   display: block;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
   background: var(--color-surface-elevated);
+  outline: var(--stroke-hairline) solid var(--line);
+  outline-offset: calc(var(--stroke-hairline) * -1);
   cursor: pointer;
 }
 .case-video-toggle {
@@ -191,9 +193,11 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--color-surface-elevated);
+  background: color-mix(in srgb, var(--color-surface-page) calc(var(--opacity-70) * 100%), transparent);
+  -webkit-backdrop-filter: blur(var(--blur-sm));
+  backdrop-filter: blur(var(--blur-sm));
   color: var(--color-text-primary);
-  border: var(--stroke-thin) solid var(--color-border-subtle);
+  border: 0;
   border-radius: var(--radius-full);
   font: inherit;
   line-height: 1;
@@ -309,7 +313,7 @@
   margin: 0;
   color: var(--color-text-muted);
   font-size: var(--fluid-body-sm);
-  font-weight: var(--font-weight-medium);
+  font-weight:var(--font-weight-semibold);
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
@@ -673,9 +677,9 @@
 /* --breakpoint-xl */ @media (min-width:1200px){.wugweb-case-study-v2{--article-h1-size:var(--wp--custom--article--title-size-wide,48px)}}
 .wugweb-case-study-v2 .case-hero-title{font-size:var(--article-h1-size);line-height:1.2}
 .wugweb-case-study-v2 :is(.case-hero-subtitle,.case-summary,.case-chapter-lead){font-size:var(--article-lede-size);line-height:1.5}
-.wugweb-case-study-v2 .case-chapter-title{font-size:var(--fluid-h2);line-height:1.25}
+.wugweb-case-study-v2 .case-chapter-title{font-size:var(--fluid-h2);line-height:var(--core-line-height-snug)}
 .wugweb-case-study-v2 :is(.case-chapter-para,.case-point-text,.case-stat-what){font-size:var(--article-body-size);line-height:var(--article-body-lh)}
-.wugweb-case-study-v2 :is(.case-point-title,.case-related-title){font-size:var(--fluid-h5);line-height:1.3}
+.wugweb-case-study-v2 :is(.case-point-title,.case-related-title){font-size:var(--fluid-h5);line-height:var(--core-line-height-snug)}
 .wugweb-case-study-v2 :is(.case-hero-client,.case-stats-head,.case-credits-head,.case-related-head,.case-presence-head,.case-hero-meta,.case-hero-meta :is(dt,dd)){font-size:var(--fluid-label)}
 .wugweb-case-study-v2 :is(.case-hero-tag,.case-related-industry){font-size:var(--fluid-label)}
 
@@ -737,3 +741,8 @@
   .wugweb-case-study-v2:is(.is-style-stacked,.is-style-centred) .case-hero-meta:has(dt:nth-of-type(8)) dt{break-after:avoid}
   .wugweb-case-study-v2:is(.is-style-stacked,.is-style-centred) .case-hero-meta:has(dt:nth-of-type(8)) dd{break-before:avoid;margin-block:var(--space-page-2xs,4px) var(--space-page-md)}
 }
+
+.case-project-more{ /* Case study end (owner, 8 Dec 2026): More from the project (parts/case-study-more.html), then portfolio cards two per row from 768. */  display: grid; gap: var(--space-page-sm); }
+.case-project-more .published-at { padding: 0; margin: 0; }
+.case-related--pair .work-grid { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 768px) { .case-related--pair .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

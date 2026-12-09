@@ -863,7 +863,7 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
   .blog-grid,.wugweb-blog-index .blog-grid,.related-grid,.related-grid.is-posts{grid-template-columns:minmax(0,1fr)}
 }
 @media (min-width:768px) and (max-width:1199.98px){
-  .blog-grid,.wugweb-blog-index .blog-grid,.related-grid.is-posts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .blog-grid,.wugweb-blog-index .blog-grid,.related-grid.is-posts{grid-template-columns:repeat(3,minmax(0,1fr))} /* never two in a row (owner, 8 Dec 2026) */
 }
 
 /* Phones: the open menu sheet is an out-of-flow overlay, so opening or closing it never changes document height (the in-flow growth made the scroll-lock restore land ~480px short). .site-header is the containing block (will-change:transform), so the sheet sits exactly where the closed bar is. */

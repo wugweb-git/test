@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/blog-cards",
   "version": "1.0.0",
-  "title": "Blog Cards (slot)",
-  "category": "wugweb-blog-work",
+  "title": "Blog_Mosaic",
+  "category": "wugweb-sections",
   "description": "One slot of the blog mosaic: featured card, featured list, case-study strip, picks rows, picks big card, or case-study cards. Real posts, no repeats across slots.",
   "icon": "screenoptions",
   "supports": {

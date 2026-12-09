@@ -17,9 +17,9 @@
   margin: 0;
   text-align: center;
   font-size: var(--fluid-h2);
-  font-weight: var(--font-weight-bold);
+  font-weight:var(--font-weight-semibold);
   letter-spacing: -0.02em;
-  line-height: var(--core-line-height-tight);
+  line-height:var(--core-line-height-snug);
   color: var(--fg);
 }
 .logos-heading span { display: block; color: var(--fg-muted); }

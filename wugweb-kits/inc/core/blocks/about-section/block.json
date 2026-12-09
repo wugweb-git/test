@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/about-section",
   "version": "3.0.0",
-  "title": "About Section",
-  "category": "wugweb-content",
+  "title": "About",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "autoRegister": true,

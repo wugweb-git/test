@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/cta-band",
   "version": "2.0.0",
-  "title": "Yellow CTA Box",
-  "category": "wugweb-layout",
+  "title": "Yellow CTA",
+  "category": "wugweb-marketing",
   "supports": {
     "html": false,
     "autoRegister": true,

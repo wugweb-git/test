@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/blog-card",
   "version": "3.0.0",
-  "title": "Card \u00b7 Blog post",
+  "title": "Blog card",
   "category": "wugweb-cards",
   "keywords": [
     "card",
@@ -78,24 +78,24 @@
   "styles": [
     {
       "name": "default",
-      "label": "Standard",
+      "label": "Blog card_Standard",
       "isDefault": true
     },
     {
       "name": "row",
-      "label": "Row"
+      "label": "Blog card_Row"
     },
     {
       "name": "featured",
-      "label": "Featured"
+      "label": "Blog card_Featured"
     },
     {
       "name": "landscape",
-      "label": "Landscape left"
+      "label": "Blog card_Landscape left"
     },
     {
       "name": "landscape-right",
-      "label": "Landscape right"
+      "label": "Blog card_Landscape right"
     }
   ],
   "render": "file:./render.php",

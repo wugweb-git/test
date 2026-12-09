@@ -34,3 +34,17 @@
 .wugweb-bc .wp-block-post-excerpt__more-text{display:none}
 
 .editor-styles-wrapper .wugweb-bc .bc-title a::after{ /* Variations (Row, Featured, Landscape left/right) and states (hover, focus, press): Site Editor > Styles > Additional CSS, section ”Card · Blog post”. */  /* Editor: no stretched link, so every inner block stays clickable */ display:none}
+
+.wugweb-bc.is-style-row .bc-media .bc-chip{ /* Tags (owner, 8 Dec 2026): on a solid card the tag has no background until hover or focus; over an image it keeps the blend (see-through blur). Row is the solid case. */ background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;transition:background-color var(--duration-fast) var(--easing-out)}
+.wugweb-bc.is-style-row:hover .bc-media .bc-chip,.wugweb-bc.is-style-row .bc-media .bc-chip:focus-within{background:color-mix(in srgb,var(--neutral-0) 9%,transparent)}
+
+.wugweb-bc.wugweb-bc > *{ /* The card’s own zero margin wins over WordPress’s default block gap, which loads later with the same weight and added 16 to 24px between image and text (owner, 8 Dec 2026). */ margin-block:0}
+
+.wugweb-bc:is(.is-style-featured,.is-style-landscape,.is-style-landscape-right) .bc-media::before,.wugweb-bc:is(.is-style-featured,.is-style-landscape,.is-style-landscape-right) .bc-media::after{ /* Slanted arrow on hover on every card with an image on top: Standard, Featured, Landscape (owner, 8 Dec 2026). Same arrow, size and motion as Standard. */ content:"";position:absolute;top:var(--gap-3);right:var(--gap-3);z-index:2;width:30px;height:30px;border-radius:50%;opacity:0;transform:scale(.7) translateY(4px);transition:opacity var(--duration-normal) ease,transform var(--duration-normal) var(--card-ease)}
+.wugweb-bc:is(.is-style-featured,.is-style-landscape,.is-style-landscape-right) .bc-media::before{background:var(--fg)}
+.wugweb-bc:is(.is-style-featured,.is-style-landscape,.is-style-landscape-right) .bc-media::after{background:var(--color-surface-page);-webkit-mask:var(--bc-arrow) center/14px no-repeat;mask:var(--bc-arrow) center/14px no-repeat}
+.wugweb-bc:is(.is-style-featured,.is-style-landscape,.is-style-landscape-right):is(:hover,:focus-within) .bc-media::before,.wugweb-bc:is(.is-style-featured,.is-style-landscape,.is-style-landscape-right):is(:hover,:focus-within) .bc-media::after{opacity:1;transform:scale(1) translateY(0)}
+.wugweb-bc.wugweb-bc.is-style-row:is(:hover,:active)::after,.wugweb-bc.bc-row-sm:is(:hover,:active)::after{ /* Row: the + gets a brighter circle behind it on hover and press. */ background-color:color-mix(in srgb,var(--neutral-0) 18%,transparent)}
+@media (prefers-reduced-motion:reduce){.wugweb-bc .bc-media::before,.wugweb-bc .bc-media::after{transition:none}}
+/* Blog cards (owner, 8 Dec 2026): 12px between the title and the excerpt, the same as date to title (was 8px). */
+.wugweb-bc.wugweb-bc:not(.is-style-featured,.is-style-landscape,.is-style-landscape-right) .bc-body > .bc-excerpt{margin-top:var(--gap-1)}

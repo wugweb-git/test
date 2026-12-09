@@ -3,20 +3,20 @@
 if (!defined('ABSPATH')) { exit; }
 require_once __DIR__ . '/includes/service-data.php';
 require_once __DIR__ . '/includes/service-seo-sync.php';
+require_once __DIR__ . '/includes/tags.php';
 require_once __DIR__ . '/includes/cards.php';
 require_once __DIR__ . '/includes/blog-card-blocks.php';
 require_once __DIR__ . '/includes/card-data.php';
 require_once __DIR__ . '/includes/section-query.php';
 add_filter('block_categories_all', function ($cats) {
+    // Inserter groups follow the owner's layers (8 Dec 2026): cards (one item) > components > sections > marketing > page parts; unused last.
     $mine = array(
-        array('slug' => 'wugweb-layout', 'title' => 'Wugweb: Layout'),
-        array('slug' => 'wugweb-content', 'title' => 'Wugweb: Content'),
         array('slug' => 'wugweb-cards', 'title' => 'Wugweb: Cards'),
-        array('slug' => 'wugweb-service', 'title' => 'Wugweb: Services'),
-        array('slug' => 'wugweb-blog-work', 'title' => 'Wugweb: Blog and Work'),
-        array('slug' => 'wugweb-charts', 'title' => 'Wugweb: Charts'),
-        array('slug' => 'wugweb-overlays', 'title' => 'Wugweb: Overlays'),
-        array('slug' => 'wugweb-pages', 'title' => 'Wugweb: Pages'),
+        array('slug' => 'wugweb-components', 'title' => 'Wugweb: Components'),
+        array('slug' => 'wugweb-sections', 'title' => 'Wugweb: Sections'),
+        array('slug' => 'wugweb-marketing', 'title' => 'Wugweb: Marketing'),
+        array('slug' => 'wugweb-page-parts', 'title' => 'Wugweb: Page parts'),
+        array('slug' => 'wugweb-unused', 'title' => 'Wugweb: Not in use'),
         array('slug' => 'wugweb', 'title' => 'Wugweb (other)'),
     );
     return array_merge($mine, $cats);

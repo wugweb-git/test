@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "wugweb/stat-card",
   "version": "1.1.0",
-  "title": "Card \u00b7 Stat",
+  "title": "Data card",
   "category": "wugweb-cards",
   "keywords": [
     "stat",
@@ -92,12 +92,12 @@
   "styles": [
     {
       "name": "default",
-      "label": "Light (services)",
+      "label": "Data card_Light (services)",
       "isDefault": true
     },
     {
       "name": "dark",
-      "label": "Dark (about counters)"
+      "label": "Data card_Dark (about counters)"
     },
     {
       "name": "inverse",

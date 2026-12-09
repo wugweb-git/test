@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/recent-thoughts",
   "version": "3.0.0",
-  "title": "Recent Blog Posts",
-  "category": "wugweb-blog-work",
+  "title": "Blog_Latest",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "autoRegister": true,

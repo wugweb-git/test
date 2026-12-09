@@ -127,7 +127,7 @@ body.wugweb-tenant-wugweb{ /* global.css base: body line-height 1.5 (a plugin se
 .wp-site-blocks>*{ /* Section rhythm (global.css ”Section rhythm”): every top-level section takes --section-y, one enforcement point. */ margin-block:0}
 section:not(section section):not(.global-final-cta){padding-block:var(--section-y)!important;margin-block:0!important;width:100%;isolation:isolate;scroll-margin-top:var(--header-height)}
 section:not(section section)>.wrap{padding-block:0!important}
-.wp-site-blocks h1.page-title:not(.wp-block-wugweb-page-hero h1){font-size:var(--t-display);line-height:.96;letter-spacing:-.03em;text-wrap:balance}
+.wp-site-blocks h1.page-title:not(.wp-block-wugweb-page-hero h1){font-size:var(--t-display);line-height:var(--lh-h1);letter-spacing:-.03em;text-wrap:balance}
 
 body p{ /* Base text (global.css): paragraphs carry no margin and the muted colour; links inherit. */ margin:0;color:var(--fg-muted);font-size:var(--fluid-body-md);font-weight:var(--font-weight-regular);line-height:var(--core-line-height-normal)}
 body a{color:inherit}
@@ -166,3 +166,66 @@ body a{color:inherit}
 button,input,select,textarea,optgroup{ /* Form controls never fall back to the browser font: one typeface everywhere. */ font-family:var(--font-body)}
 
 .nl-status{ /* Newsletter form status line after signup. */ margin:var(--gap-3, 12px) 0 0;font-size:var(--t-sm, 14px);color:var(--fg-muted)}
+
+.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend){ /* ── Tag: core Post Terms (Styles > Blocks > Post Terms). One term = one tag.
+   Tag_Chip (is-style-chip): a faint line. Tag_Pill (is-style-pill): filled. Tag_Blend (is-style-blend): see-through fill with a blur, for tags over images and video.
+   States: default, hover (links only), focus-visible, @coarse pointer the tap target grows to 44px.
+   Hand-built tag lists print the same markup through wugweb_tags_html() (inc/core/includes/tags.php). ── */ display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-2);margin:0;padding:0;border:0;list-style:none;text-transform:none;letter-spacing:normal}
+.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend) .wp-block-post-terms__separator{display:none}
+.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend) .wp-block-post-terms__prefix{margin-inline-end:var(--gap-1);color:var(--fg-muted);font-size:var(--t-sm)}
+.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend)>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){display:inline-flex;align-items:center;min-height:var(--chip-size);padding:0 var(--gap-3);border:0;border-radius:var(--radius-sm);font-size:var(--t-sm);line-height:var(--core-line-height-none);text-decoration:none;transition:background-color var(--duration-fast) var(--easing-out),color var(--duration-fast) var(--easing-out)}
+.wp-block-post-terms.is-style-chip>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){ /* Tag_Chip: the one tag with a line. The line is --line (low opacity), never a full-strength outline. */ box-shadow:inset 0 0 0 var(--stroke-thin) var(--line);background:transparent;color:var(--fg)}
+.wp-block-post-terms.is-style-chip>a:hover{background:var(--color-surface-elevated)}
+.wp-block-post-terms.is-style-pill>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){ /* Tag_Pill: a tone up from the page, no line. Hover goes one tone further up. */ background:var(--color-surface-elevated);color:var(--fg-muted)}
+.wp-block-post-terms.is-style-pill>a:hover{background:var(--surface-2);color:var(--fg)}
+.wp-block-post-terms.is-style-blend>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){ /* Tag_Blend: the page colour at half opacity with the glass blur, for tags over images and video. No line. */ background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-50) * 100%),transparent);color:var(--fg);-webkit-backdrop-filter:var(--glass-light);backdrop-filter:var(--glass-light)}
+.wp-block-post-terms.is-style-blend>a:hover{background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-70) * 100%),transparent)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.wp-block-post-terms.is-style-blend>:is(a,span:not(.wp-block-post-terms__separator,.wp-block-post-terms__prefix)){background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-90) * 100%),transparent)}}
+.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend)>a:focus-visible{ /* Keyboard focus only (focus-visible): the one ring the tag has, needed so keyboard users can see where they are. */ outline:var(--stroke-focus) solid var(--color-accent-primary);outline-offset:var(--stroke-focus)}
+@media (pointer:coarse){.wp-block-post-terms:is(.is-style-chip,.is-style-pill,.is-style-blend)>a{min-height:var(--control-size)}}
+
+:where(.wp-block-image,.wp-block-post-featured-image,.wp-block-media-text__media,.wp-block-gallery) img{ /* ==========================================================================
+   Media and icons (core Image, Gallery, Featured Image, Cover, Media & Text, Icon, Social Icons). Tokens only.
+   States: loading (surface until the file arrives), default (faint edge so media holds on the dark page),
+   hover and focus-visible on linked media, reduced motion. Low specificity (:where) so block styles win.
+   ========================================================================== */ background:var(--color-surface-elevated);outline:var(--stroke-hairline) solid var(--line);outline-offset:calc(var(--stroke-hairline) * -1)}
+:where(.wp-block-image,.wp-block-post-featured-image,.wp-block-gallery figure) a{display:block;border-radius:inherit;outline:none}
+:where(.wp-block-image,.wp-block-post-featured-image,.wp-block-gallery figure) a img{transition:opacity var(--duration-fast) var(--easing-out),filter var(--duration-fast) var(--easing-out)}
+@media (hover:hover){:where(.wp-block-image,.wp-block-gallery figure) a:hover img{opacity:var(--opacity-hover)}}
+:where(.wp-block-image,.wp-block-post-featured-image,.wp-block-gallery figure) a:focus-visible{outline:var(--stroke-focus) solid var(--color-accent-primary);outline-offset:var(--stroke-focus)}
+:where(.wp-block-image,.wp-block-video,.wp-block-embed) :where(figcaption,.wp-element-caption){margin-top:var(--gap-2);font-size:var(--t-micro);line-height:var(--lh-caption);color:var(--fg-muted);text-align:start}
+.wp-block-gallery.has-nested-images figure.wp-block-image:has(a:focus-visible){outline:var(--stroke-focus) solid var(--color-accent-primary);outline-offset:var(--stroke-focus);border-radius:var(--radius-lg)}
+.wp-block-gallery.has-nested-images figure.wp-block-image figcaption{padding:var(--gap-3);font-size:var(--t-micro);line-height:var(--lh-caption);color:var(--fg);background:linear-gradient(0deg,color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-overlay) * 100%),transparent),transparent);border-radius:0 0 var(--radius-lg) var(--radius-lg)}
+.wp-block-gallery.has-nested-images figure.wp-block-image figcaption a{color:inherit}
+
+.wp-block-icon{ /* Icon: size, colour and the three tag looks (Chip line, Pill fill, Blend glass), as on Tags. */ color:var(--fg);line-height:var(--core-line-height-none)}
+.wp-block-icon svg{display:block;width:var(--icon-size,var(--chip-glyph));height:auto;fill:currentColor;transition:color var(--duration-fast) var(--easing-out)}
+.wp-block-icon:is(.is-style-chip,.is-style-pill,.is-style-blend){display:inline-grid;place-items:center;width:var(--chip-size);height:var(--chip-size);border-radius:var(--radius-sm);transition:background-color var(--duration-fast) var(--easing-out)}
+.wp-block-icon:is(.is-style-chip,.is-style-pill,.is-style-blend) svg{width:var(--chip-glyph)}
+.wp-block-icon.is-style-chip{box-shadow:inset 0 0 0 var(--stroke-thin) var(--line)}
+.wp-block-icon.is-style-pill{background:var(--color-surface-elevated);color:var(--fg-muted)}
+.wp-block-icon.is-style-blend{background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-50) * 100%),transparent);-webkit-backdrop-filter:var(--glass-light);backdrop-filter:var(--glass-light)}
+@media (hover:hover){a:hover>.wp-block-icon.is-style-chip,a:hover .wp-block-icon.is-style-chip{background:var(--color-surface-elevated)}a:hover .wp-block-icon.is-style-pill{background:var(--surface-2);color:var(--fg)}}
+
+.wp-block-social-links:not(.is-style-logos-only) .wp-social-link{ /* Social Icons: theme look unless the editor picks colours (has-icon-color / has-icon-background-color) or Logos only. */ border-radius:var(--radius-sm);transition:background-color var(--duration-fast) var(--easing-out),color var(--duration-fast) var(--easing-out),transform var(--duration-fast) var(--easing-out)}
+.wp-block-social-links:not(.is-style-logos-only,.has-icon-background-color) .wp-social-link{background:var(--color-surface-elevated)}
+.wp-block-social-links:not(.is-style-logos-only,.has-icon-color) .wp-social-link{color:var(--fg-muted)}
+.wp-block-social-links.is-style-pill-shape .wp-social-link{border-radius:var(--radius-full)}
+.wp-block-social-links:not(.is-style-logos-only) .wp-social-link a{display:grid;place-items:center;min-width:var(--chip-size);min-height:var(--chip-size);padding:0}
+.wp-block-social-links .wp-social-link svg{width:var(--chip-glyph);height:var(--chip-glyph)}
+.wp-block-social-links.is-style-logos-only:not(.has-icon-color) .wp-social-link{color:var(--fg-muted)}
+@media (hover:hover){.wp-block-social-links:not(.is-style-logos-only,.has-icon-background-color) .wp-social-link:hover{background:var(--surface-2)}.wp-block-social-links:not(.has-icon-color) .wp-social-link:hover{color:var(--fg)}.wp-block-social-links .wp-social-link:hover{transform:none}}
+.wp-block-social-links .wp-social-link a:focus-visible{outline:var(--stroke-focus) solid var(--color-accent-primary);outline-offset:var(--stroke-focus);border-radius:inherit}
+@media (pointer:coarse){.wp-block-social-links:not(.is-style-logos-only) .wp-social-link a{min-width:var(--control-size);min-height:var(--control-size)}}
+.wp-block-video{ /* Video (inc/core/includes/video.php): muted loop, no controls, cover frame, pause control */ position:relative}
+.wp-block-video video{display:block;width:100%;height:auto;object-fit:cover;border-radius:var(--radius-lg);background:var(--color-surface-elevated);outline:var(--stroke-hairline) solid var(--line);outline-offset:calc(var(--stroke-hairline) * -1)}
+.wp-block-video .wugweb-video-toggle{position:absolute;inset-inline-start:var(--space-page-xs);inset-block-end:var(--space-page-xs);display:grid;place-items:center;width:var(--control-size);height:var(--control-size);min-width:44px;min-height:44px;padding:0;border:0;border-radius:var(--radius-full);background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-70) * 100%),transparent);color:var(--fg);cursor:pointer;opacity:0;transition:opacity var(--duration-fast) var(--easing-out);-webkit-backdrop-filter:blur(var(--blur-sm));backdrop-filter:blur(var(--blur-sm))}
+.wp-block-video .wugweb-video-toggle svg{width:var(--chip-glyph);height:var(--chip-glyph);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wp-block-video .wugweb-video-toggle .i-play{display:none;fill:currentColor}
+.wp-block-video .wugweb-video-toggle.is-paused .i-play{display:inline}
+.wp-block-video .wugweb-video-toggle.is-paused .i-pause{display:none}
+.wp-block-video:hover .wugweb-video-toggle,.wp-block-video .wugweb-video-toggle:focus-visible,.wp-block-video .wugweb-video-toggle.is-paused{opacity:1}
+.wp-block-video .wugweb-video-toggle:focus-visible{outline:var(--stroke-focus) solid var(--color-accent-primary);outline-offset:var(--stroke-focus)}
+@media (hover:none){.wp-block-video .wugweb-video-toggle{opacity:1}}
+@media (prefers-reduced-motion:reduce){.wp-block-video .wugweb-video-toggle{transition:none}}
+@media (prefers-reduced-motion:reduce){:where(.wp-block-image,.wp-block-gallery figure) a img,.wp-block-icon svg,.wp-block-icon,.wp-block-social-links .wp-social-link{transition:none}}

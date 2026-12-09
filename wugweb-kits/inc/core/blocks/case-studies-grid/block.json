@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/case-studies-grid",
   "version": "3.0.0",
-  "title": "Portfolio Grid",
-  "category": "wugweb-blog-work",
+  "title": "Portfolio_Grid",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "autoRegister": true,

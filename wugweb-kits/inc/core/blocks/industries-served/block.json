@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/industries-served",
   "version": "1.4.0",
-  "title": "Industries Served",
-  "category": "wugweb-content",
+  "title": "Industries_Grid",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "autoRegister": true,

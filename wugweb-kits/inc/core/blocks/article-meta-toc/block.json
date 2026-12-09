@@ -3,8 +3,8 @@
   "apiVersion": 3,
   "name": "wugweb/article-meta-toc",
   "version": "1.6.0",
-  "title": "Article Meta & Contents",
-  "category": "wugweb-blog-work",
+  "title": "Article meta (old)",
+  "category": "wugweb-page-parts",
   "supports": {
     "html": false,
     "autoRegister": true,

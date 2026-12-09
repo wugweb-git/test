@@ -3,8 +3,8 @@
   "apiVersion": 3,
   "name": "wugweb/post-cross-sell-rail",
   "version": "3.0.0",
-  "title": "Post Cross-Sell Rail",
-  "category": "wugweb-blog-work",
+  "title": "Blog_Related",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "autoRegister": true,

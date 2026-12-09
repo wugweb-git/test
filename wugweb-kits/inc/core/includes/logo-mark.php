@@ -18,9 +18,17 @@ function wugweb_logo_box( $url ) {
 	$cache = get_option( 'wugweb_logo_boxes', array() );
 	if ( ! is_array( $cache ) ) { $cache = array(); }
 	if ( array_key_exists( $key, $cache ) ) { return $cache[ $key ] ?: null; }
+	// A page view measures at most 2 new logos, and a logo that failed waits an hour before the next try;
+	// the rest show plain until measured (saving a logo field measures it in the admin, see below).
+	static $budget = 2;
+	if ( get_transient( 'wugweb_logo_miss_' . $key ) ) { return null; }
+	if ( ! is_admin() && ! wp_doing_cron() ) {
+		if ( $budget <= 0 ) { return null; }
+		$budget--;
+	}
 	$box = null;
 	if ( function_exists( 'imagecreatefromstring' ) ) {
-		$res = wp_remote_get( $url, array( 'timeout' => 8 ) );
+		$res = wp_remote_get( $url, array( 'timeout' => 4 ) );
 		$raw = is_wp_error( $res ) ? '' : (string) wp_remote_retrieve_body( $res );
 		$im  = $raw !== '' ? @imagecreatefromstring( $raw ) : false;
 		if ( $im ) {
@@ -45,12 +53,23 @@ function wugweb_logo_box( $url ) {
 			}
 		}
 		// A failed fetch is not cached, so a later request tries again; a file with no transparency is (whole file).
-		if ( $box === null && $raw === '' ) { return null; }
+		if ( $box === null && $raw === '' ) { set_transient( 'wugweb_logo_miss_' . $key, 1, HOUR_IN_SECONDS ); return null; }
 	}
 	$cache[ $key ] = $box ?: 0;
 	update_option( 'wugweb_logo_boxes', $cache, false );
 	return $box;
 }
+
+/* Measure a logo when its field is saved, so visitors never wait for it. */
+function wugweb_logo_measure_on_save( $meta_id, $object_id, $meta_key, $value ) {
+	if ( ! in_array( $meta_key, array( 'wugweb_icon_path', 'wugweb_client_logo' ), true ) ) { return; }
+	$url = is_string( $value ) ? trim( $value ) : '';
+	if ( $url !== '' && preg_match( '#^https?://#i', $url ) ) { delete_transient( 'wugweb_logo_miss_' . md5( $url ) ); wugweb_logo_box( $url ); }
+}
+foreach ( array( 'added_post_meta', 'updated_post_meta', 'added_term_meta', 'updated_term_meta' ) as $wugweb_hook ) {
+	add_action( $wugweb_hook, 'wugweb_logo_measure_on_save', 10, 4 );
+}
+unset( $wugweb_hook );
 
 /**
  * The logo card. $l: url, name, alt. $tag: element for the tile (li in the wall, a or div in the card block).

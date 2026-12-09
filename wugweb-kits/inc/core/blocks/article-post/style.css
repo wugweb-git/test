@@ -178,10 +178,7 @@
 .article-summary{background:var(--color-surface-elevated);border-radius:var(--radius-xl);padding:var(--gap-6);margin:0 0 var(--gap-8)}
 .article-summary h2{margin-top:0!important}
 .article-summary li a{text-decoration:underline}
-.table-scroll,.wp-block-table{overflow-x:auto;margin:var(--gap-6) 0;-webkit-overflow-scrolling:touch}
-.table-scroll table,.wp-block-table table{min-width:520px;width:100%;border-collapse:collapse;font-size:15px;line-height:1.4}
-.table-scroll :is(th,td),.wp-block-table :is(th,td){padding:var(--gap-3) var(--gap-4);border-bottom:var(--stroke-thin) solid var(--line);text-align:left;vertical-align:top}
-.article-faq{margin-top:var(--gap-10)}
+.table-scroll{overflow-x:auto;margin:var(--gap-6) 0;-webkit-overflow-scrolling:touch} .article-faq{ /* tables: assets/css/content-blocks.css */ margin-top:var(--gap-10)}
 .article-faq>h2{margin-top:0!important}
 .faq-item{border-bottom:var(--stroke-thin) solid var(--line)}
 .faq-item summary{cursor:pointer;list-style:none;padding:var(--gap-4) 0;font-size:18px;font-weight:500;color:var(--fg);display:flex;justify-content:space-between;gap:var(--gap-4)}
@@ -273,7 +270,6 @@
 @media (min-width:1200px){.wugweb-article-post .post-grid{grid-template-columns:230px minmax(0,720px);column-gap:var(--gap-8)}}
 
 .faq-item summary{font-size:var(--fluid-body-lg)}
-.table-scroll table,.wp-block-table table{font-size:var(--fluid-body-sm)}
 .promo-text,.article-toc .toc-item a{font-size:var(--fluid-body-sm)}
 
 .byline-main,.byline-sub{font-size:var(--fluid-body-sm)}
@@ -285,14 +281,14 @@
 .wugweb-article-post .article-intro{font-size:var(--article-lede-size);line-height:1.5}
 .wugweb-article-post .article-body{display:flex;flex-direction:column;gap:var(--gap-6);color:var(--color-text-secondary);line-height:var(--article-body-lh);font-size:var(--article-body-size)}
 .wugweb-article-post .article-body p:not(.is-style-counter,.is-style-chip,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *),
-.wugweb-article-post .post-body .wp-block-paragraph:not(.is-style-counter,.is-style-chip,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){margin:0;color:var(--color-text-primary);font-size:var(--article-body-size);line-height:var(--article-body-lh)}
+.wugweb-article-post .post-body .wp-block-paragraph:not(.is-style-counter,.is-style-chip,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){margin:0;color:var(--color-text-secondary);font-size:var(--article-body-size);line-height:var(--article-body-lh)} /* paragraph colour from Styles (neutral-3), owner 8 Dec 2026 */
 .wugweb-article-post .article-body :is(h2,h3,h4,h2.wp-block-heading,h3.wp-block-heading,h4.wp-block-heading):not(.is-style-counter,.is-style-spread,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){color:var(--color-text-primary);font-weight:var(--font-weight-semibold,600);letter-spacing:-.015em;margin:var(--gap-8) 0 0;scroll-margin-top:6rem}
 .wugweb-article-post .article-body :is(h2,h2.wp-block-heading):not(.is-style-counter,.is-style-spread,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){font-size:var(--fluid-h2);line-height:1.25;border-top:var(--stroke-thin) solid var(--color-border-subtle);padding-top:var(--gap-8)}
 .wugweb-article-post .article-body :is(h3,h3.wp-block-heading):not(.is-style-counter,.is-style-spread,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){font-size:var(--fluid-h3);line-height:1.3}
 .wugweb-article-post .article-body :is(h4,h4.wp-block-heading):not(.is-style-counter,.is-style-spread,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){font-size:var(--fluid-h4);line-height:1.4}
-.wugweb-article-post .article-body :is(ul,ol,.wp-block-list):not(.is-style-tilted-stack,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){margin:0;padding-left:var(--p-6);display:flex;flex-direction:column;gap:.625rem;color:var(--color-text-primary);font-size:var(--article-body-size);line-height:var(--article-body-lh)}
+.wugweb-article-post .article-body :is(ul,ol,.wp-block-list):not(.is-style-tilted-stack,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){margin:0;padding-left:var(--p-6);display:flex;flex-direction:column;gap:.625rem;color:var(--color-text-secondary);font-size:var(--article-body-size);line-height:var(--article-body-lh)}
 .wugweb-article-post .article-body li:not(.is-style-tilted-stack *){margin:0;line-height:var(--article-body-lh)}
-.wugweb-article-post .article-body blockquote:not(.is-style-statement,.is-style-testimonial){margin:var(--gap-6) 0;padding:var(--gap-4) var(--gap-6);border-left:var(--stroke-medium) solid var(--color-accent-primary);background:color-mix(in srgb,var(--color-accent-primary) 3%,transparent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-style:italic;color:var(--color-text-primary);font-size:var(--fluid-body-lg);line-height:1.6}
+.wugweb-article-post .article-body blockquote:not(.is-style-statement,.is-style-testimonial){margin:var(--gap-6) 0;padding:var(--gap-4) var(--gap-6);border-left:var(--stroke-medium) solid var(--color-accent-primary);background:color-mix(in srgb,var(--color-accent-primary) 3%,transparent);border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-style:italic;color:var(--color-text-primary);font-size:var(--fluid-body-lg);line-height:var(--lh-body)}
 .wugweb-article-post .article-body a:not(.wp-element-button,.wp-block-button__link,:is(.is-style-link-card,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-tilted-stack,.is-style-glass,.is-style-tile) a){color:var(--color-accent-primary);text-decoration:underline;text-underline-offset:3px}
 .wugweb-article-post .article-body a:not(.wp-element-button,.wp-block-button__link,:is(.is-style-link-card,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-tilted-stack,.is-style-glass,.is-style-tile) a):hover{opacity:.85}
 .wugweb-article-post .article-body code{font-family:var(--font-body);background:rgba(255,255,255,.07);color:var(--color-accent-primary);padding:.15em .45em;border-radius:var(--radius-xs);font-size:var(--fluid-body-sm);border:var(--stroke-thin) solid rgba(255,255,255,.08)}
@@ -339,7 +335,7 @@
 .post-rail .rail-newsletter{ /* Newsletter lives in the rail (promo card removed). */ order:3}
 .rail-newsletter .article-newsletter{margin:0;padding:var(--gap-5);text-align:left;background:var(--color-surface-elevated);border-radius:var(--radius-lg);max-width:none}
 .rail-newsletter .article-newsletter .eyebrow{display:none}
-.rail-newsletter .article-newsletter h2,.rail-newsletter .article-newsletter h3{font-size:var(--fluid-body-lg);font-weight:var(--font-weight-semibold);line-height:1.25;margin:0;max-width:none}
+.rail-newsletter .article-newsletter h2,.rail-newsletter .article-newsletter h3{font-size:var(--fluid-body-lg);font-weight:var(--font-weight-semibold);line-height:var(--core-line-height-normal);margin:0;max-width:none}
 .rail-newsletter .article-newsletter p{font-size:var(--fluid-body-sm);margin:var(--gap-2) 0 0}
 .rail-newsletter .nl-form{flex-direction:column;margin:var(--gap-4) 0 0;max-width:none}
 .rail-newsletter .nl-form .btn{width:100%;justify-content:center}
@@ -452,3 +448,98 @@
 @media (min-width: 768px) {
   .is-style-resources .article-body > :is(ul, ol) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+.wugweb-article-post .article-crumbs a{ /* Article top (owner, 8 Dec 2026, reference animation-addons.com blog post) */  /* Breadcrumb: a gap between the back mark and "Blog" (the link is flex, so the space collapsed). */ gap:var(--gap-1)}
+.wugweb-article-post:not(.is-part-body) section.post-layout{ /* The article starts higher: breadcrumb 48px under the header, not 96. */ padding-top:var(--wp--preset--spacing--s-sm)!important}
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail){ /* Author card holds the author only, no wider than the sidebar (300px). Date and read time sit outside it, plain, below. */ gap:var(--gap-3);padding:0;background:transparent;border:0;border-radius:0}
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-author{width:100%;max-width:300px;box-sizing:border-box;padding:var(--gap-4);background:var(--color-surface-elevated);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg)}
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-date{padding:0 var(--gap-1)}
+@media (min-width:1200px){.wugweb-article-post .article-byline.is-rail{padding:0 0 var(--gap-5);border-bottom:var(--stroke-thin) solid var(--line)}}
+.wugweb-article-post.is-part-hero section.post-layout{ /* Hero and body parts meet with no section gap: the global section rule (padding-block !important) was adding 96 + 96px between the cover and the text (owner, 8 Dec 2026). */ padding-bottom:0!important}
+.wugweb-article-post.is-part-body section.post-layout{padding-top:var(--gap-10)!important}
+.pn-prev-link{ /* Previous link: a space after the arrow, no underline on hover. */ display:inline-flex;align-items:center;gap:var(--gap-2)}
+.pn-prev-link:hover{text-decoration:none}
+.pn-prev-link > span[aria-hidden]{transition:transform var(--duration-fast) var(--easing-out)}
+.pn-prev-link:hover > span[aria-hidden]{transform:translateX(-3px)}
+
+/* Phones: no "In this article" box (owner, 8 Dec 2026). */
+@media (max-width:767.98px){.wugweb-article-post .article-toc{display:none}}
+/* Author card compact: smaller photo and padding (owner, 8 Dec 2026). */
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-author{padding:var(--gap-2) var(--gap-3) var(--gap-2) var(--gap-2);gap:var(--gap-3)}
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-author .meta-avatar{width:36px;height:36px}
+
+/* In this article: scrollable list inside a clip mask, so the sidebar keeps the newsletter in view (owner, 8 Dec 2026) */
+.wugweb-article-post .article-toc ol{max-height:min(280px,36vh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-bottom:var(--gap-4);-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - var(--gap-8)),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - var(--gap-8)),transparent)}
+
+/* One meta row under the intro (owner, 8 Dec 2026): date, read time, Get summary on and Markdown together; the bylines keep the author only. */
+.wugweb-article-post .article-byline .byline-date{display:none}
+.wugweb-article-post .article-meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3) var(--gap-6);margin-top:var(--gap-5);padding-top:var(--gap-4);border-top:var(--stroke-thin) solid var(--line)}
+.wugweb-article-post .article-meta-row .byline-date{display:flex;flex-wrap:nowrap;align-items:center;gap:var(--gap-2);margin:0;padding:0;background:transparent;border:0;font-size:var(--fluid-body-sm);color:var(--fg-muted);white-space:nowrap}
+.wugweb-article-post .article-meta-row .article-ai{margin:0;padding:0;border:0;max-width:none}
+/* Author card: hugs the name (no empty space on the right), and sits at the bottom of the sidebar (owner, 8 Dec 2026). */
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-author{width:fit-content;max-width:300px}
+.wugweb-article-post .post-rail .article-byline.is-rail{order:9}
+/* Meta row stretches the full width: date and read time left, Get summary on and Markdown right (owner, 8 Dec 2026). */
+.wugweb-article-post .article-meta-row{width:100%;max-width:none;justify-content:space-between}
+.wugweb-article-post .article-meta-row .article-ai{margin-left:auto}
+
+/* Author joins the meta row, first, as in the reference: photo and name, then date and read time, then summary and Markdown (owner, 8 Dec 2026). The separate author cards go. */
+.wugweb-article-post .article-byline:is(.is-hero,.is-rail){display:none}
+.wugweb-article-post .article-meta-row .byline-author{display:inline-flex;align-items:center;gap:var(--gap-2);width:auto;max-width:none;margin:0 var(--gap-2) 0 0;padding:0;background:transparent;border:0;border-radius:0;color:var(--fg);text-decoration:none}
+.wugweb-article-post .article-meta-row .byline-author .meta-avatar{width:28px;height:28px;border-radius:50%}
+.wugweb-article-post .article-meta-row .byline-author .wp-block-post-author-name{margin:0;font-size:var(--fluid-body-sm);font-weight:var(--font-weight-medium);color:var(--fg)}
+.wugweb-article-post .article-meta-row .byline-author .byline-sub{display:none}
+.wugweb-article-post .article-meta-row .byline-author:hover .wp-block-post-author-name{color:var(--color-accent-primary)}
+/* Meta row: a mild separator above and below, as in the reference (owner, 8 Dec 2026). */
+.wugweb-article-post .article-meta-row{padding-block:var(--gap-4);border-top:var(--stroke-thin) solid var(--color-border-subtle);border-bottom:var(--stroke-thin) solid var(--color-border-subtle)}
+/* In this article: desktop sidebar only; hidden on phones and tablets (below 1200px) (owner, 8 Dec 2026). */
+@media (max-width:1199.98px){.wugweb-article-post .article-toc{display:none}}
+/* Sidebar fits the screen (owner, 8 Dec 2026): the In this article list is clipped under the mask to the height left over, and the blocks sit closer together, so Share and the newsletter stay visible. */
+@media (min-width:1200px){
+  .wugweb-article-post .post-rail{gap:var(--gap-4)}
+  .wugweb-article-post .post-rail .article-toc ol{max-height:clamp(120px,calc(100vh - 594px),240px)}
+}
+/* Share: the one Share button only (native share sheet, or copies the link); the X, LinkedIn, Facebook, WhatsApp and copy icons are hidden (owner, 8 Dec 2026). */
+.wugweb-article-post .rail-share .share-link{display:none}
+
+/* In this article, sidebar (owner, 8 Dec 2026): the clipped list scrolls inside, the active section follows the reader, and every state uses theme colours. */
+@media (min-width:1200px){
+  .wugweb-article-post .post-rail .article-toc ol{position:relative;scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent;scroll-padding-block:var(--gap-6)}
+  .wugweb-article-post .post-rail .article-toc ol::-webkit-scrollbar{width:4px}
+  .wugweb-article-post .post-rail .article-toc ol::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:var(--radius-pill,999px)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a{position:relative;padding:var(--gap-1) var(--gap-2) var(--gap-1) var(--gap-3);border-radius:var(--radius-sm);color:var(--fg-muted);transition:color var(--duration-fast) var(--easing-out),background-color var(--duration-fast) var(--easing-out)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a::before{content:"";position:absolute;left:0;top:var(--gap-1);bottom:var(--gap-1);width:2px;border-radius:2px;background:transparent;transition:background-color var(--duration-fast) var(--easing-out)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a:hover{color:var(--fg);background:color-mix(in srgb,var(--fg) 5%,transparent)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a.is-active{color:var(--fg);font-weight:var(--font-weight-medium)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a.is-active::before{background:var(--color-accent-primary)}
+  .wugweb-article-post .post-rail .article-toc .toc-item a:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:-2px}
+  .wugweb-article-post .post-rail .article-toc ::selection{background:var(--selection-brand);color:var(--wp--preset--color--neutral-9)}
+}
+@media (prefers-reduced-motion:reduce){.wugweb-article-post .post-rail .article-toc .toc-item a,.wugweb-article-post .post-rail .article-toc .toc-item a::before{transition:none}}
+
+/* Meta row on phones and tablets (owner, 8 Dec 2026): the date stays beside the author, left-aligned, never pushed to the right edge; the summary group starts on its own line at the left. */
+.wugweb-article-post .article-meta-row{justify-content:flex-start}
+@media (max-width:1199.98px){.wugweb-article-post .article-meta-row .article-ai{margin-left:0;flex-basis:100%}}
+/* Phones (owner, 8 Dec 2026): date and read time first, the author on the line below, then Get summary on and Markdown. */
+@media (max-width:767.98px){
+  .wugweb-article-post .article-meta-row .byline-date{order:0;flex-basis:100%}
+  .wugweb-article-post .article-meta-row .byline-author{order:1}
+  .wugweb-article-post .article-meta-row .article-ai{order:2}
+}
+
+/* Next and previous: Blog card blocks, one per row (owner, 9 Dec 2026). */
+.wugweb-article-post .article-prevnext{display:flex;flex-direction:column;gap:var(--gap-8);max-width:720px}
+.wugweb-article-post .article-prevnext .pn-item > .wugweb-bc{width:100%}
+.wugweb-article-post .article-prevnext .pn-prev > .wugweb-bc{max-width:480px}
+
+/* Also published on, inside the article: one line, right-aligned, under the tags (owner, 9 Dec 2026). The standalone section after the article is hidden on posts. */
+body.single-post .published-at:not(.is-inline){display:none}
+.wugweb-article-post section.published-at.is-inline{display:flex;align-items:center;justify-content:flex-end;gap:var(--gap-3);margin:var(--gap-6) 0 0;padding:0!important;max-width:none}
+.wugweb-article-post .published-at.is-inline .published-at-title{margin:0;font-size:var(--fluid-body-sm);font-weight:var(--font-weight-regular,400);line-height:var(--core-line-height-normal);color:var(--fg-muted)}
+.wugweb-article-post .published-at.is-inline .published-at-list{gap:var(--gap-2)}
+.wugweb-article-post .published-at.is-inline .published-at-tile{padding:var(--gap-2)}
+.wugweb-article-post .published-at.is-inline .published-at-icon{width:1.25rem;height:1.25rem}
+.wugweb-article-post .article-prevnext .pn-item{text-align:start}
+.wugweb-article-post .article-prevnext .pn-item > .wugweb-bc{margin-inline:0}
+/* Sidebar fit (owner, 9 Dec 2026): Share in the sidebar has no below-article spacing or line; the contents list may shrink to 96px so the newsletter stays on screen at 1200x700. */
+@media (min-width:1200px){.wugweb-article-post .post-rail .article-share.rail-share{margin:0;padding:0;border:0}.wugweb-article-post .post-rail .article-toc ol{max-height:clamp(96px,calc(100vh - 594px),240px)}}

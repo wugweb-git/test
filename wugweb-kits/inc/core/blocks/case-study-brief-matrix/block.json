@@ -3,8 +3,8 @@
   "apiVersion": 3,
   "name": "wugweb/case-study-brief-matrix",
   "version": "1.7.0",
-  "title": "Case Study Brief Matrix",
-  "category": "wugweb-blog-work",
+  "title": "Case study brief matrix",
+  "category": "wugweb-unused",
   "supports": {
     "html": false,
     "autoRegister": true,

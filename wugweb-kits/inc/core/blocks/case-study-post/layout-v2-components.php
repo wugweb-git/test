@@ -18,11 +18,11 @@ function wugweb_cl2_img($src, $alt, $class, $eager = false) {
     return '<img class="' . esc_attr($class) . '" src="' . esc_url($src) . '" alt="' . esc_attr(function_exists('wugweb_cs_alt') ? wugweb_cs_alt($src, $alt) : $alt) . '"' . $dims . ($eager ? ' loading="eager" fetchpriority="high"' : ' loading="lazy"') . ' decoding="async">';
 }
 
-/** figure.case-video: muted, no autoplay, one play/pause button (CaseVideo.astro). Returns escaped HTML. */
+/** figure.case-video: muted loop, plays near the viewport (assets/js/wugweb-video.js), never under reduced motion; one pause and play button (owner, 8 Dec 2026). Returns escaped HTML. */
 function wugweb_cl2_video($src, $label, $poster) {
     $vsrc = $poster ? $src : $src . '#t=0.1';
     return '<figure class="case-video" data-case-video data-reveal><div class="case-video-frame">'
-        . '<video class="case-video-media" src="' . esc_url($vsrc) . '"' . ($poster ? ' poster="' . esc_url($poster) . '"' : '') . ' muted playsinline preload="' . ($poster ? 'none' : 'metadata') . '" disablepictureinpicture aria-label="' . esc_attr($label) . '"></video>'
+        . '<video class="case-video-media" data-src="' . esc_url($vsrc) . '"' . ($poster ? ' poster="' . esc_url($poster) . '"' : '') . ' muted loop playsinline preload="none" disablepictureinpicture aria-label="' . esc_attr($label) . '"></video>'
         . '<button type="button" class="case-video-toggle" data-video-toggle aria-pressed="false" aria-label="' . esc_attr('Play video: ' . $label) . '" hidden><span class="case-video-icon" aria-hidden="true">&#9654;</span></button>'
         . '</div></figure>';
 }
@@ -42,16 +42,14 @@ function wugweb_cl2_stats($b, $type) {
 }
 
 function wugweb_cl2_related($b) {
+    // The case study end uses the Portfolio card (Portfolio card_Grid), the same card as /work/, home and the service pages.
     $next = $b['type'] === 'next';
     $items = $next ? array($b['item']) : $b['items'];
     $h = $b['type'] . '-head';
-    $o = '<section class="' . ($next ? 'case-related case-related--next' : 'case-related') . '" aria-labelledby="' . esc_attr($h) . '" data-reveal><h2 class="case-related-head" id="' . esc_attr($h) . '">' . ($next ? 'Up next' : 'Related case studies') . '</h2><ul class="case-related-list">';
+    $o = '<section class="' . ($next ? 'case-related case-related--next' : 'case-related' . (!empty($b['pair']) ? ' case-related--pair' : '')) . '" aria-labelledby="' . esc_attr($h) . '" data-reveal><h2 class="case-related-head" id="' . esc_attr($h) . '">' . ($next ? 'Up next' : 'Related case studies') . '</h2><ul class="work-grid">';
     foreach ($items as $it) {
-        $o .= '<li class="case-related-item"><a class="case-related-link" href="' . esc_url($it['url']) . '">'
-            . ($it['img'] !== '' ? wugweb_cl2_img($it['img'], '', 'case-related-media') : '')
-            . '<div class="case-related-text"><h3 class="case-related-title">' . esc_html($it['title']) . '</h3>'
-            . ($it['industry'] !== '' ? '<p class="case-related-industry">' . esc_html($it['industry']) . '</p>' : '')
-            . '</div></a></li>';
+        if (empty($it['id'])) { continue; }
+        $o .= wugweb_portfolio_card_block(wugweb_work_card_data((int) $it['id']));
     }
     return $o . '</ul></section>';
 }
@@ -64,7 +62,7 @@ function wugweb_cl2_block($b) {
             if ($b['clientName'] !== '') { $o .= '<p class="case-hero-client">' . esc_html($b['clientName']) . '</p>'; }
             $o .= '<h1 class="case-hero-title">' . esc_html($b['title']) . '</h1>';
             if ($b['subtitle'] !== '') { $o .= '<p class="case-hero-subtitle">' . wugweb_cl2_inline($b['subtitle']) . '</p>'; }
-            if ($b['tags']) { $o .= '<ul class="case-hero-tags" aria-label="Tags">'; foreach ($b['tags'] as $t) { $o .= '<li class="case-hero-tag">' . esc_html($t) . '</li>'; } $o .= '</ul>'; }
+            if ($b['tags']) { $o .= wugweb_tags_html($b['tags'], 'chip', array('label' => 'Tags', 'class' => 'case-hero-tags')); }
             if ($b['meta']) { $o .= '<dl class="case-hero-meta">'; foreach ($b['meta'] as $r) { $o .= '<dt>' . esc_html($r[0]) . '</dt><dd>' . wugweb_cl2_inline($r[1]) . '</dd>'; } $o .= '</dl>'; }
             $o .= wugweb_ai_summary_html(get_the_ID());
             $o .= '</div>';

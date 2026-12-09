@@ -174,6 +174,10 @@ function wugweb_seo_faq_items($post) {
                 foreach ((array) ($d['faqs'] ?? array()) as $f) { $q = trim(wp_strip_all_tags((string) ($f['q'] ?? ''))); $a = trim(wp_strip_all_tags((string) ($f['a'] ?? ''))); if ($q !== '' && $a !== '') $o[] = array($q, $a); }
             }
             if (($b['blockName'] ?? '') === 'wugweb/faq-list') { $rw = $o ? array() : wugweb_faq_rankweb_pairs($post->ID); foreach ($rw ? $rw : (array) ($b['attrs']['items'] ?? array()) as $it) { $q = trim(wp_strip_all_tags((string) ($it['q'] ?? ''))); $a = trim(wp_strip_all_tags((string) ($it['a'] ?? ''))); if ($q !== '' && $a !== '') $o[] = array($q, $a); } }
+            // FAQ = the core Accordion FAQ variation (inc/faq-accordion.php): the same rows the page shows.
+            if (function_exists('wugweb_is_faq_accordion') && wugweb_is_faq_accordion($b) && !$o) { foreach (wugweb_faq_rows($post->ID) as $it) $o[] = array($it['q'], $it['a']); continue; }
+            // A synced pattern: look inside it.
+            if (($b['blockName'] ?? '') === 'core/block' && !empty($b['attrs']['ref'])) { $sp = get_post((int) $b['attrs']['ref']); if ($sp && $sp->post_type === 'wp_block') $walk(parse_blocks((string) $sp->post_content)); }
             if (!empty($b['innerBlocks'])) $walk($b['innerBlocks']);
         }
     };

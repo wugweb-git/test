@@ -105,7 +105,8 @@ function wugweb_work_card_html(array $c, $li_attrs = 'data-reveal') {
       <?php if ($is_video) : ?><video aria-hidden="true" muted loop playsinline preload="none" data-src="<?php echo esc_url($media); ?>"<?php echo !empty($c['poster']) ? ' poster="' . esc_url($c['poster']) . '"' : ''; ?>></video>
       <?php elseif ($media) : $mk = function_exists('wugweb_r2_key_from_url') ? wugweb_r2_key_from_url($media) : ''; if ($mk === '') { $mk = ltrim(rawurldecode((string) wp_parse_url(strtok($media, '?#'), PHP_URL_PATH)), '/'); } $md = function_exists('wugweb_r2_img_dims') ? wugweb_r2_img_dims() : array(); ?><img src="<?php echo esc_url($media); ?>" alt="<?php echo esc_attr($c['title']); ?>"<?php if (!empty($md[$mk][0]) && !empty($md[$mk][1])) { echo ' width="' . (int) $md[$mk][0] . '" height="' . (int) $md[$mk][1] . '"'; } ?> loading="lazy" decoding="async">
       <?php else : ?><span class="wugweb-ph" style="--ph-ar:16/10;border-radius:0" aria-hidden="true"></span><?php endif; ?>
-      <div class="work-content"><p class="work-client"><?php echo esc_html($c['client']); ?></p><h3><?php echo esc_html($c['title']); ?></h3><?php if ($cat !== '') : ?><span class="work-category"><?php echo esc_html($cat); ?></span><?php endif; ?></div>
+      <?php echo wugweb_tags_html(array_map('trim', explode(',', $cat)), 'blend', array('taxonomy' => 'discipline', 'class' => 'work-category work-card-tags')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside. Tags sit over the thumbnail (owner, 8 Dec 2026), Tag_Blend style. ?>
+      <div class="work-content"><p class="work-client"><?php echo esc_html($c['client']); ?></p><h3><?php echo esc_html($c['title']); ?></h3></div>
     </a></li>
 <?php return ob_get_clean();
 }

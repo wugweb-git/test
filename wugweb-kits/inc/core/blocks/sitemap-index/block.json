@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/sitemap-index",
   "version": "3.0.0",
-  "title": "Sitemap Index",
-  "category": "wugweb-pages",
+  "title": "Sitemap",
+  "category": "wugweb-page-parts",
   "supports": {
     "html": false,
     "autoRegister": true,

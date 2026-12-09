@@ -1,6 +1,6 @@
 (function () {
   // Case-study layout v2: video play/pause toggle (port of CaseVideo.astro) and removal of files that fail to load.
-  // No autoplay, no sound. Loaded only when layout v2 is active.
+  // No sound. Loops play near the viewport (wugweb-video.js); a reader's pause sticks. Loaded only when layout v2 is active.
   var root = document.querySelector('.case-page:not(.case-page--hero)');
   if (!root) return;
 
@@ -21,8 +21,14 @@
     button.hidden = false;
     button.addEventListener('click', function () {
       video.muted = true;
-      if (video.paused || video.ended) { var p = video.play(); if (p && p.catch) p.catch(function () {}); } else { video.pause(); }
+      if (video.paused || video.ended) {
+        video.dataset.userPaused = '';
+        if (!video.getAttribute('src') && video.dataset.src) video.src = video.dataset.src;
+        var p = video.play(); if (p && p.catch) p.catch(function () {});
+      } else { video.dataset.userPaused = '1'; video.pause(); }
     });
+    // The lazy loader replays a video when it scrolls back in; a reader's pause wins.
+    video.addEventListener('play', function () { if (video.dataset.userPaused === '1') video.pause(); });
     video.addEventListener('click', function () { button.click(); });
     ['play', 'pause', 'ended'].forEach(function (ev) { video.addEventListener(ev, sync); });
     video.addEventListener('volumechange', function () { video.muted = true; });

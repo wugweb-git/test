@@ -9,19 +9,7 @@
   update();
 })();
 
-(function () {
-  // Native share sheet where the browser has one; otherwise copy the link.
-  document.querySelectorAll('.share-native').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var u = b.getAttribute('data-share-url') || location.href, t = b.getAttribute('data-share-title') || document.title;
-      if (navigator.share) { navigator.share({ title: t, url: u }).catch(function () {}); return; }
-      if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () {
-        var l = b.querySelector('span'); if (!l) return; l.textContent = 'Link copied';
-        setTimeout(function () { l.textContent = 'Share'; }, 1500);
-      }).catch(function () {});
-    });
-  });
-})();
+/* Share button: handled by the Article Share & Newsletter block's own script. */
 
 (function () {
   // Copy link button in the rail.
@@ -46,7 +34,17 @@
       var cur = null;
       map.forEach(function (p) { if (p[1].getBoundingClientRect().top <= 140) cur = p[0]; });
       links.forEach(function (a) { a.classList.toggle('is-active', a === cur); if (a === cur) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+      // The list is clipped in the sidebar: keep the active item in view inside it, without moving the page.
+      var ol = det.querySelector('ol');
+      if (cur && ol && ol.scrollHeight > ol.clientHeight && cur !== last) {
+        var li = cur.parentElement, top = li.getBoundingClientRect().top - ol.getBoundingClientRect().top + ol.scrollTop, pad = 24;
+        if (top < ol.scrollTop + pad || top + li.offsetHeight > ol.scrollTop + ol.clientHeight - pad) {
+          ol.scrollTo({ top: Math.max(0, top - pad), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+        }
+      }
+      last = cur;
     };
+    var last = null;
     window.addEventListener('scroll', mark, { passive: true }); mark();
   }
 })();

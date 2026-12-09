@@ -3,7 +3,7 @@
   .faq-lede {
     margin-top: var(--gap-3); max-width: 46ch;
     color: var(--fg-muted); font-size: var(--fluid-body-md);
-    line-height: var(--core-line-height-relaxed);
+    line-height:var(--lh-body);
   }
 
   .faq-list {
@@ -84,7 +84,7 @@
     margin: 0; max-width: 62ch;
     color: var(--fg-muted);
     font-size: var(--fluid-body-sm);
-    line-height: var(--core-line-height-relaxed);
+    line-height:var(--lh-body);
     opacity: var(--opacity-0);
     transform: translateY(6px);
     transition: opacity 120ms var(--easing-out), transform 120ms var(--easing-out);  }

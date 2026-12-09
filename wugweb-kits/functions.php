@@ -85,7 +85,7 @@ add_action('init', function () {
     register_block_style('core/button', array('name' => 'ghost', 'label' => 'Ghost'));
     register_block_style('core/paragraph', array('name' => 'label', 'label' => 'Label'));
     register_block_style('core/paragraph', array('name' => 'caption', 'label' => 'Caption'));
-    foreach (array('core/post-terms', 'core/tag-cloud', 'core/group') as $wb_blk) { register_block_style($wb_blk, array('name' => 'chip', 'label' => 'Chip')); register_block_style($wb_blk, array('name' => 'pill', 'label' => 'Pill')); }
+    foreach (array('core/post-terms', 'core/tag-cloud', 'core/group', 'core/icon') as $wb_blk) { register_block_style($wb_blk, array('name' => 'chip', 'label' => 'Chip')); register_block_style($wb_blk, array('name' => 'pill', 'label' => 'Pill')); register_block_style($wb_blk, array('name' => 'blend', 'label' => 'Blend')); }
     register_block_style('core/group', array('name' => 'label', 'label' => 'Label'));
     foreach (array('primary' => 'Primary', 'secondary' => 'Secondary', 'small' => 'Small') as $wb_n => $wb_l) { register_block_style('core/button', array('name' => $wb_n, 'label' => $wb_l)); }
     register_block_style('core/group', array('name' => 'surface', 'label' => 'Surface card'));
@@ -125,12 +125,14 @@ if (!in_array('wugweb-core/wugweb-core.php', (array) get_option('active_plugins'
 }
 require_once __DIR__ . '/inc/case-study-fallback.php';
 require_once __DIR__ . '/inc/seo-engine.php';
+require_once __DIR__ . '/inc/faq-accordion.php';
 if (is_admin()) { require_once __DIR__ . '/inc/editor-metaboxes.php'; require_once __DIR__ . '/inc/scf-field-types.php'; }
 require_once __DIR__ . '/inc/a11y-names.php';
 if (is_admin()) { require_once __DIR__ . '/inc/admin-registry.php'; }
 require_once __DIR__ . '/inc/seo-head.php';
 require_once __DIR__ . '/inc/insightweb-site.php';
 require_once __DIR__ . '/inc/core/includes/icons.php';
+require_once __DIR__ . '/inc/core/includes/video.php';
 require_once __DIR__ . '/inc/amplitude.php';
 require_once __DIR__ . '/inc/ab-testing.php';
 require_once __DIR__ . '/inc/landing-ui.php';

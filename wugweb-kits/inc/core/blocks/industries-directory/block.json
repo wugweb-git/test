@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/industries-directory",
   "version": "3.0.0",
-  "title": "Industries Directory",
-  "category": "wugweb-content",
+  "title": "Industries_Directory",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "autoRegister": true,

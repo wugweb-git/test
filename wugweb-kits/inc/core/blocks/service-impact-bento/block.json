@@ -3,8 +3,8 @@
   "apiVersion": 3,
   "name": "wugweb/service-impact-bento",
   "version": "1.4.0",
-  "title": "Service Impact Bento",
-  "category": "wugweb-service",
+  "title": "Impact bento",
+  "category": "wugweb-sections",
   "supports": {
     "html": false,
     "align": [

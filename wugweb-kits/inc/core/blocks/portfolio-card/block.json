@@ -2,10 +2,13 @@
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
   "name": "wugweb/portfolio-card",
-  "version": "3.0.0",
-  "title": "Card · Case study (work list)",
+  "version": "3.1.0",
+  "title": "Portfolio card",
   "category": "wugweb-cards",
   "keywords": [
+    "portfolio",
+    "case study",
+    "work",
     "card",
     "wugweb"
   ],
@@ -78,16 +81,16 @@
   "styles": [
     {
       "name": "default",
-      "label": "Default",
+      "label": "Portfolio card_Grid",
       "isDefault": true
     },
     {
       "name": "compact",
-      "label": "Compact"
+      "label": "Portfolio card_Compact"
     },
     {
       "name": "row",
-      "label": "Row (image left)"
+      "label": "Portfolio card_Row"
     }
   ],
   "render": "file:./render.php",
@@ -96,7 +99,7 @@
     "file:./style.css"
   ],
   "icon": "portfolio",
-  "description": "Case study card used as an item in the /work/ list and the home work grid.",
+  "description": "The one case study card. Variations: Portfolio card_Grid (work list, home, service pages, related case studies), Portfolio card_Compact, Portfolio card_Row.",
   "usesContext": [
     "postId",
     "postType"

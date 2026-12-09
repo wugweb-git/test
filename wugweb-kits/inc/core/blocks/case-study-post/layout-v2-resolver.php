@@ -155,7 +155,7 @@ function wugweb_cl2_collect($id) {
         $t = strtolower(get_the_title($p)); if (in_array($t, $seen, true)) return;
         $seen[] = $t; $used[] = $p->ID;
         $f = wugweb_fields_case_study($p->ID);
-        $related[] = array('url' => $f['url'], 'title' => $f['short_title'] ?: $f['title'], 'industry' => $f['industry'] ? implode(', ', $f['industry']) : '', 'img' => $ok($f['image']) ? $f['image'] : '');
+        $related[] = array('id' => $p->ID, 'url' => $f['url'], 'title' => $f['short_title'] ?: $f['title'], 'industry' => $f['industry'] ? implode(', ', $f['industry']) : '', 'img' => $ok($f['image']) ? $f['image'] : '');
     };
     foreach (array_filter(array_map('trim', explode(',', (string) get_post_meta($id, 'wugweb_cs_related_cases', true)))) as $slug) {
         $p = get_page_by_path(sanitize_title($slug), OBJECT, 'case_study');
@@ -175,7 +175,7 @@ function wugweb_cl2_collect($id) {
     if (!$prev) $prev = get_posts(array('post_type' => 'case_study', 'post_status' => 'publish', 'numberposts' => 1, 'post__not_in' => array($id), 'orderby' => 'date', 'order' => 'DESC'));
     if ($prev) {
         $f = wugweb_fields_case_study($prev[0]->ID);
-        $next = array('url' => $f['url'], 'title' => $f['short_title'] ?: $f['title'], 'industry' => $f['industry'] ? implode(', ', $f['industry']) : '', 'img' => $ok($f['image']) ? $f['image'] : '');
+        $next = array('id' => $prev[0]->ID, 'url' => $f['url'], 'title' => $f['short_title'] ?: $f['title'], 'industry' => $f['industry'] ? implode(', ', $f['industry']) : '', 'img' => $ok($f['image']) ? $f['image'] : '');
     }
 
     return array('id' => $id, 'title' => $title, 'brand' => $brand, 'subtitle' => $m('subtitle'), 'summary' => $m('ai_summary') ?: trim((string) get_post_meta($id, 'rank_math_description', true)),

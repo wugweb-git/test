@@ -9,6 +9,8 @@
   .wp-block-wugweb-portfolio-card.is-style-row li > a{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:var(--gap-5);align-items:center}
   .wp-block-wugweb-portfolio-card.is-style-row :is(img,video,.wugweb-ph){grid-column:1;width:100%;aspect-ratio:4/3;object-fit:cover}
   .wp-block-wugweb-portfolio-card.is-style-row :is(.work-content,.work-client,h3){grid-column:2}
+  .wp-block-wugweb-portfolio-card.is-style-row :is(img,video,.wugweb-ph){ /* Row is a stacked card: its tags stay in the text column, not over the thumbnail (owner, 8 Dec 2026). */ grid-row:1 / span 2}
+  .wp-block-wugweb-portfolio-card.is-style-row .work-card-tags{position:static;grid-column:2;order:3;align-self:start;pointer-events:auto}
 }
 
 .wp-block-post-template .wp-block-wugweb-portfolio-card.work-grid{ /* Inside a Query Loop each card is its own one-item list: no extra top margin. */ margin:0;padding:0;list-style:none}

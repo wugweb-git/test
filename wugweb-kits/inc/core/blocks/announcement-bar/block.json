@@ -4,7 +4,7 @@
   "name": "wugweb/announcement-bar",
   "version": "1.0.0",
   "title": "Announcement bar",
-  "category": "wugweb-layout",
+  "category": "wugweb-unused",
   "icon": "megaphone",
   "description": "The yellow bar: one line of text and a link, placed in a post or case study. Desktop: sits in its place. Mobile and tablet: rides the bottom of the screen while the reader is in its part of the page. Single entries only, never listing pages. Off until switched on; can be dismissed; optional start and end date.",
   "keywords": [

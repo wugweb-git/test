@@ -2,8 +2,8 @@
   "apiVersion": 3,
   "name": "wugweb/case-study-post",
   "version": "1.0.0",
-  "title": "Case Study Post",
-  "category": "wugweb-blog-work",
+  "title": "Case study",
+  "category": "wugweb-page-parts",
   "supports": {
     "html": false,
     "autoRegister": true,
@@ -44,6 +44,14 @@
         "framer"
       ],
       "default": "auto"
+    },
+    "upNext": {
+      "type": "boolean",
+      "default": true
+    },
+    "pair": {
+      "type": "boolean",
+      "default": false
     }
   },
   "icon": "portfolio",
