@@ -4,7 +4,7 @@ Copied on 11 Dec 2026 from the repo for the martech chat. Copies only: the origi
 
 Every file was screened for secrets, credentials and personal data. Hits that were checked and judged safe: Wugweb's public address hello@wugweb.com and example.com test addresses in `pending.md`; public DNS resolver addresses (1.1.1.1, 8.8.8.8, 9.9.9.9) in `pending.md`; backup file paths on the test server that include the hosting account name (cohort logs); client company names in case study lists; a placeholder address (name@company.com) in the Kits widgets doc; hash strings that look like phone numbers in two cohort-3 dash JSON files; temporary folder paths in the security lint. Files from `~/Documents/GitHub/wugweb_site` (`AGENTS.md`, `kits_design_system/README.md`, everything in `docs/`) start with `wugweb_site-`; their dates are the last commit date in that repo; a repo copy with the original folders is in `docs/wugweb_site/`. Their hits were checked and judged safe: Wugweb addresses admin@wugweb.com and hello@wugweb.com, the placeholder `sk-or-v1-REPLACE_ME` in the secrets naming policy, and a blog slug starting "sk-". No keys, tokens, passwords, lead names or lead contact details were found.
 
-160 files.
+160 files copied, listed below. The folder also holds `README.md` (the inbox rules, there before any copy) and this index: 162 files in all.
 
 | File | Original path | What it is | Date | Size |
 |---|---|---|---|---|
