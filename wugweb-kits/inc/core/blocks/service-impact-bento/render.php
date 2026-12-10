@@ -4,6 +4,47 @@
  * from services/[slug].astro). Data: service-data.json `bentoTitle` + `bento`.
  */
 defined('ABSPATH') || exit;
+
+if (!function_exists('wugweb_bento_why_layout')) {
+  /**
+   * Per-pillar "Why us?" arrangement (bento-block.md §8, layouts B to F; owner, 10 Dec 2026: same tiles and look,
+   * shuffled and resized per pillar). $cards: four reason tiles (first three carry pictures); $media: the slim media tile.
+   * Picture cards take the three heaviest reason slots, the text-only card the lightest; numbers follow reading order.
+   */
+  function wugweb_bento_why_layout($pillar, array $cards, array $media) {
+    $L = array(
+      'brand'       => array(array(0,'short','r'),array(0,'mid','r'),array(1,'tall','r'),array(1,'strip','cta'),array(2,'mid','r'),array(2,'slim','media')),
+      'experience'  => array(array(0,'slim','media'),array(0,'tall','r'),array(1,'mid','r'),array(1,'short','r'),array(2,'tall','r'),array(2,'strip','cta')),
+      'engineering' => array(array(0,'mid','r'),array(0,'short','r'),array(1,'strip','cta'),array(1,'tall','r'),array(2,'tall','r'),array(2,'slim','media')),
+      'growth'      => array(array(0,'tall','r'),array(0,'slim','media'),array(1,'strip','cta'),array(1,'mid','r'),array(2,'short','r'),array(2,'tall','r')),
+      'operations'  => array(array(0,'short','r'),array(0,'tall','r'),array(1,'mid','r'),array(1,'slim','media'),array(2,'tall','r'),array(2,'strip','cta')),
+    );
+    $layout = $L[$pillar] ?? $L['brand'];
+    $w = array('tall'=>519,'mid'=>343,'short'=>250,'slim'=>172,'strip'=>90);
+    // No-even-grid guards (bento-block.md §4): mixed weights, and columns that do not share one weight sequence.
+    $weights = array(); $sig = array();
+    foreach ($layout as $sl) { $weights[] = $sl[1]; $sig[$sl[0]] = ($sig[$sl[0]] ?? '') . '>' . $sl[1]; }
+    if (count(array_unique($weights)) < 2 || count(array_unique($sig)) === 1) {
+      if (defined('WP_DEBUG') && WP_DEBUG) { error_log('wugweb bento: layout for ' . $pillar . ' renders as an even grid'); }
+      $layout = $L['brand'];
+    }
+    $slots = array(); foreach ($layout as $i => $sl) { if ($sl[2] === 'r') { $slots[] = $i; } }
+    usort($slots, function ($a, $b) use ($layout, $w) { return $w[$layout[$b][1]] <=> $w[$layout[$a][1]] ?: $a <=> $b; });
+    $with = array(); $without = array();
+    foreach ($cards as $c) { if (!empty($c['image']) || !empty($c['video'])) { $with[] = $c; } else { $without[] = $c; } }
+    $ordered = array_merge($with, $without);
+    $assign = array(); foreach ($slots as $k => $i) { $assign[$i] = $ordered[$k] ?? end($cards); }
+    $tiles = array(); $n = 0;
+    foreach ($layout as $i => $sl) {
+      list($col, $span, $role) = $sl;
+      if ($role === 'cta') { $tiles[] = array('col'=>$col,'span'=>$span,'kind'=>'cta','href'=>'/contact-us/','linkLabel'=>"Let's talk"); continue; }
+      if ($role === 'media') { $tiles[] = array_merge($media, array('col'=>$col,'span'=>$span)); continue; }
+      $t = $assign[$i]; $t['col'] = $col; $t['span'] = $span; $t['n'] = sprintf('%02d', ++$n);
+      $tiles[] = $t;
+    }
+    return $tiles;
+  }
+}
 $variant = in_array(($attributes['variant'] ?? 'pillar'), array('why', 'about', 'values', 'services', 'brand-why', 'experience-why', 'engineering-why', 'growth-why', 'operations-why'), true) ? $attributes['variant'] : 'pillar';
 $lede = '';
 $media_image = isset($attributes['mediaImage']) ? esc_url($attributes['mediaImage']) : '';
@@ -30,14 +71,12 @@ if ($variant === 'about') {
   $heading = 'Why us?';
   $lede = 'In a world overflowing with noise, your brand deserves more than attention. It needs lasting relevance. As a trusted brand strategy agency, Wugweb architects powerful narratives, cultivates real connections, and builds brand experiences that grow with time.';
   $b_m = function ($title) { $q = get_posts(array('post_type' => 'attachment', 'title' => $title, 'numberposts' => 1, 'fields' => 'ids')); return $q ? (string) wp_get_attachment_url($q[0]) : ''; };
-  $tiles = array(
-    array('col'=>0,'span'=>'tall','title'=>'Strategic brand vision','body'=>'Brands are built on clarity and creativity. As a B2B brand strategy agency, we define foundations that drive measurable business impact.','image'=>$b_m('Brand why: vision'),'fit'=>'inset','tag'=>array('feather','Vision'),'n'=>'01'),
-    array('col'=>0,'span'=>'strip','kind'=>'cta','href'=>'/contact-us/','linkLabel'=>"Let's talk"),
-    array('col'=>1,'span'=>'tall','title'=>'Holistic brand experience design','body'=>'Every touchpoint matters. Our work ensures consistent and immersive brand presence from start to scale.','image'=>$b_m('Brand why: experience'),'fit'=>'inset','tag'=>array('feather','Experience'),'n'=>'02'),
-    array('col'=>1,'span'=>'mid','title'=>'Authentic brand storytelling','body'=>'We uncover the core of your brand to craft stories that resonate, connect, and inspire loyalty.','tag'=>array('feather','Storytelling'),'n'=>'03'),
-    array('col'=>2,'span'=>'slim','kind'=>'media','video'=>$b_m('Brand why: video'),'fit'=>'cover'),
-    array('col'=>2,'span'=>'tall','title'=>'Data-driven brand evolution','body'=>'As a forward-thinking brand strategy consulting agency, we use analytics to shape decisions, optimise brand value, and evolve with purpose.','image'=>$b_m('Brand why: evolution'),'fit'=>'cover','tag'=>array('feather','Evolution'),'n'=>'04'),
-  );
+  $tiles = wugweb_bento_why_layout('brand', array(
+    array('title'=>'Strategic brand vision','body'=>'Brands are built on clarity and creativity. As a B2B brand strategy agency, we define foundations that drive measurable business impact.','image'=>$b_m('Brand why: vision'),'fit'=>'inset','tag'=>array('feather','Vision')),
+    array('title'=>'Holistic brand experience design','body'=>'Every touchpoint matters. Our work ensures consistent and immersive brand presence from start to scale.','image'=>$b_m('Brand why: experience'),'fit'=>'inset','tag'=>array('feather','Experience')),
+    array('title'=>'Authentic brand storytelling','body'=>'We uncover the core of your brand to craft stories that resonate, connect, and inspire loyalty.','tag'=>array('feather','Storytelling')),
+    array('title'=>'Data-driven brand evolution','body'=>'As a forward-thinking brand strategy consulting agency, we use analytics to shape decisions, optimise brand value, and evolve with purpose.','image'=>$b_m('Brand why: evolution'),'fit'=>'cover','tag'=>array('feather','Evolution')),
+  ), array('kind'=>'media','video'=>$b_m('Brand why: video'),'fit'=>'cover'));
 } elseif (in_array($variant, array('experience-why', 'engineering-why', 'growth-why', 'operations-why'), true)) {
   // Per-pillar "Why us?" (owner, 8 Dec 2026: the wugweb.com service bentos, their copy on this block's tiles, filled with
   // the Framer canvas visuals the owner asked to reuse). Same arrangement as brand-why. Copy: experience-design,
@@ -91,16 +130,14 @@ if ($variant === 'about') {
   $lede = $w['lede'];
   $c = $w['cards'];
   $m = array_map($p_m, $w['media']);
-  $slim = array('col'=>2,'span'=>'slim','kind'=>'media','fit'=>'cover');
+  $slim = array('kind'=>'media','fit'=>'cover');
   if (preg_match('/\.(mp4|webm)$/i', $m[2])) { $slim['video'] = $m[2]; } else { $slim['image'] = $m[2]; }
-  $tiles = array(
-    array('col'=>0,'span'=>'tall','title'=>$c[0][0],'body'=>$c[0][1],'image'=>$m[0],'fit'=>'inset','tag'=>array('feather',$c[0][2]),'n'=>'01'),
-    array('col'=>0,'span'=>'strip','kind'=>'cta','href'=>'/contact-us/','linkLabel'=>"Let's talk"),
-    array('col'=>1,'span'=>'tall','title'=>$c[1][0],'body'=>$c[1][1],'image'=>$m[1],'fit'=>'inset','tag'=>array('feather',$c[1][2]),'n'=>'02'),
-    array('col'=>1,'span'=>'mid','title'=>$c[2][0],'body'=>$c[2][1],'tag'=>array('feather',$c[2][2]),'n'=>'03'),
-    $slim,
-    array('col'=>2,'span'=>'tall','title'=>$c[3][0],'body'=>$c[3][1],'image'=>$m[3],'fit'=>'cover','tag'=>array('feather',$c[3][2]),'n'=>'04'),
-  );
+  $tiles = wugweb_bento_why_layout(substr($variant, 0, -4), array(
+    array('title'=>$c[0][0],'body'=>$c[0][1],'image'=>$m[0],'fit'=>'inset','tag'=>array('feather',$c[0][2])),
+    array('title'=>$c[1][0],'body'=>$c[1][1],'image'=>$m[1],'fit'=>'inset','tag'=>array('feather',$c[1][2])),
+    array('title'=>$c[2][0],'body'=>$c[2][1],'tag'=>array('feather',$c[2][2])),
+    array('title'=>$c[3][0],'body'=>$c[3][1],'image'=>$m[3],'fit'=>'cover','tag'=>array('feather',$c[3][2])),
+  ), $slim);
 } elseif ($variant === 'services') {
   // Services "Why Wugweb?" (owner, 8 Dec 2026: the wugweb.com Services bento, its copy, media and arrangement, on this
   // block's tiles): a light tile with the chat picture and the CTA strip, two text tiles, the tool stack and a tall

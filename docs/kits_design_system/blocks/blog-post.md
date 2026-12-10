@@ -1,5 +1,7 @@
 # Blog Post Layout
 
+> **Owner decision, 10 Dec 2026:** headings follow the site type table and rulings, not the sizes below: H2 is weight 700.
+
 > **Owner decision, 9 Dec 2026:** the blog post follows the timeleft layout below, not the Fabrica layout of the 19 Nov doc.
 
 

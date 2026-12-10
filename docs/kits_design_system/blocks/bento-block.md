@@ -1,5 +1,7 @@
 # Bento Block
 
+> **Owner decision, 10 Dec 2026:** the service "Why us?" bentos (Brand to Operations) use layouts B to F from §8: same tiles and look, shuffled and resized per pillar. Picture tiles take the heaviest slots.
+
 **Status:** built, signed off by the owner (2026-11-17) · **Live on:** `/about` ("Why Wugweb?") and all six `/services/[slug]` pages ("Why us?")
 **Source:** `src/components/BentoBlock.astro` (~644 lines — the only true component of the four blocks)
 **Layout data:** `src/pages/services/[slug].astro` (`BENTO_LAYOUTS`) · `src/pages/about.astro` (`bentoTiles`)
