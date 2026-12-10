@@ -8,6 +8,11 @@ Struck out lines (~~like this~~) were done or closed on 7 Dec by the cohort sess
 Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1 pending and enhancements, 2 content, 3 hygiene); one session per cohort, logs in `docs/cohorts/`.
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
+## 11 Dec 2026: Kits fixes, open checks
+
+- Content panel "Picked items" (544fdb4) not checked in the editor: the host was overloaded (load about 41) and the editor never finished loading. The served panel script parses and has the option. To check: open Home in the editor, select the portfolio section, confirm Show = Picked items lists the six case studies in order, add and remove one, then put it back; do the same on a blog, industries and clients section.
+- Industries card: Travel & Hospitality reads "Hotels & Restaurants · Tourism"; sector-showcase.md has "Tourism · Hotels & Restaurants". Industries have no order field, so cards list them A to Z.
+
 ## 11 Dec 2026: media on cdn.wugweb.com for good (done on test, checked)
 
 - Database: every r2.dev address replaced with cdn.wugweb.com (2,850 replacements: 177 in post content, 1,753 attachment addresses, 645 post meta, 41 options, 230 term meta, 4 Rank Math links). 0 left. Backup `~/wugweb-test-backups/db-before-cdn-replace-20261211.sql.gz` (mysqldump; `wp db export` writes nothing on this host).
