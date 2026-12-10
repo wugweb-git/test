@@ -1,5 +1,7 @@
 # Shadows
 
+> **Owner decision, 10 Dec 2026:** `--shadow-lg` is the scale value above (`0 16px 48px`); the old alias row mapping it to `--shadow-md` was removed.
+
 Source of truth: `src/styles/global.css` `:root`. Never hardcode box-shadows.
 
 ## Shadow Scale (`--shadow-*`)
@@ -28,7 +30,6 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode box-shadows.
 | Token | Maps to |
 |---|---|
 | `--shadow` | `var(--shadow-sm)` |
-| `--shadow-lg` | `var(--shadow-md)` |
 | `--shadow-nav` | `0px 5px 10px 0px rgba(0,0,0,.25)` |
 
 ## Elevation Mapping

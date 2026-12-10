@@ -37,5 +37,5 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode border widths o
 
 ```css
 border: var(--stroke-thin) solid var(--line);
-outline: var(--focus-primary); /* = 2px solid var(--color-accent-primary) */
+outline: var(--focus-primary); /* = 2px solid var(--color-yellow) (owner, 10 Dec 2026) */
 ```

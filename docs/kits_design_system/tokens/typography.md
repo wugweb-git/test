@@ -1,6 +1,6 @@
 # Typography
 
-> **Owner decision, 10 Dec 2026:** H2 is weight 600 (the owner table below); line 27 "H1/H2 700" reads H1 and Display only.
+> **Owner decision, 10 Dec 2026:** H2 is weight 700. There is no mono font: Inter Tight everywhere, `--core-font-family-mono` aliases the base family.
 
 > **Owner confirmed, 10 Dec 2026:** the display role is weight 800 (`--font-weight-extrabold`).
 
@@ -14,7 +14,7 @@ Source of truth: `src/styles/global.css` `:root`. Inter Tight only · weights vi
 | Token | Value |
 |---|---|
 | `--core-font-family-base` | `'Inter Tight', system-ui, sans-serif` |
-| `--core-font-family-mono` | `'Fragment Mono', ui-monospace, monospace` |
+| `--core-font-family-mono` | `var(--core-font-family-base)` (no mono font, owner 10 Dec 2026) |
 | `--font-display` | `var(--core-font-family-base)` |
 | `--font-body` | `var(--core-font-family-base)` |
 | `--font-mono` | `var(--core-font-family-mono)` |
@@ -58,7 +58,7 @@ No fluid `clamp()` for text. Each size is one whole-pixel value per breakpoint, 
 |---|---|---|---|---|
 | Display | 40px | 64px | 80px | 800 |
 | H1 | 32px | 40px | 48px | 700 |
-| H2 | 24px | 32px | 36px | 600 |
+| H2 | 24px | 32px | 36px | 700 |
 | H3 | 20px | 24px | 28px | 600 |
 | H4 | 17px | 20px | 22px | 600 |
 | H5 | 16px | 18px | 19px | 600 |
@@ -122,7 +122,7 @@ Approved by the owner, 2026-11-17. These scale with their container, not the vie
 
 ## Type Hierarchy (wired on frontend)
 
-**Display 800 · H1 700 · H2–H4 600 · labels 500 · body 400**
+**Display 800 · H1 700 · H2 700 · H3–H4 600 · labels 500 · body 400**
 
 ## Fluid type scale — code and doc reconciled *2026-09-29*
 

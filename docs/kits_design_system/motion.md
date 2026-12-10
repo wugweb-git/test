@@ -98,4 +98,4 @@ Components (such as hero headers, bento cards, toolkit chips, and CTA buttons) r
 | **Pillar Chip Check** | `border-color: var(--accent-warm)`, `box-shadow: 0 0 12px rgba(...)` | Accent border & glow |
 | **Image Hover** | `transform: scale(1.03)`, `transition: var(--duration-normal) var(--easing-smooth)` | Smooth image zoom |
 | **Link Hover** | `color: var(--color-accent-primary)` | Color transition to yellow accent |
-| **Focus State** | `outline: none`, `border-color: var(--accent-warm)` | Warm accent focus ring |
+| **Focus State** | `outline: var(--focus-primary)` | Yellow focus ring (owner, 10 Dec 2026) |

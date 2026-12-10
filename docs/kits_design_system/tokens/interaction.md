@@ -1,6 +1,6 @@
 # Interaction
 
-> **Owner decision, 10 Dec 2026:** input focus ring and border are yellow (`--color-yellow`), not `--focus-input` blue.
+> **Owner decision, 10 Dec 2026:** every focus ring is yellow (`--color-yellow`): primary, secondary, brand, input and button. Input borders also turn yellow on focus.
 
 > **Owner confirmed, 10 Dec 2026:** `--hover-link` and `--selection-brand` are `#DFDFDF` (`--neutral-2`); `::selection` uses `--selection-brand` site-wide.
 
@@ -28,11 +28,11 @@ Apply in components:
 
 | Token | Value |
 |---|---|
-| `--focus-primary` | `2px solid var(--neutral-3)` |
-| `--focus-secondary` | `2px solid var(--color-accent-blue)` |
-| `--focus-brand` | `2px solid var(--neutral-3)` |
-| `--focus-input` | `2px solid var(--color-accent-blue)` |
-| `--focus-button` | `2px solid var(--neutral-3)` |
+| `--focus-primary` | `2px solid var(--color-yellow)` |
+| `--focus-secondary` | `2px solid var(--color-yellow)` |
+| `--focus-brand` | `2px solid var(--color-yellow)` |
+| `--focus-input` | `2px solid var(--color-yellow)` |
+| `--focus-button` | `2px solid var(--color-yellow)` |
 
 ```css
 .btn:focus-visible { outline: var(--focus-button); outline-offset: 3px; }

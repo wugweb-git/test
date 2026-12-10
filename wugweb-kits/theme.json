@@ -281,7 +281,7 @@
       "gradients": [
         {
           "slug": "brand",
-          "gradient": "linear-gradient(135deg, #FFBE1A, #E54F30)",
+          "gradient": "linear-gradient(135deg, #E6309F, #F17CC3)",
           "name": "Brand"
         },
         {
@@ -717,7 +717,7 @@
       "h2": {
         "typography": {
           "fontSize": "var(--wp--preset--font-size--h2)",
-          "fontWeight": "600",
+          "fontWeight": "700",
           "lineHeight": "1.375",
           "letterSpacing": "normal"
         }

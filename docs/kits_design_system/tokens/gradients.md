@@ -1,5 +1,7 @@
 # Gradients
 
+> **Owner decision, 10 Dec 2026:** `--gradient-brand` is the Brand magenta (`--svc-brand` to `--svc-brand-light`), not yellow to red. Service gradients are used only in section 3 of the homepage.
+
 > **Owner confirmed, 10 Dec 2026:** all 6 `--gradient-*` values are in the editor gradient picker (theme.json gradients).
 
 Source of truth: `src/styles/global.css` `:root`. Never create gradients manually — use tokens.
@@ -8,7 +10,7 @@ Source of truth: `src/styles/global.css` `:root`. Never create gradients manuall
 
 | Token | Value | Use |
 |---|---|---|
-| `--gradient-brand` | `linear-gradient(135deg, #FFBE1A, #E54F30)` | Brand / CTA accents |
+| `--gradient-brand` | `linear-gradient(135deg, #E6309F, #F17CC3)` | Brand panels |
 | `--gradient-strategy` | `linear-gradient(135deg, #FA4108, #FF8F66)` | Strategy panels |
 | `--gradient-experience` | `linear-gradient(135deg, #09E2C0, #6EF0DC)` | Experience panels |
 | `--gradient-engineering` | `linear-gradient(135deg, #2167E9, #7FA8F3)` | Engineering panels |

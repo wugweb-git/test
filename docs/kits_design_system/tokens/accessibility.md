@@ -4,7 +4,7 @@
 
 - All interactive elements show a visible focus ring via `:focus-visible`:
   `outline: var(--focus-button) / var(--focus-primary); outline-offset: 2–3px`.
-- Inputs use `--focus-input` (`2px solid var(--color-accent-blue)`).
+- Inputs use `--focus-input` (`2px solid var(--color-yellow)`); every focus ring is yellow (owner, 10 Dec 2026).
 
 ## Motion
 
