@@ -10,6 +10,11 @@ function initSiteHeader(){
   toggle.addEventListener('click',function(){setOpen(nav.dataset.open!=='true');});
   nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',function(){setOpen(false);});});
   window.addEventListener('resize',function(){if(window.matchMedia('(min-width: 768px)').matches)setOpen(false);});
+  var wrap=nav.closest('header'),lastY=window.scrollY,ticking=false,mq=window.matchMedia('(max-width: 767.98px)');
+  function onScroll(){ticking=false;if(!wrap)return;var y=window.scrollY,h=nav.offsetHeight;
+    if(!mq.matches||nav.dataset.open==='true'||y<=h){wrap.classList.remove('is-nav-hidden');lastY=y;return;}
+    if(Math.abs(y-lastY)<6)return;wrap.classList.toggle('is-nav-hidden',y>lastY);lastY=y;}
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initSiteHeader);else initSiteHeader();
 })();

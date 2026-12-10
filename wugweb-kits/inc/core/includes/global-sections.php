@@ -109,11 +109,10 @@ add_action('init', function () {
     remove_action('wp_footer', 'the_block_template_skip_link');
     remove_action('wp_enqueue_scripts', 'wp_enqueue_block_template_skip_link');
 }, 20);
-/** Owner decision: no skip link at all (theme link stripped here; WP core's removed above). */
-add_filter('render_block', function ($html) {
-    if (strpos($html, 'class="skip-link"') === false) return $html;
-    return preg_replace('#<a\b[^>]*class="skip-link"[^>]*>.*?</a>#s', '', $html);
-}, 5);
+/** One skip link, first focusable element, targets #main (layout-shell.md; owner, 10 Dec 2026). WP core's is removed above. */
+add_action('wp_body_open', function () {
+    echo '<a class="skip-link" href="#main">' . esc_html__('Skip to content', 'wugweb-kits') . '</a>';
+}, 1);
 add_filter('render_block_core/group', function ($html, $block) {
     if (($block['attrs']['tagName'] ?? '') !== 'main' || !preg_match('#^\s*<main\b[^>]*>#', $html, $om)) return $html;
     $title = is_singular() ? get_the_title() : (is_search() ? __('Search results', 'wugweb-kits') : (is_404() ? __('Page not found', 'wugweb-kits') : wp_strip_all_tags(get_the_archive_title())));
