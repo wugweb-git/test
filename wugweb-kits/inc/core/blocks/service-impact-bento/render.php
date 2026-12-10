@@ -151,7 +151,7 @@ if ($variant === 'about') {
     array('col'=>0,'span'=>'strip','kind'=>'cta','href'=>'/contact-us/','linkLabel'=>"Let's talk"),
     array('col'=>1,'span'=>'mid','title'=>'Data-driven brand evolution','body'=>'Data and analytics inform brand strategy, optimising brand performance and fuelling sustainable brand evolution.','align'=>'start'),
     array('col'=>1,'span'=>'tall','note'=>array('Reviewed','New','Latest design','Today, 11:50'),'title'=>'Authentic brand storytelling','body'=>"Brand's core essence is unearthed, crafting authentic narratives that forge emotional connections and inspire unwavering loyalty."),
-    array('col'=>2,'span'=>'slim','kind'=>'stack','mod'=>'stack-icons','items'=>array_map(function ($n) { $f = get_theme_file_path('assets/images/tools/' . strtolower($n) . '.svg'); return array('name' => $n, 'iconPath' => is_file($f) ? get_theme_file_uri('assets/images/tools/' . strtolower($n) . '.svg') : ''); }, $tools)),
+    array('col'=>2,'span'=>'slim','kind'=>'stack','mod'=>'stack-icons','items'=>array_map(function ($n) { $f = get_theme_file_path('assets/images/tools/' . strtolower($n) . '.svg'); return array('name' => $n, 'iconPath' => is_file($f) ? 'https://cdn.wugweb.com/assets/tools/' . strtolower($n) . '.svg' : ''); }, $tools)),
     array('col'=>2,'span'=>'tall','title'=>'Holistic brand experience design','body'=>'Cohesive brand experiences are engineered across all touchpoints, ensuring consistency, impact, and a seamless customer journey.','image'=>$s_img('Services why: stairs'),'fit'=>'cover','align'=>'start'),
   );
 } elseif ($variant === 'values') {

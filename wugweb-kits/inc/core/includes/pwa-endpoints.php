@@ -31,7 +31,7 @@ add_action('wp_head', function () {
 }, 0);
 // iOS: the home-screen icon is the same-origin 180x180 theme file, not the 512 Media Library site icon.
 add_filter('site_icon_meta_tags', function ($tags) {
-    $own = '<link rel="apple-touch-icon" href="' . esc_url(get_theme_file_uri('assets/brand/apple-touch-icon.png')) . '" sizes="180x180">';
+    $own = '<link rel="apple-touch-icon" href="' . esc_url('https://cdn.wugweb.com/assets/site/global/favicons/apple-touch-icon.png') . '" sizes="180x180">';
     $out = array(); $done = false;
     foreach ((array) $tags as $t) {
         if (strpos($t, 'rel="apple-touch-icon"') !== false) { if (!$done) { $out[] = $own; $done = true; } continue; }
