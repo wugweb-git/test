@@ -8,6 +8,17 @@ Struck out lines (~~like this~~) were done or closed on 7 Dec by the cohort sess
 Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1 pending and enhancements, 2 content, 3 hygiene); one session per cohort, logs in `docs/cohorts/`.
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
+## 11 Dec 2026: media on cdn.wugweb.com for good (done on test, checked)
+
+- Database: every r2.dev address replaced with cdn.wugweb.com (2,850 replacements: 177 in post content, 1,753 attachment addresses, 645 post meta, 41 options, 230 term meta, 4 Rank Math links). 0 left. Backup `~/wugweb-test-backups/db-before-cdn-replace-20261211.sql.gz` (mysqldump; `wp db export` writes nothing on this host).
+- Theme: 29 files moved from r2.dev to cdn.wugweb.com (motion.js untouched); video schema accepts the CDN host (1c1d4ad). CTA laptop and mobile art and the large logo load from the byte-identical R2 copies `assets/brand/Laptop.png`, `Mobile.png`, `Logo Large.svg`.
+- Uploaded to R2 through the R2 plugin on test (3ada032): Inter Tight fonts to `assets/site/global/fonts/`, icon sprite to `assets/site/global/icons/sprite.svg`, x and discord to `assets/tools/`, touch icon to `assets/site/global/favicons/apple-touch-icon.png` (old one kept as `apple-touch-icon.prev-20261211.png`). Fonts, touch icon and the two tool icons now load from the CDN; CORS on the CDN covers test, wugweb.com and www.
+- Sprite still served from the theme: browsers block SVG `<use>` across domains. Moving it means inlining the sprite in the page (owner to say).
+- `wugweb-cdn-host.php` stays as a safety net (owner, 11 Dec).
+- Checked: home, about, services, work, blog, contact and a case study show no r2.dev; theme files left on test are the sprite only (CSS and JS aside).
+- Sitemap rebuilt 11 Dec: no r2.dev; images on cdn.wugweb.com. On test it lists 6 of 107 posts and 1 of 31 case studies, because 101 posts and 30 case studies carry a canonical on www.wugweb.com and Rank Math leaves out entries whose canonical is not their own address. All 133 canonical paths match their slugs, so on the live domain they are listed again. Two published posts (159, 211) and 20 draft case studies (3367, 3724 to 3742) had a canonical on test.wugweb.com; all set to www.wugweb.com (old values in `~/wugweb-test-backups/canonical-test-host-20261211.tsv`).
+- Go-live: wugweb.com needs the same R2 plugin settings; stored content is already on cdn.wugweb.com.
+
 ## 8 Dec 2026: Brand page and Services bento synced to wugweb.com (done on test, checked)
 
 - Brand page (21): section 2 is the wugweb.com statement card (lead line in heading weight, paragraph under it, both from the left; `p.is-lead` rule in site-shell.css). The pillar bento is replaced by `service-impact-bento` variant `brand-why`: wugweb.com copy and media (attachments 3932 to 3935), feather tags Vision, Experience, Storytelling, Evolution with 01 to 04. Backup ~/wugweb-test-backups/brand-21-20261208-pre.html.
@@ -253,7 +264,7 @@ Cleanup (on a yes)
 - ~~Two ranked blog addresses return 404 on test (new slugs; still 404 late 7 Dec): `/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/` (70 impressions, the only blog click in 28 days) and `/blog/when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers/` (8). The wugweb.com rule is no redirects for old addresses; owner to say whether these two are an exception. The other ranked addresses exist on test.~~ Decided (owner, 7 Dec): let both 404, no redirect.
 - InsightWeb before the move: Bing fails "NotAuthorized" (since about 1 Dec); GA4 returns 0 rows (cause found 7 Dec: Site Kit's test.wugweb.com address filter; fix is the service account); Search Console 17 to 25 Nov restored from Rank Math's data (332 rows), 2 to 6 Dec from the domain property; its site address is test.wugweb.com and needs repointing after the move.
 - ~~Animal Writes leftovers on test, not for production: seven `wp_aw_si_*` tables (222 keywords) and 2,800 of the 3,252 InsightWeb backlink rows from animalwrites.in. Nothing changed; owner to say drop or keep.~~ Done 7 Dec, see InsightWeb check.
-- Before the move: R2 media serves from r2.dev, which Cloudflare rate-limits; put a custom domain on the bucket. 16 case studies still show grey cards (443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469; media from the owner; re-checked late 7 Dec). Dashes list under "Claude can do next".
+- ~~Before the move: R2 media serves from r2.dev, which Cloudflare rate-limits; put a custom domain on the bucket.~~ Done: cdn.wugweb.com (7 Dec), stored addresses replaced 11 Dec. 16 case studies still show grey cards (443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469; media from the owner; re-checked late 7 Dec). Dashes list under "Claude can do next".
 - Canonical stays www.wugweb.com (already); test.wugweb.com noindex was lifted 7 Dec (see Done).
 - OpenAI pixel debug true to false in GTM.
 - Site Kit reconnect on the live domain.
