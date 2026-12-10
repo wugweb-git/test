@@ -191,6 +191,8 @@ Each canvas (page) carries, on every route:
 
 ## Every section is labelled — mandatory
 
+> **Owner decision, recorded 11 Dec 2026:** the editor List View names the Header, each Section and the Footer (template part titles and areas, and a block name on every top-level section).
+
 Each section carries a **scroll anchor** (`#` in the Framer tree) and an
 **accessible name** (✧). Both, on every section, on every page.
 

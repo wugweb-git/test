@@ -97,6 +97,8 @@ itself so every tier and size inherits them:
   - Sizes: header 100 mobile / 108 tablet and desktop (derived), nav bar 68 (`--nav-height`), buttons 44 (`--control-size`, 16px text, 10 · 12 padding, 12 gap), logo 40 (`--nav-logo-height`), bar inset 12, bar max width 1280. Spec: `tokens/layout-shell.md`.
   - Mobile Menu Panel: `max-height: 100dvh`, single `overflow-y: auto` scroll container, `--breakpoint-md` (768px) hamburger toggle
 - **Accessibility**: Keyboard accessible focus states (`--focus-primary`), `aria-expanded` toggle for mobile drawer, screen-reader text for hamburger.
+- **Owner decision, 9 Dec 2026**: the nav keeps a Home link; the nav CTA is the WhatsApp button with its 16px icon, 16px on mobile too; on phones the header hides on scroll down and shows on scroll up.
+- **Owner decision, 9 Dec 2026**: portfolio (case study) cards show at most 2 tags; the other tags stay in the data, mapped but not shown.
 
 ### `SiteFooter` — `src/components/SiteFooter.astro`
 - **Purpose**: Global footer with sitemap links, 6 service pillar links, legal notices, and device-backdrop banner.

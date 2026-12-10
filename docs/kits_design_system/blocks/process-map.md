@@ -201,6 +201,8 @@ Dimming is `filter`, never `opacity` — see §9.
 
 ## 8. Tokens used
 
+> **Owner decision, 10 Dec 2026:** brand yellow rests only on the hero CTA, the nav CTA and the footer CTA panel, so the loop and the lit edges stay grey (`--accent`, grey site-wide). The yellow described below is not used.
+
 Colour `--fg`, `--fg-muted`, `--bg`, `--line`, `--neutral-0/8/10`, `--accent` ·
 Radius `--radius-2xl`, `--radius-lg` · Spacing `--gap-2/3/5/6/8` · Type
 `--fluid-label`, `--fluid-body-md`, `--t-micro`, `--font-mono`,

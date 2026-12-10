@@ -57,6 +57,8 @@ Server-rendered. All styles live only in `SectorShowcase.astro`.
 | Tablet | 768 ≤ x < 1024 | 4 col | Vertical, compact |
 | Desktop | x ≥ 1024 | 4 col | Vertical, full padding |
 
+> **Owner decision, 9 Dec 2026:** 2 / 4 / 6 columns at 375 / 768 / 1200 (6 in a row on desktop, not 4). This replaces the grid column above.
+
 ## 4. Card states
 
 | State | Behaviour |
