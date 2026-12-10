@@ -93,11 +93,11 @@ function wugweb_logo_tile_html( array $l, $tag = 'li', $href = '' ) {
 	}
 	list( $w, $h, $x0, $y0, $x1, $y1 ) = $b;
 	$cw = max( 1, $x1 - $x0 ); $ch = max( 1, $y1 - $y0 ); $ar = $cw / $ch;
-	// Tile is 16:9 (width 1, height .5625). Same area for every mark, then capped to 76% of the width and 46% of the height.
+	// Tile is 16:9 (width 1, height .5625). Same area for every mark, then capped to 62% of the width and 44% of the height (client-assembly-grid.md).
 	$area = 0.15;
 	$mw = sqrt( $area * $ar ); $mh = $mw / $ar;
-	if ( $mw > 0.76 ) { $mw = 0.76; $mh = $mw / $ar; }
-	if ( $mh > 0.5625 * 0.46 ) { $mh = 0.5625 * 0.46; $mw = $mh * $ar; }
+	if ( $mw > 0.62 ) { $mw = 0.62; $mh = $mw / $ar; }
+	if ( $mh > 0.5625 * 0.44 ) { $mh = 0.5625 * 0.44; $mw = $mh * $ar; }
 	$f = function ( $n ) { return rtrim( rtrim( number_format( $n, 3, '.', '' ), '0' ), '.' ); };
 	$mark  = 'width:' . $f( $mw * 100 ) . '%;aspect-ratio:' . $f( $ar );
 	$crop  = 'width:' . $f( $w / $cw * 100 ) . '%;height:' . $f( $h / $ch * 100 ) . '%;left:' . $f( -$x0 / $cw * 100 ) . '%;top:' . $f( -$y0 / $ch * 100 ) . '%';

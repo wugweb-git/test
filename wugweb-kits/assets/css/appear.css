@@ -36,7 +36,6 @@
 }
 
 .logo-grid{ /* Trusted by wall: the script writes transform and opacity per tile on scroll, so no transition there. */  position: relative; }
-.js-appear .logos-band.is-pinned .logo-tile { will-change: transform, opacity; }
 
 @media (prefers-reduced-motion: reduce) {
   [data-appear], [data-appear="words"] .appear-word { transition: none; }

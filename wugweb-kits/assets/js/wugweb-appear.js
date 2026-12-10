@@ -94,45 +94,4 @@
   if (d.readyState === 'loading') { d.addEventListener('DOMContentLoaded', ready); } else { ready(); }
   window.addEventListener('load', stagger);
 
-  /* ── 3. Trusted by wall ─────────────────────────────────────────────── */
-  each('[data-logowall]', function (grid) {
-    var stage = grid.closest('[data-logowall-stage]'), band = stage && stage.parentElement;
-    if (!band) { return; }
-    var tiles = Array.prototype.filter.call(grid.children, function (c) { return !c.classList.contains('logo-grid-title'); });
-    var phone = false, off = [], ticking = false;
-    band.classList.add('is-pinned');
-    var layout = function () {
-      phone = window.innerWidth < 640;
-      tiles.forEach(function (t) { t.style.transform = ''; t.style.opacity = ''; });
-      stage.style.transform = ''; stage.style.opacity = '';
-      band.style.height = (stage.offsetHeight + (phone ? 900 : 800)) + 'px';
-      var gx = grid.offsetWidth / 2, gy = grid.offsetHeight / 2;
-      off = tiles.map(function (t) { return [t.offsetLeft + t.offsetWidth / 2 - gx, t.offsetTop + t.offsetHeight / 2 - gy]; });
-      stage.style.transformOrigin = '50% ' + Math.round(Math.min(stage.offsetHeight, window.innerHeight) / 2) + 'px';
-      update();
-    };
-    var update = function () {
-      ticking = false;
-      var r = band.getBoundingClientRect(), vh = window.innerHeight;
-      if (r.bottom < -vh || r.top > vh * 2) { return; }
-      var p = phone ? -r.top / 900 : (vh * 0.28 - r.top) / 1000;
-      p = p < 0 ? 0 : p > 1 ? 1 : p;
-      var s = 0.5 + 0.5 * p, q = 1 - p;
-      if (phone) {
-        stage.style.transform = 'scale(' + s.toFixed(4) + ')'; stage.style.opacity = p.toFixed(3);
-      } else {
-        tiles.forEach(function (t, i) {
-          t.style.transform = 'translate(' + (-off[i][0] * 0.49 * q).toFixed(1) + 'px,' + (-off[i][1] * 0.38 * q).toFixed(1) + 'px) scale(' + s.toFixed(4) + ')';
-          t.style.opacity = p.toFixed(3);
-        });
-      }
-    };
-    var onScroll = function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
-    var t; var onResize = function () { clearTimeout(t); t = setTimeout(layout, 150); };
-    layout();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onResize);
-    window.addEventListener('load', layout);
-    if (d.fonts && d.fonts.ready) { d.fonts.ready.then(layout); }
-  });
 })();
