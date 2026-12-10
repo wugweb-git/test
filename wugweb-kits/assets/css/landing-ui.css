@@ -96,3 +96,7 @@
 }
 
 :is(.lp-live){ /* Screen-reader-only live regions added by the script */ position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Chip strip pause control (landing-ui.js adds it after the strip). */
+:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-marquee.is-paused .marquee-track{animation-play-state:paused}
+.marquee-toggle{margin-top:var(--gap-3);align-self:flex-start;justify-self:start;width:auto;min-height:var(--control-size,44px)}

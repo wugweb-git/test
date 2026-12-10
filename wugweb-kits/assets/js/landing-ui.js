@@ -169,6 +169,15 @@
 		chips.forEach(function (c) { track.appendChild(c); });
 		chips.forEach(function (c) { var d = c.cloneNode(true); d.setAttribute('aria-hidden', 'true'); track.appendChild(d); });
 		m.appendChild(track); m.classList.add('is-ready');
+		/* Moving for more than 5 seconds, so it gets a pause control (as the logo marquee has). */
+		var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'btn btn-ghost btn-sm marquee-toggle';
+		btn.setAttribute('aria-pressed', 'false'); btn.setAttribute('aria-label', 'Pause scrolling list'); btn.textContent = 'Pause';
+		btn.addEventListener('click', function () {
+			var paused = m.classList.toggle('is-paused');
+			btn.setAttribute('aria-pressed', String(paused)); btn.textContent = paused ? 'Play' : 'Pause';
+			btn.setAttribute('aria-label', paused ? 'Play scrolling list' : 'Pause scrolling list');
+		});
+		m.parentNode.insertBefore(btn, m.nextSibling);
 	});
 
 	/* Timeline: the line draws and the dots fill once it is on screen. */
