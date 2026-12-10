@@ -14,6 +14,7 @@ foreach ((array) get_terms(array('taxonomy' => 'sector', 'hide_empty' => false))
     $sectors[] = array('t' => $t, 'order' => (int) (get_term_meta($t->term_id, 'wugweb_sector_order', true) ?: 99), 'icon' => (string) get_term_meta($t->term_id, 'wugweb_sector_icon', true));
 }
 usort($sectors, function ($a, $b) { return $a['order'] <=> $b['order']; });
+if (!$pillar) { $sectors = array_slice($sectors, 0, 8); } // sector-showcase.md: the full showcase is 8 cards, in Order (Sector > Order); the Industries page lists every shown sector
 $inds = (array) get_terms(array('taxonomy' => 'industry', 'hide_empty' => false, 'orderby' => 'name'));
 foreach ($sectors as $s) {
     $names = array();
