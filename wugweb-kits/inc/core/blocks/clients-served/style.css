@@ -47,7 +47,12 @@
   .logo-grid { gap: var(--gap-2); }
   .logos-heading span { display: inline; }
   .logo-grid-title { flex-basis: 100%; height: auto; padding-block: var(--gap-6); }
+  .logo-grid-title { order: 1; }
+  .logo-grid > .logo-tile.is-phone-after { order: 2; }
   .logo-grid > .logo-tile.is-phone-off { display: none; }
+}
+@media (min-width: 640px) {
+  .logo-grid > .logo-tile.is-desk-off { display: none; }
 }
 
 .logo-tile{ /* ── Logo card (shared: Trusted by wall and Card · Client logo; markup in includes/logo-mark.php) ──

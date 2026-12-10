@@ -355,7 +355,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
             </ul>
           <?php elseif ($kind === 'cta') : ?>
             <span class="bento-cta">
-              <img src="<?php echo esc_url(get_theme_file_uri('assets/brand/logo-large.svg')); ?>" alt="wugweb" width="149" height="54" />
+              <img src="<?php echo esc_url('https://cdn.wugweb.com/assets/brand/Logo%20Large.svg'); ?>" alt="wugweb" width="149" height="54" />
               <span><?php echo esc_html(!empty($t['linkLabel']) ? $t['linkLabel'] : "Let's talk"); ?></span>
             </span>
           <?php elseif ($kind === 'checklist') : ?>

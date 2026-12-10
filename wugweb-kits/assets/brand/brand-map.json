@@ -52,19 +52,19 @@
     {
       "slot": "capability-posters",
       "wp": "capability-showcase media (per pillar)",
-      "uat": "/brand/posters/*.webp and https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/site/services/<pillar>/posters/*.webp",
+      "uat": "/brand/posters/*.webp and https://cdn.wugweb.com/assets/site/services/<pillar>/posters/*.webp",
       "status": "pending"
     },
     {
       "slot": "client-logos",
       "wp": "wugweb/marquee",
-      "uat": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/logos/grey/*.png",
+      "uat": "https://cdn.wugweb.com/assets/logos/grey/*.png",
       "status": "pending (marquee shows names)"
     },
     {
       "slot": "blog-covers",
       "wp": "post featured images",
-      "uat": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/blog/<slug>/cover.png",
+      "uat": "https://cdn.wugweb.com/blog/<slug>/cover.png",
       "status": "pending"
     }
   ]

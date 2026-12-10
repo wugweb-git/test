@@ -6,7 +6,7 @@
  */
 defined('ABSPATH') || exit;
 
-if (!defined('WUGWEB_R2_BASE_URL')) { define('WUGWEB_R2_BASE_URL', 'https://pub-39ad1d03baec440faf48303be95c3782.r2.dev'); }
+if (!defined('WUGWEB_R2_BASE_URL')) { define('WUGWEB_R2_BASE_URL', 'https://cdn.wugweb.com'); }
 
 /** Bucket key for an attachment, or '' when it is an ordinary upload. */
 function wugweb_r2_key($id) { return trim((string) get_post_meta((int) $id, '_wugweb_r2_key', true)); }
@@ -136,7 +136,7 @@ function wugweb_r2_variant_map() {
 /** R2 key for a public URL (either R2 base used by the theme), or ''. */
 function wugweb_r2_key_from_url($url) {
     $url = strtok((string) $url, '?#');
-    foreach (array((string) apply_filters('wugweb_r2_base_url', WUGWEB_R2_BASE_URL), (string) apply_filters('wugweb_assets_base', 'https://pub-39ad1d03baec440faf48303be95c3782.r2.dev')) as $b) {
+    foreach (array((string) apply_filters('wugweb_r2_base_url', WUGWEB_R2_BASE_URL), (string) apply_filters('wugweb_assets_base', 'https://cdn.wugweb.com')) as $b) {
         $b = rtrim($b, '/') . '/';
         if ($b !== '/' && strpos($url, $b) === 0) { $k = rawurldecode(substr($url, strlen($b))); $rm = wugweb_r2_remap(); return isset($rm[$k]) ? $rm[$k] : $k; }
     }

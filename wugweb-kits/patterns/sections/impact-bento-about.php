@@ -17,8 +17,8 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"align":"wide","className":"is-style-bento","layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide is-style-bento"><!-- wp:cover {"url":"https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/site/services/service_benefit_6.webp","alt":"Black and white staircase in light and shadow","dimRatio":60,"overlayColor":"neutral-10","isUserOverlayColor":true,"contentPosition":"bottom left","className":"is-style-tile","layout":{"type":"default"}} -->
-<div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-tile"><img class="wp-block-cover__image-background" alt="Black and white staircase in light and shadow" src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/site/services/service_benefit_6.webp" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-neutral-10-background-color has-background-dim-60 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:heading {"level":3} -->
+<div class="wp-block-group alignwide is-style-bento"><!-- wp:cover {"url":"https://cdn.wugweb.com/assets/site/services/service_benefit_6.webp","alt":"Black and white staircase in light and shadow","dimRatio":60,"overlayColor":"neutral-10","isUserOverlayColor":true,"contentPosition":"bottom left","className":"is-style-tile","layout":{"type":"default"}} -->
+<div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-tile"><img class="wp-block-cover__image-background" alt="Black and white staircase in light and shadow" src="https://cdn.wugweb.com/assets/site/services/service_benefit_6.webp" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-neutral-10-background-color has-background-dim-60 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Strategic Brand Vision</h3>
 <!-- /wp:heading -->
 
@@ -59,12 +59,12 @@
 
 <!-- wp:group {"className":"is-style-tile-logo","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-tile-logo"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/client-logo-d64b.png" alt="Axis Bank logo"/></figure>
+<figure class="wp-block-image size-full"><img src="https://cdn.wugweb.com/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/client-logo-d64b.png" alt="Axis Bank logo"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group -->
 
-<!-- wp:cover {"url":"https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/site/about/about_5.webp","alt":"Design tool pages panel over a rainbow ribbon","dimRatio":60,"overlayColor":"neutral-10","isUserOverlayColor":true,"contentPosition":"bottom left","className":"is-style-tile","layout":{"type":"default"}} -->
-<div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-tile"><img class="wp-block-cover__image-background" alt="Design tool pages panel over a rainbow ribbon" src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/site/about/about_5.webp" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-neutral-10-background-color has-background-dim-60 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:heading {"level":3} -->
+<!-- wp:cover {"url":"https://cdn.wugweb.com/assets/site/about/about_5.webp","alt":"Design tool pages panel over a rainbow ribbon","dimRatio":60,"overlayColor":"neutral-10","isUserOverlayColor":true,"contentPosition":"bottom left","className":"is-style-tile","layout":{"type":"default"}} -->
+<div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-tile"><img class="wp-block-cover__image-background" alt="Design tool pages panel over a rainbow ribbon" src="https://cdn.wugweb.com/assets/site/about/about_5.webp" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-neutral-10-background-color has-background-dim-60 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Holistic Brand Experience Design</h3>
 <!-- /wp:heading -->
 

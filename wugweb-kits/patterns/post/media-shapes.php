@@ -11,7 +11,7 @@
 <div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:group {"className":"is-style-layered","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-layered"><!-- wp:image {"sizeSlug":"large","className":"is-style-circle"} -->
-<figure class="wp-block-image size-large is-style-circle"><img src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/cover-image-1j71.jpg" alt="Valyu.ai case study cover"/></figure>
+<figure class="wp-block-image size-large is-style-circle"><img src="https://cdn.wugweb.com/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/cover-image-1j71.jpg" alt="Valyu.ai case study cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"className":"is-style-spread"} -->
@@ -23,7 +23,7 @@
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:group {"className":"is-style-layered","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-layered"><!-- wp:image {"sizeSlug":"large","className":"is-style-clover"} -->
-<figure class="wp-block-image size-large is-style-clover"><img src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/cover-image-y42i.jpg" alt="Airtel Xsafe case study cover"/></figure>
+<figure class="wp-block-image size-large is-style-clover"><img src="https://cdn.wugweb.com/assets/work/airtel-xsafe/cover-image-y42i.jpg" alt="Airtel Xsafe case study cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->

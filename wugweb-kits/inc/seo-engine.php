@@ -213,7 +213,7 @@ function wugweb_seo_image($url) { return array('@type' => 'ImageObject', 'url' =
 /** R2 mp4 videos in a case study body. VideoObject needs a thumbnail: only videos with a real poster file (post meta wugweb_cs_video_poster, one per video in order) qualify. */
 function wugweb_seo_videos($post) {
     $out = array(); $posters = array_values(array_filter(array_map('trim', explode(',', (string) get_post_meta($post->ID, 'wugweb_cs_video_poster', true)))));
-    $walk = function ($blocks) use (&$walk, &$out) { foreach ($blocks as $b) { if (($b['blockName'] ?? '') === 'core/video' && preg_match('/src="([^"]+\.mp4[^"]*)"/i', (string) $b['innerHTML'], $m) && strpos($m[1], 'r2.dev') !== false) { $out[] = $m[1]; } if (!empty($b['innerBlocks'])) $walk($b['innerBlocks']); } };
+    $walk = function ($blocks) use (&$walk, &$out) { foreach ($blocks as $b) { if (($b['blockName'] ?? '') === 'core/video' && preg_match('/src="([^"]+\.mp4[^"]*)"/i', (string) $b['innerHTML'], $m) && (strpos($m[1], 'cdn.wugweb.com') !== false || strpos($m[1], 'r2.dev') !== false)) { $out[] = $m[1]; } if (!empty($b['innerBlocks'])) $walk($b['innerBlocks']); } };
     $walk(parse_blocks((string) $post->post_content));
     // Poster per video: the per-post meta (by order) wins; otherwise the generated poster for that exact video file (inc/core/video-posters.json: R2 video key -> R2 poster key).
     // The generated posters only count once they are uploaded and the option wugweb_video_posters_enabled is 1 (default 0), so no schema points at a missing file.
@@ -245,7 +245,7 @@ function wugweb_seo_entities() {
     $home = home_url('/'); $org_id = $home . '#organization'; $site_id = $home . '#website';
     $ent = array();
     $is_front = is_front_page();
-    $logo = array('@type' => 'ImageObject', 'url' => 'https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/brand/logo.png', 'width' => 1014, 'height' => 352);
+    $logo = array('@type' => 'ImageObject', 'url' => 'https://cdn.wugweb.com/assets/brand/logo.png', 'width' => 1014, 'height' => 352);
     $is_contact = is_page('contact-us');
     $ent['Organization'] = array('@type' => ($is_front || $is_contact) ? array('Organization', 'ProfessionalService') : 'Organization', '@id' => $org_id, 'name' => 'Wugweb', 'legalName' => 'Wug Web Services Private Limited', 'url' => $home, 'logo' => $logo,
         'email' => 'hello@wugweb.com', 'telephone' => '+919205996219', 'foundingDate' => '2020-12-04',

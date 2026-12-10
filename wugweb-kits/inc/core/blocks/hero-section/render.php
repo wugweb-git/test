@@ -1,5 +1,5 @@
 <?php
-$base = 'https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/';
+$base = 'https://cdn.wugweb.com/assets/';
 $video = $attributes['videoUrl'] ?? ($base . 'site/home/home.mp4'); $poster = $attributes['posterUrl'] ?? ($base . 'site/home/home-poster.webp');
  // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?><section <?php echo get_block_wrapper_attributes(array('class' => 'hero', 'id' => 'hero', 'aria-labelledby' => 'hero-title')); ?>>
 <video aria-hidden="true" class="hero-video" autoplay muted loop playsinline preload="none" <?php if ($poster) echo 'poster="' . esc_url($poster) . '"'; ?> <?php if ($video) echo 'src="' . esc_url($video) . '"'; ?>></video><div class="hero-overlay"></div>

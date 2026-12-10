@@ -7,8 +7,8 @@
  * Keywords: hero,glass,frosted,photo,cover,thumbnails
  */
 ?>
-<!-- wp:cover {"url":"https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/cover-image-3zok.jpg","dimRatio":50,"overlayColor":"neutral-10","isUserOverlayColor":true,"minHeight":640,"align":"wide","className":"is-style-tile","layout":{"type":"default"}} -->
-<div class="wp-block-cover alignwide is-style-tile" style="min-height:640px"><img class="wp-block-cover__image-background" alt="" src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/cover-image-3zok.jpg" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-neutral-10-background-color has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:group {"style":{"dimensions":{"minHeight":"560px"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<!-- wp:cover {"url":"https://cdn.wugweb.com/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/cover-image-3zok.jpg","dimRatio":50,"overlayColor":"neutral-10","isUserOverlayColor":true,"minHeight":640,"align":"wide","className":"is-style-tile","layout":{"type":"default"}} -->
+<div class="wp-block-cover alignwide is-style-tile" style="min-height:640px"><img class="wp-block-cover__image-background" alt="" src="https://cdn.wugweb.com/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/cover-image-3zok.jpg" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-neutral-10-background-color has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:group {"style":{"dimensions":{"minHeight":"560px"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
 <div class="wp-block-group" style="min-height:560px"><!-- wp:group {"className":"is-style-glass","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"wrap"}} -->
 <div class="wp-block-group is-style-glass"><!-- wp:paragraph -->
 <p><strong>Wugweb</strong></p>
@@ -36,15 +36,15 @@
 
 <!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 <div class="wp-block-group"><!-- wp:image {"width":"144px","aspectRatio":"4/3","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"12px"}}} -->
-<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/cover-image-t778.jpg" alt="Metcred case study cover" style="border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
+<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://cdn.wugweb.com/assets/work/metcred/cover-image-t778.jpg" alt="Metcred case study cover" style="border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"width":"144px","aspectRatio":"4/3","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"12px"}}} -->
-<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/cover-image-c1g8.jpg" alt="Kia case study cover" style="border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
+<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://cdn.wugweb.com/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/cover-image-c1g8.jpg" alt="Kia case study cover" style="border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"width":"144px","aspectRatio":"4/3","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"12px"}}} -->
-<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/cover-image-u17r.jpg" alt="Touch of Trend case study cover" style="border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
+<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://cdn.wugweb.com/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/cover-image-u17r.jpg" alt="Touch of Trend case study cover" style="border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

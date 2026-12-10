@@ -8,8 +8,8 @@
  */
 ?>
 <!-- wp:group {"align":"wide","className":"is-style-bento","layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide is-style-bento"><!-- wp:cover {"url":"https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/cover-image-1j71.jpg","alt":"Valyu.ai case study cover","dimRatio":60,"overlayColor":"neutral-10","isUserOverlayColor":true,"contentPosition":"bottom left","className":"is-style-tile","layout":{"type":"default"}} -->
-<div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-tile"><img class="wp-block-cover__image-background" alt="Valyu.ai case study cover" src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/cover-image-1j71.jpg" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-neutral-10-background-color has-background-dim-60 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"className":"is-style-counter"} -->
+<div class="wp-block-group alignwide is-style-bento"><!-- wp:cover {"url":"https://cdn.wugweb.com/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/cover-image-1j71.jpg","alt":"Valyu.ai case study cover","dimRatio":60,"overlayColor":"neutral-10","isUserOverlayColor":true,"contentPosition":"bottom left","className":"is-style-tile","layout":{"type":"default"}} -->
+<div class="wp-block-cover has-custom-content-position is-position-bottom-left is-style-tile"><img class="wp-block-cover__image-background" alt="Valyu.ai case study cover" src="https://cdn.wugweb.com/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/cover-image-1j71.jpg" data-object-fit="cover"/><span aria-hidden="true" class="wp-block-cover__background has-neutral-10-background-color has-background-dim-60 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"className":"is-style-counter"} -->
 <p class="is-style-counter">1M+</p>
 <!-- /wp:paragraph -->
 
@@ -40,7 +40,7 @@
 
 <!-- wp:group {"className":"is-style-tile-logo","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-tile-logo"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/client-logo-q4ee.png" alt="Metcred logo"/></figure>
+<figure class="wp-block-image size-full"><img src="https://cdn.wugweb.com/assets/work/metcred/client-logo-q4ee.png" alt="Metcred logo"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

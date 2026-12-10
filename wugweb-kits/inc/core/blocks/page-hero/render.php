@@ -30,7 +30,7 @@ echo '<div ' . get_block_wrapper_attributes(array('class' => 'page-hero--' . $v)
 switch ($v) {
 case 'about':
   // part: all (default), intro (title + lede) or media (the video with its statement), so the About page can place the
-  // counters between them as on wugweb.com. The statement reveals word by word (data-appear="words", wugweb-appear.js).
+  // counters between them as on wugweb.com. The statement fades and rises in with the other entrances (data-appear, wugweb-appear.js).
   $ap = in_array(($a['part'] ?? 'all'), array('intro', 'media'), true) ? $a['part'] : 'all';
   if ($ap !== 'media') { echo '<section class="about-hero" id="about-hero" aria-labelledby="page-hero-title"><div class="wrap about-hero-content">' . $h1 . ($lede !== '' ? '<p class="about-hero-lede" data-reveal>' . esc_html($lede) . '</p>' : '') . '</div>'; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from esc_html()
   if ($ap === 'intro') { echo '</section>'; break; }
@@ -39,7 +39,7 @@ case 'about':
   if ($is_vid) echo '<video aria-hidden="true" autoplay muted loop playsinline src="' . esc_url($media) . '"' . ($poster ? ' poster="' . esc_url($poster) . '"' : '') . '></video>';
   elseif ($media) echo '<img src="' . esc_url($media) . '" alt="" style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover">';
   else echo '<span class="wugweb-ph" style="--ph-ar:2/1" aria-hidden="true"></span>';
-  echo '<img class="about-hero-logo" src="' . esc_url(get_theme_file_uri('assets/brand/logo-large.svg')) . '" alt="" width="149" height="54" aria-hidden="true">';
+  echo '<img class="about-hero-logo" src="' . esc_url('https://cdn.wugweb.com/assets/brand/Logo%20Large.svg') . '" alt="" width="149" height="54" aria-hidden="true">';
   if (!empty($a['statement'])) echo '<p class="about-hero-statement is-lead" data-appear="words">' . esc_html($a['statement']) . '</p>';
   if (!empty($a['statementSub'])) echo '<p class="about-hero-statement is-sub">' . esc_html($a['statementSub']) . '</p>';
   echo '</div></div></section>'; break;

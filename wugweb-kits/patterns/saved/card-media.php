@@ -8,7 +8,7 @@
 ?>
 <!-- wp:group {"className":"is-style-card-media","style":{"spacing":{"blockGap":"var:preset|spacing|g-5"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group is-style-card-media"><!-- wp:image {"className":"card-media-image"} -->
-<figure class="wp-block-image card-media-image"><img src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/wp-content/uploads/2025/07/the-ai-powered-cx-singularity.webp" alt=""/></figure>
+<figure class="wp-block-image card-media-image"><img src="https://cdn.wugweb.com/wp-content/uploads/2025/07/the-ai-powered-cx-singularity.webp" alt=""/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group {"className":"","style":{"spacing":{"blockGap":"var:preset|spacing|g-2"}},"layout":{"type":"flex","orientation":"vertical"}} -->

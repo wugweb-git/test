@@ -1,10 +1,7 @@
-/* Entrances as on wugweb.com (measured there, 8 Dec 2026, at 1440 and 390 wide).
-   Every section plays its entrance once, timed rather than scrubbed, and has no exit: what has come in stays.
-   - Section headings: word by word, each from blur 10px, 10px down and transparent, 50ms apart, 0.58s each.
-   - Text and buttons under a heading: 40px rise and fade, 0.4s. Cards: 70px rise, 0.48s, alternate columns 0.1s later.
-   - Larger blocks: 80px rise, 0.6s. Closing yellow banner: 150px rise, 0.55s.
-   - Trusted by wall: pinned while tiles grow from half size, fade in and close on the centre, tied to scroll
-     (desktop: over 1000px from when the band top is 28% down the screen; phones: the whole wall, over 900px).
+/* Entrances per motion.md (owner, 11 Dec 2026): fade and 16px rise, 0.6s, power2.out, starting when the element
+   top reaches 88% of the screen; card grids cascade 0.1s per column. Each entrance reverses when the element
+   scrolls back out, past either edge, and plays again when it returns.
+   data-scroll keeps its own distance from the doc: rise 50px, fade-up 30px, scale 0.95 to 1.
    Takes over the [data-reveal] and simple [data-scroll] hooks before wugweb-motion.js (GSAP) and the CSS
    scroll-driven rules in site-shell.css see them, so only one system animates an element.
    Reduced motion: nothing moves and nothing is hidden. */
@@ -17,7 +14,7 @@
   /* ── 1. Hooks → data-appear ─────────────────────────────────────────── */
   /* wugweb-reveal.js (no scroll-timeline browsers) may already have set its own inline start state: drop it. */
   var clean = function (el) { el.style.removeProperty('opacity'); el.style.removeProperty('translate'); el.style.removeProperty('transition'); };
-  var KIND = { 'fade-up': 'block', 'rise': 'block', 'scale': 'block', '': 'block', 'banner': 'banner' };
+  var KIND = { 'fade-up': 'fade-up', 'rise': 'rise', 'scale': 'scale', '': 'fade-up', 'banner': 'fade-up' };
   each('[data-scroll]', function (el) {
     var k = el.getAttribute('data-scroll') || '';
     if (!(k in KIND)) { return; } // bento, cardstack, processmap, parallax stay with GSAP / CSS
@@ -29,7 +26,7 @@
     var delay = el.getAttribute('data-reveal-delay');
     el.removeAttribute('data-reveal'); el.removeAttribute('data-reveal-delay'); clean(el);
     if (el.closest('[data-appear-static]') || el.hasAttribute('data-appear-static')) { return; }
-    el.setAttribute('data-appear', /^H[1-3]$/.test(el.tagName) ? 'words' : 'text');
+    el.setAttribute('data-appear', 'text');
     if (delay) { el.setAttribute('data-appear-wait', delay); }
   });
   /* Cards: an item of a list or grid that holds three or more entrances. */
@@ -44,51 +41,29 @@
   if (reduced) { each('[data-appear]', function (el) { el.classList.add('is-in'); }); clearTimeout(window.__revealWatchdog); return; }
   root.classList.add('js-appear');
 
-  /* Column of each card: alternate columns (sectors grid, as on wugweb.com) or left-to-right cascade (other grids). */
+  /* Column of each card: left-to-right cascade, 0.1s a column (motion.md data-reveal-delay). */
   var stagger = function () {
     lists.forEach(function (p) {
       var kids = Array.prototype.filter.call(p.children, function (c) { return c.getAttribute('data-appear') === 'card'; });
       var xs = []; kids.forEach(function (c) { var x = Math.round(c.offsetLeft); if (xs.indexOf(x) < 0) { xs.push(x); } });
       xs.sort(function (a, b) { return a - b; });
-      var alt = p.classList.contains('sectors-grid');
-      kids.forEach(function (c) {
+            kids.forEach(function (c) {
         var col = xs.indexOf(Math.round(c.offsetLeft));
-        c.style.setProperty('--appear-wait', ((alt ? col % 2 : Math.min(col, 5)) * 0.1).toFixed(2) + 's');
+        c.style.setProperty('--appear-wait', (Math.min(col, 5) * 0.1).toFixed(2) + 's');
       });
     });
   };
 
-  /* Headings: one span per word, so each word can come in on its own. Text nodes only; markup inside stays. */
-  var split = function (h) {
-    var n = 0, walk = function (node) {
-      Array.prototype.slice.call(node.childNodes).forEach(function (c) {
-        if (c.nodeType === 3) {
-          var parts = c.textContent.split(/(\s+)/), frag = d.createDocumentFragment();
-          parts.forEach(function (w) {
-            if (!w) { return; }
-            if (/^\s+$/.test(w)) { frag.appendChild(d.createTextNode(w)); return; }
-            var s = d.createElement('span'); s.className = 'appear-word'; s.style.setProperty('--i', n++); s.textContent = w; frag.appendChild(s);
-          });
-          c.parentNode.replaceChild(frag, c);
-        } else if (c.nodeType === 1 && !/^(SVG|IMG|BR)$/i.test(c.tagName)) { walk(c); }
-      });
-    };
-    walk(h);
-  };
-  each('[data-appear="words"]', split);
   each('[data-appear-wait]', function (el) { el.style.setProperty('--appear-wait', (parseFloat(el.getAttribute('data-appear-wait')) || 0) + 's'); });
 
-  /* ── 2. Play once when seen ─────────────────────────────────────────── */
-  var show = function (el) { el.classList.add('is-in'); };
+  /* ── 2. In when seen, out when gone ─────────────────────────────────── */
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (list) {
-      list.forEach(function (e) {
-        if (e.isIntersecting || e.boundingClientRect.bottom < 0) { show(e.target); io.unobserve(e.target); }
-      });
-    }, { rootMargin: '0px 0px -4% 0px', threshold: 0 });
+      list.forEach(function (e) { e.target.classList.toggle('is-in', e.isIntersecting); });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0 });
     each('[data-appear]', function (el) { io.observe(el); });
   } else {
-    each('[data-appear]', show);
+    each('[data-appear]', function (el) { el.classList.add('is-in'); });
   }
   var ready = function () { stagger(); clearTimeout(window.__revealWatchdog); };
   if (d.readyState === 'loading') { d.addEventListener('DOMContentLoaded', ready); } else { ready(); }

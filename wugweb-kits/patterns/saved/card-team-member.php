@@ -8,7 +8,7 @@
 ?>
 <!-- wp:group {"className":"is-style-card-team"} -->
 <div class="wp-block-group is-style-card-team"><!-- wp:image {"className":"card-team-photo"} -->
-<figure class="wp-block-image card-team-photo"><img src="https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/site/about/team/team-vedanshu-srivastava.jpg" alt="Vedanshu Srivastava"/></figure>
+<figure class="wp-block-image card-team-photo"><img src="https://cdn.wugweb.com/assets/site/about/team/team-vedanshu-srivastava.jpg" alt="Vedanshu Srivastava"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group {"className":"card-team-meta"} -->
