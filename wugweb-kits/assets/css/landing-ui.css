@@ -43,10 +43,10 @@
 
 /* Breakpoints and reduced motion for the landing block styles. WordPress drops @media blocks from a
    variations Additional CSS, so these sit here, scoped to each styles class; everything else stays in the variation. */
-@media (max-width:1023px){
+@media (max-width:1023.98px){
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-filter-grid .filter-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-@media (max-width:599px){
+@media (max-width:639.98px){
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-filter-grid .filter-cards{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){
@@ -61,10 +61,10 @@
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-marquee{flex-wrap:wrap;-webkit-mask-image:none;mask-image:none}
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-marquee .marquee-track{animation:none}
 }
-@media (max-width:781px){
+@media (max-width:767.98px){
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-price-card{padding:2rem 1.25rem}
 }
-@media (max-width:781px){
+@media (max-width:767.98px){
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-steps{flex-direction:column;min-height:0}
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-steps>.step-card{flex:none;min-height:200px}
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-steps .step-card>:is(p:not(.step-num),.step-visual){opacity:1;transform:none;min-width:0}
@@ -72,10 +72,10 @@
 @media (prefers-reduced-motion:reduce){
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-steps>.step-card,:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-steps .step-card>*{transition:none!important}
 }
-@media (max-width:599px){
+@media (max-width:639.98px){
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-ticks.is-two-col{grid-template-columns:1fr}
 }
-@media (max-width:599px){
+@media (max-width:639.98px){
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline{grid-auto-flow:row;gap:1.25rem;justify-items:start}
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline::before,:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline::after{display:none}
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline li{flex-direction:row}
@@ -83,7 +83,7 @@
 @media (prefers-reduced-motion:reduce){
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline::after,:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-timeline li::before{transition:none}
 }
-@media (max-width:781px){
+@media (max-width:767.98px){
 	:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-underline .wp-block-tab-list{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
 }
 @media (prefers-reduced-motion:reduce){

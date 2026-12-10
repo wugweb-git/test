@@ -42,7 +42,7 @@
   @media (min-width: 1024px) { .pm-panel { padding: var(--gap-8); } }
 
   .pm-title { max-width: 46ch; }
-  .pm-title h2 { font-size: var(--t-h3); margin-top: var(--gap-3); }
+  .pm-title h2 { font-size: var(--t-h2); margin-top: var(--gap-3); }
   .pm-lede {
     margin-top: var(--gap-4); color: var(--fg-muted);
     font-size: var(--fluid-body-md); line-height:var(--lh-body);

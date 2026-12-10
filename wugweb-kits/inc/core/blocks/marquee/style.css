@@ -3,7 +3,7 @@
 .wugweb-marquee.is-logos{ /* Logos mode: the theme’s section head (as .work-head) over two rows of logo cards (client-card/style.css),
    moving in opposite directions, faded at both edges. Paused on hover, focus or the button; still under reduced motion. */ display:grid;gap:var(--gap-6)}
 .wugweb-marquee__head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--gap-6);margin-bottom:var(--gap-6)}
-.wugweb-marquee__head h2{margin:0;font-size:var(--t-h3);max-width:22ch}
+.wugweb-marquee__head h2{margin:0;font-size:var(--t-h2);max-width:22ch}
 .wugweb-marquee__rows{display:grid;gap:var(--gap-2);overflow:hidden;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%)}
 .wugweb-marquee.is-logos .wugweb-marquee__track{gap:var(--gap-5);animation-duration:var(--duration-loop-marquee-slow)}
 .wugweb-marquee.is-logos .wugweb-marquee__track.is-reverse{animation-direction:reverse}

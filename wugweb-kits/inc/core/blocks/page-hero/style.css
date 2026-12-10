@@ -33,13 +33,13 @@
 .quick-chip:hover{border-color:var(--accent-warm);color:var(--accent-warm)}
 .quick-sla{display:inline-flex;align-items:center;gap:var(--gap-1);font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted)}
 .not-found{ /* 404 / thank you */ position:relative;isolation:isolate;overflow:hidden;padding-block:var(--space-section-xl);text-align:center;display:flex;flex-direction:column;align-items:center}
-.not-found h1{font-size:var(--t-h2);margin-block:var(--gap-3)}
+.not-found h1{font-size:var(--t-h1);margin-block:var(--gap-3)}
 .not-found .nf-code{position:absolute;inset:var(--gap-6) 0 auto;z-index:-1;margin:0;font-size:var(--type-graphic-xl);font-weight:var(--font-weight-bold);line-height:.8;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:var(--stroke-thin) var(--line);pointer-events:none;user-select:none}
 .not-found .nf-lede{margin:0 0 var(--gap-2);color:var(--fg-muted)}
 .not-found .nf-path{margin:0 0 var(--gap-8);font-size:var(--fluid-label);color:var(--fg-muted)}
 .not-found .nf-path code{font-family:inherit;color:var(--fg);overflow-wrap:anywhere}
 .thank-you{padding-block:var(--space-section-xl) var(--space-section-lg);text-align:center}
-.thank-you h1{margin-top:var(--gap-4);font-size:var(--fluid-h2);max-width:18ch;margin-inline:auto}
+.thank-you h1{margin-top:var(--gap-4);font-size:var(--t-h1);max-width:18ch;margin-inline:auto}
 .thank-you p{margin-top:var(--gap-5);max-width:45ch;margin-inline:auto;color:var(--fg-muted)}
 .thank-you-actions{display:flex;gap:var(--gap-4);justify-content:center;margin-top:var(--gap-10)}
 .hero-section.is-split{ /* split (footer/impact, footer/subscription) */ padding-top:calc(var(--space-section-xl)*1.5);padding-bottom:var(--space-section-lg);display:grid;gap:var(--gap-8);align-items:center}
@@ -102,12 +102,12 @@
 .not-found .nf-search button[type="submit"]:hover{background:color-mix(in srgb,var(--neutral-0) 22%,transparent)}
 .not-found .nf-search button[type="submit"]:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
 /* Phone: success, failure and 404 messages fit one screen (owner, 6 Dec 2026). */
-@media (max-width:767px){
+@media (max-width:767.98px){
   .thank-you{padding-block:var(--gap-6) var(--gap-4)}
-  .thank-you h1{margin-top:0;font-size:var(--fluid-h3)}
+  .thank-you h1{margin-top:0;font-size:var(--t-h1)}
   .page-hero--thanks:has(~ .form-status) .thank-you > p{display:none}
   .not-found{padding-block:var(--gap-6) var(--gap-8)}
-  .not-found h1{font-size:var(--fluid-h3);margin-block:0 var(--gap-2)}
+  .not-found h1{font-size:var(--t-h1);margin-block:0 var(--gap-2)}
   .not-found .nf-lede{font-size:var(--t-sm)}
   .not-found .nf-path{margin-bottom:var(--gap-3)}
   .nf-game{margin:var(--gap-2) 0 var(--gap-5);gap:var(--gap-2);display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:var(--gap-4)}

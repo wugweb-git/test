@@ -1,6 +1,6 @@
   .culture{ /* Culture */    }
   .culture-head { display: flex; gap: var(--gap-8); align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
-  .culture-head h2 { font-size: var(--t-h3); }
+  .culture-head h2 { font-size: var(--t-h2); }
   .culture-head p { margin-top: var(--gap-5); max-width: 60ch; color: var(--fg-muted); }
   .culture-visual { width: min(var(--culture-visual), 100%); aspect-ratio: 1/1.1; object-fit: cover; border-radius: var(--radius-md); border: var(--stroke-thin) solid var(--line); }
   .culture-grid { list-style: none; margin: var(--gap-8) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-3); }
@@ -21,7 +21,7 @@
     text-decoration: none;
     transition: box-shadow var(--duration-normal) var(--easing-out), transform var(--duration-normal) var(--easing-out);  }
   .reviews-teaser:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
-  .reviews-teaser h2 { font-size: var(--t-h3); max-width: 20ch; color: var(--fg); }
+  .reviews-teaser h2 { font-size: var(--t-h2); max-width: 20ch; color: var(--fg); }
   .reviews-teaser p { margin-top: var(--gap-2); color: var(--fg-muted); max-width: 45ch; }
 
 .culture-visual.wugweb-ph{aspect-ratio:1/1.1;border-radius:var(--radius-md)}
@@ -50,7 +50,7 @@
 }
 @media (prefers-reduced-motion:reduce){.value-card{transition:none}}
 .reviews-band{ /* Reviews band (wugweb.com About layout): heading on the left, the review platforms on the right, on the elevated surface. */ display:grid;gap:var(--gap-8);align-items:center;padding:var(--space-page-lg);border-radius:var(--radius-lg);background:var(--color-surface-elevated)}
-.reviews-band h2{margin:0;font-size:var(--t-h3);max-width:20ch;color:var(--fg)}
+.reviews-band h2{margin:0;font-size:var(--t-h2);max-width:20ch;color:var(--fg)}
 .reviews-platforms{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-6)}
 .reviews-platforms a{display:flex;flex-direction:column;gap:var(--gap-2);color:var(--fg);text-decoration:none}
 .reviews-platform{font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);line-height:var(--lh-tight)}

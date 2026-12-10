@@ -18,7 +18,7 @@
 .form-status-actions{display:flex;flex-wrap:wrap;gap:var(--gap-3);justify-content:center;margin-top:var(--gap-4)}
 /* Phone: the whole success or failure message fits one screen (owner, 6 Dec 2026). Nothing is removed; spacing tightens,
    step numbers sit beside their titles, actions sit side by side. */
-@media (max-width:767px){
+@media (max-width:767.98px){
   .form-status{padding-block:0 var(--gap-8)}
   .form-status-card{padding:var(--gap-5) var(--gap-4);gap:var(--gap-3)}
   .form-status-icon{width:40px;height:40px}

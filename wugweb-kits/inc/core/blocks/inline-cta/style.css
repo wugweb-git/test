@@ -23,4 +23,4 @@
 .wugweb-inline-cta .inline-cta-body{display:flex;flex-direction:column;align-items:flex-start;gap:var(--gap-3)}
 .wugweb-inline-cta .inline-cta-media{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-md)}
 @media (min-width:768px){.wugweb-inline-cta.has-media{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap-8)}}
-.wugweb-inline-cta-band .inline-cta-title{ /* As a page section (headingTag h2): the heading takes the section heading size, as the other About sections. */ font-size:var(--t-h3);line-height:var(--lh-h3)}
+.wugweb-inline-cta-band .inline-cta-title{ /* As a page section (headingTag h2): the heading takes the section heading size, as the other About sections. */ font-size:var(--t-h2);line-height:var(--lh-h3)}

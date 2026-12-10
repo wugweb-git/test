@@ -13,7 +13,7 @@
   }
 
   .toolkit-section{ /* Toolkit */   }
-  .toolkit-section h2 { font-size: var(--t-h4); margin-top: var(--gap-3); max-width: 50ch; font-weight: var(--font-weight-semibold); }
+  .toolkit-section h2 { font-size: var(--t-h2); margin-top: var(--gap-3); max-width: 50ch; font-weight: var(--font-weight-semibold); }
   .toolkit-grid { display: grid; gap: var(--gap-6); margin-top: var(--gap-10); }
   @media (min-width: 640px) { .toolkit-grid { grid-template-columns: repeat(3, 1fr); } }
   .toolkit-category { padding: var(--gap-8); }

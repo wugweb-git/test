@@ -208,14 +208,14 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
   .wp-block-group:is(.is-style-stat-card,.is-style-value-card):hover{background-color:var(--card-hover-bg,var(--neutral-1));color:var(--card-hover-fg,var(--neutral-9))}
   .wp-block-columns:has(.is-style-value-card) .wp-block-cover:hover img{scale:1.04}
 }
-@media (max-width:781px){.wp-block-group.is-style-stat-card{min-height:11rem}.wp-block-group.is-style-value-card{min-height:15rem}.wp-block-columns:has(.is-style-value-card) .wp-block-cover{min-height:15rem}}
+@media (max-width:767.98px){.wp-block-group.is-style-stat-card{min-height:11rem}.wp-block-group.is-style-value-card{min-height:15rem}.wp-block-columns:has(.is-style-value-card) .wp-block-cover{min-height:15rem}}
 
 .wp-block-group.is-style-cta-split .wp-block-columns{ /* ── CTA split card: text left, image right; stacks on phones (colours and padding in Styles) ── */ align-items:center;gap:var(--gap-8);margin:0}
 .wp-block-group.is-style-cta-split :is(h2,h3){font-size:var(--fluid-h2);line-height:1.2;margin:var(--gap-5) 0 0}
 .wp-block-group.is-style-cta-split p:not(.is-style-chip){margin-top:var(--gap-4)}
 .wp-block-group.is-style-cta-split .wp-block-buttons{margin-top:var(--gap-6)}
 .wp-block-group.is-style-cta-split img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-md)}
-@media (max-width:781px){.wp-block-group.is-style-cta-split .wp-block-columns{gap:var(--gap-6)}}
+@media (max-width:767.98px){.wp-block-group.is-style-cta-split .wp-block-columns{gap:var(--gap-6)}}
 
 .wp-block-group.is-style-notched{ /* ── Notched tile: the bottom-left corner is cut out as a ring, with an arrow in the corner.
    A link in the tile makes the whole tile clickable. Size: --notch. ── */ --notch-in:calc(var(--notch,4rem) - .55rem);position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-6);min-height:18rem;padding-bottom:calc(var(--notch,4rem) + var(--gap-4))!important;-webkit-mask:radial-gradient(circle at 0 100%,#000 var(--notch-in),#0000 calc(var(--notch-in) + .5px) var(--notch,4rem),#000 calc(var(--notch,4rem) + .5px));mask:radial-gradient(circle at 0 100%,#000 var(--notch-in),#0000 calc(var(--notch-in) + .5px) var(--notch,4rem),#000 calc(var(--notch,4rem) + .5px));transition:translate var(--wb-fast) var(--wb-ease)}
@@ -270,12 +270,12 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 .wp-block-columns.is-style-rising{ /* ── Rising folders (columns): each column’s folder is taller than the one before, like a bar chart (--rise-base, --rise-step) ── */ align-items:flex-end!important}
 .wp-block-columns.is-style-rising>.wp-block-column{display:flex;flex-direction:column;justify-content:flex-end}
 .wp-block-columns.is-style-rising .wp-block-group.is-style-folder{justify-content:flex-end;min-height:var(--rise-base,14rem)}
-@media (min-width:782px){
+@media (min-width:768px){
   .wp-block-columns.is-style-rising>.wp-block-column:nth-child(2) .is-style-folder{min-height:calc(var(--rise-base,14rem) + var(--rise-step,4rem))}
   .wp-block-columns.is-style-rising>.wp-block-column:nth-child(3) .is-style-folder{min-height:calc(var(--rise-base,14rem) + var(--rise-step,4rem) * 2)}
   .wp-block-columns.is-style-rising>.wp-block-column:nth-child(4) .is-style-folder{min-height:calc(var(--rise-base,14rem) + var(--rise-step,4rem) * 3)}
 }
-@media (max-width:781px){.wp-block-columns.is-style-rising .wp-block-group.is-style-folder{min-height:9rem}}
+@media (max-width:767.98px){.wp-block-columns.is-style-rising .wp-block-group.is-style-folder{min-height:9rem}}
 
 .wp-block-list.is-style-tilted-stack{ /* ── Tilted stack (list): bars that lean left and right and overlap a little; a bar straightens and slides right on hover.
    --bar-bg, --bar-bg-alt, --bar-fg, --tilt. Size and weight in Styles. ── */ list-style:none;margin:0;padding:var(--gap-4) 0;display:flex;flex-direction:column}
@@ -326,7 +326,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 .wp-block-columns.is-style-joined{ /* ── Joined columns: a round ”+” badge sits where the first two columns meet. ── */ position:relative;gap:calc(var(--join-size,4.5rem) * .6)!important}
 .wp-block-columns.is-style-joined::after{content:"+";position:absolute;z-index:2;left:50%;top:50%;translate:-50% -50%;width:var(--join-size,4.5rem);height:var(--join-size,4.5rem);display:grid;place-items:center;border-radius:50%;font-size:calc(var(--join-size,4.5rem) * .5);font-weight:300;line-height:1;background:var(--join-bg,var(--neutral-1));color:var(--join-fg,var(--neutral-9));box-shadow:0 0 0 var(--join-ring,.6rem) var(--join-ring-color,var(--neutral-9));pointer-events:none;transition:rotate var(--wb-mid) var(--wb-spring)}
 @media (hover:hover){.wp-block-columns.is-style-joined:hover::after{rotate:90deg}}
-@media (max-width:781px){.wp-block-columns.is-style-joined{--join-size:3.25rem}}
+@media (max-width:767.98px){.wp-block-columns.is-style-joined{--join-size:3.25rem}}
 
 .wp-block-cover.is-style-tile{ /* ── Rounded tile (Cover): image tile with rounded corners; text sits at the bottom. ── */ min-height:var(--tile-min,16rem);overflow:hidden;align-items:flex-end}
 .wp-block-cover.is-style-tile .wp-block-cover__image-background{transition:scale var(--wb-slow) var(--wb-ease)}
@@ -335,7 +335,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 .wp-block-cover.is-style-tile .wp-block-cover__inner-container>*+*{margin-top:var(--gap-3)}
 
 /* ── Layout helpers ──────────────────────────────────────────────────── */
-@media (min-width:782px){.wp-block-column:has(> .is-style-stat-card, > .is-style-value-card, > .is-style-folder){flex:1 1 0;min-width:0}}
+@media (min-width:768px){.wp-block-column:has(> .is-style-stat-card, > .is-style-value-card, > .is-style-folder){flex:1 1 0;min-width:0}}
 :is(.wp-block-group.is-style-bento,.wp-block-group.is-style-cta-split,.wp-block-group.is-style-scroll-row,.wp-block-group.is-style-pinned-row,.wp-block-gallery.is-style-slider,.wp-block-gallery.is-style-circles,.wp-block-list.is-style-tilted-stack,.wp-block-heading.is-style-spread,.wp-block-columns:has(.is-style-stat-card,.is-style-value-card,.is-style-metric,.is-style-folder)){ /* Fill the width even inside flex parents (the blog article body is a flex column, where auto margins would shrink these). */ width:100%;box-sizing:border-box}
 :is(.wp-block-group.is-style-bento>*,.wp-block-group.is-style-metric,.wp-block-group.is-style-link-card,.wp-block-group.is-style-stat-card,.wp-block-group.is-style-value-card,.wp-block-group.is-style-notched,.wp-block-group.is-style-folder,.wp-block-group.is-style-pinned-row>*)>*{ /* Children of tiles and cards sit flush left: a constrained layout’s auto side margins would shrink and centre them inside these flex columns. */ margin-left:0!important;margin-right:0!important;max-width:100%}
 

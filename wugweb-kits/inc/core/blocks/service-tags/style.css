@@ -5,7 +5,7 @@
   }
 
   .services h2 {
-    font-size: var(--t-h3);
+    font-size: var(--t-h2);
     max-width: 18ch;
     margin-top: var(--gap-3);
   }
