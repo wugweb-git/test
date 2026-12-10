@@ -50,6 +50,27 @@
             "ui_off_text": "No"
         },
         {
+            "key": "field_wugweb_industry_order",
+            "label": "Order on the sector card",
+            "name": "wugweb_industry_order",
+            "type": "number",
+            "instructions": "Lower numbers come first on the sector card. Leave blank to list A to Z after the numbered ones.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "min": "",
+            "max": "",
+            "step": 1,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
             "key": "field_wugweb_industry_wugweb_icon_path",
             "label": "Icon or logo",
             "name": "wugweb_icon_path",
@@ -152,5 +173,5 @@
     "display_title": "",
     "enable_acf_abilities": true,
     "ai_description": "",
-    "modified": 1796587147
+    "modified": 1796938158
 }

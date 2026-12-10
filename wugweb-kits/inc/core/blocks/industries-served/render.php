@@ -16,6 +16,8 @@ foreach ((array) get_terms(array('taxonomy' => 'sector', 'hide_empty' => false))
 usort($sectors, function ($a, $b) { return $a['order'] <=> $b['order']; });
 if (!$pillar) { $sectors = array_slice($sectors, 0, 8); } // sector-showcase.md: the full showcase is 8 cards, in Order (Sector > Order); the Industries page lists every shown sector
 $inds = (array) get_terms(array('taxonomy' => 'industry', 'hide_empty' => false, 'orderby' => 'name'));
+/* Card order (sector-showcase.md): the industry's "Order on the sector card" first, then A to Z. */
+usort($inds, function ($a, $b) { $oa = get_term_meta($a->term_id, 'wugweb_industry_order', true); $ob = get_term_meta($b->term_id, 'wugweb_industry_order', true); $oa = $oa === '' ? PHP_INT_MAX : (int) $oa; $ob = $ob === '' ? PHP_INT_MAX : (int) $ob; return $oa <=> $ob ?: strcasecmp($a->name, $b->name); });
 foreach ($sectors as $s) {
     $names = array();
     foreach ($inds as $in) {
