@@ -450,7 +450,7 @@
 }
 
 .wugweb-article-post .article-crumbs a{ /* Article top (owner, 8 Dec 2026, reference animation-addons.com blog post) */  /* Breadcrumb: a gap between the back mark and "Blog" (the link is flex, so the space collapsed). */ gap:var(--gap-1)}
-.wugweb-article-post:not(.is-part-body) section.post-layout{ /* The article starts higher: breadcrumb 48px under the header, not 96. */ padding-top:var(--wp--preset--spacing--s-sm)!important}
+.wugweb-article-post:not(.is-part-body) section.post-layout{ /* Section rhythm 48 / 70 / 96 (layout-shell.md; owner, 11 Dec 2026: sitewide, hero included). */ padding-top:var(--section-y)!important}
 .wugweb-article-post .article-byline:is(.is-hero,.is-rail){ /* Author card holds the author only, no wider than the sidebar (300px). Date and read time sit outside it, plain, below. */ gap:var(--gap-3);padding:0;background:transparent;border:0;border-radius:0}
 .wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-author{width:100%;max-width:300px;box-sizing:border-box;padding:var(--gap-4);background:var(--color-surface-elevated);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg)}
 .wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-date{padding:0 var(--gap-1)}
