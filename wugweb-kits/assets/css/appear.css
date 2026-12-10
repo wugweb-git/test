@@ -22,7 +22,7 @@
 [data-appear="words"] .appear-word {
   display: inline-block;
   transition-property: opacity, filter, translate;
-  transition-duration: 0.58s;
+  transition-duration: var(--duration-reveal);
   transition-timing-function: var(--appear-ease);
   transition-delay: calc(0.4s + var(--appear-wait, 0s) + var(--i, 0) * 50ms);
 }

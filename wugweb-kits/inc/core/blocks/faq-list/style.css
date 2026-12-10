@@ -87,11 +87,11 @@
     line-height:var(--lh-body);
     opacity: var(--opacity-0);
     transform: translateY(6px);
-    transition: opacity 120ms var(--easing-out), transform 120ms var(--easing-out);  }
+    transition: opacity var(--duration-ms-120) var(--easing-out), transform var(--duration-ms-120) var(--easing-out);  }
   .faq-card.is-open .faq-panel p {
     opacity: var(--opacity-100);
     transform: none;
-    transition: opacity 260ms var(--easing-out) 80ms, transform var(--duration-normal) var(--easing-out) 80ms;  }
+    transition: opacity var(--duration-ms-260) var(--easing-out) var(--duration-ms-80), transform var(--duration-normal) var(--easing-out) var(--duration-ms-80);  }
 
   @media (prefers-reduced-motion: reduce) {
     .faq-card, .faq-toggle, .faq-panel p { transition: none; }

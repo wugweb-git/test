@@ -88,7 +88,7 @@
 @media (min-width:1024px){.wugweb-blog-index .blog-work-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .wugweb-blog-index .related-card{ /* case-study card (same look as the related-card used on articles) */ text-decoration:none;display:flex;flex-direction:column;height:100%;border-radius:var(--radius-xl);overflow:hidden;background:var(--color-surface-elevated)}
 .wugweb-blog-index .related-visual{width:100%;aspect-ratio:16/10;overflow:hidden;position:relative;background:color-mix(in srgb,var(--neutral-10) 20%,transparent)}
-.wugweb-blog-index .related-visual img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.wugweb-blog-index .related-visual img{width:100%;height:100%;object-fit:cover;display:block;transition:transform var(--duration-reveal) var(--easing-editorial)}
 .wugweb-blog-index .related-card:hover .related-visual img{transform:scale(1.04)}
 .wugweb-blog-index .related-visual-empty{position:absolute;inset:0;background:linear-gradient(160deg,var(--color-surface-elevated),var(--color-surface-page))}
 .wugweb-blog-index .related-content{padding:var(--gap-5) var(--gap-6) var(--gap-6);display:flex;flex-direction:column;gap:var(--gap-2)}
@@ -123,7 +123,7 @@
 .wugweb-blog-index .blog-search:hover{border-color:var(--wp--custom--input--borderHover)}
 .wugweb-blog-index .blog-search:focus-within{border-color:var(--wp--custom--input--borderFocus);color:var(--fg)}
 .wugweb-blog-index .blog-search > svg{position:absolute;top:50%;left:calc(var(--bs-size) / 2 - 1px);translate:-50% -50%;pointer-events:none}
-.wp-site-blocks .wugweb-blog-index .blog-search input[type=search],.wp-site-blocks .wugweb-blog-index .blog-search input[type=search]:is(:hover,:focus){position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0 var(--gap-4) 0 calc(var(--bs-size) - 2px);border:0;border-radius:inherit;background:transparent;font-size:max(1rem,var(--fluid-body-md))}
+.wp-site-blocks .wugweb-blog-index .blog-search input[type=search],.wp-site-blocks .wugweb-blog-index .blog-search input[type=search]:is(:hover,:focus){position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0 var(--gap-4) 0 calc(var(--bs-size) - 2px);border:0;border-radius:inherit;background:transparent;font-size:max(var(--input-text-min),var(--fluid-body-md))}
 .wp-site-blocks .wugweb-blog-index .blog-search input[type=search]:focus-visible{outline:none}
 .wugweb-blog-index .blog-search:has(input:focus-visible){outline:var(--focus-input);outline-offset:2px}
 @media (max-width:1199.98px){

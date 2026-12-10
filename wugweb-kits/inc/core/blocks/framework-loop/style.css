@@ -89,7 +89,7 @@
   .pm-ring{ /* Palette: greys only, no hue anywhere.
      Hierarchy is carried by brightness — the field sits low on the neutral
      ramp, the loop and the lit phase step up it. Yellow was here first and was
-     wrong twice over: the pillar accent (--svc-experience is #09E2C0) read as
+     wrong twice over: the pillar accent (--svc-experience is aqua) read as
      cyan across the whole section, and swapping it for the brand yellow just
      moved the same problem to a colour capped at 10% of the page. A diagram
      this dense does not need hue to separate its layers. */ 
@@ -112,17 +112,17 @@
   .pm-hub-halo { fill: color-mix(in srgb, var(--neutral-0) 8%, transparent); }
   .pm-hub-disc { fill: var(--fg); }
   .pm-hub-n {
-    font-family: var(--font-body); font-size: 15px;
+    font-family: var(--font-body); font-size: var(--type-body-md);
     font-weight: var(--font-weight-semibold); fill: var(--neutral-10);
   }
-  .pm-hub-name { font-size: 15px; font-weight: var(--font-weight-semibold); fill: var(--fg); }
+  .pm-hub-name { font-size: var(--type-body-md); font-weight: var(--font-weight-semibold); fill: var(--fg); }
 
   .pm-dot { fill: var(--fg); stroke: var(--bg); stroke-width: 2.5; }
   .pm-dot.is-quiet { fill: var(--fg-muted); stroke-width: 2; }
 
   .pm-loop-path{ /* the return loop — brighter grey, not a colour */  fill: none; stroke: var(--neutral-3); stroke-width: 1.25; stroke-dasharray: 4 5; }
   .pm-arrow { fill: var(--neutral-3); }
-  .pm-loop-label { font-size: 11px; font-weight: var(--font-weight-semibold); fill: var(--neutral-3); }
+  .pm-loop-label { font-size: var(--type-caption); font-weight: var(--font-weight-semibold); fill: var(--neutral-3); }
 
   .pm-sats{ /* ---- satellites ---- */  list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
   .pm-sat { position: absolute; width: 8.4%; margin-left: -4.2%; }
@@ -135,7 +135,7 @@
     background: color-mix(in srgb, var(--neutral-8) 92%, transparent);
     border: 0;
     border-radius: var(--radius-lg);
-    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--neutral-0) 7%, transparent), var(--shadow-md);
+    box-shadow: var(--shadow-highlight), var(--shadow-md);
     font-size: var(--fluid-label);
     line-height: var(--core-line-height-tight);
     color: var(--fg);

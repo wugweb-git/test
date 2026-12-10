@@ -8,7 +8,7 @@
    Selectors for parts the script builds are wrapped in :is() so RankWebs CSS pruning keeps them (it drops rules whose
    class names are not in the page HTML, and keeps any selector with :is()). Borders are translucent only. */ 
 	--lp-tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E");
-	--lp-ease:cubic-bezier(.22,1,.36,1);
+	--lp-ease:var(--easing-smooth);
 }
 
 @keyframes lp-pulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,currentColor 50%,transparent)}50%{box-shadow:0 0 0 4px transparent}}
@@ -29,10 +29,10 @@
 :is(dialog.lp-dialog) h3{padding-right:2.5rem;font-size:var(--wp--preset--font-size--h-4,1.5rem);letter-spacing:-.01em}
 :is(dialog.lp-dialog) .request-facts{display:grid;gap:.75rem;padding:1rem 0;border-top:1px solid var(--wp--custom--line);border-bottom:1px solid var(--wp--custom--line)}
 :is(dialog.lp-dialog) .request-facts > *{margin:0}
-:is(dialog.lp-dialog) .request-facts strong{display:block;margin-bottom:.25rem;font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--wp--preset--color--neutral-4)}
+:is(dialog.lp-dialog) .request-facts strong{display:block;margin-bottom:.25rem;font-size:var(--type-caption);font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--wp--preset--color--neutral-4)}
 :is(dialog.lp-dialog) .request-note{font-size:var(--wp--preset--font-size--body-sm,.875rem);color:var(--wp--preset--color--neutral-4)}
 :is(dialog.lp-dialog) .wp-block-buttons{display:flex;flex-wrap:wrap;gap:.75rem}
-:is(dialog.lp-dialog) .lp-dialog-close{position:absolute;top:1rem;right:1rem;display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:color-mix(in srgb,var(--wp--preset--color--neutral-0) 8%,transparent);color:var(--wp--preset--color--neutral-1);font:inherit;font-size:1.25rem;line-height:1;cursor:pointer;transition:background var(--wp--custom--motion--fast,200ms) var(--lp-ease),transform var(--wp--custom--motion--fast,200ms) var(--lp-ease)}
+:is(dialog.lp-dialog) .lp-dialog-close{position:absolute;top:1rem;right:1rem;display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:color-mix(in srgb,var(--wp--preset--color--neutral-0) 8%,transparent);color:var(--wp--preset--color--neutral-1);font:inherit;font-size:var(--glyph-lg);line-height:1;cursor:pointer;transition:background var(--wp--custom--motion--fast,200ms) var(--lp-ease),transform var(--wp--custom--motion--fast,200ms) var(--lp-ease)}
 :is(dialog.lp-dialog) .lp-dialog-close:hover{background:color-mix(in srgb,var(--wp--preset--color--neutral-0) 16%,transparent)}
 :is(dialog.lp-dialog) .lp-dialog-close:active{transform:scale(.94)}
 :is(dialog.lp-dialog) .lp-dialog-close:focus-visible{outline:2px solid var(--wp--preset--color--neutral-1);outline-offset:2px}

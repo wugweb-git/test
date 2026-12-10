@@ -18,7 +18,7 @@
     transform: scale(0.4);
     transition:
       opacity var(--duration-normal) var(--easing-smooth),
-      transform 0.45s var(--easing-smooth);
+      transform var(--duration-ms-450) var(--easing-smooth);
     will-change: transform;
     z-index: var(--layer-popover);
   }
@@ -136,7 +136,7 @@
      (theirs is cubic-bezier(.23,1,.32,1); --easing-smooth is .22,1,.36,1,
      identical within rounding). */ 
     transform: scale(1.015);
-    transition: transform 0.45s var(--easing-smooth);
+    transition: transform var(--duration-ms-450) var(--easing-smooth);
   }
   .bento-tile:hover .bento-media img,
   .bento-tile:hover .bento-media video { transform: scale(1.06); }
@@ -152,7 +152,7 @@
     transform: translateY(8px);
     transition:
       opacity var(--duration-normal) var(--easing-smooth),
-      transform 0.45s var(--easing-smooth);
+      transform var(--duration-ms-450) var(--easing-smooth);
   }
   .bento-tile:hover .bento-caption { opacity: var(--opacity-100); transform: translateY(0); }
   .bento-tile.is-light .bento-caption { color: color-mix(in srgb, var(--color-ash) 65%, transparent); }

@@ -39,7 +39,7 @@
   }
   
   .hero-sub { font-size: var(--t-xl); color: var(--neutral-1); margin-top: var(--gap-2); line-height: var(--lh-xl); font-weight: var(--font-weight-semibold); }
-  .hero-text { margin-top: var(--gap-6); max-width: 55ch; font-size: var(--t-l); line-height: var(--lh-l); color: rgba(255,255,255,0.8); }
+  .hero-text { margin-top: var(--gap-6); max-width: 55ch; font-size: var(--t-l); line-height: var(--lh-l); color: color-mix(in srgb,var(--neutral-0) 80%,transparent); }
   
   .service-tags { list-style: none; margin: var(--gap-6) 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-2); }
   .service-tags li { 

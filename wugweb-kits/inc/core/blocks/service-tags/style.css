@@ -127,7 +127,7 @@
   }
 
   .tag-body,
-  .tag-media{ /* Collapsed to zero rows; opening animates grid-template-rows (no height tween, no layout thrash). */  display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--duration-slow, .45s) var(--easing-out, cubic-bezier(.22, 1, .36, 1)); }
+  .tag-media{ /* Collapsed to zero rows; opening animates grid-template-rows (no height tween, no layout thrash). */  display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--duration-slow, .45s) var(--easing-out, var(--easing-smooth)); }
   .tag.is-open .tag-body,
   .tag.is-open .tag-media { grid-template-rows: 1fr; }
   .tag-body-inner { min-height: 0; overflow: hidden; padding: 0 var(--gap-6); }

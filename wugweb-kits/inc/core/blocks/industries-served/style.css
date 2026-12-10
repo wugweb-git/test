@@ -95,7 +95,7 @@
   /* ── States ──────────────────────────────────────────────────────────
      Pseudo-classes and media queries only. Yellow appears only as the
      hover / press accent on the icon, never at rest. */
-  /* Hover as on wugweb.com: the card surface lifts a step (#191919 to #2B2B2B) and the name softens to
+  /* Hover as on wugweb.com: the card surface lifts a step (ash to neutral-7) and the name softens to
      neutral-2, over 200ms. No jump or shadow. The icon takes the yellow accent, never at rest. */
   @media (hover: hover) and (pointer: fine) {
     .sector-card:hover { background: var(--surface-2); transform: translateY(var(--wp--custom--card--lift, -4px)); } /* Slight lift, sector-showcase.md */

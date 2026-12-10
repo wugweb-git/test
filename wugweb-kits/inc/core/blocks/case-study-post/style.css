@@ -45,7 +45,7 @@
 .wugweb-case-study .more-card{text-decoration:none;display:flex;flex-direction:column;height:100%;border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-sm);background:var(--color-surface-elevated);transition:box-shadow var(--duration-normal,.3s) ease,transform var(--duration-normal,.3s) ease}
 .wugweb-case-study .more-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
 .wugweb-case-study .more-card-visual{width:100%;height:240px;overflow:hidden;position:relative}
-.wugweb-case-study .more-card-visual img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.wugweb-case-study .more-card-visual img{width:100%;height:100%;object-fit:cover;display:block;transition:transform var(--duration-reveal) var(--easing-editorial)}
 .wugweb-case-study .more-card:hover .more-card-visual img{transform:scale(1.04)}
 .wugweb-case-study .more-card-visual .wugweb-ph{height:100%;aspect-ratio:auto;border-radius:0}
 .wugweb-case-study .more-card-content{padding:var(--gap-6) var(--gap-8) var(--gap-8);display:flex;flex-direction:column;gap:var(--gap-2)}

@@ -24,7 +24,7 @@
   .cta-backdrop{ /* The laptop/mobile device art is not drawn — see file header note. */  display: none; }
 
   .global-final-cta:hover {
-    box-shadow: 0 24px 70px color-mix(in srgb, var(--color-yellow) 22%, transparent);
+    box-shadow: var(--shadow-cta-glow);
     filter: brightness(1.04);
   }
 
@@ -78,7 +78,7 @@
     border-radius: var(--radius-full);
     background: var(--neutral-0);
     color: var(--neutral-9);
-    box-shadow: 0 8px 24px color-mix(in srgb, var(--neutral-10) 22%, transparent);
+    box-shadow: var(--shadow-ball-1);
     cursor: grab;
     will-change: transform;
     transition: box-shadow var(--duration-normal) var(--easing-out),
@@ -87,17 +87,17 @@
   .cta-ball svg { width: 42%; height: 42%; fill: currentColor; display: block; }
   .cta-ball:hover {
     scale: 1.08;
-    box-shadow: 0 14px 36px color-mix(in srgb, var(--neutral-10) 34%, transparent);
+    box-shadow: var(--shadow-ball-2);
   }
   .cta-ball:focus-visible { outline: var(--focus-primary); outline-offset: 3px; }
   .cta-ball.is-held {
     cursor: grabbing;
     scale: 1.14;
-    box-shadow: 0 20px 48px color-mix(in srgb, var(--neutral-10) 42%, transparent);
+    box-shadow: var(--shadow-ball-3);
     z-index: var(--layer-popover);
   }
-  .cta-ball.is-squash-x{ /* Impact squash — perpendicular to the wall that was hit. */  animation: ball-squash-x 220ms var(--easing-out); }
-  .cta-ball.is-squash-y { animation: ball-squash-y 220ms var(--easing-out); }
+  .cta-ball.is-squash-x{ /* Impact squash — perpendicular to the wall that was hit. */  animation: ball-squash-x var(--duration-ms-220) var(--easing-out); }
+  .cta-ball.is-squash-y { animation: ball-squash-y var(--duration-ms-220) var(--easing-out); }
   @keyframes ball-squash-x {
     0%   { scale: 1 1; }
     35%  { scale: 0.82 1.16; }

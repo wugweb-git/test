@@ -3,7 +3,7 @@
                      border-color var(--duration-fast) var(--easing-out),
                      color var(--duration-fast) var(--easing-out),
                      box-shadow var(--duration-fast) var(--easing-out),
-                     transform var(--duration-fast) var(--easing-out);--hover-button:scale 1.02, var(--shadow-xs);--hover-card:translateY(-4px), var(--shadow-md);--hover-image:scale(1.03);--hover-link:var(--neutral-2);--hover-icon:var(--opacity-100);--hover-input:var(--fg);--focus-primary:2px solid var(--wp--preset--color--yellow);--focus-secondary:2px solid var(--color-yellow);--focus-brand:2px solid var(--color-yellow);--focus-input:2px solid var(--color-yellow);--focus-button:2px solid var(--color-yellow);--selection-brand:var(--neutral-2);--selection-inverse:var(--neutral-10);--selection-dark:var(--neutral-8);--selection-light:var(--neutral-1);--cursor-pointer:pointer;--cursor-grab:grab;--cursor-dragging:grabbing;--cursor-disabled:not-allowed;--cursor-loading:progress;--layer-background:0;--layer-base:1;--layer-card:10;--layer-sticky:20;--layer-popover:50;--layer-dropdown:60;--layer-modal:100;--layer-toast:120;--layer-tooltip:130;--layer-overlay:140;--layer-nav:40;--layer-skip-link:9999;--layer-cursor:9999;--hero-overlay:rgba(10, 10, 12, 0.75);--hero-overlay-mid:rgba(10, 10, 12, 0.5);--color-surface-hover:var(--wp--custom--surface-hover, #555);--focus-offset:2px;--shell-gutter:16px;--grid-gap:16px;--nav-height:calc(var(--control-size) + 2 * var(--nav-bar-pad));--header-pad-block:16px;--header-height:calc(var(--nav-height) + 2 * var(--header-pad-block));--article-cols:minmax(0, 1fr);--article-areas:"hero" "cover" "body";--article-column:720px;--article-cover-ratio:4 / 3;--article-cover-height:auto;--article-cover-position:static;--article-title-size:var(--t-display);--control-size:44px;--nav-link-size:1rem;--nav-link-line:1.5;--nav-link-pad-block:10px;--nav-link-pad-inline:var(--gap-3);--nav-item-gap:var(--gap-3);--nav-bar-pad:var(--gap-3);--nav-logo-height:2.5rem;--pillar-thumb:88px;--pillar-thumb-sm:62px;--thumb-min:180px;--svc-panel-min:620px;--svc-gallery-min:110px;--svc-gallery-max:230px;--logo-grid-h:32px;--author-photo:56px;--share-btn:40px;--bento-min:180px;--culture-visual:380px;--rail-width:min(85vw, 1200px);--rail-peek:20%;--signature-width:2400px;--measure-min:35ch;--measure-max:60ch;}
+                     transform var(--duration-fast) var(--easing-out);--hover-button:scale 1.02, var(--shadow-xs);--hover-card:translateY(-4px), var(--shadow-md);--hover-image:scale(1.03);--hover-link:var(--neutral-2);--hover-icon:var(--opacity-100);--hover-input:var(--fg);--focus-primary:2px solid var(--wp--preset--color--yellow);--focus-secondary:2px solid var(--color-yellow);--focus-brand:2px solid var(--color-yellow);--focus-input:2px solid var(--color-yellow);--focus-button:2px solid var(--color-yellow);--selection-brand:var(--neutral-2);--selection-inverse:var(--neutral-10);--selection-dark:var(--neutral-8);--selection-light:var(--neutral-1);--cursor-pointer:pointer;--cursor-grab:grab;--cursor-dragging:grabbing;--cursor-disabled:not-allowed;--cursor-loading:progress;--layer-background:0;--layer-base:1;--layer-card:10;--layer-sticky:20;--layer-popover:50;--layer-dropdown:60;--layer-modal:100;--layer-toast:120;--layer-tooltip:130;--layer-overlay:140;--layer-nav:40;--layer-skip-link:9999;--layer-cursor:9999;--hero-overlay:rgba(10, 10, 12, 0.75);--hero-overlay-mid:rgba(10, 10, 12, 0.5);--color-surface-hover:var(--wp--custom--surface-hover, #555);--focus-offset:2px;--shell-gutter:16px;--grid-gap:16px;--nav-height:calc(var(--control-size) + 2 * var(--nav-bar-pad));--header-pad-block:16px;--header-height:calc(var(--nav-height) + 2 * var(--header-pad-block));--article-cols:minmax(0, 1fr);--article-areas:"hero" "cover" "body";--article-column:720px;--article-cover-ratio:4 / 3;--article-cover-height:auto;--article-cover-position:static;--article-title-size:var(--t-display);--control-size:44px;--nav-link-size:1rem;--nav-link-line:1.5;--nav-link-pad-block:10px;--nav-link-pad-inline:var(--gap-3);--nav-item-gap:var(--gap-3);--nav-bar-pad:var(--gap-3);--nav-logo-height:2.5rem;--pillar-thumb:88px;--pillar-thumb-sm:62px;--thumb-min:180px;--svc-panel-min:620px;--svc-gallery-min:110px;--svc-gallery-max:230px;--logo-grid-h:32px;--author-photo:56px;--share-btn:40px;--bento-min:180px;--culture-visual:380px;--rail-width:min(85vw, 1200px);--rail-peek:20%;--signature-width:2400px;--measure-min:35ch;--measure-max:60ch;;/* Tokens for values that were hard coded in blocks (11 Dec 2026, Kits tokens-only rule). */--color-status-live:#10b981;--control-text:16px;--input-text-min:1rem;--glyph-lg:1.25rem;--glyph-xl:1.75rem;--type-graphic-xl:clamp(10rem,34vw,30rem);--duration-ms-80:80ms;--duration-ms-120:120ms;--duration-ms-220:220ms;--duration-ms-250:250ms;--duration-ms-260:260ms;--duration-ms-320:320ms;--duration-ms-350:350ms;--duration-ms-450:450ms;--duration-ms-900:900ms;--duration-reveal:600ms;--duration-loop-pulse:3.2s;--duration-loop-bar:2s;--duration-loop-marquee:28s;--duration-loop-marquee-slow:60s;--duration-loop-marquee-sub:20s;--shadow-dark-sm:0 2px 8px color-mix(in srgb,var(--neutral-10) 15%,transparent);--shadow-dark-md:0 12px 32px color-mix(in srgb,var(--neutral-10) 28%,transparent);--shadow-dark-lg:0 10px 30px color-mix(in srgb,var(--neutral-10) 40%,transparent);--shadow-dark-xl:0 20px 40px color-mix(in srgb,var(--neutral-10) 50%,transparent);--shadow-dark-2xl:0 25px 50px color-mix(in srgb,var(--neutral-10) 80%,transparent);--shadow-drawer:-10px 0 30px color-mix(in srgb,var(--neutral-10) 50%,transparent);--shadow-text-on-media:0 0 6px color-mix(in srgb,var(--neutral-10) 55%,transparent),0 1px 2px color-mix(in srgb,var(--neutral-10) 75%,transparent);--shadow-highlight:inset 0 1px 0 color-mix(in srgb,var(--neutral-0) 7%,transparent);--shadow-highlight-strong:inset 0 1px 0 color-mix(in srgb,var(--neutral-0) 18%,transparent);--shadow-cta-glow:0 24px 70px color-mix(in srgb,var(--color-yellow) 22%,transparent);--shadow-ball-1:0 8px 24px color-mix(in srgb,var(--neutral-10) 22%,transparent);--shadow-ball-2:0 14px 36px color-mix(in srgb,var(--neutral-10) 34%,transparent);--shadow-ball-3:0 20px 48px color-mix(in srgb,var(--neutral-10) 42%,transparent);--shadow-ring-page:0 0 0 3px color-mix(in srgb,var(--color-surface-page) 55%,transparent);--shadow-glow-accent:0 0 10px color-mix(in srgb,var(--accent) 20%,transparent);--shadow-glow-success:0 0 8px var(--color-feedback-success);--shadow-glow-live:0 0 8px var(--color-status-live);--shadow-glow-yellow:0 4px 16px color-mix(in srgb,var(--color-yellow) 30%,transparent);--shadow-glow-yellow-soft:0 0 12px color-mix(in srgb,var(--color-yellow) 15%,transparent);--shadow-sticky-up:0 -8px 24px color-mix(in srgb,var(--neutral-10) 40%,transparent);--nav-stagger:40ms;--glyph-notch:1.375rem}
 :root{}
 @media (min-width: 768px){:root{--shell-gutter:32px;--grid-gap:24px;--header-pad-block:20px;--article-cover-ratio:16 / 9;--space-section-xs:70px;--space-section-sm:70px;--space-section-md:70px;--space-section-lg:70px;--space-section-xl:70px;}}
 @media (min-width: 1200px){:root{--shell-gutter:48px;--grid-gap:32px;--article-cols:minmax(0, 5fr) minmax(0, 7fr);--article-areas:"cover hero" "cover body";--article-column:none;--article-cover-ratio:auto;--article-cover-height:calc(100svh - var(--header-height) - var(--gap-8));--article-cover-position:sticky;--article-title-size:var(--t-h1);--space-section-xs:96px;--space-section-sm:96px;--space-section-md:96px;--space-section-lg:96px;--space-section-xl:96px;}}
@@ -370,7 +370,7 @@ section:not(section section) > .wrap{ padding-block: 0 !important; }
     /* Audit §7 ”Fluid nav values”, with the old site’s measurements as the
        caps: it renders these at ~26px and 58px tall, we were at 16px in a
        56px row - a full reading size smaller in a full-screen sheet. */
-    font-size: 20px;
+    font-size: var(--type-h3);
     min-height: clamp(48px, 12.5vw, 56px);
     display: flex;
     align-items: center;
@@ -390,7 +390,7 @@ section:not(section section) > .wrap{ padding-block: 0 !important; }
        The old site goes further and styles this identically to the other
        links; the yellow fill is a deliberate departure (CLAUDE.md), the size
        difference was not. */
-    font-size: 16px; /* Mobile CTA text 16px (owner, 9 Dec 2026). */
+    font-size: var(--control-text); /* Mobile CTA text 16px (owner, 9 Dec 2026). */
     min-height: clamp(48px, 12.5vw, 56px);
     align-items: center;
     justify-content: flex-start;
@@ -653,7 +653,7 @@ section:not(section section) > .wrap{ padding-block: 0 !important; }
   .cta-backdrop{ /* The laptop/mobile device art is not drawn — see file header note. */  display: none; }
 
   .global-final-cta:hover {
-    box-shadow: 0 24px 70px color-mix(in srgb, var(--color-yellow) 22%, transparent);
+    box-shadow: var(--shadow-cta-glow);
     filter: brightness(1.04);
   }
 
@@ -707,7 +707,7 @@ section:not(section section) > .wrap{ padding-block: 0 !important; }
     border-radius: var(--radius-full);
     background: var(--neutral-0);
     color: var(--neutral-9);
-    box-shadow: 0 8px 24px color-mix(in srgb, var(--neutral-10) 22%, transparent);
+    box-shadow: var(--shadow-ball-1);
     cursor: grab;
     will-change: transform;
     transition: box-shadow var(--duration-normal) var(--easing-out),
@@ -716,17 +716,17 @@ section:not(section section) > .wrap{ padding-block: 0 !important; }
   .cta-ball svg { width: 42%; height: 42%; fill: currentColor; display: block; }
   .cta-ball:hover {
     scale: 1.08;
-    box-shadow: 0 14px 36px color-mix(in srgb, var(--neutral-10) 34%, transparent);
+    box-shadow: var(--shadow-ball-2);
   }
   .cta-ball:focus-visible { outline: var(--focus-primary); outline-offset: 3px; }
   .cta-ball.is-held {
     cursor: grabbing;
     scale: 1.14;
-    box-shadow: 0 20px 48px color-mix(in srgb, var(--neutral-10) 42%, transparent);
+    box-shadow: var(--shadow-ball-3);
     z-index: var(--layer-popover);
   }
-  .cta-ball.is-squash-x{ /* Impact squash — perpendicular to the wall that was hit. */  animation: ball-squash-x 220ms var(--easing-out); }
-  .cta-ball.is-squash-y { animation: ball-squash-y 220ms var(--easing-out); }
+  .cta-ball.is-squash-x{ /* Impact squash — perpendicular to the wall that was hit. */  animation: ball-squash-x var(--duration-ms-220) var(--easing-out); }
+  .cta-ball.is-squash-y { animation: ball-squash-y var(--duration-ms-220) var(--easing-out); }
   @keyframes ball-squash-x {
     0%   { scale: 1 1; }
     35%  { scale: 0.82 1.16; }
@@ -1017,7 +1017,7 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 @keyframes wugweb-vt-out { to { opacity: 0; } }
 @keyframes wugweb-vt-in { from { opacity: 0; translate: 0 16px; } }
 ::view-transition-old(root) { animation: wugweb-vt-out var(--duration-fast, 200ms) var(--easing-out, ease-out) both; }
-::view-transition-new(root) { animation: wugweb-vt-in 400ms var(--easing-out, ease-out) both; }
+::view-transition-new(root) { animation: wugweb-vt-in var(--duration-slow) var(--easing-out, ease-out) both; }
 ::view-transition-group(site-header) { animation: none; }
 @media (prefers-reduced-motion: reduce) {
   @view-transition { navigation: none; }
@@ -1032,12 +1032,12 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 @keyframes wugweb-nav-in{from{opacity:0;transform:translateY(var(--gap-3))}to{opacity:1;transform:none}}
 @media (max-width:767.98px) and (prefers-reduced-motion:no-preference){
   .site-header-inner[data-open='true'] .site-links>*{animation:wugweb-nav-in var(--duration-normal) var(--easing-out) both}
-  .site-header-inner[data-open='true'] .site-links>:nth-child(2){animation-delay:40ms}
-  .site-header-inner[data-open='true'] .site-links>:nth-child(3){animation-delay:80ms}
-  .site-header-inner[data-open='true'] .site-links>:nth-child(4){animation-delay:120ms}
-  .site-header-inner[data-open='true'] .site-links>:nth-child(5){animation-delay:160ms}
-  .site-header-inner[data-open='true'] .site-links>:nth-child(6){animation-delay:200ms}
-  .site-header-inner[data-open='true'] .menu-meta{animation:wugweb-nav-in var(--duration-normal) var(--easing-out) 240ms both}
+  .site-header-inner[data-open='true'] .site-links>:nth-child(2){animation-delay:calc(var(--nav-stagger) * 1)}
+  .site-header-inner[data-open='true'] .site-links>:nth-child(3){animation-delay:calc(var(--nav-stagger) * 2)}
+  .site-header-inner[data-open='true'] .site-links>:nth-child(4){animation-delay:calc(var(--nav-stagger) * 3)}
+  .site-header-inner[data-open='true'] .site-links>:nth-child(5){animation-delay:calc(var(--nav-stagger) * 4)}
+  .site-header-inner[data-open='true'] .site-links>:nth-child(6){animation-delay:calc(var(--nav-stagger) * 5)}
+  .site-header-inner[data-open='true'] .menu-meta{animation:wugweb-nav-in var(--duration-normal) var(--easing-out) calc(var(--nav-stagger) * 6) both}
   /* Hide on scroll down, show on scroll up (owner, 9 Dec 2026). */
   header.wp-block-template-part{transition:transform var(--duration-normal) var(--easing-out)}
   header.wp-block-template-part.is-nav-hidden{transform:translateY(-100%)}

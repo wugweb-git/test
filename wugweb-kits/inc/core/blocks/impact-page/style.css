@@ -53,7 +53,7 @@
     justify-content: center;
     align-items: center;
     padding: var(--p-6);
-    background: radial-gradient(circle at center, rgba(255, 255, 255, 0.02) 0%, transparent 80%);
+    background: radial-gradient(circle at center, color-mix(in srgb,var(--neutral-0) 2%,transparent) 0%, transparent 80%);
     text-align: center;
   }
 
@@ -77,7 +77,7 @@
     color: var(--neutral-9);
   }
   .placeholder-graphic.light-lines .placeholder-desc {
-    color: rgba(0, 0, 0, 0.6);
+    color: color-mix(in srgb,var(--neutral-10) 60%,transparent);
   }
 
   .visual-container:hover{ /* Hover states for slots */ 
@@ -264,7 +264,7 @@
   .banner-content p {
     font-size: var(--fluid-body-lg);
     line-height: var(--lh-xl);
-    color: rgba(0, 0, 0, 0.7);
+    color: color-mix(in srgb,var(--neutral-10) 70%,transparent);
     margin-bottom: var(--gap-8);
     max-width: 48ch;
   }

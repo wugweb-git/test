@@ -187,7 +187,7 @@
     border-radius: var(--radius-lg);
     background: color-mix(in srgb, var(--neutral-8) 62%, transparent);
     border: var(--stroke-thin) solid var(--line);
-    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--neutral-0) 7%, transparent);
+    box-shadow: var(--shadow-highlight);
     padding: var(--gap-6);
   }
   .approach-cta-bg{ /* Art-directed, not a background fill.
@@ -206,7 +206,7 @@
     opacity: var(--opacity-90);
     filter: grayscale(1) contrast(1.12) brightness(0.72) sepia(0.18);
     transform: scale(1.02);
-    transition: transform 0.9s var(--easing-smooth), filter var(--duration-slow) var(--easing-smooth);  }
+    transition: transform var(--duration-ms-900) var(--easing-smooth), filter var(--duration-slow) var(--easing-smooth);  }
   .approach-cta:hover .approach-cta-bg {
     transform: scale(1.06);
     filter: grayscale(0.85) contrast(1.16) brightness(0.78) sepia(0.14);

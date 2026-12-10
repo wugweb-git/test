@@ -8,7 +8,7 @@
   background: transparent;
   color: var(--fg-muted);
   cursor: pointer;
-  transition: border-color 0.25s ease, color 0.25s ease, background 0.25s ease;
+  transition: border-color var(--duration-ms-250) ease, color var(--duration-ms-250) ease, background var(--duration-ms-250) ease;
 }
 .work-filters .filter-chip:hover { color: var(--fg); }
 .work-filters .filter-chip.active {

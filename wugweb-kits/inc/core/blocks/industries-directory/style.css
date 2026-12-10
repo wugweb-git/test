@@ -289,7 +289,7 @@
   }
 
   .diag-node.outline {
-    border-color: rgba(255, 255, 255, 0.1);
+    border-color: color-mix(in srgb,var(--neutral-0) 10%,transparent);
     color: var(--color-text-secondary);
   }
 
@@ -425,7 +425,7 @@
 
   .final-inner p {
     font-size: var(--fluid-body-lg);
-    color: rgba(0, 0, 0, 0.75);
+    color: color-mix(in srgb,var(--neutral-10) 75%,transparent);
     margin-bottom: var(--gap-8);
     max-width: 45ch;
     line-height: var(--lh-xl);

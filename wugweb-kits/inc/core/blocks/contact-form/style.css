@@ -22,8 +22,8 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #10b981; /* widgets.md: pulse dot */
-  box-shadow: 0 0 8px #10b981;
+  background: var(--color-status-live); /* widgets.md: pulse dot */
+  box-shadow: var(--shadow-glow-live);
 }
 .hero-statement {
   margin-top: var(--gap-5);
@@ -121,7 +121,7 @@
 }
 .form-card .ff-btn-submit:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 16px color-mix(in srgb, var(--color-yellow) 30%, transparent);
+  box-shadow: var(--shadow-glow-yellow);
 }
 
 /* mobile/responsive rules ported from pages/contact-us.astro */
@@ -158,7 +158,7 @@
 .pillar-selector,.radio-chip{position:relative;cursor:pointer}
 .pillar-selector input,.radio-chip input{position:absolute;opacity:var(--opacity-0);inset:0;width:100%;height:100%;margin:0;cursor:pointer}
 .selector-content{display:flex;flex-direction:column;gap:var(--gap-1);padding:var(--gap-3) var(--gap-4);border-radius:var(--radius-sm);background:var(--surface-2);border:var(--stroke-thin) solid var(--line);transition:var(--transition-fast);height:100%}
-.pillar-selector input:checked+.selector-content{background:var(--surface-hover);border-color:var(--accent-warm);box-shadow:0 0 12px color-mix(in srgb,var(--color-yellow) 15%,transparent)}
+.pillar-selector input:checked+.selector-content{background:var(--surface-hover);border-color:var(--accent-warm);box-shadow:var(--shadow-glow-yellow-soft)}
 .pillar-selector input:focus-visible+.selector-content,.radio-chip input:focus-visible+span{outline:var(--focus-input);outline-offset:2px}
 .pillar-name{font-weight:600;color:var(--fg)}
 .pillar-desc{font-size:var(--t-sm);color:var(--fg-muted)}
@@ -182,7 +182,7 @@
 .checkbox-optin input[type=checkbox]{margin-top:0;width:24px;height:24px;flex:none}
 .checkbox-optin a{color:var(--accent-warm)}
 .submit-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--gap-2);padding:var(--gap-3) var(--gap-6);min-height:48px;border-radius:var(--radius-sm);background:var(--accent-warm);color:var(--neutral-9);font-weight:600;border:0;cursor:pointer;transition:var(--transition-fast)}
-.submit-btn:hover{transform:translateY(-2px);box-shadow:0 4px 16px color-mix(in srgb,var(--color-yellow) 30%,transparent)}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-glow-yellow)}
 .submit-btn:focus-visible{outline:var(--focus-input);outline-offset:3px}
 .submit-btn[disabled]{opacity:.6;cursor:progress;transform:none}
 @media (prefers-reduced-motion:reduce){.submit-btn:hover{transform:none}}
