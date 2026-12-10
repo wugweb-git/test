@@ -1,5 +1,7 @@
 # Glass
 
+> **Owner confirmed, 10 Dec 2026:** the nav bar uses `--glass-medium` (24px blur) and `--shadow-nav`.
+
 Source of truth: `src/styles/global.css` `:root`. Glass = blur + border + tint combined.
 
 ## Glass Tokens (`--glass-*`)

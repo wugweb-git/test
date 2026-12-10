@@ -1,5 +1,7 @@
 # Motion
 
+> **Owner confirmed, 10 Dec 2026:** `--hover-link` and `--selection-brand` are `#DFDFDF` (`--neutral-2`); `::selection` uses `--selection-brand` site-wide.
+
 Source of truth: `src/styles/global.css` `:root`. Motion should be purposeful, calm, and premium — not flashy. Animations go through GSAP (`src/lib/scroll-animations.ts`) for entrances/scroll; CSS tokens drive transitions/hovers.
 
 ## Duration (`--duration-*`)

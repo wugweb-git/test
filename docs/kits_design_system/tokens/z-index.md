@@ -1,5 +1,7 @@
 # Z-Index / Layers
 
+> **Owner confirmed, 10 Dec 2026:** `--layer-skip-link` is 9999; the skip link sits on it.
+
 > **Owner decision, 9 Dec 2026:** `--layer-nav` is 40 and `--layer-sticky` 20 (below), not 10 as in the 19 Nov doc.
 
 

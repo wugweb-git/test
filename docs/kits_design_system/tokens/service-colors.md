@@ -1,5 +1,7 @@
 # Service Colors
 
+> **Owner confirmed, 10 Dec 2026:** all 18 `--svc-*` colours are in the editor colour picker (theme.json palette); used in section 3 of the homepage.
+
 Final user-confirmed 6-service color mapping (2026-08-05). Source of truth: `src/styles/global.css` `:root` (`--svc-*`).
 
 ## Service Color System

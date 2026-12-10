@@ -1,5 +1,7 @@
 # Opacity
 
+> **Owner confirmed, 10 Dec 2026:** `--opacity-subtle` is 0.5 and `--opacity-strong` is 0.92.
+
 Source of truth: `src/styles/global.css` `:root`. Never hardcode opacity.
 
 ## Opacity Scale (`--opacity-*`)

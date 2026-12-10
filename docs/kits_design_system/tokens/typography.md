@@ -1,5 +1,7 @@
 # Typography
 
+> **Owner confirmed, 10 Dec 2026:** the display role is weight 800 (`--font-weight-extrabold`).
+
 > **Owner decision, 9 Dec 2026:** type uses whole-pixel steps per breakpoint (below), not the fluid `clamp()` scale of the 19 Nov doc.
 
 

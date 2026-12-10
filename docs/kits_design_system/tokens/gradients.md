@@ -1,5 +1,7 @@
 # Gradients
 
+> **Owner confirmed, 10 Dec 2026:** all 6 `--gradient-*` values are in the editor gradient picker (theme.json gradients).
+
 Source of truth: `src/styles/global.css` `:root`. Never create gradients manually — use tokens.
 
 ## Gradient Tokens (`--gradient-*`)

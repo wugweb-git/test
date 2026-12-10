@@ -1,5 +1,7 @@
 # Colors
 
+> **Owner confirmed, 10 Dec 2026:** `--color-border-subtle` is `#2B2B2B` (`--neutral-7`), not 12% white.
+
 Source of truth: `src/styles/global.css` `:root`. Never hardcode colors — always use tokens.
 
 ## Neutral Scale (Framer S1 numbering)

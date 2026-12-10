@@ -1,5 +1,7 @@
 # Interaction
 
+> **Owner confirmed, 10 Dec 2026:** `--hover-link` and `--selection-brand` are `#DFDFDF` (`--neutral-2`); `::selection` uses `--selection-brand` site-wide.
+
 Hover, focus, selection, and cursor presets. Source of truth: `src/styles/global.css` `:root`.
 
 ## Hover Presets

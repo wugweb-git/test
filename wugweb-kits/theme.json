@@ -186,6 +186,128 @@
           "slug": "aqua",
           "color": "#09E2C0",
           "name": "Aqua"
+        },
+        {
+          "slug": "svc-strategy",
+          "color": "#FA4108",
+          "name": "Strategy"
+        },
+        {
+          "slug": "svc-strategy-dark",
+          "color": "#A22A05",
+          "name": "Strategy dark"
+        },
+        {
+          "slug": "svc-strategy-light",
+          "color": "#FF8F66",
+          "name": "Strategy light"
+        },
+        {
+          "slug": "svc-brand",
+          "color": "#E6309F",
+          "name": "Brand"
+        },
+        {
+          "slug": "svc-brand-dark",
+          "color": "#951F67",
+          "name": "Brand dark"
+        },
+        {
+          "slug": "svc-brand-light",
+          "color": "#F17CC3",
+          "name": "Brand light"
+        },
+        {
+          "slug": "svc-experience",
+          "color": "#09E2C0",
+          "name": "Experience"
+        },
+        {
+          "slug": "svc-experience-dark",
+          "color": "#05927C",
+          "name": "Experience dark"
+        },
+        {
+          "slug": "svc-experience-light",
+          "color": "#6EF0DC",
+          "name": "Experience light"
+        },
+        {
+          "slug": "svc-engineering",
+          "color": "#2167E9",
+          "name": "Engineering"
+        },
+        {
+          "slug": "svc-engineering-dark",
+          "color": "#143F8F",
+          "name": "Engineering dark"
+        },
+        {
+          "slug": "svc-engineering-light",
+          "color": "#7FA8F3",
+          "name": "Engineering light"
+        },
+        {
+          "slug": "svc-growth",
+          "color": "#3ED219",
+          "name": "Growth"
+        },
+        {
+          "slug": "svc-growth-dark",
+          "color": "#21870F",
+          "name": "Growth dark"
+        },
+        {
+          "slug": "svc-growth-light",
+          "color": "#9BE97F",
+          "name": "Growth light"
+        },
+        {
+          "slug": "svc-operations",
+          "color": "#7A4DFF",
+          "name": "Operations"
+        },
+        {
+          "slug": "svc-operations-dark",
+          "color": "#4F32A5",
+          "name": "Operations dark"
+        },
+        {
+          "slug": "svc-operations-light",
+          "color": "#B49CFF",
+          "name": "Operations light"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "brand",
+          "gradient": "linear-gradient(135deg, #FFBE1A, #E54F30)",
+          "name": "Brand"
+        },
+        {
+          "slug": "strategy",
+          "gradient": "linear-gradient(135deg, #FA4108, #FF8F66)",
+          "name": "Strategy"
+        },
+        {
+          "slug": "experience",
+          "gradient": "linear-gradient(135deg, #09E2C0, #6EF0DC)",
+          "name": "Experience"
+        },
+        {
+          "slug": "engineering",
+          "gradient": "linear-gradient(135deg, #2167E9, #7FA8F3)",
+          "name": "Engineering"
+        },
+        {
+          "slug": "growth",
+          "gradient": "linear-gradient(135deg, #3ED219, #9BE97F)",
+          "name": "Growth"
+        },
+        {
+          "slug": "operations",
+          "gradient": "linear-gradient(135deg, #7A4DFF, #B49CFF)",
+          "name": "Operations"
         }
       ],
       "defaultPalette": false,

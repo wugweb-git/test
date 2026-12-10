@@ -1,5 +1,7 @@
 # Spacing
 
+> **Owner confirmed, 10 Dec 2026:** the `--s-0` to `--s-12` names exist alongside `--p-*` and `--gap-*`.
+
 Source of truth: `src/styles/global.css` `:root`. Never hardcode spacing.
 
 ## Numeric Ramp (`--s-*` / `--p-*` / `--gap-*`)
