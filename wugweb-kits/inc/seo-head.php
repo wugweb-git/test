@@ -24,7 +24,7 @@ add_action('wp_head', function () {
     if (is_page('work') || is_page('our-work') || is_post_type_archive('case_study') || untrailingslashit((string) wp_parse_url((string) ($_SERVER['REQUEST_URI'] ?? ''), PHP_URL_PATH)) === '/work') { $desc = 'Case studies from Wugweb: UX, design, martech, AI, and web projects for ambitious teams.'; }
     $desc = trim(preg_replace('/\s+/', ' ', (string) $desc));
     if ($desc !== '') echo '<meta name="description" content="' . esc_attr($desc) . '">' . "\n";
-    echo '<meta property="og:type" content="' . (is_front_page() ? 'website' : 'article') . '">' . "\n";
+    echo '<meta property="og:type" content="' . (is_singular('post') ? 'article' : 'website') . '">' . "\n";
     echo '<meta property="og:site_name" content="Wugweb">' . "\n";
     echo '<meta property="og:title" content="' . esc_attr($title) . '">' . "\n";
     if ($desc !== '') echo '<meta property="og:description" content="' . esc_attr($desc) . '">' . "\n";

@@ -57,6 +57,43 @@ if (!function_exists('wugweb_remote_img_dimensions')) {
   }
 }
 
+/**
+ * Sizes of Media Library files addressed by URL (the CDN copy of wp-content/uploads/...). An image a block prints by
+ * URL, not by attachment ID, gets no width or height from core; the attachment's metadata has them. A resized copy
+ * (name-300x200.webp) takes the size from its name.
+ */
+if (!function_exists('wugweb_upload_img_dimensions')) {
+  function wugweb_upload_img_dimensions($src) {
+    static $cache = array();
+    $path = (string) wp_parse_url($src, PHP_URL_PATH);
+    $at = strpos($path, '/wp-content/uploads/');
+    if ($at === false) { return null; }
+    $rel = rawurldecode(substr($path, $at + strlen('/wp-content/uploads/')));
+    if (array_key_exists($rel, $cache)) { return $cache[$rel]; }
+    $dims = null;
+    if (preg_match('~-(\d+)x(\d+)\.[a-z0-9]+$~i', $rel, $m)) {
+      $dims = array((int) $m[1], (int) $m[2]);
+    } else {
+      global $wpdb;
+      $id = (int) $wpdb->get_var($wpdb->prepare("SELECT post_id FROM {$wpdb->postmeta} WHERE meta_key = '_wp_attached_file' AND meta_value = %s LIMIT 1", $rel));
+      $meta = $id ? wp_get_attachment_metadata($id) : null;
+      if (is_array($meta) && !empty($meta['width']) && !empty($meta['height'])) { $dims = array((int) $meta['width'], (int) $meta['height']); }
+    }
+    $cache[$rel] = $dims;
+    return $dims;
+  }
+}
+
+/** Width and height of any image the site prints: theme file, Media Library file, or a measured CDN file. */
+if (!function_exists('wugweb_img_dimensions')) {
+  function wugweb_img_dimensions($src) {
+    $d = wugweb_theme_file_dimensions($src);
+    if (!$d) { $d = wugweb_upload_img_dimensions($src); }
+    if (!$d) { $d = wugweb_remote_img_dimensions($src); }
+    return $d;
+  }
+}
+
 /** Every block: add the file's real width and height to an img that has neither. Saved markup is untouched. */
 add_filter('render_block', function ($html) {
   if (strpos((string) $html, '<img') === false || !class_exists('WP_HTML_Tag_Processor')) { return $html; }
@@ -65,8 +102,7 @@ add_filter('render_block', function ($html) {
   while ($p->next_tag('img')) {
     if ($p->get_attribute('width') || $p->get_attribute('height')) { continue; }
     $src = (string) $p->get_attribute('src');
-    $dims = wugweb_theme_file_dimensions($src);
-    if (!$dims) { $dims = wugweb_remote_img_dimensions($src); }
+    $dims = wugweb_img_dimensions($src);
     if (!$dims) { continue; }
     $p->set_attribute('width', (string) $dims[0]);
     $p->set_attribute('height', (string) $dims[1]);

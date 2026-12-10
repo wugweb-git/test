@@ -84,6 +84,17 @@ add_action('wp_head', function () {
         if (!preg_match('#<meta[^>]+name=["\']twitter:image["\']#i', $h)) { $add .= '<meta name="twitter:image" content="' . esc_url($img) . '" />' . "\n"; }
         if (!preg_match('#<meta[^>]+name=["\']twitter:card["\']#i', $h)) { $add .= '<meta name="twitter:card" content="summary_large_image" />' . "\n"; }
         $h .= $add;
+        // Share image size (owner checklist, 11 Dec 2026): og:image:width and og:image:height where missing.
+        if (!preg_match('#<meta[^>]+property=["\']og:image:width["\']#i', $h) && preg_match('#<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)#i', $h, $oi)
+            && function_exists('wugweb_img_dimensions') && ($od = wugweb_img_dimensions(html_entity_decode($oi[1])))) {
+            $h = preg_replace('#(<meta[^>]+property=["\']og:image["\'][^>]*>\R?)#i', '$1<meta property="og:image:width" content="' . (int) $od[0] . '" />' . "\n" . '<meta property="og:image:height" content="' . (int) $od[1] . '" />' . "\n", $h, 1);
+        }
+        // og:locale en_IN (owner, 11 Dec 2026: Indian audience, copy stays British English).
+        $h = preg_replace('#(<meta[^>]+property=["\']og:locale["\'][^>]+content=["\'])[^"\']*#i', '$1en_IN', $h);
+        // og:type: article for blog posts only, website for everything else.
+        $h = preg_replace('#(<meta[^>]+property=["\']og:type["\'][^>]+content=["\'])[^"\']*#i', '$1' . (is_singular('post') ? 'article' : 'website'), $h);
+        // "Written by" and "Time to read" X labels belong to posts only.
+        if (!is_singular('post')) { $h = preg_replace('#<meta[^>]+name=["\']twitter:(?:label|data)[12]["\'][^>]*>\R?#i', '', $h); }
         // X (Twitter) gets the same alt text as the share image: copy og:image:alt to twitter:image:alt where missing.
         if (preg_match('#<meta[^>]+name=["\']twitter:image["\']#i', $h) && !preg_match('#<meta[^>]+name=["\']twitter:image:alt["\']#i', $h)
             && preg_match('#<meta[^>]+property=["\']og:image:alt["\'][^>]+content=["\']([^"\']*)["\']#i', $h, $ia) && $ia[1] !== '') {
@@ -454,3 +465,18 @@ add_action('wp_head', function () {
 
 /** The Notion columns that hold SEO values are copied into Rank Math's fields by RankWeb's import-columns module; this only names the prefixes. */
 add_filter('rankweb_import_prefixes', function ($p) { return array_merge((array) $p, array('wugweb_', 'wugweb_cs_', 'wugweb_page_')); });
+
+// Home has no breadcrumb (owner, 11 Dec 2026): it was "Wugweb > Home", two crumbs for one page. Runs after every other pass.
+add_filter('rank_math/json_ld', function ($data) {
+    if (is_admin() || !is_array($data) || !is_front_page()) return $data;
+    foreach ($data as $k => $n) {
+        if (!is_array($n)) continue;
+        if (in_array('BreadcrumbList', (array) ($n['@type'] ?? array()), true)) { unset($data[$k]); continue; }
+        unset($data[$k]['breadcrumb']);
+    }
+    return $data;
+}, 2000);
+
+// Page language: British English (owner, 11 Dec 2026), whatever the admin locale.
+add_filter('language_attributes', function ($out) { return preg_replace('/lang="en-[A-Z]{2}"/', 'lang="en-GB"', (string) $out); }, 20);
+
