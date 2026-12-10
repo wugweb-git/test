@@ -40,7 +40,9 @@
       var critical = 2 * Math.sqrt(k);
       var c = critical * (1 - Math.min(0.97, Math.max(0, Number(fig.dataset.pmOscillation != null ? fig.dataset.pmOscillation : 0.78))) * 0.9);
 
-      if (edgeEls.length > 0 && sensitivity > 0) {
+      var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      /* Reduced motion: no spring and no scroll walk; hover and keyboard focus still work (process-map.md section 12, item 6). */
+      if (edgeEls.length > 0 && sensitivity > 0 && !reduced) {
         var svg = fig.querySelector('svg');
         var springs = edgeEls.map(function (el) {
           var g = function (n) { return Number(el.dataset[n]); };
@@ -86,7 +88,7 @@
         });
       }
 
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      if (reduced) return;
       if (!window.gsap || !window.ScrollTrigger) return;
       window.gsap.registerPlugin(window.ScrollTrigger);
       var st = window.ScrollTrigger.create({

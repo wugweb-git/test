@@ -16,6 +16,8 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 - Latest articles and the closing CTA sit outside <main> on the homepage (layout-shell.md: named main, landmarks). Not changed.
 - Industries card: Travel & Hospitality reads "Hotels & Restaurants · Tourism"; sector-showcase.md has "Tourism · Hotels & Restaurants". Industries have no order field, so cards list them A to Z.
 
+- **Process map: owner decision needed.** `process-map.md` caps each phase at 3 labelled steps and enables the map on Experience only, because more steps collide. On the site the map runs on Strategy, Experience, Engineering, Growth and Operations, and every pillar has 3 to 7 steps per phase (Experience 5,4,5,4,4), so steps past the third show as unlabelled dots on wide screens. Below 1024 the site shows a vertical list of every step instead of the doc's scroll-inside map. Options: (a) owner trims each pillar's steps to 3 per phase; (b) map on Experience only after trimming, other pillars get another layout; (c) keep as is and record an owner decision. No eyebrow or lede copy exists in the data, so none was added. Line colour stays grey (owner: yellow only on the three CTAs).
+
 ## 11 Dec 2026: media on cdn.wugweb.com for good (done on test, checked)
 
 - Database: every r2.dev address replaced with cdn.wugweb.com (2,850 replacements: 177 in post content, 1,753 attachment addresses, 645 post meta, 41 options, 230 term meta, 4 Rank Math links). 0 left. Backup `~/wugweb-test-backups/db-before-cdn-replace-20261211.sql.gz` (mysqldump; `wp db export` writes nothing on this host).
