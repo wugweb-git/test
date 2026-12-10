@@ -378,6 +378,7 @@ Notes that are easy to get wrong:
   gets no vertical padding so the two never stack. It uses `!important`
   narrowly, because per-section rules compile to scoped selectors that would
   otherwise outrank it.
+- **Owner decision, 11 Dec 2026:** on About and Services the gap between the hero and the counters row stays tighter than the rhythm (as set on 8 Dec). The outer edges of that pair still follow 48 / 70 / 96.
 - **Exempt: `.global-final-cta` only.** It is a rounded card inside its own
   band, not a page section.
 - **Grid gaps never borrow a section token.** Four did (`work/[slug]`,

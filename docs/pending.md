@@ -12,7 +12,7 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
 - Content panel "Picked items" (544fdb4) not checked in the editor: the host was overloaded (load about 41) and the editor never finished loading. The served panel script parses and has the option. To check: open Home in the editor, select the portfolio section, confirm Show = Picked items lists the six case studies in order, add and remove one, then put it back; do the same on a blog, industries and clients section.
 - Two-tone title (this turn): check in the editor that Heading, Post Title and Query Title offer the Two-tone style and that the Grey text toolbar button greys the selected words.
-- About and Services: hero to counters gap kept tighter (owner, 8 Dec) while the outer edges follow 48 / 70 / 96 (owner, 11 Dec). Owner to say if the gap should be the full rhythm instead.
+- About and Services: hero to counters gap stays tighter (owner, 11 Dec: no to the full rhythm). Recorded in layout-shell.md.
 - Landmarks (layout-shell.md): the global sections (Industries and Recent thoughts) now sit inside `<main>` on all 24 templates; sizes and spacing measured the same before and after. The closing yellow CTA panel stays in the footer part (owner: footer CTA panel). The post sticky bar stays outside `<main>`.
 - Marquees: the 15 second loop cap is in the kits skill, not in the owner docs, so the 28 s and 60 s loops are unchanged. Both marquees now have a Pause control (the chip strip got one on 11 Dec).
 - Stray `parts/._header.html` (macOS copy file) on the server shows in the editor as a template part. Not in the repo. Waiting for the owner's yes to delete it (after a backup).
