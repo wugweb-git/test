@@ -574,7 +574,7 @@
         "maxColumns": "3"
       },
       "card": {
-        "lift": "-3px",
+        "lift": "-4px",
         "zoom": "1.05",
         "press": "0.98",
         "duration": "0.35s",

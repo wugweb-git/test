@@ -1,5 +1,7 @@
 # Wugweb Kits — Motion & Animation System
 
+> **Owner decision, 10 Dec 2026:** entrances reverse when the element scrolls out (play, reverse on leave, replay on re-entry), not once.
+
 > Single source of truth for motion, animations, scroll triggers, dynamic theme transitions, and micro-interactions across Wugweb.
 
 ---

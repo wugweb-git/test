@@ -1,5 +1,7 @@
 # Layout shell — page · section · content
 
+> **Owner decision, 10 Dec 2026:** the skip link is back (owner confirmed `--layer-skip-link` 9999 on 10 Dec 2026, superseding the 25 Nov removal).
+
 **Authoritative spec**, supplied 2026-10-03 from the Framer source that built
 wugweb.com. This is the skeleton every page is built on. Code that disagrees
 with this file is wrong, not the file.

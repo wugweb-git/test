@@ -34,3 +34,11 @@ The Wugweb design system. **Single source of truth for design documentation, com
 5. **Pillar colours** (owner ruling 2026-11-17, all six stand): Strategy `#FA4108`, Brand `#E6309F`, Experience `#09E2C0`, Engineering `#2167E9`, Growth `#3ED219`, Operations `#7A4DFF` (`--svc-*`). Accent primary is grey (`--neutral-2`); yellow only on the one conversion action and the footer banner.
 6. **Animations go through GSAP** (`src/lib/scroll-animations.ts`) — `[data-reveal]` / `[data-scroll]` / `data-reveal-delay`. No `motion` library imports.
 7. **Mobile-first** — design and build for mobile viewports, enhance up.
+
+## Priority rule (owner, 10 Dec 2026)
+
+1. What the owner said wins.
+2. Then what these docs say.
+3. The site comes last: where it differs, the site is fixed, never the doc.
+
+Owner decisions are written into the doc they change as "Owner decision, <date>".

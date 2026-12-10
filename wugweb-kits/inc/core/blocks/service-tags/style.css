@@ -116,14 +116,14 @@
     /* Was --fluid-h1, whose 32px floor is a reading size the pill cannot
        hold on a phone — that, plus overflow-wrap, is what split ”experience”
        across two lines. The graphic tier sizes to the field instead. */
-    font-size: var(--type-graphic-s);
+    font-size: var(--fluid-h1); /* service-tag-field.md: 32 / 40 / 48 */
     font-weight: var(--font-weight-bold);
     text-transform: lowercase;
     white-space: nowrap;
     line-height: var(--core-line-height-none);
     letter-spacing: -0.02em;
     /* Slightly held back from full ink so the pastel reads through. */
-    color: var(--neutral-9);
+    color: color-mix(in srgb, var(--neutral-9) 82%, transparent); /* 82% ink, service-tag-field.md */
   }
 
   .tag-body,
@@ -167,7 +167,7 @@
     margin: 0;
     font-size: var(--fluid-body-md);
     line-height: var(--core-line-height-normal);
-    color: var(--neutral-9);
+    color: color-mix(in srgb, var(--neutral-9) 82%, transparent); /* 82% ink, service-tag-field.md */
   }
   .tag-link {
     display: inline-flex;

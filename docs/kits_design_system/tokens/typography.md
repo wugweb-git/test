@@ -1,5 +1,7 @@
 # Typography
 
+> **Owner decision, 10 Dec 2026:** H2 is weight 600 (the owner table below); line 27 "H1/H2 700" reads H1 and Display only.
+
 > **Owner confirmed, 10 Dec 2026:** the display role is weight 800 (`--font-weight-extrabold`).
 
 > **Owner decision, 9 Dec 2026:** type uses whole-pixel steps per breakpoint (below), not the fluid `clamp()` scale of the 19 Nov doc.

@@ -1,5 +1,7 @@
 # Radius
 
+> **Owner decision, 10 Dec 2026:** chips, tags and pills use 4 to 8px (`--radius-xs` / `--radius-sm`), not `--radius-full`. The maximum radius is 24px: `--r-8` / `--radius-3xl` (32px) is retired and resolves to 24px.
+
 Source of truth: `src/styles/global.css` `:root`. Never hardcode border radius.
 
 ## Radius Scale

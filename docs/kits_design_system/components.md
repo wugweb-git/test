@@ -1,5 +1,7 @@
 # Wugweb Kits — Component Library Specification
 
+> **Owner decision, 10 Dec 2026:** `.btn-solid` and `--accent` are grey (`--neutral-2`) per the owner ruling of 17 Nov 2026 (colors.md); yellow rests only on the hero CTA, the nav CTA and the footer CTA panel. Input focus is yellow.
+
 > Complete reference map for all components (`src/components/`, `src/pages/`, and `src/layouts/`). Each component lists its markup structure, consumed design-system tokens, props, state, and accessibility requirements.
 
 ---
