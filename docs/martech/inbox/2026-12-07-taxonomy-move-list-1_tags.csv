@@ -1,0 +1,158 @@
+tag,tag_id,posts_using,proposed_action,also_exists_in
+Accessibility,18,4,MOVE to service_group,service_group
+Admin Backend,473,0,KEEP as tag,
+Agile,28,1,KEEP as tag,
+AI,31,19,"REPLACE with the category (post gets it if missing), then delete tag (same name as category ""AI"")",
+Analytics,61,1,KEEP as tag,
+APIs,70,1,KEEP as tag,
+AR,55,1,KEEP as tag,
+Audio,547,0,KEEP as tag,
+Automation,532,0,KEEP as tag,
+B2B Commerce,68,1,KEEP as tag,
+Backend,36,2,KEEP as tag,
+Beauty,540,0,KEEP as tag,
+BFSI,469,0,MOVE to sector,sector
+Branding,23,2,MOVE to discipline,discipline
+Business Goals,43,6,KEEP as tag,
+Career,11,9,"REPLACE with the category (post gets it if missing), then delete tag (same name as category ""Career"")",
+ChatGPT,64,1,KEEP as tag,
+Collaboration,26,11,KEEP as tag,
+Competency Mapping,484,0,KEEP as tag,
+Component Library,485,0,KEEP as tag,
+Conference Branding,512,0,KEEP as tag,
+Conglomerate,497,0,KEEP as tag,
+Content Strategy,507,0,MOVE to discipline,discipline
+Conversational Design,49,1,KEEP as tag,
+Corporate Careers,527,0,KEEP as tag,
+Corporate Gifting,528,0,MOVE to industry,industry
+Corporate Identity,457,0,KEEP as tag,
+Corporate Real Estate,498,0,KEEP as tag,
+Credit Score,521,0,KEEP as tag,
+Customer Insights,496,0,KEEP as tag,
+CX,45,4,MOVE to discipline,discipline
+Data Centralization,539,0,KEEP as tag,
+Data Literacy,529,0,KEEP as tag,
+Data Visualization,44,2,MOVE to discipline,discipline
+Database,35,2,KEEP as tag,
+Design,7,12,"REPLACE with the category (post gets it if missing), then delete tag (same name as category ""Design"")",
+Design Ops,46,6,KEEP as tag,
+Design Systems,32,6,MOVE to service_group,service_group
+Design Teams,41,5,KEEP as tag,
+Discovery,481,0,KEEP as tag,
+E-commerce,66,2,KEEP as tag,
+Earned Wage Access,530,0,KEEP as tag,
+EdTech,458,0,MOVE to industry,industry
+Employee Experience,471,0,KEEP as tag,
+Energy,526,0,KEEP as tag,
+Engagement,509,0,KEEP as tag,
+Enterprise,499,0,KEEP as tag,
+Enterprise UX,510,0,KEEP as tag,
+Environmental Services,552,0,KEEP as tag,
+EV,543,0,KEEP as tag,
+Events,544,0,MOVE to industry,industry
+Figma,14,5,MOVE to tool,tool; platform
+Financial Inclusion,541,0,KEEP as tag,
+Fintech,455,0,MOVE to sector,sector
+Fintech Integration,545,0,KEEP as tag,
+Fintech Utility,514,0,KEEP as tag,
+Fleet,470,0,KEEP as tag,
+Framer,13,1,MOVE to tool,tool; platform
+Framer Motion,477,0,KEEP as tag,
+Future of Design,27,7,KEEP as tag,
+Gamification,511,0,KEEP as tag,
+Gig Economy,478,0,KEEP as tag,
+Global Recruitment,546,0,KEEP as tag,
+Google Analytics,56,1,MOVE to tool,tool
+GovTech,515,0,KEEP as tag,
+Growth,25,3,"REPLACE with the category (post gets it if missing), then delete tag (same name as category ""Growth"")",
+Healthcare,456,0,MOVE to sector,sector
+HealthTech,460,0,KEEP as tag,
+High-Architecture Content,551,0,KEEP as tag,
+Hospitality,466,0,KEEP as tag,
+Hospitality SaaS,488,0,KEEP as tag,
+HRMS,534,0,KEEP as tag,
+HRTech,504,0,MOVE to industry,industry
+Immersive UX,468,0,KEEP as tag,
+Inclusive Design,19,3,KEEP as tag,
+Industrial Tech,502,0,KEEP as tag,
+Innovation,62,1,KEEP as tag,
+Interactive Job Posts,482,0,KEEP as tag,
+Interactive Marketing,467,0,KEEP as tag,
+IoT,494,0,KEEP as tag,
+Lead Generation,525,0,KEEP as tag,
+Lead Management,463,0,KEEP as tag,
+Logistics,57,1,MOVE to industry,industry
+Low-Code,516,0,KEEP as tag,
+Loyalty,536,0,KEEP as tag,
+Loyalty Dashboard,503,0,KEEP as tag,
+Luxury,480,0,KEEP as tag,
+Luxury Interiors,533,0,KEEP as tag,
+Luxury Retail,506,0,KEEP as tag,
+Manufacturing,475,0,MOVE to industry,industry
+Marketing,21,7,KEEP as tag,
+MarTech,487,0,"REPLACE with the category (post gets it if missing), then delete tag (same name as category ""Martech"")",industry
+Material Design,15,2,KEEP as tag,
+Merchant Network,464,0,KEEP as tag,
+Micro-Services,505,0,KEEP as tag,
+Mobile App,58,2,KEEP as tag,
+NeoBanking,548,0,MOVE to industry,industry
+Omnichannel,483,0,KEEP as tag,
+Onboarding,34,1,KEEP as tag,
+Operations,490,0,"REPLACE with the category (post gets it if missing), then delete tag (same name as category ""Operations"")",
+OTT,538,0,KEEP as tag,
+OutSystems,508,0,MOVE to tool,tool
+Personalization,476,0,KEEP as tag,
+Pharmacy,501,0,MOVE to industry,industry
+Portfolio,39,2,KEEP as tag,
+Product,40,7,"REPLACE with the category (post gets it if missing), then delete tag (same name as category ""Product"")",
+Product Design,8,26,MOVE to discipline,discipline
+Product Strategy,47,11,MOVE to discipline,discipline
+Psychology,59,1,KEEP as tag,
+Public Transit,489,0,KEEP as tag,
+PWA,492,0,KEEP as tag,
+Real Estate,486,0,MOVE to industry,industry
+Remote Work,51,1,KEEP as tag,
+Renewable Energy,523,0,MOVE to industry,industry
+Research,33,14,KEEP as tag,
+Restaurants,60,1,KEEP as tag,
+Retail,513,0,KEEP as tag,
+Retail Tech,520,0,KEEP as tag,
+Rewards,518,0,KEEP as tag,
+SaaS,48,1,MOVE to industry,industry
+Sales Tech,524,0,KEEP as tag,
+Savings Account,542,0,KEEP as tag,
+Sensei,472,0,KEEP as tag,
+SEO,65,2,KEEP as tag,
+Sitemaps,69,1,KEEP as tag,
+SkillsCode,537,0,KEEP as tag,
+Smart City,517,0,KEEP as tag,
+Smart Home,519,0,KEEP as tag,
+SME Ecosystem,459,0,KEEP as tag,
+Social Commerce,491,0,KEEP as tag,
+Social Impact,549,0,KEEP as tag,
+Startup,37,4,KEEP as tag,
+Strategy,22,11,"REPLACE with the category (post gets it if missing), then delete tag (same name as category ""Strategy"")",discipline
+Super App,500,0,KEEP as tag,
+Surveillance,474,0,KEEP as tag,
+Sustainability,52,1,KEEP as tag,
+Sustainable Brand,461,0,KEEP as tag,
+Talent Branding,479,0,KEEP as tag,
+Team Workflow,29,5,KEEP as tag,
+Trust,50,1,KEEP as tag,
+Trust Design,465,0,KEEP as tag,
+Typography,17,2,KEEP as tag,
+UAE,67,1,MOVE to country,country
+UI,16,4,KEEP as tag,
+UI Design,9,14,MOVE to discipline,discipline
+UI Kit,531,0,KEEP as tag,
+UX,10,54,KEEP as tag,
+UX Writing,71,1,KEEP as tag,
+Veganism,535,0,KEEP as tag,
+Video Commerce,54,1,KEEP as tag,
+Viral Mechanics,462,0,KEEP as tag,
+Visual Identity,495,0,MOVE to discipline,discipline
+Web Design,53,3,KEEP as tag,
+Web3 Branding,522,0,KEEP as tag,
+WooCommerce,493,0,MOVE to tool,tool
+Youth Culture,550,0,KEEP as tag,
+Zero-UI,63,1,KEEP as tag,

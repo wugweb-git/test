@@ -1,0 +1,2882 @@
+[
+ {
+  "pid": 3367,
+  "pos": 1,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017568.png",
+  "cur": "Member 1: portal home with assistance and subsidy programmes",
+  "alt": "Member 1 | A phone screen of the portal home, with a smiling woman in a hard hat and vest and the heading Welcome to U Care Portal.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 2,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017561.png",
+  "cur": "Member 4: application start with Retrieve MyInfo and five sections",
+  "alt": "Member 4 | A phone screen of the Hardship Grant start page, with a red Retrieve Myinfo button and a list of sections from Personal Details to Bank Detail.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017564.png",
+  "cur": "Member 6: application submitted, with a link to track it",
+  "alt": "Member 6 | A phone screen confirming that an application has been submitted, with a Track my application button.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017569.png",
+  "cur": "Member 7: application status card showing In Process",
+  "alt": "Member 7 | A phone screen showing a LIFT-UP Pathfinder Sponsorship Fund card with the status In Process.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/solution-image-1-s3p2.jpg",
+  "cur": "Mockup: Hardship Grant application on a tablet",
+  "alt": "Mockup | A tablet mock-up showing the Hardship Grant page with a Retrieve Myinfo button and a list of sections.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017551.png",
+  "cur": "States: prefill failed, with the option to try again or enter details by hand",
+  "alt": "States | A phone-sized error message reading Oops! We spotted some issues, with Try again and manual entry buttons.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017548.png",
+  "cur": "States: application cannot be accepted, with the hotline number and hours",
+  "alt": "States | A message that an application cannot be accepted, with a hotline call button and opening hours.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017607.png",
+  "cur": "Dashboard 1: current applications",
+  "alt": "Dashboard 1 | A desktop dashboard with a Current Applications card for the U Care Hardship Grant, showing status Applied.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017610.png",
+  "cur": "Dashboard 7: donation type and amount",
+  "alt": "Dashboard 7 | A donation page with Individual and Corporate options and preset amounts of $20, $50, $100 and Other.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/challenges-image-9uky.jpg",
+  "cur": "Mockup: event request confirmation on a laptop",
+  "alt": "Mockup | A laptop mock-up of a Family Fun Fiesta confirmation page, with two admission tickets and an attendee table.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/APM02_Programme_Create.png",
+  "cur": "Back office 1: choose a template or start from scratch",
+  "alt": "Back office 1 | A programme management screen with a dialogue asking the user to select a template type, offering Use From Scratch or an existing template.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017619.png",
+  "cur": "Back office 5: workflow stages for a programme",
+  "alt": "Back office 5 | A phone screen listing the workflow stages of an EV1 programme, each with Edit and Remove buttons, and a Click to Proceed button.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017620.png",
+  "cur": "Back office 6: step 4 eligibility check rules",
+  "alt": "Back office 6 | A phone screen headed Step 4: Eligibility Check Rules, with a rule group containing When and And conditions.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017613.png",
+  "cur": "Cases 3: audit history from Applied to Awarded",
+  "alt": "Cases 3 | A phone screen showing an Audit History timeline, running from Applied through evaluation and approval stages to Awarded.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 15,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/styles-image-1-vocm.png",
+  "cur": "Styles image 1",
+  "alt": "Styles image 1 | Colour swatches in white, light greys, beige, orange and red, each with its hex code.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 16,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/styles-image-2-0a6g.png",
+  "cur": "Styles image 2",
+  "alt": "Styles image 2 | A dark image of a globe linked to lock icons, with the font name Open Sans and three weight options.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 19,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017570.png",
+  "cur": "Member 2: Hardship Grant page with period, processing time, documents and quantum",
+  "alt": "Member 2 | A phone screen of the Hardship Grant page with a photo of children, above a card listing the application period, processing time, documents and quantum.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 20,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017565.png",
+  "cur": "Member 3: LIFT-UP Pathfinder page on the same programme template",
+  "alt": "Member 3 | A phone screen of the LIFT-UP Pathfinder page, with a summary, a details card and a red Apply Now button.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 21,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017567.png",
+  "cur": "Member 5: primary applicant and secondary applicant details",
+  "alt": "Member 5 | A phone screen with Member Info, Member Contact Info and Application Applying For sections, with the fields filled in.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 22,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017566.png",
+  "cur": "Member 8: award detail with eligible and approved awards",
+  "alt": "Member 8 | A phone screen headed Award Detail, with two award cards showing an amount, a status and an Apply Course button.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 23,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017549.png",
+  "cur": "States: not a member yet, with a route to membership",
+  "alt": "States | A membership promotion card with a red cushion product image, headed You may wish to apply for membership, and a Become a member now button.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 24,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017550.png",
+  "cur": "States: declaration and consent before Submit Application",
+  "alt": "States | A declaration panel with a scrollable terms text and a checkbox to confirm the information, above a red Submit Application button.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 25,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017608.png",
+  "cur": "Dashboard 2: assistance programmes",
+  "alt": "Dashboard 2 | A desktop dashboard on the Assistance Programmes tab, with a search box and three photo cards for programmes.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 26,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017604.png",
+  "cur": "Dashboard 3: Hardship Grant application form",
+  "alt": "Dashboard 3 | A desktop page for the U Care Hardship Grant, with a red Retrieve Myinfo button above a list of sections.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 27,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017611.png",
+  "cur": "Dashboard 4: eligibility explained before applying",
+  "alt": "Dashboard 4 | A desktop page with a photo of an older man holding a phone, explaining the pre-fill option, with Yes, Pre-Fill my form and manual entry buttons.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 28,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017605.png",
+  "cur": "Dashboard 5: event history",
+  "alt": "Dashboard 5 | A desktop Event History page with a table of events showing name, date applied, status and guests.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 29,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017606.png",
+  "cur": "Dashboard 6: Family Fun Fiesta request submitted",
+  "alt": "Dashboard 6 | A desktop confirmation page for the Family Fun Fiesta, with two admission tickets and a table of attendees.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 30,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017612.png",
+  "cur": "Dashboard 8: thank you after a donation",
+  "alt": "Dashboard 8 | A desktop thank-you page with a photo of hands stacked together, a donation table and Print and Email buttons.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 31,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017609.png",
+  "cur": "Dashboard 9: donation history",
+  "alt": "Dashboard 9 | A desktop Donation History page with a table of donation type, mode, frequency, date, status and amount, and download receipt links.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 32,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/APM04_Programs%20%E2%80%93%20Details%20Filled.png",
+  "cur": "Back office 2: step 1 programme detail",
+  "alt": "Back office 2 | A desktop admin form for Step 1, Programme Detail, with a name field, status, date fields and a red Click to Proceed button.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 33,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017617.png",
+  "cur": "Back office 3: programme content sections",
+  "alt": "Back office 3 | A phone screen showing an open Description editor above collapsible sections, ending with a red Save Programme Detail button.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 34,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017618.png",
+  "cur": "Back office 4: step 2 field configuration",
+  "alt": "Back office 4 | A phone screen for Step 2, Field Config, with a Personal Detail editor and buttons for fields such as Full Name and Gender.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 35,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017621.png",
+  "cur": "Back office 7: step 6 review before publishing",
+  "alt": "Back office 7 | A phone screen for the Review step, showing a programme image above its name, status and dates.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 36,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017615.png",
+  "cur": "Cases 1: applications pending action, with search and filters",
+  "alt": "Cases 1 | A phone screen of the back office dashboard, with tabs for pending actions and a card listing a case number and application details.",
+  "note": ""
+ },
+ {
+  "pid": 3367,
+  "pos": 37,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/Group%2017614.png",
+  "cur": "Cases 2: income documents attached to a case",
+  "alt": "Cases 2 | A phone screen showing an expanded Income Detail section with income figures and three red Filename.pdf download buttons.",
+  "note": ""
+ },
+ {
+  "pid": 463,
+  "pos": 1,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/wp-content/uploads/2024/06/ml-site-home.png",
+  "cur": "MusicLinkd website homepage: the network behind the sound, with two phone screens",
+  "alt": "Solution | The MusicLinkd homepage with the headline The network behind the sound and two phone screens.",
+  "note": "placeholder label set to Solution (nearest routed keyword)"
+ },
+ {
+  "pid": 463,
+  "pos": 2,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/wp-content/uploads/2024/06/ml-discover.png",
+  "cur": "MusicLinkd Discover screen listing singers and studios with category icons, shown with sample data",
+  "alt": "Solution | A Discover screen with category tabs and cards for singers and studios.",
+  "note": "placeholder label set to Solution (nearest routed keyword)"
+ },
+ {
+  "pid": 463,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/wp-content/uploads/2024/06/ml-profile.png",
+  "cur": "MusicLinkd talent profile for a sample singer with services and Message and Connect buttons",
+  "alt": "Solution | A singer's profile with Connect and Message buttons and a professional summary.",
+  "note": "placeholder label set to Solution (nearest routed keyword)"
+ },
+ {
+  "pid": 463,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/wp-content/uploads/2024/06/ml-booking.png",
+  "cur": "MusicLinkd studio profile with services, prices and a Book button, shown with sample data",
+  "alt": "Solution | A studio profile with a list of services and prices, each with a Book button.",
+  "note": "placeholder label set to Solution (nearest routed keyword)"
+ },
+ {
+  "pid": 463,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/wp-content/uploads/2024/06/ml-marketplace.png",
+  "cur": "MusicLinkd marketplace screen with gear for sale and for rent, shown with sample data",
+  "alt": "Solution | A marketplace screen with items for sale and for rent, such as microphones and instruments.",
+  "note": "placeholder label set to Solution (nearest routed keyword)"
+ },
+ {
+  "pid": 463,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/wp-content/uploads/2024/06/ml-opportunities.png",
+  "cur": "MusicLinkd opportunities screen with search and tabs for projects to join, shown with sample data",
+  "alt": "Solution | An Opportunities screen with a search bar, tabs and a prompt to sign in.",
+  "note": "placeholder label set to Solution (nearest routed keyword)"
+ },
+ {
+  "pid": 467,
+  "pos": 1,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/wp-content/uploads/2024/06/tbg-hero-banner.webp",
+  "cur": "Three open black and kraft corporate gift boxes holding bottles, notebooks, coffee and a wrapped gift on dark stone",
+  "alt": "Solution | Two open dark gift boxes and a kraft box holding bottles, notebooks, a mug and a coffee bag, on a dark marble table.",
+  "note": "placeholder label set to Solution (nearest routed keyword)"
+ },
+ {
+  "pid": 467,
+  "pos": 2,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/wp-content/uploads/2024/06/tbg-site-home.png",
+  "cur": "TheBizGift homepage with the headline Gifts That Make Business Feel Personal over a dark hamper photograph",
+  "alt": "Solution | The TheBizGift homepage with the headline Gifts That Make Business Feel Personal over a dark hero image.",
+  "note": "placeholder label set to Solution (nearest routed keyword)"
+ },
+ {
+  "pid": 467,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/wp-content/uploads/2024/06/tbg-coffee-calm-hamper.webp",
+  "cur": "Open kraft gift box with two brass coffee filters, a candle jar and a Curated Coffee and Calm plate",
+  "alt": "Solution | A kraft box tied with a gold ribbon, and an open box showing a gold-lidded candle and a brewing guide.",
+  "note": "placeholder label set to Solution (nearest routed keyword)"
+ },
+ {
+  "pid": 470,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/styles-image-1-b3ag.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | A set of six greys from white to near black, each swatch labelled with its hex code.",
+  "note": ""
+ },
+ {
+  "pid": 470,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/styles-image-2-emn1.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | The words Inter Tight over a greyscale photo of a hand holding a bank card above a laptop keyboard, with the labels Regular and Bold.",
+  "note": ""
+ },
+ {
+  "pid": 470,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/challenges-image-ustx.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | Two phones lying on dark rock, the front one showing a total balance and a list of spending figures.",
+  "note": ""
+ },
+ {
+  "pid": 470,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/solution-image-1-oz35.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A hand holding a phone with four reward tiles, including Cashback Boost and Travel Miles.",
+  "note": ""
+ },
+ {
+  "pid": 470,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/solution-image-3-115q.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A phone leaning against a concrete block, showing a screen titled A Financial Health Builder with a Create Account button.",
+  "note": ""
+ },
+ {
+  "pid": 470,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/solution-image-2-qzay.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A phone standing on a tiled block, showing a recommendation with an estimated saving of 1000 a year.",
+  "note": ""
+ },
+ {
+  "pid": 470,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/filler-image-y6e3.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A hand holding a phone with a bills screen listing a gas bill and payment options.",
+  "note": ""
+ },
+ {
+  "pid": 470,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/filler-image-2-a4gb.jpg",
+  "cur": "Conclusion Image",
+  "alt": "Conclusion Image | Rows of black phones, with a central phone showing a card management screen.",
+  "note": ""
+ },
+ {
+  "pid": 470,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/design-philosophy-image-2-3a81.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A hand pushing over a row of wooden blocks on a printed chart, with a piggy bank at the side of the desk.",
+  "note": ""
+ },
+ {
+  "pid": 470,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/metcred/challenge-image-1-pbhm.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | A hand holding a phone with floating banking app screens in front of it.",
+  "note": ""
+ },
+ {
+  "pid": 471,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/styles-image-1-jybn.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | Six colour swatches, from white and greys to dark grey and burgundy, each labelled with its hex code.",
+  "note": ""
+ },
+ {
+  "pid": 471,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/styles-image-2-v9e5.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | The name Inter over a black and white photo of a banker handing a card to a customer, above three weight labels.",
+  "note": ""
+ },
+ {
+  "pid": 471,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/challenges-image-9j7q.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A laptop showing a page titled Benefits Tailored To Your Account Type, with account tiles in burgundy and white.",
+  "note": ""
+ },
+ {
+  "pid": 471,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/solution-image-1-7dex.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A phone held at an angle showing the headline Unlock Exclusive Banking Benefits over a burgundy background.",
+  "note": ""
+ },
+ {
+  "pid": 471,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/solution-image-3-3hm8.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A hand holding a phone that shows account type tiles and a burgundy account card.",
+  "note": ""
+ },
+ {
+  "pid": 471,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/solution-image-2-r03f.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | Two phones showing personalised banking offers, one with a photo of overwater huts at sunset.",
+  "note": ""
+ },
+ {
+  "pid": 471,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/filler-image-w848.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A phone showing a restaurant offer of 15% off the total bill, set among rows of black phones.",
+  "note": ""
+ },
+ {
+  "pid": 471,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/filler-image-2-67bo.jpg",
+  "cur": "Conclusion Image",
+  "alt": "Conclusion Image | A laptop showing a Burgundy activation page with savings figures, a benefits panel and a photo of two women in jewellery.",
+  "note": ""
+ },
+ {
+  "pid": 471,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/design-philosophy-image-2-2vd9.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | Hands point at paper sketches of app screens, with cards reading UI and Interaction Design.",
+  "note": ""
+ },
+ {
+  "pid": 471,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/design-philosophy-image-1-l13k.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | Two people review paper wireframes of phone screens, including a sign-in screen with username and password fields.",
+  "note": ""
+ },
+ {
+  "pid": 471,
+  "pos": 16,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/the-architecture-of-loyalty-designing-the-axis-bank-savings-account-platform/impact.webp",
+  "cur": "Gallery",
+  "alt": "Gallery | A laptop showing a Burgundy activation page with savings figures, a benefits panel and a photo of two women in jewellery.",
+  "note": ""
+ },
+ {
+  "pid": 472,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/demystifying-finance-crafting-the-ux-for-aditya-birla-capital-s-credit-score-tool/styles-image-1-4or8.png",
+  "cur": "Styles Image",
+  "alt": "Styles | Six colour swatches with hex codes, running from white to black and red.",
+  "note": "Diagram, no photo."
+ },
+ {
+  "pid": 472,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/demystifying-finance-crafting-the-ux-for-aditya-birla-capital-s-credit-score-tool/styles-image-2-upmv.png",
+  "cur": "Styles Image",
+  "alt": "Styles | Grey photo of a hand holding a bank card over a laptop keyboard, with the text \"PF Handbook Pro\" and the labels Regular and Bold.",
+  "note": "Graphic with on-screen text."
+ },
+ {
+  "pid": 472,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/demystifying-finance-crafting-the-ux-for-aditya-birla-capital-s-credit-score-tool/challenges-image-9iey.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges | A laptop on concrete steps showing a red and white credit score page with a green gauge.",
+  "note": "Product mockup."
+ },
+ {
+  "pid": 472,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/demystifying-finance-crafting-the-ux-for-aditya-birla-capital-s-credit-score-tool/solution-image-1-nu8a.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions | A phone leaning against a concrete block, showing a credit score page with a green gauge and a red download button.",
+  "note": "Product mockup."
+ },
+ {
+  "pid": 472,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/demystifying-finance-crafting-the-ux-for-aditya-birla-capital-s-credit-score-tool/solution-image-3-n915.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions | A laptop on a concrete block showing a row of article cards under the heading \"Read ABC of Money\".",
+  "note": "Product mockup, on-screen heading."
+ },
+ {
+  "pid": 472,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/demystifying-finance-crafting-the-ux-for-aditya-birla-capital-s-credit-score-tool/solution-image-2-ke5v.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions | A hand holding a phone that shows the heading \"Let's understand your credit score\" and two yellow question boxes.",
+  "note": "Product mockup, on-screen heading."
+ },
+ {
+  "pid": 472,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/demystifying-finance-crafting-the-ux-for-aditya-birla-capital-s-credit-score-tool/filler-image-poxk.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions | Four phone screens side by side, each showing a different page of a credit score tool.",
+  "note": "Product mockup, several screens."
+ },
+ {
+  "pid": 472,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/demystifying-finance-crafting-the-ux-for-aditya-birla-capital-s-credit-score-tool/filler-image-2-h6aw.jpg",
+  "cur": "Conclusion Image",
+  "alt": "Conclusion | A row of dark phones, one showing a list of article cards.",
+  "note": "Product mockup."
+ },
+ {
+  "pid": 474,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/styles-image-1-b8d5.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | Six colour swatches, from white and greys to dark grey and bright pink, each labelled with its hex code.",
+  "note": ""
+ },
+ {
+  "pid": 474,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/styles-image-2-mhab.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | The name Inter over a black and white photo of a person pointing at a tablet with smiley and tick icons, above three weight labels.",
+  "note": ""
+ },
+ {
+  "pid": 474,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/challenges-image-3aqk.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A phone held in a hand, showing an Uber gift card page with amount options and a payable total.",
+  "note": ""
+ },
+ {
+  "pid": 474,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/solution-image-1-0pg8.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A hand holding a phone that shows a SonyLIV subscription page with plan prices.",
+  "note": ""
+ },
+ {
+  "pid": 474,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/solution-image-3-hc3o.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A phone on a desk showing an active subscriptions screen, with a travel photo and streaming service tiles.",
+  "note": ""
+ },
+ {
+  "pid": 474,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/solution-image-2-lm0f.png",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A tablet held in two hands showing a homepage with popular categories and travel booking tiles.",
+  "note": ""
+ },
+ {
+  "pid": 474,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/filler-image-4jlc.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A tablet on a keyboard showing the SonyLIV subscription page, with plan prices and an amount payable.",
+  "note": ""
+ },
+ {
+  "pid": 474,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/filler-image-2-sxw7.jpg",
+  "cur": "Conclusion Image",
+  "alt": "Conclusion Image | A tablet on a stand showing a homepage with popular categories and travel booking tiles.",
+  "note": ""
+ },
+ {
+  "pid": 474,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/design-philosophy-image-1-bh4r.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A person types on a laptop, with a floating chatbot icon and speech bubbles.",
+  "note": ""
+ },
+ {
+  "pid": 474,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/challenge-image-1-ms9n.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | A hand places a wooden block to stop a row of falling dominoes, beside stacks of coins.",
+  "note": ""
+ },
+ {
+  "pid": 474,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/design-philosophy-image-gbfe.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | A laptop showing a grid of bank and card logos, beside the heading 1,000+ Partner Brands and Product Companies.",
+  "note": ""
+ },
+ {
+  "pid": 474,
+  "pos": 16,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/bankco/Scene-%235-%28Light%29.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A tablet held in two hands showing a Rewards and Commerce Platform homepage, with a smiling man holding a phone.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/challenges-image-br9l.png",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A tablet held in two hands on a teal background showing a Special Occasion Look page with photo cards for bridal and photoshoot makeup.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/challenge-image-1-duwn.jpg",
+  "cur": "Challenge Image 1",
+  "alt": "Challenge Image 1 | A black and white image of a suited arm reaching towards a glowing network of lines over a world map.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/solution-image-1-7i4z.jpg",
+  "cur": "Solution Image 1",
+  "alt": "Solution Image 1 | A phone held in a hand showing a Timeless and Elegant Collection page with a group of women in white dresses and a red button.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/solution-image-2-z7vg.jpg",
+  "cur": "Solution Image 2",
+  "alt": "Solution Image 2 | A tablet on a stand showing a Packages and Photography page with four photo cards.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/solution-image-3-i2m5.jpg",
+  "cur": "Solution Image 3",
+  "alt": "Solution Image 3 | A white business card on a dark glittering surface, printed with the Touch of Trend name and gold logo.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/design-philosophy-image-1-ohd3.jpg",
+  "cur": "Design Philosophy Image 1",
+  "alt": "Design Philosophy Image 1 | A black and white mannequin in a long dress standing before a window with hanging lamps and a city skyline.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/design-philosophy-image-2-e1ky.jpg",
+  "cur": "Design Philosophy Image 2",
+  "alt": "Design Philosophy Image 2 | A black and white figure standing in a room, looking up at many floating framed pictures.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/design-philosophy-image-3-v7v9.jpg",
+  "cur": "Design Philosophy Image 3",
+  "alt": "Design Philosophy Image 3 | A black and white woman in a lace dress holding a bouquet of roses on a balcony above a city at dusk.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/styles-image-1-p7wt.png",
+  "cur": "Styles Image 1",
+  "alt": "Styles Image 1 | Colour swatches labelled with hex codes, running from white and off-white to gold, a deep red and black.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/styles-image-2-0y40.png",
+  "cur": "Styles Image 2",
+  "alt": "Styles Image 2 | The names Cormorant and Mulish over soft floral backdrops, with three weight options under each.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/filler-image-kxat.png",
+  "cur": "Filler Image",
+  "alt": "Filler Image | A cluster of tilted phones showing the Touch of Trend site, including packages, a collection page and a catalogue page.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 15,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/filler-image-2-tho8.jpg",
+  "cur": "Filler Image 2",
+  "alt": "Filler Image 2 | A tablet on a keyboard showing an About Us page with a photo of bridesmaids and a short block of text.",
+  "note": ""
+ },
+ {
+  "pid": 476,
+  "pos": 18,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/Scene-%235-%28Light%29.jpg",
+  "cur": "Gallery",
+  "alt": "Gallery | A tablet held in two hands on a white background showing a Special Occasion Look page with photo cards for bridal and photoshoot makeup.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/styles-image-1-sffk.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | Colour swatches labelled with hex codes, running from white and light greys to a near-black.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/styles-image-2-uvub.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image 2 | The name Sofia Pro in white over a dark car bonnet, with three weight options below.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/challenges-image-bce5.png",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A dashboard screen on a laptop resting on the roof of a dark car, with a page title and cards showing figures and offers.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/solution-image-1-cnws.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solution Image 1 | A grey-toned photo of a person in a car holding a tablet that shows a login screen with a teal car photo.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/solution-image-3-luhb.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solution Image 3 | A laptop on a black car bonnet showing a Movement That Inspires page with a silver car photo and category cards.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/solution-image-2-4wf2.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solution Image 2 | A laptop on a car seat showing a login screen with a teal car photo and a Continue to Dashboard button.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/filler-image-ynfu.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A laptop floating above a metal surface showing a Dashboard for a compact crossover SUV, with cards for diameter, PCD and price.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/filler-image-2-b408.jpg",
+  "cur": "Conclusion Image",
+  "alt": "Conclusion Image | A tablet on a stand on a white desk showing a dashboard with cards for offers, points and customers, and a Movement That Inspires banner.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/design-philosophy-image-3-m3jq.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A dark graphic of phone-style interface panels and a music player, with UI and UX in the centre.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/challenge-image-1-nyzk.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | A man in profile pointing at a glowing digital screen covered in circular interface graphics.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/challenge-image-2-res4.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | Five people in a meeting room looking at a wall of charts, with one man pointing at a graph.",
+  "note": ""
+ },
+ {
+  "pid": 477,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/design-philosophy-image-f43i.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | Two laptops on a concrete surface, the front one showing the same dashboard with offers, points and customers cards.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/styles-image-1-5rfo.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | Colour swatches labelled with hex codes, running from white and light greys to a charcoal, a muted gold and a red.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/styles-image-2-8h8t.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | The name Open Sans in white over a black and white hotel lobby with a man in a white shirt walking away, with three weight options.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/challenges-image-0ykf.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A laptop on a concrete surface showing a careers page with a photo of four people gathered around a table.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/solution-image-1-xrct.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A tablet held in two hands showing a page with the heading Discover a pioneering maison beside portrait photos.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/solution-image-3-56my.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A tablet on a stand showing a page with a group photo, a unique experience heading and sections for internship and apprenticeship.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/solution-image-2-52kw.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A phone standing on grey blocks showing an Apply page with six city tiles, each with a boutique photo and a city name.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/filler-image-ildp.png",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A laptop tilted above a dark block with a purple edge, showing a Cartier page titled Welcome to our world above a row of staff portraits.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/filler-image-2-3hnm.jpg",
+  "cur": "Conclusion Image",
+  "alt": "Conclusion Image | A tablet on a keyboard showing a Welcome to Aspire page with a photo of a gold-toned lounge.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/design-philosophy-image-2-aa9g.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A black and white hand fitting a puzzle piece among scattered pieces.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/design-philosophy-image-1-s2ry.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A black and white hand reaching towards glowing cogs and circuit lines.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/design-philosophy-image-3-x1qg.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A black and white team in a meeting room looking at a wall of charts, with one man pointing at a graph.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/challenge-image-1-xrsy.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | A black and white typewriter on a dark desk, surrounded by sheets of paper and crumpled notes.",
+  "note": ""
+ },
+ {
+  "pid": 478,
+  "pos": 15,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/cartier-careers/challenge-image-2-p3bq.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | A man in a dark suit with a paper bag over his head against a dark wall.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/challenges-image-x70k.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges | A dark-background laptop mock-up showing a web page headed Ensuring you make a difference, with three people at a laptop.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/challenge-image-1-m9pk.jpg",
+  "cur": "Challenge Image 1",
+  "alt": "Challenge 1 | Black and white photo of two young women smiling at a tablet in a corridor.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/challenge-image-2-w1b3.jpg",
+  "cur": "Challenge Image 2",
+  "alt": "Challenge 2 | Black and white photo of a young man and a woman with a laptop, seated outdoors beside plants.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/solution-image-1-whjr.jpg",
+  "cur": "Solution Image 1",
+  "alt": "Solution 1 | A phone showing a profile story page with a photo of a smiling young man.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/solution-image-2-4pa3.jpg",
+  "cur": "Solution Image 2",
+  "alt": "Solution 2 | A phone showing a navigation menu with Australia selected, listing items such as The Program, Schedule and Join Us.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/solution-image-3-ls4o.jpg",
+  "cur": "Solution Image 3",
+  "alt": "Solution 3 | A tablet showing a web page with a phone on top, displaying the headline How about delivering a smoke-free future with us?",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/styles-image-1-48n3.png",
+  "cur": "Styles Image 1",
+  "alt": "Styles 1 | Colour swatches in white, light greys, bright blue, mid blue and dark navy, each with its hex code.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/styles-image-2-3v8v.png",
+  "cur": "Styles Image 2",
+  "alt": "Styles 2 | A grey smoky photo with the font name Montserrat and three weight options, Regular, Medium and Semi-bold.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/filler-image-xcjn.jpg",
+  "cur": "Filler Image",
+  "alt": "Filler | A tablet showing a four-step process, Step 1 to Step 4, from Application to Internship Offer, over a world map.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 15,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/filler-image-2-szxa.jpg",
+  "cur": "Filler Image 2",
+  "alt": "Filler 2 | Two laptops, one open showing a page headed Gain hands-on experience from our PMI internships beside photos of two smiling women.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 18,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/filler.webp",
+  "cur": "Gallery",
+  "alt": "Gallery | Two laptops on a dark concrete surface, one open showing a page headed Gain hands-on experience from our PMI internships.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 19,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/02_Program-Details-copy.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A full-page screenshot of the Program Details page, headed Ensuring you make a difference, with a What we offer section of four photo cards.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 20,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/01_Home-copy.jpg",
+  "cur": "Gallery",
+  "alt": "Gallery | A full-page screenshot of the homepage, with a Gain hands-on experience panel, a Meet our interns section and a Latest at INKOMPASS slider.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 21,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/03_Discover-PMI-copy.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A full-page screenshot of the Discover PMI page, headed Philip Morris International, with rows of company statistics.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 22,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/01-1.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone screen showing the homepage hero headed An internship that’s challenging?, with an Explore Now button.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 23,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/02-1.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone screen showing the hero headed Ensuring you make a difference, with a Join Us button.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 24,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/03-1.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone screen showing the Discover PMI hero headed Philip Morris International, with an Explore Opportunities button.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 25,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/4_04.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone screen showing an open navigation menu with links such as Explore Opportunities, Program Details and FAQs.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 26,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/04-1.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone screen headed Intern at PMI, with a smiling man in a checked shirt and the text Select your country of internship.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 27,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/05_01.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone screen showing the text Applications open, closing on 12th March 2022, above a photo of a woman with a laptop.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 28,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/5_02.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone screen with a photo of two men at a laptop, above a panel headed Why should you be working at PMI?",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 29,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/5_03.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone screen with a photo of two smiling women, above a panel headed Gain hands-on experience from our PMI internships.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 30,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/5_04.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone menu with the Australia section open, listing The Program, Schedule, Join Us and other links.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 31,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/06-1.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone screen showing a story page with a photo of a smiling young man in a garden, above a short biography.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 32,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/7-1.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone screen showing a 404 error page with the text Sorry, the page you’re looking for is unavailable.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 33,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/8-1.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone screen showing a career quiz banner with the text Find out which PMI career path is right for you and a Take Quiz button.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 34,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-%E2%80%93-1.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A four-step process from Step 1 to Step 4, covering Application, Evaluation, Assessment and Internship Offer, over a world map.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 35,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-%E2%80%93-2.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A table of key recruitment dates, from applications opening in July 2021 to the internship period, with two buttons below.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 36,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-%E2%80%93-5.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A blue banner with a photo of two women talking, headed Find out which PMI career path is right for you, with a Take Quiz button.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 37,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-%E2%80%93-6.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A dark compass graphic with the words Candidate and Talent, beside a Watch Video button for the virtual assessment.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 38,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-%E2%80%93-7.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A banner headed Intern at PMI with a smiling man, above a row of country flags for Turkey, Serbia, Australia, Hong Kong and Japan.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 39,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-%E2%80%93-8.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A section headed Meet our interns with three intern cards, each showing a portrait, a name, a role and a Read More link.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 40,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-%E2%80%93-9.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A testimonial card about skills gained during the internship, beside a photo of a smiling young man in a garden.",
+  "note": ""
+ },
+ {
+  "pid": 479,
+  "pos": 41,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-–-1.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A four-step process from Step 1 to Step 4, covering Application, Evaluation, Assessment and Internship Offer, over a world map.",
+  "note": "Same image file as position 34; same proposal."
+ },
+ {
+  "pid": 479,
+  "pos": 42,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-–-2.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A table of key recruitment dates, from applications opening in July 2021 to the internship period, with two buttons below.",
+  "note": "Same image file as position 35; same proposal."
+ },
+ {
+  "pid": 479,
+  "pos": 43,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-–-5.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A blue banner with a photo of two women talking, headed Find out which PMI career path is right for you, with a Take Quiz button.",
+  "note": "Same image file as position 36; same proposal."
+ },
+ {
+  "pid": 479,
+  "pos": 44,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-–-6.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A dark compass graphic with the words Candidate and Talent, beside a Watch Video button for the virtual assessment.",
+  "note": "Same image file as position 37; same proposal."
+ },
+ {
+  "pid": 479,
+  "pos": 45,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-–-7.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A banner headed Intern at PMI with a smiling man, above a row of country flags for Turkey, Serbia, Australia, Hong Kong and Japan.",
+  "note": "Same image file as position 38; same proposal."
+ },
+ {
+  "pid": 479,
+  "pos": 46,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-–-8.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A section headed Meet our interns with three intern cards, each showing a portrait, a name, a role and a Read More link.",
+  "note": "Same image file as position 39; same proposal."
+ },
+ {
+  "pid": 479,
+  "pos": 47,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/inkompass/Artboard-–-9.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A testimonial card about skills gained during the internship, beside a photo of a smiling young man in a garden.",
+  "note": "Same image file as position 40; same proposal."
+ },
+ {
+  "pid": 480,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/challenges-image-25bd.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | Rotating cubes of streaming service artwork, beside the heading Xstream Entertainment Festival.",
+  "note": ""
+ },
+ {
+  "pid": 480,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/challenge-image-1-qyrc.jpg",
+  "cur": "Challenge Image 1",
+  "alt": "Challenge Image 1 | Silhouetted people stand on rising blocks above clouds, with one figure at the top.",
+  "note": ""
+ },
+ {
+  "pid": 480,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/challenge-image-2-jr4r.jpg",
+  "cur": "Challenge Image 2",
+  "alt": "Challenge Image 2 | Two people shake hands in front of a blurred city skyline, with lines of light linking them.",
+  "note": ""
+ },
+ {
+  "pid": 480,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/solution-image-1-wolf.jpg",
+  "cur": "Solution Image 1",
+  "alt": "Solution Image 1 | A living room with a television showing a grid of film and show posters, beside the heading Choose from the variety of content.",
+  "note": ""
+ },
+ {
+  "pid": 480,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/solution-image-2-wdl4.jpg",
+  "cur": "Solution Image 2",
+  "alt": "Solution Image 2 | A promotional banner with a sign-up field and rotating cubes of streaming service artwork.",
+  "note": ""
+ },
+ {
+  "pid": 480,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/design-philosophy-image-1-1g5e.jpg",
+  "cur": "Design Philosophy Image 1",
+  "alt": "Design Philosophy Image 1 | Hands cup a glowing globe above a desk, with a dark screen behind.",
+  "note": ""
+ },
+ {
+  "pid": 480,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/design-philosophy-image-2-nx78.jpg",
+  "cur": "Design Philosophy Image 2",
+  "alt": "Design Philosophy Image 2 | A laptop showing a BRAND graphic with hashtags, beside a notebook with a brand diagram.",
+  "note": ""
+ },
+ {
+  "pid": 480,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/design-philosophy-image-3-drqq.jpg",
+  "cur": "Design Philosophy Image 3",
+  "alt": "Design Philosophy Image 3 | A hand reaches toward glowing gears, with more gears floating in the background.",
+  "note": ""
+ },
+ {
+  "pid": 480,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/styles-image-1-ctd5.png",
+  "cur": "Styles Image 1",
+  "alt": "Styles Image 1 | Six colour swatches, from white and greys to pale pink, black and red, each labelled with its hex code.",
+  "note": ""
+ },
+ {
+  "pid": 480,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/styles-image-2-2lht.png",
+  "cur": "Styles Image 2",
+  "alt": "Styles Image 2 | The name Nunito over a black and white photo of an office building with Airtel signage, above three weight labels.",
+  "note": ""
+ },
+ {
+  "pid": 480,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/filler-image-uwg8.png",
+  "cur": "Filler Image",
+  "alt": "Filler Image | A grid of streaming service logos beside the heading Go binge on entertainment with India's top 18+ OTT platforms.",
+  "note": ""
+ },
+ {
+  "pid": 480,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xstream-play/filler-image-2-lra4.jpg",
+  "cur": "Filler Image 2",
+  "alt": "Filler Image 2 | A laptop on a desk showing a content page with a television photo and regional language show cards.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/styles-image-1-biwo.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | Six colour swatches, from white and grey to navy, teal and dark blue, each labelled with its hex code.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/styles-image-2-40oc.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | The name Montserrat over a black and white photo of four people looking at a laptop, above three weight labels.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/challenges-image-zn5h.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A laptop showing a Critical Core Skills page, with a list of skill groups and a skill detail panel.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/solution-image-1-15jr.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A tablet on a keyboard showing a Technical Skills and Competency page, with skill groups and a detail panel.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/solution-image-3-ryyv.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A laptop showing a Job Role page with a table of common and uncommon skills and their levels.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/solution-image-2-j570.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A laptop on a desk showing an Experiences page, with job roles and a certificate details panel.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/filler-image-0nda.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A tablet on a desk showing the Job Role Creation steps, with skill checkboxes and skill tags.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/filler-image-2-vs27.png",
+  "cur": "Conclusion Image",
+  "alt": "Conclusion Image | A laptop showing the Job Role Creation page, with a Marketing Executive role and its critical work functions.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/design-philosophy-image-1-malo.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A person stands in front of a wall covered with sketches and notes, pointing at one section.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/design-philosophy-image-3-nv7h.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A glowing tablet with rising beams of light above a dark background.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 15,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/challenge-image-2-u61d.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | A man points at a screen showing a line chart, a bar chart and a world map.",
+  "note": ""
+ },
+ {
+  "pid": 481,
+  "pos": 16,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/visione/design-philosophy-image-jk15.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | A laptop showing a Career Path page comparing skills to attain and achieved for a Chief Design Officer.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/styles-colour-palette.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | Six colour swatches, from white to red, each labelled with its hex code.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/styles-typography.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | The name Nunito over a black and white photo of an office building with Airtel signage, above three weight labels.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/challenges-image-la0i.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A phone showing a motion alert and a list of camera clips, beside the headline Get instant alerts that matter.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/solution-image-1-9qu2.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solution Image 1 | A tablet held in two hands, showing a grid of eight camera feature cards with red headings.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/solution-image-3-5685.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solution Image 3 | A laptop showing the Xsafe page with the headline Never miss a moment, a camera and a price of ₹199 a month.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/solution-image-2-6es9.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solution Image 2 | A laptop showing four panels, including AI alerts, a camera on a wooden shelf, a camera in a living room and HD quality.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/filler-image-pt4q.jpg",
+  "cur": "Solutions Image",
+  "alt": "Filler Image | Three phone screens showing Airtel camera product cards, each with a price and an Add to cart button.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/filler-image-2-bo7u.jpg",
+  "cur": "Conclusion Image",
+  "alt": "Filler Image 2 | A tablet on a keyboard stand showing the headline See every detail in HD quality beside a phone with a live room view.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/design-philosophy-image-1-25mz.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image 1 | Two people sit at a desk and look at a floating panel showing a password, a fingerprint and a 2FA enabled label.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/challenge-image-1-bddw.jpg",
+  "cur": "More Screens Image",
+  "alt": "Challenge Image 1 | A phone showing a kids bedroom camera feed in black and white, with playback and privacy controls.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/challenge-image-2-0ldr.jpg",
+  "cur": "More Screens Image",
+  "alt": "Challenge Image 2 | Two people, one on a sofa with a phone and one smiling at a phone in a living room, split by a diagonal line.",
+  "note": ""
+ },
+ {
+  "pid": 482,
+  "pos": 17,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/airtel-xsafe/Airtel-Xsafe-1-–-6.jpg",
+  "cur": "Gallery",
+  "alt": "Gallery | Three phone screens showing Airtel camera product cards, each with a price and an Add to cart button.",
+  "note": ""
+ },
+ {
+  "pid": 483,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/indusninja-your-ai-powered-financial-ninja/styles-image-1-6a3m.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | Six swatches from white to orange, with dark brown and black swatches above the orange one, each labelled with a hex code.",
+  "note": ""
+ },
+ {
+  "pid": 483,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/indusninja-your-ai-powered-financial-ninja/styles-image-2-twfa.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | The word Roboto over a greyscale photo of a hand pointing at a laptop keyboard, with the labels Regular, Medium and Semi-bold.",
+  "note": ""
+ },
+ {
+  "pid": 483,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/indusninja-your-ai-powered-financial-ninja/challenges-image-p8w9.gif",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A promotional banner showing a phone with a payment receipt beside a ninja face logo and the words Indus Ninja.",
+  "note": ""
+ },
+ {
+  "pid": 483,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/indusninja-your-ai-powered-financial-ninja/solution-image-1-vv8d.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A hand holding a phone showing a QR code screen with a Pay Now button.",
+  "note": ""
+ },
+ {
+  "pid": 483,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/indusninja-your-ai-powered-financial-ninja/solution-image-3-xvth.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A hand holding a phone showing a ninja character with options for eyes and skin tone.",
+  "note": ""
+ },
+ {
+  "pid": 483,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/indusninja-your-ai-powered-financial-ninja/solution-image-2-z6rs.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | Two phones on dark rock, the front one showing a Meet Shino screen with a fingerprint icon and the back one showing a savings screen.",
+  "note": ""
+ },
+ {
+  "pid": 483,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/indusninja-your-ai-powered-financial-ninja/filler-image-uifh.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | Three phones on a dark background showing a QR code screen, a payment receipt and a transfer receipt.",
+  "note": ""
+ },
+ {
+  "pid": 483,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/indusninja-your-ai-powered-financial-ninja/filler-image-2-cy7g.jpg",
+  "cur": "Conclusion Image",
+  "alt": "Conclusion Image | Three phones on a dark background showing a character creator, a savings screen and a confirmation screen.",
+  "note": ""
+ },
+ {
+  "pid": 483,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/indusninja-your-ai-powered-financial-ninja/Solution.jpg",
+  "cur": "Gallery",
+  "alt": "Gallery | Two phones on dark rock, the front one showing a Meet Shino screen with a fingerprint icon and the back one showing a savings screen.",
+  "note": "Looks the same as position 9, check for a duplicate"
+ },
+ {
+  "pid": 484,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/challenges-image-x4x0.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A tablet held in two hands showing a Driver Details screen with a driver profile, a vehicle card and a booking calendar.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/challenge-image-2-fh3y.jpg",
+  "cur": "Challenge Image 2",
+  "alt": "Challenge Image 2 | A dark globe surrounded by padlock icons linked by glowing lines.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/solution-image-1-ckwm.jpg",
+  "cur": "Solution Image 1",
+  "alt": "Solution Image 1 | A laptop on a concrete staircase showing an Assign Trip screen with a list of drivers and their trip figures.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/solution-image-2-47s4.jpg",
+  "cur": "Solution Image 2",
+  "alt": "Solution Image 2 | A phone held in a hand showing a welcome screen with a logo, a yellow car illustration and a Sign Up button.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/solution-image-3-5vi2.jpg",
+  "cur": "Solution Image 3",
+  "alt": "Solution Image 3 | A tablet on a keyboard showing a Drivers list with summary figures for total, active and inactive drivers.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/design-philosophy-image-z5r6.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A laptop showing a Vendor Details page with vendor information and a table of vehicles and attached drivers.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/design-philosophy-image-1-1d0n.jpg",
+  "cur": "Design Philosophy Image 1",
+  "alt": "Design Philosophy Image 1 | A man in a suit with a hand raised towards floating panels containing small line drawings of vehicles and components.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/design-philosophy-image-3-4qyn.jpg",
+  "cur": "Design Philosophy Image 3",
+  "alt": "Design Philosophy Image 3 | A black and white hand pointing at a dark panel of circular dials and small charts.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/styles-image-1-az6o.png",
+  "cur": "Styles Image 1",
+  "alt": "Styles Image 1 | Colour swatches labelled with hex codes, running from white and light grey to two greens, a teal and a dark slate.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/styles-image-2-1wd4.png",
+  "cur": "Styles Image 2",
+  "alt": "Styles Image 2 | The word Montserrat in white over a black and white photo of a car interior, with three weight options below.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 15,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/filler-image-yiag.jpg",
+  "cur": "Filler Image",
+  "alt": "Filler Image | Stacked dark phones behind a phone showing a Payment Mode screen with payment options and a green Confirm Payment button.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 16,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/filler-image-2-5beq.jpg",
+  "cur": "Filler Image 2",
+  "alt": "Filler Image 2 | Two phones on dark rock, one showing an Are you? screen with three owner type options and the other a form.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 19,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1036.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone held in a hand showing a welcome screen with a logo, a yellow car illustration and a Sign Up button.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 20,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1037.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing an account creation form with fields for full name and phone number, an optional invite code and a Continue button.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 21,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1038.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing an Are you? screen with three options for driver, owner or operator, the first highlighted in blue.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 22,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1039.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a form after phone verification, with fields for driving city, vehicle type, vehicle category and driver phone.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 23,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1040.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a notice that documents were received from DigiLocker, with two document rows and a green Submit button.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 24,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1041.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a Documents list with rows for profile picture, Aadhar card, PAN card, driving licence and other documents, and a green Submit Later button.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 25,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1042.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing an Aadhar Card screen with an illustration of an ID card and a green Take Photo button.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 26,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1044.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A pending documents prompt with a parcel and clock icon, asking whether to upload pending documents, with Skip and Retry buttons.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 27,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1045.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A DigiLocker prompt with its logo, asking whether the user has an existing account, with No and Yes buttons.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 28,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1046.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a prompt asking whether the user has an Aadhaar card, with No and Yes buttons.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 29,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1051.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing an OFD delivery list with two cards, each with a tracking number, time, recipient name and address.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 30,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1052.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a delivery card expanded with receiver type options, a receiver name, an OTP field and Delivered and Undelivered buttons.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 31,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1053.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone with an Undelivered Response sheet listing reasons such as order rejected by customer and request for re-schedule, with a green Submit Response button.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 32,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Group-1054.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone with a Payment Mode sheet showing an amount payable, payment options and a green Confirm Payment button.",
+  "note": ""
+ },
+ {
+  "pid": 484,
+  "pos": 33,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/sadhan/Sadhan.png",
+  "cur": "Gallery",
+  "alt": "Gallery | The Sadhan logo, a green and blue swirl above the word Sadhan and the line Enabling Entrepreneurship.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/about-image-q0qv.jpg",
+  "cur": "About Image",
+  "alt": "About | Three phone screens showing a salary advance home screen, a transaction history and a confirmation screen.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/challenges-image-7r1u.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges | A laptop on concrete steps showing a Valyu page headed \"Looks like you're not registered with us.\"",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/solution-image-1-aq6q.jpg",
+  "cur": "Solution Image 1",
+  "alt": "Solutions | A laptop on a white background showing a Valyu login page headed \"Your friend in your time of need.\" beside a yellow chair.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/solution-image-2-hdd0.jpg",
+  "cur": "Solution Image 2",
+  "alt": "Solutions | A laptop on concrete steps showing a Valyu home screen with a salary advance banner and recent requests.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/solution-image-3-ik4q.jpg",
+  "cur": "Solution Image 3",
+  "alt": "Solutions | A hand holding a phone that shows the Advance Central screen with a withdrawal slider and a Save and next button.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/styles-image-1-il79.png",
+  "cur": "Styles Image 1",
+  "alt": "Styles | Six colour swatches with hex codes, from white through greys to black and yellow.",
+  "note": "Diagram, no photo."
+ },
+ {
+  "pid": 485,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/styles-image-2-8b0f.png",
+  "cur": "Styles Image 2",
+  "alt": "Styles | A black and white photo of a hand on a laptop keyboard, labelled Inter with the weights Regular, Medium and Semi-bold.",
+  "note": "Graphic with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 15,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/filler-image-cvbf.jpg",
+  "cur": "Filler Image",
+  "alt": "Filler | A tablet on a speckled plinth showing a Valyu sign-in page headed \"Your friend in your time of need.\"",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 16,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/filler-image-2-3lgx.png",
+  "cur": "Filler Image 2",
+  "alt": "Filler 2 | A collage of yellow and black design samples, including web and app screens and a black and white portrait of a man.",
+  "note": "Collage of several designs, not only Valyu."
+ },
+ {
+  "pid": 485,
+  "pos": 19,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/1.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu sign-in screen headed \"Your friend in your time of need.\" beside a woman cheering on a yellow background.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 20,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/2.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu registration page headed \"Looks like you're not registered with us.\" beside a man running with a briefcase on yellow.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 21,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/3.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu login page with mPIN and OTP options, beside grey chairs and one yellow chair.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 22,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/4.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu Advance Salary screen for choosing an amount, with a slider and a loan illustration.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 23,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/5.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu Advance Salary upload screen with boxes for Aadhar and PAN card photos.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 24,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/6.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu Advance Salary form for personal information, with fields for name, date of birth, gender and marital status.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 25,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/7.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu Advance Salary loan agreement screen with a scrollable agreement and two consent checkboxes.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 26,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/8.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu confirmation screen headed \"Awesome!\" with a summary of the request beside a woman in a yellow outfit and a striped hat.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 27,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/9.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu profile page with personal information, a photo, address and work details.",
+  "note": "Screen with on-screen text (personal details shown; not copied)."
+ },
+ {
+  "pid": 485,
+  "pos": 28,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/899-Wub%20Web-Airtel-295.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A yellow Valyu banner headed \"Manage Monthly Bills Easier\" with a smiling woman holding a phone.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 29,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/banner.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A second yellow Valyu banner with the same heading, showing the logo in white.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 30,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Company%20missing%20%E2%80%93%201.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu message headed \"hi there!\" saying the user is not registered, beside a red office chair on yellow.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 31,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Company-missing.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu registration page headed \"Looks like you're not registered with us.\" beside a man running with a briefcase.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 32,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Group-15118.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a Valyu congratulations screen with a summary of an approved advance salary.",
+  "note": "Phone mockup with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 33,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Group-15119.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a Valyu transaction history list with advance credit and debit entries.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 34,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Group-15120.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing the Advance Central screen with a withdrawal slider and a Save and next button.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 35,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Group-15121.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a Valyu home screen with a Withdraw button, a salary advance banner and recent requests.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 36,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Group-15122.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A collage of yellow-themed design samples, including a website, app screens, a slide and a poster.",
+  "note": "Collage of several designs, not only Valyu."
+ },
+ {
+  "pid": 485,
+  "pos": 37,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Landing%20page%20%E2%80%93%202.jpg",
+  "cur": "Gallery",
+  "alt": "Gallery | A woman in a yellow beanie smiling and holding a phone against a yellow background.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 38,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Landing-page-%E2%80%93-1.jpg",
+  "cur": "Gallery",
+  "alt": "Gallery | A smiling woman in a yellow beanie beside a phone showing a Valyu home screen.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 39,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Login.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu sign-in screen headed \"Your friend in your time of need.\" beside a woman cheering on yellow.",
+  "note": ""
+ },
+ {
+  "pid": 485,
+  "pos": 40,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Screenshot%202024-03-17%20at%201.53.24%E2%80%AFPM.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a Valyu home screen with a Withdraw button and recent requests, on a peach background.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 41,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Screenshot%202024-03-17%20at%201.53.29%E2%80%AFPM.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing the Advance Central screen with a withdrawal slider, on a purple background.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 42,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Screenshot%202024-03-17%20at%201.53.34%E2%80%AFPM.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a Valyu congratulations screen with an approved salary summary, on a grey background.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 43,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Screenshot%202024-03-17%20at%201.53.39%E2%80%AFPM.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a Valyu transaction history list with advance entries, on a green background.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 44,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Screenshot%202024-03-17%20at%201.53.44%E2%80%AFPM.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a Valyu home screen with a salary advance banner, on a peach background.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 45,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Screenshot%202024-03-17%20at%201.53.49%E2%80%AFPM.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing the Advance Central screen with a Save and next button, on a purple background.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 46,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Screenshot%202024-03-17%20at%201.53.55%E2%80%AFPM.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone showing a Valyu congratulations screen with a summary, on a grey background.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 47,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/VALYU%20copy.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A collage of Valyu screens on yellow, including a woman with a phone, the salary advance form, a congratulations card and a transaction list.",
+  "note": "Collage of several screens."
+ },
+ {
+  "pid": 485,
+  "pos": 48,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Valyu.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Valyu home screen on a phone beside a smiling woman in a yellow beanie.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 485,
+  "pos": 49,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/Landing-page-–-1.jpg",
+  "cur": "Gallery",
+  "alt": "Gallery | A collage of Valyu screens on yellow, including a woman with a phone, a salary advance form, a congratulations card and a home screen.",
+  "note": "Collage of several screens."
+ },
+ {
+  "pid": 486,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/challenges-image-pw4b.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges | A laptop on concrete steps showing a Plufo support and FAQ page.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 486,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/challenge-image-1-0nbl.jpg",
+  "cur": "Challenge Image 1",
+  "alt": "Challenge 1 | Black and white photo of two children looking at a glowing tablet, with icons floating above it.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/challenge-image-2-fvqv.jpg",
+  "cur": "Challenge Image 2",
+  "alt": "Challenge 2 | Black and white image of a person at a desk facing a monitor, with learning icons in circles above their head.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/solution-image-1-t7mx.jpg",
+  "cur": "Solution Image 1",
+  "alt": "Solution 1 | A phone showing a yellow Plufo screen with a photo of a woman and child and the text \"We make fitness affordable\", among dark phones.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 486,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/solution-image-2-rpon.jpg",
+  "cur": "Solution Image 2",
+  "alt": "Solution 2 | A laptop on a dark background showing a Plufo page headed \"We're Within Your Reach!\" beside a girl holding books.",
+  "note": "Screen with on-screen text."
+ },
+ {
+  "pid": 486,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/solution-image-3-5ovt.jpg",
+  "cur": "Solution Image 3",
+  "alt": "Solution 3 | Two phones showing Plufo onboarding screens, one red with a boy holding a folder and one purple with a girl pointing.",
+  "note": "Screen with on-screen text (headings partly cut off)."
+ },
+ {
+  "pid": 486,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/design-philosophy-image-1-jtfz.jpg",
+  "cur": "Design Philosophy Image 1",
+  "alt": "Design Philosophy 1 | Black and white photo of a father and two children looking at a glowing tablet.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/design-philosophy-image-2-g4e2.jpg",
+  "cur": "Design Philosophy Image 2",
+  "alt": "Design Philosophy 2 | Black and white photo of a child reaching towards glowing animated animals on a table.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/design-philosophy-image-3-hqoi.jpg",
+  "cur": "Design Philosophy Image 3",
+  "alt": "Design Philosophy 3 | Black and white image of a child in a zipped top, wearing a virtual reality headset and sitting cross-legged among glowing shapes.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/styles-image-1-3a6k.png",
+  "cur": "Styles Image 1",
+  "alt": "Styles 1 | Colour swatches in white, light grey, pink, purple and two shades of blue, each with its hex code.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/styles-image-2-zpxh.png",
+  "cur": "Styles Image 2",
+  "alt": "Styles 2 | A classroom with rows of desks, with the font name Montserrat and three weight options.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/filler-image-4240.jpg",
+  "cur": "Filler Image",
+  "alt": "Filler | A laptop floating above a grey stone block, showing a profile page in a blue-sidebar dashboard.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 15,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/filler-image-2-1qsw.jpg",
+  "cur": "Filler Image 2",
+  "alt": "Filler 2 | A tablet on a keyboard case showing a boy reading books, beside the headline Endless learning begins at home.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 18,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-%E2%80%93-12.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A website banner headed Endless learning begins at home, with a boy reading books and a Book a Free Demo Session button.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 19,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-%E2%80%93-14.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A website banner headed We’re Within Your Reach, with a girl pointing upwards and a Book a Free Demo Session button.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 20,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-%E2%80%93-15.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A website banner headed Let your child crack the code, with a girl using a laptop and a Book a Free Demo Session button.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 21,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-%E2%80%93-16.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone-style slide on a red background showing a smiling boy holding a folder, with the text We are best for your child.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 22,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-%E2%80%93-17.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone-style slide on a purple background showing a girl pointing sideways, with the text Superior learning outcomes.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 23,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-%E2%80%93-19.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone-style slide on a green background showing a boy in a striped top, with the text We are 100% online.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 24,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-%E2%80%93-20.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone-style slide on a blue background showing a girl holding books, with the text Expert guide to discovering.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 25,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-%E2%80%93-23.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A website banner headed Learning that’s simplified, with a smiling girl giving a thumbs up and a Book a Free Demo Session button.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 26,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-%E2%80%93-24.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone-style slide on a yellow background showing a woman and a girl stretching, with the text We make fitness affordable.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 27,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/uncode_case_plufo-crafting-an-immersive-edtech-ecosystem-for-young-learners__Plufo.png",
+  "cur": "Gallery",
+  "alt": "Gallery | The Plufo.com logo in multicoloured letters on a light background.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 28,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Style-board.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A moodboard collage of children, teenagers and mock-up screens, with course posters in several languages.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 29,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56970.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A tablet mock-up showing a dashboard with an overview of curriculum, sessions, problems solved and accuracy.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 30,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56971.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A tablet mock-up showing a July 2021 monthly schedule with attendance figures and a calendar grid.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 31,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56972.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A tablet mock-up showing a support and FAQ screen with a support ticket form and an open FAQ answer.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 32,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56974.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A tablet mock-up showing a Vacation Settings pop-up with start and end date fields over a calendar.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 33,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56975.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A tablet mock-up showing a profile screen with contact details and a button to create a second child’s profile.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 34,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56976.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A tablet mock-up showing a messaging screen with a chat thread between two contacts.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 35,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56960.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A course filter screen titled Explore all our courses, with grade, subject and type buttons and Grade 6 and Science selected.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 36,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56961.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Batch Schedule screen with subject tabs and a Number System worksheet list, with score, accuracy and time columns.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 37,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56962.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Batch Schedule screen showing timed classes across four days from 25th to 28th June 2021, with subject tags.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 38,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56963.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Syllabus screen with subject tabs and a month-by-month Maths topic list from August to February.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 39,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56964.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A Profile screen with parent and child name, email, phone and relationship fields, filled with sample details.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 40,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Group-56965.png",
+  "cur": "Gallery",
+  "alt": "Gallery | An Our Curriculum panel with grade tabs and three subject cards for Maths, English and Social Science.",
+  "note": ""
+ },
+ {
+  "pid": 486,
+  "pos": 41,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-–-12.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A website banner headed Endless learning begins at home, with a boy reading books and a Book a Free Demo Session button.",
+  "note": "Same image file as position 18; same proposal."
+ },
+ {
+  "pid": 486,
+  "pos": 42,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-–-14.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A website banner headed We’re Within Your Reach, with a girl pointing upwards and a Book a Free Demo Session button.",
+  "note": "Same image file as position 19; same proposal."
+ },
+ {
+  "pid": 486,
+  "pos": 43,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-–-15.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A website banner headed Let your child crack the code, with a girl using a laptop and a Book a Free Demo Session button.",
+  "note": "Same image file as position 20; same proposal."
+ },
+ {
+  "pid": 486,
+  "pos": 44,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-–-16.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone-style slide on a red background showing a smiling boy holding a folder, with the text We are best for your child.",
+  "note": "Same image file as position 21; same proposal."
+ },
+ {
+  "pid": 486,
+  "pos": 45,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-–-17.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone-style slide on a purple background showing a girl pointing sideways, with the text Superior learning outcomes.",
+  "note": "Same image file as position 22; same proposal."
+ },
+ {
+  "pid": 486,
+  "pos": 46,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-–-19.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone-style slide on a green background showing a boy in a striped top, with the text We are 100% online.",
+  "note": "Same image file as position 23; same proposal."
+ },
+ {
+  "pid": 486,
+  "pos": 47,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-–-20.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone-style slide on a blue background showing a girl holding books, with the text Expert guide to discovering.",
+  "note": "Same image file as position 24; same proposal."
+ },
+ {
+  "pid": 486,
+  "pos": 48,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-–-23.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A website banner headed Learning that’s simplified, with a smiling girl giving a thumbs up and a Book a Free Demo Session button.",
+  "note": "Same image file as position 25; same proposal."
+ },
+ {
+  "pid": 486,
+  "pos": 49,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/plufo/Plufo-Login-Web-–-24.png",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone-style slide on a yellow background showing a woman and a girl stretching, with the text We make fitness affordable.",
+  "note": "Same image file as position 26; same proposal."
+ },
+ {
+  "pid": 487,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/rideev/styles-image-1-vbu4.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | Six swatches from white to near black, with a navy and a red-orange swatch at the bottom, each labelled with a hex code.",
+  "note": ""
+ },
+ {
+  "pid": 487,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/rideev/styles-image-2-mss3.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | The word Inter over a black and white view of futuristic domed buildings, with the labels Regular, Medium and Semi-bold.",
+  "note": ""
+ },
+ {
+  "pid": 487,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/rideev/challenges-image-610k.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A hand holding a phone with a hero banner showing a rider on a scooter and a Take a testride button.",
+  "note": ""
+ },
+ {
+  "pid": 487,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/rideev/solution-image-1-6d5j.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A laptop on dark steps, showing a Trending Vehicles page with red scooters and city tabs.",
+  "note": ""
+ },
+ {
+  "pid": 487,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/rideev/solution-image-3-vf6q.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A laptop showing a Preferred Use Cases diagram with five icons for different customer groups.",
+  "note": ""
+ },
+ {
+  "pid": 487,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/rideev/solution-image-2-ntpg.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | Two phones on dark rock, the front one showing a list of scooters with prices and the back one showing a page about tests.",
+  "note": ""
+ },
+ {
+  "pid": 487,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/rideev/filler-image-xidj.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A laptop on a grey background, showing a product page for a red electric scooter with its price and buttons.",
+  "note": ""
+ },
+ {
+  "pid": 487,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/rideev/filler-image-2-4g25.png",
+  "cur": "Conclusion Image",
+  "alt": "Conclusion Image | A laptop on a teal background, showing four vehicle test icons under the heading RideEV TrustEV.",
+  "note": ""
+ },
+ {
+  "pid": 487,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/rideev/design-philosophy-image-1-y3de.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | Two hands shaking over a blurred city skyline, with a faint network of lines over them.",
+  "note": ""
+ },
+ {
+  "pid": 487,
+  "pos": 15,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/rideev/RideEV.png",
+  "cur": "Gallery",
+  "alt": "Gallery | The RideEv logo, a red cluster of dots beside the word RideEv and the line Your EV Store.",
+  "note": ""
+ },
+ {
+  "pid": 488,
+  "pos": 1,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/gratify-the-intelligent-rewards-and-feedback-platform/solution-screen-1.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A collage of Nike feedback app screens, showing shoe photos, a list of checkboxes and a Proceed button.",
+  "note": ""
+ },
+ {
+  "pid": 488,
+  "pos": 2,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/gratify-the-intelligent-rewards-and-feedback-platform/solution-screen-2.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A phone leaning on a concrete block, showing a Nike feedback screen asking how likely the user is to recommend the brand.",
+  "note": ""
+ },
+ {
+  "pid": 488,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/gratify-the-intelligent-rewards-and-feedback-platform/solution-screen-3.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A phone leaning against a chrome ring, showing the same recommendation screen with three pink stars and two outlined stars.",
+  "note": "Same screen as position 2, different backdrop"
+ },
+ {
+  "pid": 488,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/gratify-the-intelligent-rewards-and-feedback-platform/solution-screen-4.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A phone standing on a concrete ledge, showing an overall experience question with five emoji faces and the words It was okay.",
+  "note": ""
+ },
+ {
+  "pid": 488,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/gratify-the-intelligent-rewards-and-feedback-platform/impact-screen.jpg",
+  "cur": "Conclusion Image",
+  "alt": "Conclusion Image | A phone leaning on a concrete block, showing a question about how the brand could have helped, with a reply box and a Proceed button.",
+  "note": ""
+ },
+ {
+  "pid": 488,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/gratify-the-intelligent-rewards-and-feedback-platform/styles-colour-palette.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | Six swatches from white to dark grey, with a pink swatch at the bottom, each labelled with a hex code.",
+  "note": ""
+ },
+ {
+  "pid": 488,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/gratify-the-intelligent-rewards-and-feedback-platform/styles-typography-inter.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | The word Inter over a greyscale photo of a hand pointing at a tablet, with the labels Regular, Medium and Semi-bold.",
+  "note": ""
+ },
+ {
+  "pid": 488,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/gratify-the-intelligent-rewards-and-feedback-platform/design-philosophy-image-2-bnyt.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A hand fitting a puzzle piece among scattered puzzle pieces.",
+  "note": ""
+ },
+ {
+  "pid": 488,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/gratify-the-intelligent-rewards-and-feedback-platform/design-philosophy-image-1-jcjs.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A person in a suit gesturing at floating panels with icons and small images.",
+  "note": ""
+ },
+ {
+  "pid": 488,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/gratify-the-intelligent-rewards-and-feedback-platform/challenge-image-2-ihqu.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | Two people shaking hands in front of a bright window with blurred city shapes.",
+  "note": ""
+ },
+ {
+  "pid": 488,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/gratify-the-intelligent-rewards-and-feedback-platform/challenges-image-k70g.jpg",
+  "cur": "Gallery",
+  "alt": "Gallery | Three phones on a light grey background, showing a feedback start screen, a feedback question and a file upload screen.",
+  "note": ""
+ },
+ {
+  "pid": 489,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/challenges-image-9uky.jpg",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A laptop showing a confirmation message for the Family Fun Fiesta event, with two event tickets beside it.",
+  "note": ""
+ },
+ {
+  "pid": 489,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/solution-image-1-s3p2.jpg",
+  "cur": "Solution Image 1",
+  "alt": "Solution Image 1 | A tablet showing the U Care Hardship Grant form, with expandable sections such as Personal Details and Income Detail.",
+  "note": ""
+ },
+ {
+  "pid": 489,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/solution-image-2-azzj.jpg",
+  "cur": "Solution Image 2",
+  "alt": "Solution Image 2 | A laptop showing a thank you message for a donation, beside a photo of hands clasped together.",
+  "note": ""
+ },
+ {
+  "pid": 489,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/solution-image-3-2e83.jpg",
+  "cur": "Solution Image 3",
+  "alt": "Solution Image 3 | A laptop showing the first step of a programme form, with a row of step icons and a heart photo.",
+  "note": ""
+ },
+ {
+  "pid": 489,
+  "pos": 12,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/styles-image-1-vocm.png",
+  "cur": "Styles Image 1",
+  "alt": "Styles Image 1 | Six colour swatches, from white and grey to beige, orange and red, each labelled with its hex code.",
+  "note": ""
+ },
+ {
+  "pid": 489,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/styles-image-2-0a6g.png",
+  "cur": "Styles Image 2",
+  "alt": "Styles Image 2 | The name Open Sans over a dark image of a globe with padlock icons, above three weight labels.",
+  "note": ""
+ },
+ {
+  "pid": 489,
+  "pos": 14,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/filler-image-cpra.jpg",
+  "cur": "Filler Image",
+  "alt": "Filler Image | Two laptops showing the donation page, with options for individual or corporate giving and preset amounts.",
+  "note": ""
+ },
+ {
+  "pid": 489,
+  "pos": 15,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/filler-image-2-dg4t.png",
+  "cur": "Filler Image 2",
+  "alt": "Filler Image 2 | A laptop showing a donation history page, with a table of donation types, modes, frequencies and amounts.",
+  "note": ""
+ },
+ {
+  "pid": 490,
+  "pos": 3,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-authority-the-adneto-website-showcase/styles-colour-palette.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | Six colour swatches from white to dark grey, with a pink swatch at the bottom and a hex code on each.",
+  "note": ""
+ },
+ {
+  "pid": 490,
+  "pos": 4,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-authority-the-adneto-website-showcase/styles-typography-inter.png",
+  "cur": "Styles Image",
+  "alt": "Styles Image | The word Inter over a greyscale photo of a hand pointing at a tablet, with the labels Regular, Medium and Semi-bold.",
+  "note": ""
+ },
+ {
+  "pid": 490,
+  "pos": 5,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-authority-the-adneto-website-showcase/challenges-image-h4hs.png",
+  "cur": "Challenges Image",
+  "alt": "Challenges Image | A tablet held in two hands, showing a products page with a Seamless Integration card.",
+  "note": ""
+ },
+ {
+  "pid": 490,
+  "pos": 6,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-authority-the-adneto-website-showcase/solution-image-1-tle0.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | An iPad in a keyboard case, showing two blog article previews.",
+  "note": ""
+ },
+ {
+  "pid": 490,
+  "pos": 7,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-authority-the-adneto-website-showcase/solution-image-3-h10z.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A tablet on a desk, showing a home page with a headline about rewards and commerce and a man holding a phone.",
+  "note": ""
+ },
+ {
+  "pid": 490,
+  "pos": 8,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-authority-the-adneto-website-showcase/solution-image-2-7adq.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A phone held in a hand, showing a blog article with a Read Now link.",
+  "note": ""
+ },
+ {
+  "pid": 490,
+  "pos": 9,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-authority-the-adneto-website-showcase/filler-image-ikvs.jpg",
+  "cur": "Solutions Image",
+  "alt": "Solutions Image | A phone standing on concrete blocks, showing a rewards page with a Know More button.",
+  "note": ""
+ },
+ {
+  "pid": 490,
+  "pos": 10,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-authority-the-adneto-website-showcase/filler-image-2-0ves.jpg",
+  "cur": "Conclusion Image",
+  "alt": "Conclusion Image | A phone among rows of black phones, showing a page about integrating rewards with the brand's products.",
+  "note": ""
+ },
+ {
+  "pid": 490,
+  "pos": 11,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-authority-the-adneto-website-showcase/design-philosophy-image-3-i2kz.jpg",
+  "cur": "Design Philosophy Image",
+  "alt": "Design Philosophy Image | A glowing white outline of a person above a dark phone, with small icons around it.",
+  "note": ""
+ },
+ {
+  "pid": 490,
+  "pos": 13,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-authority-the-adneto-website-showcase/design-philosophy-image-fxib.jpg",
+  "cur": "More Screens Image",
+  "alt": "More Screens Image | Two laptops on a concrete floor, the front one showing a blog page with three article cards.",
+  "note": ""
+ },
+ {
+  "pid": 490,
+  "pos": 16,
+  "src": "https://pub-39ad1d03baec440faf48303be95c3782.r2.dev/assets/work/crafting-digital-authority-the-adneto-website-showcase/Scene-%2316.jpg",
+  "cur": "Gallery",
+  "alt": "Gallery | A phone on concrete blocks, showing a bankco page with a Schedule a Demo button.",
+  "note": ""
+ }
+]

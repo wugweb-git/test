@@ -1,0 +1,500 @@
+id,keyword,intent,page_type,owner_page,owner_source,intent_rule,page_type_rule,impr28,pos28
+1,best ui ux agency noida,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,7,1.6
+2,design agency near me,transactional,home,/,keywords.page,"T1: explicit hire, buy, price, subscription or near-me wording",P1: home,1,1
+3,modern website,informational,other,(none),none,"I0: question or topic wording, default informational",P9: no clear target page,0,
+4,ui ux agency in delhi,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+5,ui ux design agencie in delhi,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,14,1.9
+6,ui ux design agency,commercial,home,/,kw_pages owner,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,2
+7,wugweb,navigational,home,/,keywords.page,N1: names a Wugweb page or section (site page name),P1: home,15,11.5
+8,app design agency,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,5
+9,best companie for ui ux designer in india,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+10,best design agencie for yc startup,commercial,blog post,(none),none,"C2: best or top plus a provider noun, no location",P2: design systems article (2023 post; refresh planned),0,
+11,best ui design company india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,1,9
+12,best ui ux agency,commercial,home,/,keywords.page,"C2: best or top plus a provider noun, no location",P1: home,6,5.3
+13,best ui ux agency gurgaon,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,1,1
+14,best ui ux agency in india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,3,4
+15,best ui ux agency service,commercial,home,(none),none,"C2: best or top plus a provider noun, no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+16,best ui ux agency software,commercial,home,(none),none,"C2: best or top plus a provider noun, no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+17,best ui ux design company in india,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+18,best ui ux design agencie for web and mobile apps,commercial,home,/,keywords.page,"C2: best or top plus a provider noun, no location",P1: home,2,10.5
+19,best ux companie in india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,1,12
+20,best ux design agencie,commercial,home,(none),none,"C2: best or top plus a provider noun, no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+21,best ux design agency,commercial,home,/,keywords.page,"C2: best or top plus a provider noun, no location",P1: home,1,1
+22,best website design company in noida,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+23,cheap ui ux agency,transactional,home,(none),none,"T1: explicit hire, buy, price, subscription or near-me wording","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+24,creative agency website,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+25,creative designing agency in noida,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+26,creative web design company,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,1
+27,design agencie,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+28,design agency,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,29
+29,design agency in noida,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,2,32.5
+30,design agency web,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,41
+31,design web agency,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: UI/UX agency or company search, home owns it",0,
+32,ecommerce app development company,commercial,service,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location",P3: engineering service,0,
+33,graphic design company in noida,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+34,hire ui ux designer india,transactional,home,/,keywords.page,"T1: explicit hire, buy, price, subscription or near-me wording",P1: home,1,12
+35,leading ui ux designing service in delhi ncr,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+36,luxury website design agency,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+37,product design ux,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: UI/UX topic, default to a blog post",0,
+38,product designer,informational,blog post,/blog/10-confessions-of-a-product-designer/,kw_pages owner (keywords.page differs),I: role term (job seekers and learners); no hiring wording,P2: /blog/<slug>/,0,
+39,project management,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+40,suggest more companie,commercial,home,/,keywords.page,"C2: best or top plus a provider noun, no location",P1: home,1,1
+41,top agency for platform overhaul and ux redesign in india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,1,6
+42,top design agencie,commercial,home,/,keywords.page,"C2: best or top plus a provider noun, no location",P1: home,1,6
+43,top ui ux companie,commercial,home,/,keywords.page,"C2: best or top plus a provider noun, no location",P1: home,1,8
+44,top ui ux design agencie,commercial,home,(none),none,"C2: best or top plus a provider noun, no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+45,top webflow agencie that also handle brand strategy and positioning,commercial,blog post,(none),none,"C2: best or top plus a provider noun, no location","P2: topic term, no owner page; target is the blog",0,
+46,ui ux designer,informational,home,/,keywords.page,I: role term (job seekers and learners); no hiring wording,P1: home,19,5.2
+47,ui and ux company,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,2
+48,ui designer,informational,blog post,(none),none,I: role term (job seekers and learners); no hiring wording,"P2: UI/UX topic, default to a blog post",0,
+49,ui ud,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+50,ui ux,informational,home,/,keywords.page,"I0: question or topic wording, default informational",P1: home,1,4
+51,ui ux agencie,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,2
+52,ui ux agency,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: agency term, home",0,
+53,ui ux company,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,1
+54,ui ux design,informational,home,/,keywords.page,"I0: question or topic wording, default informational",P1: home,14,5.3
+55,ui ux design development service,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,3
+56,ui ux design agencie in india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,5,2.8
+57,ui ux design agency in delhi,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,3,1
+58,ui ux design agency in india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,2,4
+59,ui ux design agency india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,4,4.3
+60,ui ux design and development service,commercial,service,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location",P3: experience service,0,
+61,ui ux design companie in delhi,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,2,2
+62,ui ux design company,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,3
+63,ui ux design company in delhi,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,2,1.5
+64,ui ux design company in delhi ncr,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,1,1
+65,ui ux design company in india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,11,3.8
+66,ui ux design company in noida,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,12,1
+67,ui ux design company india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,8,5.4
+68,ui ux design service,commercial,service,/services/experience/,kw_pages owner,"C3: provider noun (agency, firm, company, studio, service), no location",P3: /services/*,5,3
+69,ui ux design service in india,transactional,service,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P3: experience service,0,
+70,ui ux designing company,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,2
+71,ui ux firm,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,2,2
+72,ui ux service company,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,3
+73,ui ux specialist,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,2
+74,ui ux web development agency in delhi india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,35,1
+75,ui ux web development agency in ghaziabad india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,29,1
+76,ui ux web development agency in noida and greater noida india,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,41,1
+77,ui ux design companie,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+78,ui ux design studio,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,5
+79,ui ux designer company,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+80,uiux design,informational,home,/,keywords.page,"I0: question or topic wording, default informational",P1: home,1,6
+81,uiux designer,informational,home,/,keywords.page,I: role term (job seekers and learners); no hiring wording,P1: home,1,3
+82,user experience design,informational,home,/,keywords.page,"I: concept term, no buying wording",P1: home,1,8
+83,user experience design agency,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: UI/UX agency term, home owns agency searches",0,
+84,user experience design service,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,4
+85,user experience design service near me,transactional,home,/,keywords.page,"T1: explicit hire, buy, price, subscription or near-me wording",P1: home,1,1
+86,user experience designer,informational,home,/,keywords.page,I: role term (job seekers and learners); no hiring wording,P1: home,2,2
+87,ux,informational,home,/,keywords.page,"I0: question or topic wording, default informational",P1: home,3,5
+88,ux agency,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: agency term, home owns agency searches",0,
+89,ux consultant in new delhi,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+90,ux design agency,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,3,3
+91,ux design agency india,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+92,ux design service,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,7
+93,ux design studio,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,2
+94,ux design studio in delhi,transactional,home,/,keywords.page,"T2: provider noun plus a location (Delhi, Noida, India, NCR)",P1: home,2,5
+95,ux designer,informational,blog post,/blog/10-essential-skills-for-the-modern-ui-ux-designer/,kw_pages owner,I: role term (job seekers and learners); no hiring wording,P2: /blog/<slug>/,6,7
+96,ux graphic design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: UI/UX topic, default to a blog post",0,
+97,ux redesign agency,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,10,8.1
+98,ux ui agency,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+99,ux ui design agency in delhi,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+100,ux ui designer,informational,home,/,keywords.page,I: role term (job seekers and learners); no hiring wording,P1: home,2,3.5
+101,ux ui studio,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,1,5
+102,ux web,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+103,ux ui design agency,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+104,web design agency,commercial,home,/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P1: home,7,83.6
+105,web design firm,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: agency term, home",0,
+106,web design uiux com,informational,home,/,keywords.page,"I0: question or topic wording, default informational",P1: home,1,8
+107,web designer,informational,blog post,(none),none,I: role term (job seekers and learners); no hiring wording,"P2: role term, the skills article is the closest page",0,
+108,web designing agency in noida,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: agency term, home",0,
+109,best ui design system,commercial,blog post,/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/,keywords.page,"C4: best or top design system, kit or tool (choosing a tool)",P2: /blog/<slug>/,7,79.1
+110,best design system 2026,commercial,blog post,(none),none,"C4: best or top design system, kit or tool (choosing a tool)",P2: design systems article (2023 post; refresh planned),0,
+111,rak sme,navigational,other,(none),none,"N2: names a brand, client or product (named entity)",P9: no Wugweb target (other brand),0,
+112,eekenlife com,navigational,other,(none),none,"N2: names a brand, client or product (named entity)",P9: no Wugweb target (other brand),0,
+113,youkraft,navigational,other,(none),none,"N2: names a brand, client or product (named entity)",P9: no Wugweb target (other brand),0,
+114,ui ux web design service,commercial,service,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location",P3: experience service,0,
+115,affordable website and ui ux design service,transactional,home,(none),none,"T1: explicit hire, buy, price, subscription or near-me wording","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+116,top design system,commercial,blog post,/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/,keywords.page,"C4: best or top design system, kit or tool (choosing a tool)",P2: /blog/<slug>/,7,76.7
+117,ux writing agency,commercial,service,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location",P3: service (no dedicated page; experience),0,
+118,raksme,navigational,other,(none),none,"N2: names a brand, client or product (named entity)",P9: no Wugweb target (other brand),0,
+119,website ui ux design agency,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: agency term, home",0,
+120,creative ux agency,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: agency term, home",0,
+121,ikan software,navigational,other,(none),none,"N2: names a brand, client or product (named entity)",P9: no Wugweb target (other brand),0,
+122,ux design agency in india,transactional,home,(none),none,"T2: provider noun plus a location (Delhi, Noida, India, NCR)","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+123,best ui kits 2026,commercial,blog post,(none),none,"C4: best or top design system, kit or tool (choosing a tool)",P2: design systems article (2023 post; refresh planned),0,
+124,top 10 design system,commercial,blog post,(none),none,"C4: best or top design system, kit or tool (choosing a tool)",P2: design systems article (2023 post; refresh planned),0,
+125,ux writing service,commercial,service,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location",P3: service (no dedicated page; experience),0,
+126,most popular design system,commercial,blog post,(none),none,"C4: best or top design system, kit or tool (choosing a tool)",P2: design systems article (2023 post; refresh planned),0,
+127,best ui ux company,commercial,home,(none),none,"C2: best or top plus a provider noun, no location","P1: UI/UX agency or company search, home owns it (research: agency terms stay on home)",0,
+128,privacy policy,navigational,other,/privacy-policy/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
+129,home,navigational,home,(none),none,N1: names a Wugweb page or section (site page name),P1: home,0,
+130,about,navigational,about,(none),none,N1: names a Wugweb page or section (site page name),P6: about page,0,
+131,service,navigational,service,(none),none,N1: names a Wugweb page or section (site page name),P3: service index,0,
+132,strategy,navigational,service,(none),none,N1: names a Wugweb page or section (site page name),P3: service section (strategy),0,
+133,brand,navigational,service,(none),none,N1: names a Wugweb page or section (site page name),P3: service section (brand),0,
+134,experience,navigational,service,(none),none,N1: names a Wugweb page or section (site page name),P3: service section (experience),0,
+135,engineering,navigational,service,(none),none,N1: names a Wugweb page or section (site page name),P3: service section (engineering),0,
+136,growth,navigational,service,(none),none,N1: names a Wugweb page or section (site page name),P3: service section (growth),0,
+137,operation,navigational,service,(none),none,N1: names a Wugweb page or section (site page name),P3: service section (operations),0,
+138,404,navigational,other,(none),none,N1: names a Wugweb page or section (site page name),P9: utility page,0,
+139,work,navigational,work index,/our-work/,kw_pages owner,N1: names a Wugweb page or section (site page name),P4: /our-work/,0,
+140,blog,navigational,other,/blog/,kw_pages owner,N1: names a Wugweb page or section (site page name),P9: blog index,0,
+141,faq,navigational,other,/faq/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
+142,contact,navigational,other,(none),none,N1: names a Wugweb page or section (site page name),P9: contact page,0,
+143,industrie,navigational,other,/industries/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
+144,impact,navigational,about,(none),none,N1: names a Wugweb page or section (site page name),P6: about or company page (impact page),0,
+145,review,navigational,other,(none),none,N1: names a Wugweb page or section (site page name),P9: reviews page,0,
+146,subscription,navigational,service,(none),none,N1: names a Wugweb page or section (site page name),P3: subscription offer,0,
+147,sitemap,navigational,other,/sitemap/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
+148,cookie policy,navigational,other,/cookie-policy/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
+149,term of use,navigational,other,/terms-of-use/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
+150,cancellation policy,navigational,other,/refund-policy/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
+151,contact error,navigational,other,/contact-error/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
+152,be in touch,navigational,other,/thank-you/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
+153,offline,navigational,other,/offline/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
+154,claim a listing,informational,other,(none),none,"I0: question or topic wording, default informational","P9: no clear target, unrelated to site content",0,
+155,restaurant insight,informational,blog post,/blog/restaurant-insights-ux-approach/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+156,designing dashboard,informational,blog post,/blog/case-study-designing-dashboards/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+157,online shopping,informational,blog post,/blog/ux-case-study-online-shopping/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+158,rule of thumb,informational,blog post,/blog/10-rules-of-thumb-in-ui-design/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+159,indiamart,navigational,blog post,/blog/ux-case-study-indiamart/,kw_pages owner,"N2: names a brand, client or product (named entity)",P2: /blog/<slug>/,0,
+160,augmented reality,informational,blog post,/blog/is-augmented-reality-the-future-of-ux/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+161,ui ux case study,informational,blog post,/blog/ui-ux-case-study-ecommerce-app/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+162,evaluating design project,informational,blog post,/blog/a-guide-to-evaluating-design-projects/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+163,design inspiration,informational,blog post,/blog/stop-using-dribbble-behance-to-find-practical-design-inspiration/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+164,visual design,informational,blog post,/blog/how-visual-design-makes-for-great-ux/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+165,first 1,informational,blog post,/blog/6-strategies-that-got-my-side-project-its-first-1-000-users/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+166,000 user,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+167,design pattern,informational,blog post,/blog/10-a-hole-design-patterns/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+168,ux review,informational,blog post,/blog/ux-review-milkbasket/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+169,inclusive product,informational,blog post,/blog/10-ways-to-design-more-inclusive-products/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+170,typography in ui design,informational,blog post,/blog/10-principles-for-typography-in-ui-design/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+171,material design guideline,informational,blog post,/blog/10-key-takeaways-from-googles-material-design-guidelines/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+172,design handoff,informational,blog post,/blog/use-this-easy-checklist-to-ensure-a-smooth-design-handoff/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+173,video commerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,143,21.8
+174,drawing in figma,informational,blog post,/blog/10-hacks-for-illustrating-and-drawing-in-figma/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+175,figma trick,informational,blog post,/blog/10-figma-tricks-i-wish-i-knew-earlier/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+176,product manager and ux designer,informational,blog post,/blog/how-exactly-do-product-manager-and-ux-designer-collaborate/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+177,design system,informational,blog post,/blog/startups-need-design-system/,kw_pages owner (keywords.page differs),"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+178,ability to code,informational,blog post,/blog/is-the-ability-to-code-essential-to-succeed-as-a-designer/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+179,design tool,commercial,blog post,/blog/top-10-design-tools-that-will-simplify-your-design-process/,kw_pages owner,"C4: best or top design system, kit or tool (choosing a tool)",P2: /blog/<slug>/,0,
+180,framer,navigational,blog post,/blog/10-features-i-m-loving-in-framer-right-now/,kw_pages owner,"N2: names a brand, client or product (named entity)",P2: /blog/<slug>/,0,
+181,adobe xd,navigational,blog post,/blog/adobe-xd-pioneering-design-evolving-trends-and-the-future-amidst-figmas-rise/,kw_pages owner,"N2: names a brand, client or product (named entity)",P2: /blog/<slug>/,0,
+182,agile working in ux,informational,blog post,/blog/agile-working-in-ux-unleashing-creativity-collaboration-and-flexibility/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+183,ux jargon,informational,blog post,/blog/decoding-ux-jargon-a-simplified-guide-to-understanding-ux-terms/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+184,remote working culture,informational,blog post,/blog/embracing-the-design-journey-remote-working-culture-the-challenges-and-perks/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+185,user need,informational,blog post,/blog/how-to-strike-a-balance-between-user-needs-and-your-business-goals/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+186,figma update,informational,blog post,/blog/supercharge-your-designs-15-must-know-figma-updates-from-config-2023/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+187,future of ux design,informational,blog post,/blog/the-future-of-ux-design-enhancing-user-experiences-with-ai/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+188,design puzzle,informational,blog post,/blog/unlocking-the-design-puzzle-decoding-the-concentration-of-work-in-the-design-field/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+189,html sitemap,informational,blog post,/blog/when-and-how-to-use-html-sitemaps-for-seo-and-ux-unleashing-the-power-of-navigational-maps/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+190,ux meet cx,informational,blog post,/blog/ux-meets-cx-seamless-experiences/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+191,screen based interface,informational,blog post,/blog/the-end-of-screen-based-interfaces/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+192,ux vs cx,informational,blog post,/blog/ux-vs-cx-best-products/,kw_pages owner,"I: comparison of concepts, learning intent",P2: /blog/<slug>/,2,45.5
+193,product thinking vs feature thinking,informational,blog post,/blog/product-thinking-vs-feature-thinking/,kw_pages owner,"I: comparison of concepts or stacks, learning intent",P2: /blog/<slug>/,0,
+194,disposable design,informational,blog post,/blog/guarding-against-disposable-design/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+195,understand apis,informational,blog post,/blog/why-designers-should-understand-apis/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+196,product design,informational,blog post,/blog/ai-changing-product-design/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+197,product strategy,informational,blog post,/blog/from-wireframes-to-product-strategy/,kw_pages owner (keywords.page differs),"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+198,human centered ai,informational,blog post,/blog/human-centered-ai-products/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+199,designer and developer,informational,blog post,/blog/designer-developer-collaboration/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+200,measuring ux success,informational,blog post,/blog/measuring-ux-success/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+201,customer journey mapping,informational,blog post,/blog/customer-journey-mapping/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+202,saas product,informational,blog post,/blog/designing-better-saas-products/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+203,ux research,informational,blog post,/blog/ux-research-without-large-budgets/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+204,emotional design,informational,blog post,/blog/emotional-design-digital-products/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,10,3.2
+205,ux in enterprise,informational,blog post,/blog/scaling-ux-enterprise/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+206,design portfolio,informational,blog post,/blog/building-better-design-portfolios/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+207,product design career,informational,blog post,/blog/future-product-design-careers/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+208,responsible ai design,informational,blog post,/blog/responsible-ai-design/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+209,ai powered ux research,informational,blog post,/blog/ai-powered-ux-research/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+210,value of good ux,informational,blog post,/blog/business-value-of-good-ux/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+211,good product design,informational,blog post,/blog/accessibility-good-product-design/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+212,path to innovation,informational,blog post,/blog/the-80-20-path-to-innovation-lessons-from-gandhi/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+213,ux strategy,informational,blog post,/blog/evolution-of-ux-strategy/,kw_pages owner,"I: concept term, no buying wording",P2: /blog/<slug>/,0,
+214,product people love,informational,blog post,/blog/building-products-people-love/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+215,trust in digital product,informational,blog post,/blog/designing-for-trust/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+216,simplicity wins,informational,blog post,/blog/why-simplicity-wins/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+217,ux debt,informational,blog post,/blog/ux-debt-is-real/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,81
+218,product discovery,informational,blog post,/blog/product-discovery-done-right/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+219,replace designer,informational,blog post,/blog/ai-will-not-replace-designers/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+220,design thinking vs product thinking,informational,blog post,/blog/design-thinking-vs-product-thinking/,kw_pages owner,"I: comparison of concepts or stacks, learning intent",P2: /blog/<slug>/,0,
+221,onboarding experience,informational,blog post,/blog/better-onboarding-experiences/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+222,designing for accessibility,informational,blog post,/blog/accessibility-first/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+223,product metric,informational,blog post,/blog/product-metrics-designers/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+224,ux maturity model,informational,blog post,/blog/ux-maturity-model/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,82
+225,ai assisted wireframing,informational,blog post,/blog/ai-assisted-wireframing/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+226,ux copy,informational,blog post,/blog/writing-better-ux-copy/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,79
+227,psychology behind great product,informational,blog post,/blog/psychology-great-products/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+228,product roadmap,informational,blog post,/blog/product-roadmaps-designers/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+229,product market fit,informational,blog post,/blog/mvp-to-product-market-fit/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+230,research never ends,informational,blog post,/blog/research-never-ends/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+231,designing with data,informational,blog post,/blog/designing-with-data/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+232,design career,informational,blog post,/blog/future-proofing-design-careers/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+233,product team,informational,blog post,/blog/building-better-product-teams/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+234,ux research repository,informational,blog post,/blog/ux-research-repository/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+235,designing ai workflow,informational,blog post,/blog/designing-ai-workflows/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+236,product that scale,informational,blog post,/blog/designing-products-that-scale/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+237,parcelshop,navigational,blog post,/blog/parcelshop-ux-case-study/,kw_pages owner,"N2: names a brand, client or product (named entity)",P2: /blog/<slug>/,0,
+238,cx singularity,informational,blog post,/blog/the-ai-powered-cx-singularity/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+239,ai search,informational,blog post,/blog/the-future-of-ai-search-what-openais-research-tells-us/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+240,ai native marketing team,informational,blog post,/blog/the-ai-native-marketing-team-four-new-roles-that-will-define-the-next-decade/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+241,ai paradox,informational,blog post,/blog/the-ai-paradox-why-productivity-isnt-the-future-of-marketing/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+242,brand on top,informational,blog post,/blog/5-burning-questions-you-need-to-ask-to-get-your-brand-on-top/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+243,color symbolism in ux,informational,blog post,/blog/color-symbolism-in-ux-design-communicating-messages-through-color/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+244,chatbot personalitie,informational,blog post,/blog/designing-chatbot-personalities-and-flows-101-creating-engaging-conversational-experiences/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+245,google analytic for ux,informational,blog post,/blog/leveraging-data-and-google-analytics-for-ux-design-success/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+246,branding,informational,blog post,/blog/navigating-through-branding-fantasies-upcoming-trends-and-tools-to-up-your-game/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+247,ui design trend,informational,blog post,/blog/ui-design-trends-to-watch-out-for-in-2023-and-resurfacing-comeback-trend/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+248,user research,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+249,supabase to nosql,informational,blog post,/blog/beyond-the-rows-why-my-next-project-is-moving-from-supabase-to-nosql/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+250,netlify account,informational,blog post,/blog/i-accidentally-took-down-every-website-on-my-netlify-account-while-exploring-rag/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+251,death of discovery,informational,blog post,/blog/the-death-of-discovery-is-ai-skipping-the-why-in-ux/,kw_pages owner,"I0: question or topic wording, default informational",P2: /blog/<slug>/,0,
+252,ai workflow for designer,informational,blog post,/blog/designing-ai-workflows/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,13,61.7
+253,b2b user research,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,24,3.2
+254,designer and developer working together,informational,blog post,/blog/designer-developer-collaboration/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,10,15.5
+255,dribbble vs 99designs,commercial,blog post,/blog/stop-using-dribbble-behance-to-find-practical-design-inspiration/,keywords.page,C1: tool or platform comparison (choosing between options),P2: /blog/<slug>/,6,32.8
+256,dribbble vs behance,commercial,blog post,/blog/stop-using-dribbble-behance-to-find-practical-design-inspiration/,keywords.page,C1: tool or platform comparison (choosing between options),P2: /blog/<slug>/,1,11
+257,ecommerce ux metric,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,38
+258,how to improve ux writing,informational,blog post,/blog/writing-better-ux-copy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,6
+259,how to product design for people with disabilitie,informational,blog post,/blog/accessibility-good-product-design/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,21,3.8
+260,how to user research for small business,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,5,2.2
+261,inclusive design product,informational,blog post,/blog/10-ways-to-design-more-inclusive-products/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,4,78.5
+262,inclusive product design,informational,blog post,/blog/10-ways-to-design-more-inclusive-products/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,13
+263,measure ux success,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,45
+264,mobile video shopping,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,16
+265,nomad vs supabase,commercial,blog post,/blog/beyond-the-rows-why-my-next-project-is-moving-from-supabase-to-nosql/,keywords.page,C1: tool or platform comparison (choosing between options),P2: /blog/<slug>/,8,6.6
+266,ntuc u portal e service,navigational,case study,/work/ntuc-u-care-fund-digital-transformation-for-enhanced-member-support/,keywords.page,"N2: names a brand, client or product (named entity)",P5: /work/<slug>/,1,6
+267,product accessibility,informational,blog post,/blog/accessibility-good-product-design/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,70
+268,product design stack,informational,blog post,/blog/technology-stack-for-product-designers/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,62
+269,product design tips for people with disabilitie,informational,blog post,/blog/accessibility-good-product-design/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,20,4
+270,product research user feedback,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,57
+271,product research user research,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,91
+272,shop with video,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,33
+273,startup design,informational,blog post,/blog/startups-need-design-system/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,51
+274,strategic user research,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,87
+275,user research for product management,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,67
+276,user research research operation success metric,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,43
+277,user research strategy,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,83
+278,ux measurement,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,7,36.7
+279,ux metric,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,23,15
+280,vedanshusrivastavacom,navigational,about,/about/,keywords.page,N1: names a Wugweb page or section (site page name),P6: about or company page,3,26.7
+281,video ecommerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,14
+282,what is quantitative ux metric and qualitative ux metric and how are they different and how can they be used to evaluate the usability of a website,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,4,9.8
+283,consumer good video commerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,40
+284,cx v ux,informational,blog post,/blog/ux-vs-cx-best-products/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,17
+285,design roadmap,informational,blog post,/blog/product-roadmaps-designers/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,3,24.7
+286,fast video player ecommerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,5,59.8
+287,measure user experience,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,5
+288,mobile video player ecommerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,3,89.7
+289,multi brand video commerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,33
+290,product design roadmap,informational,blog post,/blog/product-roadmaps-designers/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,8,49.2
+291,product design thinking,informational,blog post,/blog/design-thinking-vs-product-thinking/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,41
+292,product page accessibility issue,informational,blog post,/blog/accessibility-good-product-design/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,71
+293,sale dashboard case study,informational,blog post,/blog/case-study-designing-dashboards/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,37
+294,scalable product architecture,informational,blog post,/blog/designing-products-that-scale/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,15
+295,sitemap ux,informational,blog post,/blog/when-and-how-to-use-html-sitemaps-for-seo-and-ux-unleashing-the-power-of-navigational-maps/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,61
+296,usability metric,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,11,20.5
+297,user research tips for small business,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,4,4.3
+298,ux success metric,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,4,42.8
+299,video commerce for fashion ecommerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,39
+300,video commerce for online store,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,50
+301,video commerce platform for retailer,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,62
+302,video commerce trend,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,39
+303,video driven ecommerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,61
+304,video enabled ecommerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,58
+305,video time on site ecommerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,60
+306,videocommerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,7,72.6
+307,what is video commerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,68
+308,what to look for in video commerce platform,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,3,69
+309,accessible product design,informational,blog post,/blog/accessibility-good-product-design/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,48
+310,ai grid design workflow,informational,blog post,/blog/designing-ai-workflows/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,61
+311,api design service,commercial,blog post,/blog/why-designers-should-understand-apis/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P2: /blog/<slug>/,1,7
+312,best design system,commercial,blog post,/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/,keywords.page,"C4: best or top design system, kit or tool (choosing a tool)",P2: /blog/<slug>/,12,72.8
+313,cx powered ai,informational,blog post,/blog/the-ai-powered-cx-singularity/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,81
+314,design handoff checklist,informational,blog post,/blog/use-this-easy-checklist-to-ensure-a-smooth-design-handoff/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,70.5
+315,product design tips for couple,informational,blog post,/blog/building-products-people-love/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,8
+316,product design tips for men,informational,blog post,/blog/building-products-people-love/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,1
+317,saas product design,informational,blog post,/blog/designing-better-saas-products/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,89.5
+318,scalable design,informational,blog post,/blog/designing-products-that-scale/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,4,63
+319,supabase sql or nosql,informational,blog post,/blog/beyond-the-rows-why-my-next-project-is-moving-from-supabase-to-nosql/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,10
+320,tworzenie wireframe z ai,informational,blog post,/blog/ai-assisted-wireframing/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,58
+321,ui technology stack,informational,blog post,/blog/technology-stack-for-product-designers/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,52
+322,usability and accessibility,informational,blog post,/blog/accessibility-good-product-design/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,67
+323,usability metric for user experience,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,9
+324,website handoff checklist,informational,blog post,/blog/use-this-easy-checklist-to-ensure-a-smooth-design-handoff/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,48
+325,zero ui,informational,blog post,/blog/the-end-of-screen-based-interfaces/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,3,7
+326,agile ui,informational,blog post,/blog/agile-working-in-ux-unleashing-creativity-collaboration-and-flexibility/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,90
+327,agile ux,informational,blog post,/blog/agile-working-in-ux-unleashing-creativity-collaboration-and-flexibility/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,85
+328,agile ux research,informational,blog post,/blog/agile-working-in-ux-unleashing-creativity-collaboration-and-flexibility/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,7
+329,design evaluation,informational,blog post,/blog/a-guide-to-evaluating-design-projects/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,10
+330,how to product design for remote worker,informational,blog post,/blog/embracing-the-design-journey-remote-working-culture-the-challenges-and-perks/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,1
+331,measuring usability,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,1
+332,seamless user experience,informational,blog post,/blog/when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,74
+333,user research in product management,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,5
+334,ux and design for agile team,informational,blog post,/blog/agile-working-in-ux-unleashing-creativity-collaboration-and-flexibility/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,74
+335,ux design tips for remote worker,informational,blog post,/blog/embracing-the-design-journey-remote-working-culture-the-challenges-and-perks/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,1
+336,developer designer collaboration,informational,blog post,/blog/designer-developer-collaboration/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,70.5
+337,emotion design,informational,blog post,/blog/emotional-design-digital-products/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,1
+338,list of ux metric,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,9
+339,product design metric,informational,blog post,/blog/product-metrics-designers/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,3,81.3
+340,ux strategy product discovery,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,71
+341,video shopping solution for ecommerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,52
+342,ai powered cx platform,informational,blog post,/blog/the-ai-powered-cx-singularity/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,57
+343,dashboard ux case study,informational,blog post,/blog/case-study-designing-dashboards/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,69
+344,designer developer collaboration,informational,blog post,/blog/designer-developer-collaboration/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,69
+345,how to measure user experience of a website,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,33.5
+346,animal welfare,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+347,animal cruelty,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+348,cruelty to animal,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+349,stray dog,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+350,street dog,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+351,community dog,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+352,animal birth control,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+353,abc rule,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+354,pca act,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+355,prevention of cruelty,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+356,awbi,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+357,animal welfare board,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+358,gaushala,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+359,rabie,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+360,animal rescue,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+361,animal shelter,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+362,wildlife crime,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+363,poaching,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+364,पशु क्रूरता,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+365,रेबीज,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+366,accessibility first design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+367,accessibility in product design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+368,ai wireframing,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+369,ai in product design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+370,ai design system,informational,blog post,(none),none,"I0: question or topic wording, default informational",P2: design systems article (2023 post; refresh planned),0,
+371,will ai replace designer,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+372,user onboarding best practice,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+373,supabase vs nosql,informational,blog post,(none),none,"I: comparison of concepts or stacks, learning intent","P2: topic term, no owner page; target is the blog",0,
+374,ux portfolio tips,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+375,high performing product team,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+376,product design principle,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+377,ux business value,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+378,dashboard design case study,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+379,design system governance,informational,blog post,(none),none,"I0: question or topic wording, default informational",P2: design systems article (2023 post; refresh planned),0,
+380,saas ux design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: UI/UX topic, default to a blog post",0,
+381,scalable product design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+382,data driven design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+383,remote work for designer,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+384,product strategy for designer,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+385,future proof design career,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+386,disposable web design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+387,user need vs business goal,informational,blog post,(none),none,"I: comparison of concepts or stacks, learning intent","P2: topic term, no owner page; target is the blog",0,
+388,netlify account suspension,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+389,future of product designer,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+390,parcelshop ux case study,navigational,case study,(none),none,"N2: names a brand, client or product (named entity)",P5: client case study,0,
+391,product metric for designer,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+392,product roadmap for designer,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+393,product psychology,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+394,continuous user research,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+395,restaurant sale dashboard design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+396,enterprise ux,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+397,design system for startup,informational,blog post,/blog/startups-need-design-system/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,5,61.6
+398,design inspiration site,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+399,tech stack for product designer,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+400,ai and ux research,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+401,ai in ux design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: UI/UX topic, default to a blog post",0,
+402,fashion ecommerce ux case study,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+403,design industry competition,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+404,indiamart ux case study,navigational,case study,(none),none,"N2: names a brand, client or product (named entity)",P5: client case study,0,
+405,grocery ecommerce ux case study,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+406,lean ux research,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+407,milkbasket ux review,navigational,case study,(none),none,"N2: names a brand, client or product (named entity)",P5: client case study,0,
+408,ux and cx,informational,blog post,(none),none,"I: concept term, no buying wording","P2: topic term, no owner page; target is the blog",0,
+409,apis for designer,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+410,simplicity in ux design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: UI/UX topic, default to a blog post",0,
+411,ux writing tips,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+412,unethical ux pattern,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+413,product designer confession,informational,blog post,(none),none,I: role term (job seekers and learners); no hiring wording,"P2: topic term, no owner page; target is the blog",0,
+414,ui ux designer skill,informational,blog post,(none),none,I: role term (job seekers and learners); no hiring wording,"P2: topic term, no owner page; target is the blog",0,
+415,framer feature,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+416,figma tips and trick,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+417,illustrating in figma,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+418,ui design rule of thumb,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: UI/UX topic, default to a blog post",0,
+419,brand strategy question,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+420,how to get your first 1,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+421,adobe xd vs figma,commercial,blog post,(none),none,C1: tool or platform comparison (choosing between options),"P2: topic term, no owner page; target is the blog",0,
+422,ux term glossary,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+423,chatbot design,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+424,product manager and ux designer collaboration,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: UI/UX topic, default to a blog post",0,
+425,visual design and ux,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: UI/UX topic, default to a blog post",0,
+426,augmented reality ux,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+427,coding skill for designer,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+428,branding trend,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+429,figma config 2023 update,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+430,80 20 rule and innovation,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+431,ai in marketing strategy,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+432,ai powered customer experience,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+433,best design tool,commercial,blog post,(none),none,"C4: best or top design system, kit or tool (choosing a tool)",P2: design systems article (2023 post; refresh planned),0,
+434,user research product strategy,informational,blog post,(none),none,"I0: question or topic wording, default informational","P2: topic term, no owner page; target is the blog",0,
+435,rabies,informational,other,(none),none,"A: off-topic term from the Animal Writes import (animal welfare, cruelty, rabies); no Wugweb intent","P9: off-topic term, no Wugweb page",0,
+493,a ux maturity model effective introduction of ux into organization,informational,blog post,/blog/ux-maturity-model/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,79
+494,ai design workflow,informational,blog post,/blog/designing-ai-workflows/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,6,20.3
+495,ai product design workflow,informational,blog post,/blog/designing-ai-workflows/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,80.5
+496,best design system 2023,commercial,blog post,/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/,keywords.page,"C4: best or top design system, kit or tool (choosing a tool)",P2: /blog/<slug>/,2,24.5
+497,developer collaboration,informational,blog post,/blog/designer-developer-collaboration/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,51
+498,emotional website design,informational,blog post,/blog/emotional-design-digital-products/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,9
+499,evaluation criteria for website design,informational,blog post,/blog/a-guide-to-evaluating-design-projects/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,87
+500,market user research,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,7
+501,modern design system,informational,blog post,/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,8
+502,tool in design,informational,blog post,/blog/top-10-design-tools-that-will-simplify-your-design-process/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,50
+503,uxcx,informational,blog post,/blog/when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,8
+504,value of ux,informational,blog post,/blog/business-value-of-good-ux/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,87
+505,website design functionality evaluation criteria,informational,blog post,/blog/a-guide-to-evaluating-design-projects/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,99
+506,digital marketing agency,commercial,service,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P3: growth service (research: do not chase, gap)",0,
+507,web development company,commercial,service,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location",P3: engineering service,0,
+508,growth marketing agency,commercial,service,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location",P3: growth service,0,
+509,brand strategy agency,commercial,service,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location",P3: brand service,0,
+510,ux design,informational,home,(none),none,"I: concept term, no buying wording","P1: UI/UX term, home",0,
+511,brand strategy,commercial,service,/services/brand/,kw_pages owner,C5: service category term with no question wording,P3: /services/*,0,
+512,web development,commercial,service,/services/engineering/,kw_pages owner,C5: service category term with no question wording,P3: /services/*,0,
+513,marketing automation,commercial,service,/services/growth/,kw_pages owner,C5: service category term with no question wording,P3: /services/*,0,
+514,application support,commercial,service,/services/operations/,kw_pages owner,C5: service category term with no question wording,P3: /services/*,0,
+515,design and technology service,commercial,service,/services/,kw_pages owner,"C3: provider noun (agency, firm, company, studio, service), no location",P3: /services/*,0,
+516,ui design,informational,home,(none),none,"I: concept term, no buying wording","P1: UI/UX term, home",0,
+517,business strategy,informational,service,(none),none,"I: concept term, no buying wording",P3: strategy service,0,
+518,ai strategy,informational,service,(none),none,"I: concept term, no buying wording",P3: strategy service,0,
+519,digital transformation,informational,service,(none),none,"I: concept term, no buying wording",P3: strategy service,0,
+520,brand identity,informational,service,(none),none,"I: concept term, no buying wording",P3: brand service,0,
+521,brand positioning,informational,service,(none),none,"I: concept term, no buying wording",P3: brand service,0,
+522,brand guideline,informational,service,(none),none,"I: concept term, no buying wording",P3: brand service,0,
+523,app development,commercial,service,(none),none,C5: service category term with no question wording,P3: engineering service,0,
+524,mobile app,commercial,service,(none),none,C5: service category term with no question wording,P3: engineering service,0,
+525,custom software,commercial,service,(none),none,C5: service category term with no question wording,P3: engineering service,0,
+526,martech,commercial,service,(none),none,C5: service category term with no question wording,P3: growth service,0,
+527,conversion optimisation,commercial,service,(none),none,C5: service category term with no question wording,P3: growth service,0,
+528,growth system,commercial,service,(none),none,C5: service category term with no question wording,P3: growth service,0,
+529,managed application support,commercial,service,(none),none,C5: service category term with no question wording,P3: operations service,0,
+530,cloud operation,commercial,service,(none),none,C5: service category term with no question wording,P3: operations service,0,
+531,quality assurance,informational,service,(none),none,"I: concept term, no buying wording",P3: operations or engineering service,0,
+532,ai in design agency workflow,commercial,blog post,/blog/designing-ai-workflows/,keywords.page,"C3: provider noun (agency, firm, company, studio, service), no location",P2: /blog/<slug>/,1,80
+533,can you show me why target plus is a must have marketplace for ecommerce growth on vimeo,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,5,6.6
+534,in video shopping,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,64
+535,measure ux,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,6
+536,startup design system,informational,blog post,/blog/startups-need-design-system/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,3,68.7
+537,ui design system,informational,blog post,/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,9
+538,video ecommerce platform,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,54
+539,video shopping,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,63
+540,digital experience agency,commercial,home,(none),none,"C3: provider noun (agency, firm, company, studio, service), no location","P1: UI/UX agency term, home owns agency searches",0,
+541,about wugweb,navigational,about,/about/,kw_pages owner,N1: names a Wugweb page or section (site page name),P6: about or company page,0,
+542,contact wugweb,navigational,other,/contact-us/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
+543,wugweb review,navigational,other,(none),none,N1: names a Wugweb page or section (site page name),P9: reviews page,0,
+544,design subscription,transactional,service,/subscription/,kw_pages owner,"T1: explicit hire, buy, price, subscription or near-me wording",P3: /services/*,0,
+545,development subscription,transactional,service,(none),none,"T1: explicit hire, buy, price, subscription or near-me wording",P3: subscription offer,0,
+546,ai workflow design,informational,blog post,/blog/designing-ai-workflows/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,36
+547,best design system 2025,commercial,blog post,/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/,keywords.page,"C4: best or top design system, kit or tool (choosing a tool)",P2: /blog/<slug>/,1,91
+548,clever franke dashboard case studie,navigational,blog post,/blog/case-study-designing-dashboards/,keywords.page,"N2: names a brand, client or product (named entity)",P2: /blog/<slug>/,1,9
+549,commerce video,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,28
+550,persuasive ux metric,informational,blog post,/blog/measuring-ux-success/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,70.5
+551,typography principle,informational,blog post,/blog/10-principles-for-typography-in-ui-design/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,28
+552,user research for growth marketer,informational,blog post,/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,11
+553,video commerce platform review,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,1,37
+554,video player ecommerce,informational,blog post,/blog/how-is-video-commerce-a-powerful-tool-for-shopping/,keywords.page,"I0: question or topic wording, default informational",P2: /blog/<slug>/,2,57
+555,our work for society,navigational,about,/impact/,kw_pages owner,N1: names a Wugweb page or section (site page name),P6: about or company page,0,
+556,review of wugweb,navigational,other,/reviews/,kw_pages owner,N1: names a Wugweb page or section (site page name),"P9: utility, index or legal page",0,
