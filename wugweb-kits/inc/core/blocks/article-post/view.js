@@ -67,3 +67,20 @@
     w.appendChild(b);
   });
 })();
+
+(function () {
+  // Rail taller than the screen: stick it by its foot (top = screen height - rail height), so its lower cards
+  // (newsletter, promo) stay reachable; a rail that fits keeps the usual top under the header (style.css).
+  var rail = document.querySelector('.wugweb-article-post .post-rail');
+  if (!rail || !window.matchMedia) return;
+  var mq = window.matchMedia('(min-width: 1200px)');
+  var fit = function () {
+    rail.style.removeProperty('--rail-top');
+    if (!mq.matches) return;
+    var gap = 24, top = parseFloat(getComputedStyle(rail).top) || 0, h = rail.offsetHeight;
+    if (top + h + gap > window.innerHeight) rail.style.setProperty('--rail-top', Math.round(window.innerHeight - h - gap) + 'px');
+  };
+  var t; var later = function () { clearTimeout(t); t = setTimeout(fit, 150); };
+  fit(); window.addEventListener('load', fit); window.addEventListener('resize', later);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+})();

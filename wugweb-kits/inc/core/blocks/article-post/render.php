@@ -101,7 +101,7 @@ if ($share_icons_html !== '') { $share_rail = str_replace('class="article-share"
 <?php ob_start(); ?>
     <div class="article-byline %CLS%">
       <?php if ($author) : ?><<?php echo $uid ? 'a href="' . esc_url(get_author_posts_url($uid)) . '"' : 'div'; ?> class="byline-card byline-author"><?php if ($photo) : ?><span class="wp-block-avatar"><img src="<?php echo esc_url($photo); ?>" alt="" class="avatar meta-avatar" width="94" height="94"></span><?php else : ?><span class="wugweb-ph meta-avatar" aria-hidden="true"></span><?php endif; ?><div class="byline-text"><p class="wp-block-post-author-name"><?php echo esc_html($author); ?></p><?php if ($role !== '') : ?><p class="byline-sub"><?php echo esc_html($role); ?></p><?php endif; ?></div></<?php echo $uid ? 'a' : 'div'; ?>><?php endif; ?>
-      <div class="byline-card byline-date"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('calendar'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><time datetime="<?php echo esc_attr(get_the_date('c', $id)); ?>"><?php echo esc_html(wugweb_post_date_label($id)); ?></time><span class="byline-read"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('clock'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><?php echo esc_html($read_min . ' min read'); ?></span></div>
+      <div class="byline-card byline-date"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('calendar'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><span class="byline-updated">Updated</span> <time datetime="<?php echo esc_attr(get_the_modified_date('c', $id)); ?>"><?php echo esc_html(get_the_modified_date('j F Y', $id)); ?></time><span class="byline-read"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('clock'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg><?php echo esc_html($read_min . ' min read'); ?></span></div>
     </div>
 <?php $byline_tpl = ob_get_clean(); ?>
 <?php ob_start(); ?>
@@ -150,6 +150,12 @@ if ($share_icons_html !== '') { $share_rail = str_replace('class="article-share"
       <?php endif; ?>
       <?php echo $share_icons_html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts ?>
       <?php if ($news_html !== '') : ?><div class="rail-newsletter"><?php echo $news_html; // phpcs:ignore WordPress.Security.EscapeOutput ?></div><?php endif; ?>
+      <?php /* One promo card (blog-post.md, timeleft layout; owner, 9 Dec 2026). Copy as first built on 25 Nov (46d9bd4). */ ?>
+      <aside class="rail-promo" aria-labelledby="rail-promo-title">
+        <p class="promo-title" id="rail-promo-title">Have a project in mind?</p>
+        <p class="promo-text">Tell us what you are building and what it needs to achieve. Our team will help you map the next step.</p>
+        <a class="btn btn-solid promo-cta" href="<?php echo esc_url(home_url('/contact-us/')); ?>">Start a project</a>
+      </aside>
     </aside>
     <div class="post-body">
       <?php if (trim(wp_strip_all_tags($body)) !== '') : ?>

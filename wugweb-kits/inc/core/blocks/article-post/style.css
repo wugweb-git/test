@@ -543,3 +543,28 @@ body.single-post .published-at:not(.is-inline){display:none}
 .wugweb-article-post .article-prevnext .pn-item > .wugweb-bc{margin-inline:0}
 /* Sidebar fit (owner, 9 Dec 2026): Share in the sidebar has no below-article spacing or line; the contents list may shrink to 96px so the newsletter stays on screen at 1200x700. */
 @media (min-width:1200px){.wugweb-article-post .post-rail .article-share.rail-share{margin:0;padding:0;border:0}.wugweb-article-post .post-rail .article-toc ol{max-height:clamp(96px,calc(100vh - 594px),240px)}}
+
+
+/* Timeleft measures (blog-post.md section 2; owner, 9 Dec 2026). Replaces the wider 1104 hero, 300 rail and 720 column
+   above, which carried no owner ruling. Hero and cover 860; rail 230 beside a 680 reading column; text measure 616. */
+.wugweb-article-post .post-hero,.wugweb-article-post .post-layout:not(.has-cover) .post-hero{max-width:860px;margin-inline:auto}
+.wugweb-article-post .post-cover{max-width:860px;margin-inline:auto;border-radius:var(--radius-xl)}
+@media (min-width:1200px){.wugweb-article-post .post-cover img{aspect-ratio:16/9}}
+.wugweb-article-post :is(.post-body,.article-body,.article-author,.article-newsletter,.article-prevnext,.article-share-newsletter,.article-tags),
+.wugweb-article-post .post-layout:not(.has-cover) .post-body{max-width:680px}
+.wugweb-article-post .article-body > :is(p,ul,ol,h2,h3,h4,blockquote){max-width:616px}
+.wugweb-article-post .article-body :is(h2,h2.wp-block-heading):not(.is-style-counter,.is-style-spread,:is(.is-style-stat-card,.is-style-value-card,.is-style-cta-split,.is-style-bento,.is-style-metric,.is-style-link-card,.is-style-statement,.is-style-testimonial,.is-style-editorial,.is-style-notched,.is-style-pinned-row,.is-style-folder,.is-style-rising,.is-style-tilted-stack,.is-style-swatches,.is-style-glass,.is-style-layered,.is-style-joined) *){font-weight:var(--font-weight-bold)} /* owner, 10 Dec 2026: H2 700; same weight of selector as the heading rule above */
+@media (min-width:1200px){
+  .wugweb-article-post .post-grid{grid-template-columns:230px minmax(0,680px);column-gap:var(--gap-10);justify-content:center}
+  .wugweb-article-post .post-layout.is-part-body > .post-grid,.wugweb-article-post .post-grid{max-width:calc(230px + var(--gap-10) + 680px);margin-inline:auto}
+}
+/* Promo card: the one rail card. Grey solid button (yellow stays on the hero, nav and footer CTA). */
+.wugweb-article-post .rail-promo{--accent:var(--color-accent-primary);display:flex;flex-direction:column;gap:var(--gap-3);padding:var(--gap-5);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-lg);background:var(--color-surface-elevated)}
+.wugweb-article-post .rail-promo .promo-title{margin:0;font-size:var(--fluid-body-lg);font-weight:var(--font-weight-semibold);color:var(--fg);line-height:var(--core-line-height-snug)}
+.wugweb-article-post .rail-promo .promo-text{margin:0;font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--core-line-height-normal)}
+.wugweb-article-post .rail-promo .promo-cta{align-self:flex-start}
+.wugweb-article-post .post-rail .rail-promo{order:10}
+@media (max-width:1199.98px){.wugweb-article-post .post-rail .rail-promo{order:4;max-width:680px;width:100%;margin-inline:auto}}
+.byline-updated{color:var(--fg-muted)}
+/* A rail taller than the screen sticks by its foot (view.js sets --rail-top), so the newsletter and promo stay reachable. */
+@media (min-width:1200px){.wugweb-article-post .post-rail{top:var(--rail-top,calc(var(--header-height) + var(--gap-6)))}}
