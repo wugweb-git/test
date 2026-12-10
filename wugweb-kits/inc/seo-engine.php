@@ -89,6 +89,13 @@ add_action('wp_head', function () {
             && function_exists('wugweb_img_dimensions') && ($od = wugweb_img_dimensions(html_entity_decode($oi[1])))) {
             $h = preg_replace('#(<meta[^>]+property=["\']og:image["\'][^>]*>\R?)#i', '$1<meta property="og:image:width" content="' . (int) $od[0] . '" />' . "\n" . '<meta property="og:image:height" content="' . (int) $od[1] . '" />' . "\n", $h, 1);
         }
+        // Share image alt describes the image (owner, 11 Dec 2026; written after looking at each image).
+        if (preg_match('#<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)#i', $h, $oa)) {
+            $alts = wugweb_og_image_alts(); $ap = (string) wp_parse_url(html_entity_decode($oa[1]), PHP_URL_PATH);
+            if (isset($alts[$ap])) {
+                $h = preg_replace('#(<meta[^>]+(?:property|name)=["\'](?:og|twitter):image:alt["\'][^>]+content=["\'])[^"\']*#i', '${1}' . esc_attr($alts[$ap]), $h);
+            }
+        }
         // og:locale en_IN (owner, 11 Dec 2026: Indian audience, copy stays British English).
         $h = preg_replace('#(<meta[^>]+property=["\']og:locale["\'][^>]+content=["\'])[^"\']*#i', '$1en_IN', $h);
         // og:type: article for blog posts only, website for everything else.
@@ -480,3 +487,20 @@ add_filter('rank_math/json_ld', function ($data) {
 // Page language: British English (owner, 11 Dec 2026), whatever the admin locale.
 add_filter('language_attributes', function ($out) { return preg_replace('/lang="en-[A-Z]{2}"/', 'lang="en-GB"', (string) $out); }, 20);
 
+
+/** Alt text for the site's own share images, keyed by URL path. */
+function wugweb_og_image_alts() {
+    return array(
+        '/assets/site/default/og.jpg'             => 'The Wugweb logo on a frosted glass square, splitting a beam of white light into a rainbow on a black background',
+        '/assets/site/about/og.jpg'               => 'Hands reach in from every side towards a white jigsaw piece held up against a yellow circle on black',
+        '/assets/site/blog/og.jpg'                => 'A finger points at overlapping colourful stickers with doodled faces, a light bulb and the word Think, on black',
+        '/assets/site/contact/og.jpg'             => 'Two reaching hands in front of a browser window filled with the words contact us, repeated',
+        '/assets/site/services/og.jpg'            => 'Two notes on black: a yellow one reading nice to meet you and a white one reading I\'m pretty good at design',
+        '/assets/site/services/strategy/og.jpg'   => 'Paper cut-out light bulbs on a light blue background, one yellow among white ones',
+        '/assets/site/services/brand/og.jpg'      => 'Brand guidelines pages for a sample brand, with logo, colour and app icon layouts in yellow, white and black',
+        '/assets/site/services/experience/og.jpg' => 'Five phone screens of a playful mobile app in green, purple, yellow, orange and blue, with characters and bold type',
+        '/assets/site/services/engineering/og.jpg'=> 'A project task dashboard in dark and light modes, with a weekly schedule, task cards and an activity feed',
+        '/assets/site/services/growth/og.jpg'     => 'A woman in reflective visor glasses in front of a blue screen with a game controller icon, framed by yellow and grey panels',
+        '/assets/site/services/operations/og.jpg' => 'World clock app screens showing Warsaw, London and New York times in dial and list views, with the Wugweb mark',
+    );
+}
