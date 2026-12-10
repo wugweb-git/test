@@ -46,6 +46,7 @@ Source of truth: `src/styles/global.css` `:root`. Motion should be purposeful, c
 Single animation system. Attributes:
 
 - `[data-reveal]`: fade + rise on scroll into view (600ms, `power2.out`, rise 16px, start top 88%).
+  Owner decision, 11 Dec 2026: every entrance reverses when the element scrolls back out, past either edge, and plays again when it returns. Service tags and the bento reverse too; bento tiles also scale in from 0.95.
 - `data-reveal-delay="0.1"`: stagger for card grids.
 - `[data-scroll="rise"]`: rise 50px.
 - `[data-scroll="scale"]`: scale 0.95 to 1.

@@ -1,5 +1,7 @@
 # Client Assembly Grid
 
+> Owner decision, 11 Dec 2026: no part rows. Every row of logos is full except the row that holds the title; logos that would leave a part row are hidden at that width, last ones first. On phones the logos past the first 12 move below the title instead of being hidden, so all of them show while the rows stay full.
+
 **Status:** built, signed off by the owner (2026-11-17) · **Live on:** `/` (homepage)
 **Source:** `src/pages/index.astro` (inline — see [Recycling](#8-recycling))
 **Animation:** `data-scroll="assemble"` in `src/lib/scroll-animations.ts`
