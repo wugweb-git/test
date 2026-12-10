@@ -1,16 +1,7 @@
 <?php
-$order = json_decode((string) file_get_contents(__DIR__ . '/../../includes/home-work-order.json'), true) ?: array();
+// What shows comes only from the Content panel (section-query.php): picked items, filtered terms, or the newest case studies.
 $count = wugweb_sq_count($attributes, max(1, min(12, (int) ($attributes['count'] ?? 6))));
-$ids = array();
-foreach ($order as $t) {
-    $f = get_posts(array('post_type' => 'case_study', 'post_status' => 'publish', 'title' => $t, 'numberposts' => 1, 'fields' => 'ids'));
-    if ($f) $ids[] = $f[0];
-}
-if (count($ids) < $count) {
-    $more = get_posts(array('post_type' => 'case_study', 'post_status' => 'publish', 'numberposts' => $count, 'fields' => 'ids', 'post__not_in' => $ids ?: array(0)));
-    $ids = array_merge($ids, $more);
-}
-$ids = array_slice($ids, 0, $count);
+$ids = get_posts(array('post_type' => 'case_study', 'post_status' => 'publish', 'numberposts' => $count, 'fields' => 'ids'));
 $sq = wugweb_sq_post_ids($attributes, 'case_study', $count); // Content panel (section-query.php)
 if ($sq) { $ids = $sq; }
 $url = !empty($attributes['buttonUrl']) ? $attributes['buttonUrl'] : (get_post_type_archive_link('case_study') ?: '/work/');

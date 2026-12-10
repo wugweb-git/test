@@ -5,6 +5,8 @@
  *   source ''      everything, no filter (what the section showed before)
  *          'terms' the terms picked in the panel
  *          'page'  the terms ticked on the page (or post, case study, archive) the section is shown on; the block default
+ *          'items' the posts (or sectors, clients) picked one by one in the panel, in the order picked (`items`)
+ * The panel is the only source of what a section shows (owner, 11 Dec 2026): no hidden lists, no CSS-hidden items.
  * Post sections (blog, case studies) filter their posts by those terms.
  * Term sections (industries = sectors, client logos = clients) show those terms directly when the taxonomy is their own,
  * or else the sectors or clients of the case studies that carry those terms.
@@ -34,10 +36,14 @@ add_filter('register_block_type_args', function ($args, $name) {
 /** The query attribute, cleaned. Returns null when the section uses its default content. */
 function wugweb_sq_get($attributes) {
     $q = isset($attributes['query']) ? (array) $attributes['query'] : array();
-    $source = in_array($q['source'] ?? '', array('terms', 'page'), true) ? $q['source'] : '';
+    $source = in_array($q['source'] ?? '', array('terms', 'page', 'items'), true) ? $q['source'] : '';
     $tax = sanitize_key((string) ($q['taxonomy'] ?? ''));
     $count = max(0, min(24, (int) ($q['count'] ?? 0)));
     $order = in_array($q['order'] ?? '', array('date', 'title', 'rand'), true) ? $q['order'] : 'date';
+    if ($source === 'items') {
+        $items = array_values(array_unique(array_filter(array_map('intval', (array) ($q['items'] ?? array())))));
+        return $items ? array('source' => 'items', 'taxonomy' => '', 'terms' => array(), 'items' => $items, 'count' => $count, 'order' => $order) : null;
+    }
     if ($source === '' || !$tax || !taxonomy_exists($tax)) {
         return $count ? array('source' => '', 'taxonomy' => '', 'terms' => array(), 'count' => $count, 'order' => $order) : null;
     }
@@ -58,6 +64,10 @@ function wugweb_sq_term_ids($q) {
 function wugweb_sq_post_ids($attributes, $post_type, $default_count) {
     $q = wugweb_sq_get($attributes);
     if (!$q || $q['source'] === '') return null;
+    if ($q['source'] === 'items') { // picked one by one: published ones only, in the order picked
+        $found = get_posts(array('post_type' => $post_type, 'post_status' => 'publish', 'fields' => 'ids', 'post__in' => $q['items'], 'orderby' => 'post__in', 'posts_per_page' => count($q['items']), 'ignore_sticky_posts' => true));
+        return $found ? $found : null;
+    }
     $ids = wugweb_sq_term_ids($q);
     if (!$ids) return null;
     $count = $q['count'] ?: $default_count;
@@ -84,6 +94,7 @@ function wugweb_sq_count($attributes, $fallback) {
 function wugweb_sq_section_terms($attributes, $target) {
     $q = wugweb_sq_get($attributes);
     if (!$q || $q['source'] === '') return null;
+    if ($q['source'] === 'items') return array_fill_keys($q['items'], 1); // sectors or clients picked one by one
     $ids = wugweb_sq_term_ids($q);
     if (!$ids) return null;
     if ($q['taxonomy'] === $target) return array_fill_keys($ids, 1);
@@ -106,7 +117,9 @@ add_action('enqueue_block_editor_assets', function () {
     }
     $blocks = array();
     foreach (wugweb_sq_blocks() as $name => $b) {
-        $blocks[$name] = $b + array('defaultCount' => array('wugweb/recent-thoughts' => 4, 'wugweb/case-studies-grid' => 6)[$name] ?? 0);
+        $pt = isset($b['post_type']) ? get_post_type_object($b['post_type']) : null;
+        $b['rest'] = $pt ? ($pt->rest_base ? $pt->rest_base : $pt->name) : '';
+        $blocks[$name] = $b + array('defaultCount' => array('wugweb/recent-thoughts' => 3, 'wugweb/case-studies-grid' => 6)[$name] ?? 0);
     }
     wp_enqueue_script('wugweb-query-panel', get_theme_file_uri('assets/js/wugweb-query-panel.js'), array('wp-hooks', 'wp-element', 'wp-components', 'wp-block-editor', 'wp-data', 'wp-core-data'), wp_get_theme()->get('Version'), true);
     wp_add_inline_script('wugweb-query-panel', 'window.wugwebQueryPanel=' . wp_json_encode(array('taxonomies' => $tax, 'blocks' => $blocks)) . ';', 'before');

@@ -1,5 +1,5 @@
 <?php
-$args = array('post_type' => 'post', 'post_status' => 'publish', 'posts_per_page' => max(1, min(12, (int) ($attributes['count'] ?? 4))), 'ignore_sticky_posts' => true);
+$args = array('post_type' => 'post', 'post_status' => 'publish', 'posts_per_page' => max(1, min(12, (int) ($attributes['count'] ?? 3))), 'ignore_sticky_posts' => true);
 /* On a service page (child of /services/), show only posts tagged with that service. */
 $svc_page = is_page() ? get_queried_object() : null;
 if ($svc_page && $svc_page->post_parent && get_post_field('post_name', $svc_page->post_parent) === 'services' && term_exists($svc_page->post_name, 'services')) {
