@@ -75,6 +75,7 @@ require_once __DIR__ . '/inc/motion-enqueue.php';
 add_action('wp_enqueue_scripts', function () { wp_enqueue_style('wugweb-site-shell', get_theme_file_uri('assets/css/site-shell.css'), array('wugweb-layout-shell'), wp_get_theme()->get('Version')); wp_enqueue_script('wugweb-site-header', get_theme_file_uri('assets/js/site-header.js'), array(), wp_get_theme()->get('Version'), true); wp_enqueue_style('wugweb-blocks', get_theme_file_uri('assets/css/wugweb-blocks.css'), array('wugweb-site-shell'), wp_get_theme()->get('Version')); });
 add_action('enqueue_block_editor_assets', function () { wp_enqueue_style('wugweb-site-shell-editor', get_theme_file_uri('assets/css/site-shell.css'), array(), wp_get_theme()->get('Version')); wp_enqueue_style('wugweb-blocks-editor', get_theme_file_uri('assets/css/wugweb-blocks.css'), array(), wp_get_theme()->get('Version')); });
 add_action('wp_enqueue_scripts', function () { wp_enqueue_style('wugweb-card-states'); }, 30);
+add_action('enqueue_block_editor_assets', function () { wp_enqueue_script('wugweb-two-tone', get_theme_file_uri('assets/js/wugweb-two-tone.js'), array('wp-rich-text', 'wp-block-editor', 'wp-element', 'wp-i18n'), wp_get_theme()->get('Version'), true); });
 add_action('wp_enqueue_scripts', function () { wp_enqueue_style('wugweb-layout-shell', get_theme_file_uri('assets/css/layout-shell.css'), array(), wp_get_theme()->get('Version')); });
 
 add_action('init', function () {
@@ -85,6 +86,8 @@ add_action('init', function () {
     register_block_style('core/button', array('name' => 'ghost', 'label' => 'Ghost'));
     register_block_style('core/paragraph', array('name' => 'label', 'label' => 'Label'));
     register_block_style('core/paragraph', array('name' => 'caption', 'label' => 'Caption'));
+    // Two-tone title (owner, 11 Dec 2026): white at 700 with a grey part, marked with the Grey text format (wugweb-two-tone.js).
+    foreach (array('core/heading', 'core/post-title', 'core/query-title') as $wb_blk) { register_block_style($wb_blk, array('name' => 'two-tone', 'label' => 'Two-tone')); }
     foreach (array('core/post-terms', 'core/tag-cloud', 'core/group', 'core/icon') as $wb_blk) { register_block_style($wb_blk, array('name' => 'chip', 'label' => 'Chip')); register_block_style($wb_blk, array('name' => 'pill', 'label' => 'Pill')); register_block_style($wb_blk, array('name' => 'blend', 'label' => 'Blend')); }
     register_block_style('core/group', array('name' => 'label', 'label' => 'Label'));
     foreach (array('primary' => 'Primary', 'secondary' => 'Secondary', 'small' => 'Small') as $wb_n => $wb_l) { register_block_style('core/button', array('name' => $wb_n, 'label' => $wb_l)); }

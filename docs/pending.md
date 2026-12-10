@@ -11,6 +11,9 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 ## 11 Dec 2026: Kits fixes, open checks
 
 - Content panel "Picked items" (544fdb4) not checked in the editor: the host was overloaded (load about 41) and the editor never finished loading. The served panel script parses and has the option. To check: open Home in the editor, select the portfolio section, confirm Show = Picked items lists the six case studies in order, add and remove one, then put it back; do the same on a blog, industries and clients section.
+- Two-tone title (this turn): check in the editor that Heading, Post Title and Query Title offer the Two-tone style and that the Grey text toolbar button greys the selected words.
+- About and Services: hero to counters gap kept tighter (owner, 8 Dec) while the outer edges follow 48 / 70 / 96 (owner, 11 Dec). Owner to say if the gap should be the full rhythm instead.
+- Latest articles and the closing CTA sit outside <main> on the homepage (layout-shell.md: named main, landmarks). Not changed.
 - Industries card: Travel & Hospitality reads "Hotels & Restaurants · Tourism"; sector-showcase.md has "Tourism · Hotels & Restaurants". Industries have no order field, so cards list them A to Z.
 
 ## 11 Dec 2026: media on cdn.wugweb.com for good (done on test, checked)
