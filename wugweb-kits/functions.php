@@ -131,6 +131,7 @@ require_once __DIR__ . '/inc/seo-engine.php';
 require_once __DIR__ . '/inc/faq-accordion.php';
 if (is_admin()) { require_once __DIR__ . '/inc/editor-metaboxes.php'; require_once __DIR__ . '/inc/scf-field-types.php'; }
 require_once __DIR__ . '/inc/a11y-names.php';
+require_once __DIR__ . '/inc/editor-names.php'; // List View names: Header, Footer, sections (owner, 10 Dec 2026)
 if (is_admin()) { require_once __DIR__ . '/inc/admin-registry.php'; }
 require_once __DIR__ . '/inc/seo-head.php';
 require_once __DIR__ . '/inc/styles-lock.php'; // Styles locked (owner, 9 Dec 2026)
