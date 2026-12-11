@@ -41,7 +41,7 @@ function wugweb_bc_markup($style = 'standard', $extra_class = '', $id = '') {
         . '<!-- wp:group {"className":"bc-meta","layout":{"type":"flex","flexWrap":"wrap"}} -->' . "\n" . '<div class="wp-block-group bc-meta"><!-- wp:post-date {"className":"bc-date"} /-->' . "\n"
         . '<!-- wp:post-time-to-read {"displayAsRange":false,"className":"bc-read"} /--></div>' . "\n" . '<!-- /wp:group -->' . "\n"
         . '<!-- wp:post-title {"level":' . $level . ',"isLink":true,"className":"bc-title"} /-->' . "\n"
-        . '<!-- wp:post-excerpt {"excerptLength":24,"className":"bc-excerpt"} /--></div>' . "\n" . '<!-- /wp:group --></div>' . "\n" . '<!-- /wp:group -->';
+        . '</div>' . "\n" . '<!-- /wp:group --></div>' . "\n" . '<!-- /wp:group -->';
 }
 
 /**
@@ -112,3 +112,8 @@ add_filter('render_block_data', function ($block) {
     }
     return $block;
 });
+
+/* Blog cards show no excerpt (owner, 11 Dec 2026). Also drops it from cards saved in the database and the post loop. */
+add_filter('render_block_core/post-excerpt', function ($html, $block) {
+    return preg_match('/(^|\s)bc-excerpt(\s|$)/', $block['attrs']['className'] ?? '') ? '' : $html;
+}, 10, 2);

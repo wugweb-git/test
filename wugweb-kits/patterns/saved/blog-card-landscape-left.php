@@ -19,7 +19,7 @@
 <!-- wp:post-time-to-read {"displayAsRange":false,"className":"bc-read"} /--></div>
 <!-- /wp:group -->
 <!-- wp:post-title {"level":3,"isLink":true,"className":"bc-title"} /-->
-<!-- wp:post-excerpt {"excerptLength":24,"className":"bc-excerpt"} /--></div>
+</div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- /wp:post-template --></div>
