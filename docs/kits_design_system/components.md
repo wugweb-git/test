@@ -93,13 +93,12 @@ itself so every tier and size inherits them:
 - **Tokens Consumed**:
   - Background & Blur: `--neutral-7` bg, `--glass-medium` backdrop filter, `--shadow-nav`
   - Logo: `public/brand/logo-large.svg` (two-tone white + grey logo lockup)
-  - WhatsApp CTA Button: `--color-yellow` background, `--color-ash` text, `--radius-sm` (8px), 16px WhatsApp SVG icon
   - Navigation Links: `--neutral-6` background, hover/active `--color-surface-hover`, `--radius-sm`
   - Sizes: header 100 mobile / 108 tablet and desktop (derived), nav bar 68 (`--nav-height`), buttons 44 (`--control-size`, 16px text, 10 · 12 padding, 12 gap), logo 40 (`--nav-logo-height`), bar inset 12, bar max width 1280. Spec: `tokens/layout-shell.md`.
   - Mobile Menu Panel: `max-height: 100dvh`, single `overflow-y: auto` scroll container, `--breakpoint-md` (768px) hamburger toggle
 - **Accessibility**: Keyboard accessible focus states (`--focus-primary`), `aria-expanded` toggle for mobile drawer, screen-reader text for hamburger.
-- **Owner decision, 9 Dec 2026**: the nav keeps a Home link; the nav CTA is the WhatsApp button with its 16px icon, 16px on mobile too; on phones the header hides on scroll down and shows on scroll up.
-- **Owner decision, 11 Dec 2026** (replaces the WhatsApp CTA above and the WhatsApp CTA Button line): the nav CTA reads "Let's Talk" and opens `/contact-us/` in the same tab, on desktop and mobile, with no icon. The mobile menu shows email and WhatsApp (+91 92059 96219, WhatsApp icon); the desktop nav shows neither.
+- **Owner decision, 9 Dec 2026**: the nav keeps a Home link; on phones the header hides on scroll down and shows on scroll up.
+- **Owner decision, 11 Dec 2026**: the nav CTA reads "Let's Talk" and opens `/contact-us/` in the same tab, on desktop and mobile, with no icon. The mobile menu shows email and WhatsApp (+91 92059 96219, WhatsApp icon); the desktop nav shows neither.
 - **Owner decision, 9 Dec 2026**: portfolio (case study) cards show at most 2 tags; the other tags stay in the data, mapped but not shown.
 
 ### `SiteFooter` — `src/components/SiteFooter.astro`
