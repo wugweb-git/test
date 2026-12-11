@@ -7,8 +7,8 @@
  * Keywords: cta,quote,industry
  */
 ?>
-<!-- wp:group {"align":"wide","style":{"spacing":{"padding":"var:preset|spacing|60"},"border":{"radius":"24px","width":"1px"}},"backgroundColor":"ash","textColor":"neutral-1","layout":{"type":"constrained","wideSize":"1000px"}} -->
-<div class="wp-block-group alignwide has-neutral-1-color has-ash-background-color has-text-color has-background" style="border-width:1px;border-radius:24px;padding:var(--wp--preset--spacing--60)"><!-- wp:heading {"fontSize":"h2"} -->
+<!-- wp:group {"align":"wide","style":{"spacing":{"padding":"var:preset|spacing|60"},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002d2-xl)","width":"0"}},"backgroundColor":"ash","textColor":"neutral-1","layout":{"type":"constrained","wideSize":"1000px"}} -->
+<div class="wp-block-group alignwide has-neutral-1-color has-ash-background-color has-text-color has-background" style="border-width:0;border-radius:var(--wp--custom--radius--2-xl);padding:var(--wp--preset--spacing--60)"><!-- wp:heading {"fontSize":"h2"} -->
 <h2 class="wp-block-heading has-h-2-font-size">We speak your industry's language.</h2>
 <!-- /wp:heading -->
 

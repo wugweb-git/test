@@ -6,7 +6,7 @@
  * Description: Moved from the saved patterns in the database (ID 2910). Colours, sizes, spacing and shadows use theme presets.
  */
 ?>
-<!-- wp:media-text {"align":"wide","mediaPosition":"right","mediaId":579,"mediaLink":"https://wordpress.org/patterns/palm-leaves/","mediaType":"image","verticalAlignment":"bottom","style":{"color":{"background":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)","text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-10)"},"elements":{"link":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-10)"}}}}} -->
+<!-- wp:media-text {"align":"wide","mediaPosition":"right","mediaId":579,"mediaLink":"https://wordpress.org/patterns/palm-leaves/","mediaType":"image","verticalAlignment":"bottom","style":{"color":{"background":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)","text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-9)"},"elements":{"link":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-10)"}}}}} -->
 <div class="wp-block-media-text alignwide has-media-on-the-right is-stacked-on-mobile is-vertically-aligned-bottom has-text-color has-background has-link-color" style="color:var(--wp--preset--color--neutral-9);background-color:var(--wp--preset--color--neutral-0)"><div class="wp-block-media-text__content"><!-- wp:spacer {"height":"60px"} -->
 <div style="height:60px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer -->

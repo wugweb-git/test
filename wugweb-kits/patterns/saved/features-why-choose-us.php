@@ -18,7 +18,7 @@
 <p class="has-h-1-font-size" style="margin-bottom:var(--wp--preset--spacing--s-lg)">🚀</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"700"},"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"}},"fontSize":"h3"} -->
+<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"700"},"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-1)"}},"fontSize":"h3"} -->
 <h3 class="wp-block-heading has-text-color has-h-3-font-size" style="color:var(--wp--preset--color--neutral-1);font-style:normal;font-weight:700">Lightning Fast Performance</h3>
 <!-- /wp:heading -->
 
@@ -52,7 +52,7 @@
 <p class="has-h-3-font-size" style="margin-bottom:var(--wp--preset--spacing--g-10)">📊</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"600"},"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)"}},"fontSize":"body-lg"} -->
+<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"600"},"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-1)"}},"fontSize":"body-lg"} -->
 <h3 class="wp-block-heading has-text-color has-body-lg-font-size" style="color:var(--wp--preset--color--neutral-1);font-style:normal;font-weight:600">Real-time Analytics</h3>
 <!-- /wp:heading -->
 

@@ -27,16 +27,16 @@
 <div class="wp-block-button"><a class="wp-block-button__link has-neutral-9-color has-neutral-0-background-color has-text-color has-background wp-element-button" style="border-radius:var(--wp--custom--radius--2xl);padding-top:var(--wp--preset--spacing--g-4);padding-right:var(--wp--preset--spacing--g-8);padding-bottom:var(--wp--preset--spacing--g-4);padding-left:var(--wp--preset--spacing--g-8)">Notify Me</a></div>
 <!-- /wp:button -->
 
-<!-- wp:button {"textColor":"neutral-1","className":"is-style-outline","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002d2xl)","width":"1px"},"spacing":{"padding":{"left":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-6)","right":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-6)","top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)","bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)"}}}} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-neutral-1-color has-text-color wp-element-button" style="border-width:1px;border-radius:var(--wp--custom--radius--2xl);padding-top:var(--wp--preset--spacing--g-4);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-4);padding-left:var(--wp--preset--spacing--g-6)">Learn More</a></div>
+<!-- wp:button {"textColor":"neutral-1","className":"is-style-outline","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002d2xl)","width":"0"},"spacing":{"padding":{"left":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-6)","right":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-6)","top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)","bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)"}}}} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-neutral-1-color has-text-color wp-element-button" style="border-width:0;border-radius:var(--wp--custom--radius--2xl);padding-top:var(--wp--preset--spacing--g-4);padding-right:var(--wp--preset--spacing--g-6);padding-bottom:var(--wp--preset--spacing--g-4);padding-left:var(--wp--preset--spacing--g-6)">Learn More</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","width":"40%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:40%"><!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large","linkDestination":"none","className":"is-style-default","style":{"border":{"radius":"6%","color":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-6)","width":"3px"}}} -->
-<figure class="wp-block-image size-large has-custom-border is-style-default"><img src="https://images.rawpixel.com/image_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL3BkcG9zdGVyMS1udXN0YXJmcm9udDI0Yi1pbWFnZS5qcGc.jpg" alt="" class="has-border-color" style="border-color:var(--wp--preset--color--neutral-6);border-width:3px;border-radius:6%;aspect-ratio:3/4;object-fit:cover"/></figure>
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:40%"><!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large","linkDestination":"none","className":"is-style-default","style":{"border":{"radius":"6%","color":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-6)","width":"0"}}} -->
+<figure class="wp-block-image size-large has-custom-border is-style-default"><img src="https://images.rawpixel.com/image_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL3BkcG9zdGVyMS1udXN0YXJmcm9udDI0Yi1pbWFnZS5qcGc.jpg" alt="" class="has-border-color" style="border-color:var(--wp--preset--color--neutral-6);border-width:0;border-radius:6%;aspect-ratio:3/4;object-fit:cover"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></section>

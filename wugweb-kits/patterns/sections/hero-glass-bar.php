@@ -35,16 +35,16 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"}} -->
-<div class="wp-block-group"><!-- wp:image {"width":"144px","aspectRatio":"4/3","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"12px"}}} -->
-<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://cdn.wugweb.com/assets/work/metcred/cover-image-t778.jpg" alt="Metcred case study cover" style="border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
+<div class="wp-block-group"><!-- wp:image {"width":"144px","aspectRatio":"4/3","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dmd)"}}} -->
+<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://cdn.wugweb.com/assets/work/metcred/cover-image-t778.jpg" alt="Metcred case study cover" style="border-radius:var(--wp--custom--radius--md);aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:image {"width":"144px","aspectRatio":"4/3","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"12px"}}} -->
-<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://cdn.wugweb.com/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/cover-image-c1g8.jpg" alt="Kia case study cover" style="border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
+<!-- wp:image {"width":"144px","aspectRatio":"4/3","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dmd)"}}} -->
+<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://cdn.wugweb.com/assets/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/cover-image-c1g8.jpg" alt="Kia case study cover" style="border-radius:var(--wp--custom--radius--md);aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:image {"width":"144px","aspectRatio":"4/3","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"12px"}}} -->
-<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://cdn.wugweb.com/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/cover-image-u17r.jpg" alt="Touch of Trend case study cover" style="border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
+<!-- wp:image {"width":"144px","aspectRatio":"4/3","scale":"cover","sizeSlug":"large","style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dmd)"}}} -->
+<figure class="wp-block-image size-large is-resized has-custom-border"><img src="https://cdn.wugweb.com/assets/work/crafting-digital-elegance-the-tot-bridal-launch-story/cover-image-u17r.jpg" alt="Touch of Trend case study cover" style="border-radius:var(--wp--custom--radius--md);aspect-ratio:4/3;object-fit:cover;width:144px;height:auto"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

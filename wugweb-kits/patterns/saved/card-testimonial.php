@@ -11,7 +11,7 @@
 <p class="card-quote">[Replace with the client's quote.]</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"className":"card-quote-author","style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<!-- wp:group {"className":"card-quote-author","style":{"spacing":{"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-1)"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group card-quote-author"><!-- wp:paragraph {"className":"card-quote-name"} -->
 <p class="card-quote-name">[Client name]</p>
 <!-- /wp:paragraph -->

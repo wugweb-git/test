@@ -23,8 +23,8 @@
 <!-- /wp:column -->
 
 <!-- wp:column -->
-<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"16px"},"dimensions":{"minHeight":"320px"}},"backgroundColor":"neutral-5"} -->
-<div class="wp-block-group has-neutral-5-background-color has-background" style="border-radius:16px;min-height:320px"></div>
+<div class="wp-block-column"><!-- wp:group {"style":{"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dlg)"},"dimensions":{"minHeight":"320px"}},"backgroundColor":"neutral-5"} -->
+<div class="wp-block-group has-neutral-5-background-color has-background" style="border-radius:var(--wp--custom--radius--lg);min-height:320px"></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
