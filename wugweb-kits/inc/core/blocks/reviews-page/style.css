@@ -1,6 +1,6 @@
   
   .reviews-section{ /* Full-width section with a 48rem content column carved by padding (was a
-     48rem cap on the section itself, so the section was not full width). */  padding-block: var(--space-section-md); border-top: var(--stroke-thin) solid var(--color-border-subtle); }
+     48rem cap on the section itself, so the section was not full width). */  padding-block: var(--space-section-md); }
   .section-header { max-width: 48rem; }
   .section-header h2 { margin-top: var(--gap-3); }
   .section-lead { margin-top: var(--gap-4); color: var(--fg-muted); }

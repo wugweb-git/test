@@ -146,7 +146,6 @@
      SECTION 2 — OUR APPROACH
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .approach-grid {
@@ -289,7 +288,6 @@
      SECTION 4 — ADVOCACY & GIVING (Featured)
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .featured-story {
@@ -402,7 +400,6 @@
      SECTION 6 — MENTORSHIP
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .mentorship-grid {
@@ -437,7 +434,6 @@
      SECTION 7 — SUPPORT THE WORK (Action Cards)
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .text-center {
@@ -517,7 +513,6 @@
      SECTION 8 — RECOGNISED (Quiet Credential)
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .recognised-inner {

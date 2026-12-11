@@ -10,7 +10,7 @@
   .filter-chip:hover { color: var(--fg); }
   .filter-chip.active { color: var(--fg); background: color-mix(in srgb, var(--neutral-0) 10%, transparent); }
 
-  .blog-grid-section{ /* ── Grid: state 2 — the quiet, repeatable card ── */  border-top: var(--stroke-thin) solid var(--color-border-subtle); padding-block: var(--gap-10); }
+  .blog-grid-section{ /* ── Grid: state 2 — the quiet, repeatable card ── */ padding-block: var(--gap-10); }
   .blog-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap-6); }
   .blog-grid > li.hidden, .blog-featured.hidden { display: none; }
 

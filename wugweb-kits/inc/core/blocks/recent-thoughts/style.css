@@ -1,6 +1,5 @@
 .blog-teaser{
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 .blog-teaser-head{
     display: flex;

@@ -434,4 +434,4 @@ Services tree audit, offline page font (`system-ui`), admin bar font, contact fo
   - Buttons an editor sets to yellow by hand (`has-yellow-background-color`) keep their yellow.
   - Impact page closing block: saved for later (owner).
 - Backup: `theme-full-before-tokens-20261211-093049.tar` (whole theme). Commit `9e9b18c`. theme.json 444 again.
-
+- Section and footer separator lines removed sitewide (owner, 11 Dec 2026): 33 CSS rules and 6 block styles in theme.json. Kept: lines inside components (accordion items, tab list, subscription window rows, work search underline, sitemap column heads, process map).

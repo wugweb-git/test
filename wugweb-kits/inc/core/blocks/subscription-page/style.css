@@ -287,7 +287,6 @@
      SECTION 3 — CORE RULE & PIPELINE
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .core-rule-grid {
@@ -438,7 +437,6 @@
      SECTION 4 — CAPABILITIES SELECTOR
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .capabilities-interactive {
@@ -540,7 +538,6 @@
      SECTION 5 — REQUEST EXPLORER
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .explorer-filters {
@@ -708,7 +705,6 @@
      SECTION 6 — SPEED TIMELINE
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .speed-inner {
@@ -788,7 +784,6 @@
      SECTION 7 — INCLUDED & CHECKLIST
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .included-grid {
@@ -849,7 +844,6 @@
      SECTION 8 — BOUNDARIES ACCORDION
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .boundaries-accordion, .faq-accordion {
@@ -921,7 +915,6 @@
      SECTION 9 — PRICING
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .pricing-card {
@@ -1008,7 +1001,6 @@
      SECTION 13 — PAUSE / CANCEL CONTROLS
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-md);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .pc-inner {
@@ -1078,7 +1070,6 @@
      SECTION 14 — FAQ (ACCORDION)
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .final-cta{ /* ─────────────────────────────────────────────────────────────────────

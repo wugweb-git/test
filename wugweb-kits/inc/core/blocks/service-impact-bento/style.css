@@ -1,4 +1,4 @@
-  .bento-block { position: relative; padding-block: var(--space-section-xl); border-top: var(--stroke-thin) solid var(--color-border-subtle); }
+  .bento-block { position: relative; padding-block: var(--space-section-xl); }
 
   .bento-cursor{ /* Cursor invert — the block’s one bold moment. A disc that follows the
      pointer and inverts whatever it crosses via `difference`, so type and

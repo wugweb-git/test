@@ -26,7 +26,7 @@
 
 .culture-visual.wugweb-ph{aspect-ratio:1/1.1;border-radius:var(--radius-md)}
 
-.wp-block-wugweb-about-section.stats,.wp-block-wugweb-about-section.values{padding-block:var(--space-section-xl);border-top:var(--stroke-thin) solid var(--color-border-subtle)}
+.wp-block-wugweb-about-section.stats,.wp-block-wugweb-about-section.values{padding-block:var(--space-section-xl);}
 .stats ul,.values-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-6)}
 @media (min-width:1024px){.stats ul{gap:var(--gap-8)}}
 .values-list{margin-top:var(--gap-12)}

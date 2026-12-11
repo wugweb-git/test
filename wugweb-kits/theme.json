@@ -3000,13 +3000,6 @@
               "bottom": "var:preset|spacing|s-sm"
             }
           }
-        },
-        "border": {
-          "top": {
-            "width": "1px",
-            "style": "solid",
-            "color": "var(--color-border-subtle)"
-          }
         }
       },
       "wugweb/case-study-brief-matrix": {
@@ -3069,13 +3062,6 @@
         "@mobile": {
           "spacing": {
             "blockGap": "var:preset|spacing|g-2"
-          }
-        },
-        "border": {
-          "top": {
-            "width": "1px",
-            "style": "solid",
-            "color": "var(--color-border-subtle)"
           }
         }
       },
@@ -3354,13 +3340,6 @@
               "top": "var:preset|spacing|s-sm",
               "bottom": "var:preset|spacing|s-sm"
             }
-          }
-        },
-        "border": {
-          "top": {
-            "width": "1px",
-            "style": "solid",
-            "color": "var(--color-border-subtle)"
           }
         }
       },
@@ -3701,13 +3680,6 @@
               "bottom": "var:preset|spacing|s-sm"
             }
           }
-        },
-        "border": {
-          "top": {
-            "width": "1px",
-            "style": "solid",
-            "color": "var(--color-border-subtle)"
-          }
         }
       },
       "wugweb/stat-card": {
@@ -3902,13 +3874,6 @@
         },
         "typography": {
           "fontFamily": "var(--wp--preset--font-family--body)"
-        },
-        "border": {
-          "top": {
-            "width": "1px",
-            "style": "solid",
-            "color": "var(--color-border-subtle)"
-          }
         }
       },
       "wugweb/work-index": {
@@ -3920,13 +3885,6 @@
         },
         "typography": {
           "fontFamily": "var(--wp--preset--font-family--body)"
-        },
-        "border": {
-          "top": {
-            "width": "1px",
-            "style": "solid",
-            "color": "var(--color-border-subtle)"
-          }
         }
       },
       "wugweb/industries-directory": {

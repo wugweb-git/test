@@ -465,3 +465,5 @@ Section labels, rendered HTML: **162 of 162 sections**, 0 duplicate IDs,
 `* { box-sizing: border-box }` applies to it, so a 768px iframe with its default
 2px border has a 764px viewport and misses `min-width: 768px` — every section
 then reads at the mobile value.
+
+> **Owner decision, 11 Dec 2026:** no separator lines between sections or in the footer. Sections and footer rows carry no top or bottom border.

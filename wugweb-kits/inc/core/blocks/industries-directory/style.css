@@ -223,7 +223,6 @@
      SECTION 03: CROSS INDUSTRY EXPERIENCE
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-xl);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .cross-grid {
@@ -326,7 +325,6 @@
      SECTION 04: DON’T SEE YOUR INDUSTRY?
      ───────────────────────────────────────────────────────────────────── */ 
     padding-block: var(--space-section-md);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
   }
 
   .missing-inner {
