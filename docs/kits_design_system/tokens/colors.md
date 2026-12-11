@@ -1,5 +1,7 @@
 # Colors
 
+> **Owner decision, 11 Dec 2026:** no borders anywhere (all border widths are 0), so `--color-border-subtle` draws nothing; its value is kept only for the token.
+
 > **Owner confirmed, 10 Dec 2026:** `--color-border-subtle` is `#2B2B2B` (`--neutral-7`), not 12% white.
 
 Source of truth: `src/styles/global.css` `:root`. Never hardcode colors — always use tokens.

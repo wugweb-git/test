@@ -8,8 +8,7 @@ $cta = $d['cta'];
 $base = rtrim((string) apply_filters('wugweb_assets_base', 'https://cdn.wugweb.com'), '/');
 $img = $base . '/assets/site/services/reference/' . ($p === 'brand' ? 'brand-hero.jpg' : 'services-hero.jpg');
 $logo = 'https://cdn.wugweb.com/assets/brand/Logo%20Large.svg';
-$style = '--theme-base: var(--color-accent-primary);';
-$wrap = get_block_wrapper_attributes(array('class' => 'approach-cta wugweb-service-mid-cta', 'style' => $style, 'data-reveal' => ''));
+$wrap = get_block_wrapper_attributes(array('class' => 'approach-cta wugweb-service-mid-cta', 'data-reveal' => ''));
 $btn = $cta['btn'] ?? array('Start a project', 'See the work first');
 ?>
 <aside <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>

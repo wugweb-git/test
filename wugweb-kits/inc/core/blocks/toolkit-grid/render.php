@@ -15,8 +15,7 @@ if (!$tk && in_array($p, array('brand', 'growth', 'operations'), true)) { $tk = 
 if (!$tk || empty($tk['groups'])) { return; }
 $icons = array();
 foreach ((array) ($tk['icons'] ?? array()) as $k => $u) { $icons[strtolower((string) $k)] = $u; }
-$style = '--theme-base: var(--color-accent-primary);';
-$wrap = get_block_wrapper_attributes(array('class' => 'wrap toolkit-section wugweb-toolkit-grid', 'id' => 'toolkit-section', 'aria-labelledby' => 'toolkit-section-title', 'style' => $style));
+$wrap = get_block_wrapper_attributes(array('class' => 'wrap toolkit-section wugweb-toolkit-grid', 'id' => 'toolkit-section', 'aria-labelledby' => 'toolkit-section-title'));
 ?>
 <section <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
   <h2 data-reveal id="toolkit-section-title"><?php echo esc_html($tk['title']); ?></h2>

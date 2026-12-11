@@ -105,11 +105,4 @@ $cross_arrows = $arrows[count($cross)] ?? array();
   </div>
 </section>
 
-<section class="final-cta wrap" data-reveal id="final-cta" aria-labelledby="final-cta-title">
-  <div class="final-inner">
-    <h2 id="final-cta-title">Bring us the problem, not just the brief.</h2>
-    <p>Tell us what you're trying to achieve. We'll bring the industry context, strategy, design and technology needed to move it forward.</p>
-    <a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn btn-solid">Start a conversation</a>
-  </div>
-</section>
 </div>

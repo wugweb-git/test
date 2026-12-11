@@ -54,6 +54,8 @@ The animation script automatically initializes on page load and watches elements
 
 ## 3. Dynamic Pillar Theme Engine
 
+> **Owner decision, 11 Dec 2026:** service pages carry no service colour yet. `--theme-base`, `--theme-dark`, `--theme-light` and `--theme-gradient` are removed from the theme; the blocks that read `--theme-base` use `--color-accent-primary` directly. The engine below is not in use.
+
 On service detail pages (`src/pages/services/[slug].astro`), dynamic theme color tokens are injected into CSS variables at runtime based on the active service pillar slug:
 
 ```css

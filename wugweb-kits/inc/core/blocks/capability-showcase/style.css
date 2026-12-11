@@ -12,7 +12,7 @@
     overflow: hidden;
     transition: border-color var(--duration-normal) ease, transform var(--duration-normal) ease;  }
   .glass-panel:hover {
-    border-color: color-mix(in srgb, var(--theme-base) 30%, transparent);
+    border-color: color-mix(in srgb, var(--color-accent-primary) 30%, transparent);
   }
 
   .showcase {
@@ -184,7 +184,7 @@
     height: 100%;
     background:
       var(--noise-light),
-      radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--theme-base) 26%, transparent), transparent 60%),
+      radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--color-accent-primary) 26%, transparent), transparent 60%),
       linear-gradient(160deg, var(--color-surface-elevated) 0%, var(--color-surface-page) 100%);
   }
   .showcase-placeholder-n {
@@ -192,7 +192,7 @@
     font-size: var(--t-h5);
     font-weight: var(--font-weight-extrabold);
     line-height: var(--core-line-height-none);
-    color: color-mix(in srgb, var(--theme-base) 60%, transparent);
+    color: color-mix(in srgb, var(--color-accent-primary) 60%, transparent);
   }
 
   .showcase-meta{ /* The supporting line lives in a 0fr track while hidden, so it takes up no
@@ -220,7 +220,7 @@
     inset-inline: 0;
     bottom: 0;
     height: 2px;
-    background: var(--theme-base);
+    background: var(--color-accent-primary);
     transform: scaleX(0);
     transform-origin: left center;
     opacity: var(--opacity-0);
@@ -299,7 +299,7 @@
   }
   .showcase-card:hover .showcase-n,
   .showcase-card:focus-within .showcase-n,
-  .showcase-card.is-open .showcase-n { color: var(--theme-base); }
+  .showcase-card.is-open .showcase-n { color: var(--color-accent-primary); }
   .showcase-card:hover .showcase-media,
   .showcase-card:focus-within .showcase-media,
   .showcase-card.is-open .showcase-media { width: 11.5rem; }

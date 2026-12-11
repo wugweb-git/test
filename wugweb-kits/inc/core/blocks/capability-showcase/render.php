@@ -17,12 +17,11 @@ foreach ($d['caps'] as $i => $c) {
 if (!$items) { return; }
 $dense = count($items) > 12;
 $heading = $d['capsTitle'] ?? 'What we can do';
-$theme = 'var(--color-accent-primary)';
 $wrap = get_block_wrapper_attributes(array('class' => 'wrap capabilities-section wugweb-capability-showcase', 'id' => 'capabilities-section', 'aria-labelledby' => 'caps-heading'));
 ?>
 <section <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
   <h2 class="eyebrow caps-heading" id="caps-heading" data-reveal><?php echo esc_html($heading); ?></h2>
-  <div class="showcase" data-showcase style="--theme-base: <?php echo esc_attr($theme); ?>;">
+  <div class="showcase" data-showcase>
     <div class="showcase-bg" aria-hidden="true">
       <?php foreach ($items as $it) : if (!$it['media']) { continue; } ?>
       <img class="showcase-bg-img" data-bg="<?php echo (int) $it['index']; ?>" src="<?php echo esc_url($it['media']['poster']); ?>" alt="" width="640" height="480" loading="lazy" decoding="async">
