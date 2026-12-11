@@ -1,8 +1,8 @@
 .published-at{ /* Also published on: a strip of platform tiles inside the site container, after the article or case study body. */ padding-block:var(--gap-12)}
 .published-at-title{margin:0 0 var(--gap-5);font-size:var(--t-h5);font-weight:var(--font-weight-semibold);line-height:var(--lh-h5);color:var(--fg)}
 .published-at-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--gap-3)}
-.published-at-tile{display:inline-flex;align-items:center;justify-content:center;padding:var(--gap-4);border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-md);background:var(--color-surface-elevated);color:var(--fg);font-size:var(--t-sm);text-decoration:none;transition:border-color var(--duration-normal) ease,transform var(--duration-normal) ease}
-.published-at-tile:hover{border-color:var(--line-strong)}
+.published-at-tile{display:inline-flex;align-items:center;justify-content:center;padding:var(--gap-4);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-md);background:var(--color-surface-elevated);color:var(--fg);font-size:var(--t-sm);text-decoration:none;transition:border-color var(--duration-normal) ease,transform var(--duration-normal) ease}
+.published-at-tile:hover{border-color:var(--color-border-strong)}
 .published-at-tile:active{transform:translateY(1px)}
 .published-at-tile:focus-visible{outline:var(--stroke-thin) solid var(--fg);outline-offset:2px}
 .published-at-icon{width:1.75rem;height:1.75rem;flex:none}

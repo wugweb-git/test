@@ -47,7 +47,7 @@
 .is-style-card-stat .card-stat-copy{margin-top:var(--gap-2);font-size:var(--fluid-body-sm);line-height:var(--lh-body);opacity:.72}
 
 .is-style-card-value{ /* Value */ height:100%}
-.is-style-card-value:hover{border-color:color-mix(in srgb,var(--neutral-0) 22%,transparent);box-shadow:var(--shadow-md)}
+.is-style-card-value:hover{border-color:var(--color-border-strong);box-shadow:var(--shadow-md)}
 .is-style-card-value .card-value-number{margin-bottom:var(--gap-4);font-size:var(--t-micro);letter-spacing:.06em;color:var(--fg-muted)}
 .is-style-card-value h3{font-size:var(--fluid-h4);font-weight:var(--font-weight-semibold)}
 .is-style-card-value h3 + p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);line-height:var(--core-line-height-relaxed);color:var(--fg-muted)}

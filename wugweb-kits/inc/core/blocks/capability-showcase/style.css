@@ -4,7 +4,7 @@
      class to actually apply to `.showcase-panel`, not just inherit one that
      happens to share the name in whichever page renders it. */ 
     background: color-mix(in srgb, var(--neutral-8) 60%, transparent);
-    border: var(--stroke-thin) solid color-mix(in srgb, var(--neutral-0) 12%, transparent);
+    border: var(--stroke-thin) solid var(--color-border-subtle);
     backdrop-filter: var(--glass-medium);
     -webkit-backdrop-filter: var(--glass-medium);
     border-radius: var(--radius-lg);

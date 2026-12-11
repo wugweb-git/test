@@ -239,7 +239,7 @@
   .banner-inner {
     background-color: var(--neutral-0);
     color: var(--neutral-9);
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-2xl);
     padding: var(--p-8);
     display: grid;
     gap: var(--gap-8);
@@ -297,7 +297,7 @@
     gap: var(--gap-8);
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-2xl);
     padding: var(--p-6);
   }
 
@@ -523,7 +523,7 @@
   .recognised-inner {
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-2xl);
     padding: var(--p-8);
     display: grid;
     gap: var(--gap-8);
@@ -575,7 +575,7 @@
   .final-cta-inner-impact {
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-2xl);
     padding: var(--p-8) var(--p-6);
     text-align: center;
     display: flex;

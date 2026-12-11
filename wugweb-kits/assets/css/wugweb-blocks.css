@@ -1,4 +1,4 @@
-:root{ /* Wugweb block layer — mirrors wugweb.com / uat.wugweb.com (global.css, SiteHeader, SiteFooter, buttons). */ --wugweb-line:var(--line);--wugweb-line-strong:var(--line-strong);--wugweb-surface-hover:var(--color-surface-hover);--wugweb-out:cubic-bezier(0,0,.2,1)}
+:root{ /* Wugweb block layer — mirrors wugweb.com / uat.wugweb.com (global.css, SiteHeader, SiteFooter, buttons). */ --wugweb-line:var(--color-border-subtle);--wugweb-line-strong:var(--color-border-subtle);--wugweb-surface-hover:var(--color-surface-hover);--wugweb-out:cubic-bezier(0,0,.2,1)}
 
 :root{ /* WordPress kebab-cases digit slugs (h2 -> h-2); alias them so has-h2-font-size and var(--...--h2) resolve. */ --wp--preset--font-size--h1:var(--wp--preset--font-size--h-1);--wp--preset--font-size--h2:var(--wp--preset--font-size--h-2);--wp--preset--font-size--h3:var(--wp--preset--font-size--h-3);--wp--preset--font-size--h4:var(--wp--preset--font-size--h-4);--wp--preset--font-size--h5:var(--wp--preset--font-size--h-5);}
 .has-h1-font-size{font-size:var(--wp--preset--font-size--h-1)!important}
@@ -121,7 +121,7 @@ body.wugweb-tenant-wugweb{ /* global.css base: body line-height 1.5 (a plugin se
 .wp-block-group.is-style-team-block,.team-block{padding-block:var(--space-section-xl)}
 .team-heading{margin-top:var(--gap-3);font-size:var(--fluid-h2);letter-spacing:-.02em;max-width:18ch;color:var(--fg-muted)}
 .team-heading strong{color:var(--fg);}
-.wp-block-group.stats-wrap,.wp-block-group.values-wrap{padding-block:var(--space-section-xl);border-top:var(--stroke-thin) solid var(--line)}
+.wp-block-group.stats-wrap,.wp-block-group.values-wrap{padding-block:var(--space-section-xl);border-top:var(--stroke-thin) solid var(--color-border-subtle)}
 .values-lede{margin-top:var(--gap-5);max-width:65ch;color:var(--fg-muted)}
 
 .wp-site-blocks>*{ /* Section rhythm (global.css ”Section rhythm”): every top-level section takes --section-y, one enforcement point. */ margin-block:0}
@@ -156,8 +156,8 @@ body a{color:inherit}
 .wp-site-blocks :is(input,textarea,select):disabled{opacity:var(--wp--custom--input--disabledOpacity);cursor:not-allowed}
 .wp-site-blocks :is(input,textarea,select)[aria-invalid=true],.wp-site-blocks .ff-el-is-error .ff-el-form-control{border-color:var(--wp--custom--input--error)}
 
-.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip{ /* Review fixes: one chip style for blog + work (readable selected state, 40px hit area), accent focus ring, tighter page-head spacing. */ display:inline-flex;align-items:center;min-height:44px;padding:0 var(--gap-4);font-family:var(--font-body);font-size:var(--t-sm);line-height:1.2;color:var(--fg-muted);background:transparent;border:var(--stroke-thin) solid var(--line);border-radius:var(--radius-sm);white-space:nowrap;cursor:pointer;text-decoration:none}
-.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip:hover{color:var(--fg);border-color:var(--line-strong)}
+.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip{ /* Review fixes: one chip style for blog + work (readable selected state, 40px hit area), accent focus ring, tighter page-head spacing. */ display:inline-flex;align-items:center;min-height:44px;padding:0 var(--gap-4);font-family:var(--font-body);font-size:var(--t-sm);line-height:1.2;color:var(--fg-muted);background:transparent;border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-sm);white-space:nowrap;cursor:pointer;text-decoration:none}
+.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip:hover{color:var(--fg);border-color:var(--color-border-strong)}
 .wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip.active,.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip[aria-current=page]{background:var(--fg);color:var(--bg);border-color:transparent}
 .wp-site-blocks :is(.wugweb-blog-index,.work-grid-section,.wugweb-article-post,.wugweb-case-study,.wp-block-wugweb-work-index) :is(a,button,summary,[tabindex],.filter-chip):focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:3px;border-radius:var(--radius-sm)}
 .wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip:focus-visible{border-radius:var(--radius-sm)}
@@ -188,7 +188,7 @@ button,input,select,textarea,optgroup{ /* Form controls never fall back to the b
    Media and icons (core Image, Gallery, Featured Image, Cover, Media & Text, Icon, Social Icons). Tokens only.
    States: loading (surface until the file arrives), default (faint edge so media holds on the dark page),
    hover and focus-visible on linked media, reduced motion. Low specificity (:where) so block styles win.
-   ========================================================================== */ background:var(--color-surface-elevated);outline:var(--stroke-hairline) solid var(--line);outline-offset:calc(var(--stroke-hairline) * -1)}
+   ========================================================================== */ background:var(--color-surface-elevated);outline:var(--stroke-hairline) solid var(--color-border-subtle);outline-offset:calc(var(--stroke-hairline) * -1)}
 :where(.wp-block-image,.wp-block-post-featured-image,.wp-block-gallery figure) a{display:block;border-radius:inherit;outline:none}
 :where(.wp-block-image,.wp-block-post-featured-image,.wp-block-gallery figure) a img{transition:opacity var(--duration-fast) var(--easing-out),filter var(--duration-fast) var(--easing-out)}
 @media (hover:hover){:where(.wp-block-image,.wp-block-gallery figure) a:hover img{opacity:var(--opacity-hover)}}
@@ -218,7 +218,7 @@ button,input,select,textarea,optgroup{ /* Form controls never fall back to the b
 .wp-block-social-links .wp-social-link a:focus-visible{outline:var(--stroke-focus) solid var(--color-accent-primary);outline-offset:var(--stroke-focus);border-radius:inherit}
 @media (pointer:coarse){.wp-block-social-links:not(.is-style-logos-only) .wp-social-link a{min-width:var(--control-size);min-height:var(--control-size)}}
 .wp-block-video{ /* Video (inc/core/includes/video.php): muted loop, no controls, cover frame, pause control */ position:relative}
-.wp-block-video video{display:block;width:100%;height:auto;object-fit:cover;border-radius:var(--radius-lg);background:var(--color-surface-elevated);outline:var(--stroke-hairline) solid var(--line);outline-offset:calc(var(--stroke-hairline) * -1)}
+.wp-block-video video{display:block;width:100%;height:auto;object-fit:cover;border-radius:var(--radius-lg);background:var(--color-surface-elevated);outline:var(--stroke-hairline) solid var(--color-border-subtle);outline-offset:calc(var(--stroke-hairline) * -1)}
 .wp-block-video .wugweb-video-toggle{position:absolute;inset-inline-start:var(--space-page-xs);inset-block-end:var(--space-page-xs);display:grid;place-items:center;width:var(--control-size);height:var(--control-size);min-width:44px;min-height:44px;padding:0;border:0;border-radius:var(--radius-full);background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-70) * 100%),transparent);color:var(--fg);cursor:pointer;opacity:0;transition:opacity var(--duration-fast) var(--easing-out);-webkit-backdrop-filter:blur(var(--blur-sm));backdrop-filter:blur(var(--blur-sm))}
 .wp-block-video .wugweb-video-toggle svg{width:var(--chip-glyph);height:var(--chip-glyph);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .wp-block-video .wugweb-video-toggle .i-play{display:none;fill:currentColor}

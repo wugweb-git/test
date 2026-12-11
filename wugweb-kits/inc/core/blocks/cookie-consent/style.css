@@ -14,7 +14,7 @@
 .cookie-banner-wrap .btn-sm-cookie{width:100%;justify-content:center;text-align:center;border-radius:var(--radius-sm);min-height:44px;line-height:1.2}
 .btn-sm-cookie{padding:var(--gap-2) var(--gap-4)!important;font-size:var(--fluid-body-sm)!important}
 .cookie-modal-overlay{position:fixed;inset:0;background-color:color-mix(in srgb,var(--neutral-10) 85%,transparent);z-index:var(--layer-overlay,140);display:flex;justify-content:center;align-items:center;padding:var(--gap-4);overscroll-behavior:contain}
-.cookie-modal-box{background-color:var(--neutral-9);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-xl);width:100%;max-width:500px;max-height:calc(100dvh - 2 * var(--gap-4));overflow-y:auto;padding:var(--gap-6);position:relative;box-shadow:var(--shadow-2xl)}
+.cookie-modal-box{background-color:var(--neutral-9);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-2xl);width:100%;max-width:500px;max-height:calc(100dvh - 2 * var(--gap-4));overflow-y:auto;padding:var(--gap-6);position:relative;box-shadow:var(--shadow-2xl)}
 @media (min-width:768px){.cookie-modal-box{padding:var(--gap-8)}}
 .cookie-modal-close-btn{position:absolute;top:var(--gap-4);right:var(--gap-4);background:none;border:none;color:var(--color-text-secondary);font-size:var(--glyph-xl);cursor:pointer;line-height:1;min-width:44px;min-height:44px}
 .cookie-modal-close-btn:hover{color:var(--fg)}

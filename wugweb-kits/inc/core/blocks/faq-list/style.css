@@ -17,7 +17,7 @@
     position: relative;
     z-index: var(--layer-base);
     background: color-mix(in srgb, var(--neutral-8) 55%, transparent);
-    border: var(--stroke-thin) solid var(--line);
+    border: var(--stroke-thin) solid var(--color-border-subtle);
     border-radius: var(--radius-lg);
     /* The panel is clipped by the card, which is what lets the height animate
        without the answer spilling past the rounded corner. */
@@ -39,13 +39,13 @@
   .faq-list:hover .faq-card.is-open { filter: none; }
 
   .faq-card:hover {
-    border-color: color-mix(in srgb, var(--neutral-0) 22%, transparent);
+    border-color: var(--color-border-strong);
     box-shadow: var(--shadow-md);
     z-index: var(--layer-card);
   }
   .faq-card.is-open {
     background: color-mix(in srgb, var(--neutral-8) 80%, transparent);
-    border-color: color-mix(in srgb, var(--neutral-0) 16%, transparent);
+    border-color: var(--color-border-strong);
     box-shadow: var(--shadow-xl);
     z-index: var(--layer-card);
   }

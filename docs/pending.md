@@ -402,3 +402,14 @@ Services tree audit, offline page font (`system-ui`), admin bar font, contact fo
 - **Sitemap check, done.** All 111 addresses in the six sitemaps return 200 on test (was 113 earlier). The sitemap index on test lists www.wugweb.com addresses; they were mapped to test, and production was not requested.
 - **For the owner:** a checked pillar tile on the contact form glows yellow (`--shadow-glow-yellow-soft`), outside the three yellow places. `.is-sentence` chips would fill yellow, but no page uses that mode. Nothing changed.
 
+## 11 Dec 2026, yellow, borders and corners fixed (theme CSS)
+
+- **Hero CTA hover** lightens (yellow mixed 18% toward white) and lifts 2px, as `components.md` says. Checked live.
+- **Contact form yellow removed:** checked pillar tile glow is now `--shadow-md`; submit hover glows are `--shadow-sm`; the unused `.is-sentence` chips and submit are grey. Yellow stays only on focus (owner).
+- **Borders:** every border in theme CSS that used white alpha (`--line`, `--line-strong`, the `--wugweb-line` aliases and hand-mixed `color-mix(... neutral-0 ...)`) now uses `--color-border-subtle` #2B2B2B at rest and `--color-border-strong` on hover and active: 176 declarations in 41 files. Link card hover uses `--color-border-strong` directly.
+- **Corners:** panels, dialogs, banners, CTA bands, case-study hero covers and bento heads moved from 20px to `--radius-2xl` (24px); cards and in-content media to `--radius-lg` (16px), per `radius.md`. The blog post cover, figures and summary stay 20px (`blog-post.md`). The hidden anti-spam field has 8px corners.
+- Live at 375, 768 and 1200 on 9 pages: no overflow. Backups: `borders-radius-before-20261211-061044.tar`, `borders-batch2-before-20261211-061410.tar`.
+- **Still white borders or 20px, all from locked Styles:** section top dividers (intro statement, clients served), cookie banner (20px corners, 12% white border), link card style variation, separator block, and the subscription page's `is-style-window`, `is-style-price-card`, `is-style-cta-panel` (20px, in `styles/landing/*.json`). Fixing these needs theme.json and Styles unlocked (owner yes).
+- **Saved patterns** in `patterns/saved/` still carry `--wp--custom--radius--xl` in block markup; they only affect new insertions. Left as is.
+- **Note:** theme.json on the server is 644, not 444 as the 9 Dec lock says.
+

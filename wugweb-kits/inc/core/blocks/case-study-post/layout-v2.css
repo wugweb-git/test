@@ -176,7 +176,7 @@
   display: block;
   border-radius: var(--radius-lg);
   background: var(--color-surface-elevated);
-  outline: var(--stroke-hairline) solid var(--line);
+  outline: var(--stroke-hairline) solid var(--color-border-subtle);
   outline-offset: calc(var(--stroke-hairline) * -1);
   cursor: pointer;
 }
@@ -684,7 +684,7 @@
 
 .case-stats-list{ /* Stats and results as numbered stat cards (same look as the About page stat cards and the Stat card group style). */  counter-reset: case-stat; }
 /* --breakpoint-lg */ @media (min-width: 1024px) { .case-stats-list:has(> :nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.case-stat { counter-increment: case-stat; position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: var(--gap-6); min-block-size: 15rem; padding: var(--gap-6); border-color: var(--line); border-radius: var(--radius-lg); transition: background-color var(--duration-ms-700) var(--easing-out), color var(--duration-ms-700) var(--easing-out); }
+.case-stat { counter-increment: case-stat; position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: var(--gap-6); min-block-size: 15rem; padding: var(--gap-6); border-color: var(--color-border-subtle); border-radius: var(--radius-lg); transition: background-color var(--duration-ms-700) var(--easing-out), color var(--duration-ms-700) var(--easing-out); }
 .case-stat::before { content: counter(case-stat, decimal-leading-zero); position: absolute; top: var(--gap-6); right: var(--gap-6); color: var(--fg-muted); font-size: var(--fluid-label); font-variant-numeric: tabular-nums; }
 .case-stat-value { font-size: var(--fluid-display); font-weight: var(--font-weight-regular); letter-spacing: -.02em; font-variant-numeric: tabular-nums; margin-top: var(--gap-8); }
 .case-stat-what { margin: 0; max-width: 28ch; }

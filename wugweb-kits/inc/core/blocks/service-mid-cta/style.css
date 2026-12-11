@@ -3,7 +3,7 @@
     overflow: hidden;
     border-radius: var(--radius-lg);
     background: color-mix(in srgb, var(--neutral-8) 62%, transparent);
-    border: var(--stroke-thin) solid var(--line);
+    border: var(--stroke-thin) solid var(--color-border-subtle);
     box-shadow: var(--shadow-highlight);
     padding: var(--gap-6);
   }

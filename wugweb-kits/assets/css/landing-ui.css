@@ -20,7 +20,7 @@
 
 .editor-styles-wrapper .is-style-filter-grid .request-detail{ /* Editor: show each request cards pop-up content so it can be edited in place */ display:block;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--wp--custom--line)}
 
-:is(dialog.lp-dialog){ /* Request pop-up: a native <dialog> filled from the cards hidden .request-detail group */ width:min(560px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);margin:auto;padding:0;border:1px solid var(--wp--custom--line-strong);border-radius:var(--wp--custom--radius--xl);background:var(--wp--preset--color--neutral-8);color:var(--wp--preset--color--neutral-1);box-shadow:var(--wp--preset--shadow--xl);overflow:auto}
+:is(dialog.lp-dialog){ /* Request pop-up: a native <dialog> filled from the cards hidden .request-detail group */ width:min(560px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);margin:auto;padding:0;border:1px solid var(--wp--custom--line-strong);border-radius:var(--wp--custom--radius--2-xl);background:var(--wp--preset--color--neutral-8);color:var(--wp--preset--color--neutral-1);box-shadow:var(--wp--preset--shadow--xl);overflow:auto}
 :is(dialog.lp-dialog)::backdrop{background:color-mix(in srgb,var(--wp--preset--color--neutral-9) 72%,transparent);backdrop-filter:blur(6px)}
 :is(dialog.lp-dialog)[open]{animation:lp-rise var(--wp--custom--motion--normal,300ms) var(--lp-ease) both}
 :is(dialog.lp-dialog)[open]::backdrop{animation:lp-fade var(--wp--custom--motion--normal,300ms) var(--lp-ease) both}

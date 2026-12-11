@@ -108,7 +108,7 @@
   .queue-panel{ /* Request Queue UI Panel */ 
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-2xl);
     overflow: hidden;
     box-shadow: var(--shadow-dark-xl);
   }
@@ -341,7 +341,7 @@
   .queue-interactive-panel{ /* Interactive queue simulation visual */ 
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-2xl);
     padding: var(--p-6);
   }
 
@@ -420,7 +420,7 @@
   }
 
   .iq-row.completed {
-    border-color: var(--line);
+    border-color: var(--color-border-subtle);
     background-color: color-mix(in srgb,var(--neutral-0) 1%,transparent);
   }
   .iq-row.completed .iq-status { color: var(--color-text-muted); }
@@ -927,7 +927,7 @@
   .pricing-card {
     background-color: var(--neutral-8);
     border: var(--stroke-regular) solid var(--color-border-subtle);
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-lg);
     padding: var(--p-8);
     max-width: 640px;
     margin-inline: auto;
@@ -1091,7 +1091,7 @@
   .final-inner {
     background-color: var(--neutral-8);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-2xl);
     padding: var(--p-8) var(--p-6);
     text-align: center;
     display: flex;
@@ -1146,7 +1146,7 @@
   .checkout-modal {
     background-color: var(--neutral-9);
     border: var(--stroke-thin) solid var(--color-border-subtle);
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-2xl);
     width: 100%;
     max-width: 520px;
     padding: var(--p-8);
@@ -1416,7 +1416,7 @@
     background: color-mix(in srgb, var(--neutral-0) 6%, transparent);
     padding-block: var(--p-3);
     border-radius: var(--radius-sm);
-    border: var(--stroke-thin) solid var(--line);
+    border: var(--stroke-thin) solid var(--color-border-subtle);
     mask-image: linear-gradient(to right, transparent, white 20%, white 80%, transparent);
     -webkit-mask-image: linear-gradient(to right, transparent, white 20%, white 80%, transparent);
   }
@@ -1451,7 +1451,7 @@
     background: color-mix(in srgb, var(--neutral-0) 6%, transparent);
     padding: var(--p-4);
     border-radius: var(--radius-md);
-    border: var(--stroke-thin) solid var(--line);
+    border: var(--stroke-thin) solid var(--color-border-subtle);
     height: 120px;
   }
 
@@ -1543,7 +1543,7 @@
     width: 140px;
     height: 90px;
     border-radius: var(--radius-md);
-    border: var(--stroke-thin) solid var(--line-strong);
+    border: var(--stroke-thin) solid var(--color-border-subtle);
     box-shadow: var(--shadow-dark-lg);
     background: var(--neutral-8);
     transition: transform var(--duration-slow) var(--easing-editorial), opacity var(--duration-slow) ease;  }

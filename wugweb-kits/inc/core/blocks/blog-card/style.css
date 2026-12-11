@@ -150,7 +150,7 @@
    Featured = image on top, large. Landscape = image left, text right from 768px; Landscape (image right) swaps sides.
    Phones (under 768px): every variant stacks, image first (16:10), text below. ── */ 
   display: grid; grid-template-columns: 1fr; gap: var(--gap-6);
-  text-decoration: none; border-radius: var(--radius-xl); overflow: hidden;
+  text-decoration: none; border-radius: var(--radius-lg); overflow: hidden;
   background: var(--color-surface-elevated); border: 0;
 }
 .wp-block-wugweb-blog-card .featured-visual { aspect-ratio: 16/10; overflow: hidden; position: relative; }
