@@ -8,7 +8,7 @@
      and a 1–3 card set stay left-aligned at normal card width (no auto-fit
      stretching). Rows size to their tallest card. */ 
     list-style: none; margin:var(--gap-8) 0 0; padding:0;
-    display: grid; grid-template-columns: minmax(0, 1fr);
+    display: grid;
     gap:var(--grid-gap);
   }
   .sectors-item { display: flex; min-width: 0; }
@@ -53,7 +53,7 @@
 
   /* ── Mobile, 480–767.98: stacked, vertical ─────────────────────── */
   @media (min-width: 640px) {
-    .sectors-grid { grid-template-columns: minmax(0, 1fr); } .sector-card{ /* phones stay stacked; four across from 768 */ 
+    .sector-card{ /* card stacks vertically from 640; columns come from the Industries grid */ 
       flex-direction: column; align-items: flex-start; justify-content: space-between;
       gap:var(--gap-6);
       min-height: calc(var(--gap-12) * 3);   /* rows align */
@@ -61,9 +61,8 @@
     }
   }
 
-  /* ── Tablet, 768–1023.98: 4 columns, compact ─────────────────────── */
+  /* ── Tablet, 768–1023.98: compact card ─────────────────────── */
   @media (min-width: 768px) {
-    .sectors-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .sector-card {
       --tile: calc(var(--gap-12) + var(--gap-2));   /* 56 */
       --glyph: var(--gap-9);                        /* 36 */
@@ -75,7 +74,7 @@
     }
   }
 
-  /* ── Desktop, ≥ 1024: 4 columns, full padding ───────────────────── */
+  /* ── Desktop, ≥ 1024: full padding ───────────────────── */
   @media (min-width: 1024px) {
     .sector-card {
       --tile: calc(var(--gap-8) * 2);               /* 64 */
