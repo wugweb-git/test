@@ -18,7 +18,7 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 - Stray `parts/._header.html` (macOS copy file) on the server shows in the editor as a template part. Not in the repo. Waiting for the owner's yes to delete it (after a backup).
 - Industries card: Travel & Hospitality now reads "Tourism · Hotels & Restaurants" as in sector-showcase.md. Industries have a new "Order on the sector card" number (Tourism 1, Hotels & Restaurants 2); unnumbered ones follow A to Z.
 
-- **Process map: owner decision needed.** `process-map.md` caps each phase at 3 labelled steps and enables the map on Experience only, because more steps collide. On the site the map runs on Strategy, Experience, Engineering, Growth and Operations, and every pillar has 3 to 7 steps per phase (Experience 5,4,5,4,4), so steps past the third show as unlabelled dots on wide screens. Below 1024 the site shows a vertical list of every step instead of the doc's scroll-inside map. Options: (a) owner trims each pillar's steps to 3 per phase; (b) map on Experience only after trimming, other pillars get another layout; (c) keep as is and record an owner decision. No eyebrow or lede copy exists in the data, so none was added. Line colour stays grey (owner: yellow only on the three CTAs).
+- **Process map: owner decision, 11 Dec 2026: do not touch it.** Steps stay as they are (3 to 6 per phase, map on five pillars, vertical list below 1024). No change to data, layout or `process-map.md`. Line colour stays grey.
 
 ## 11 Dec 2026: page SEO fields against the owner's checklist (done on test, checked)
 
@@ -392,3 +392,13 @@ Services tree audit, offline page font (`system-ui`), admin bar font, contact fo
 - RankWeb setting Speed > "Class and id name starts never to drop" now has field-error and form-alert (classes the form script adds after load). Set on test only: set it on live too.
 - Drift: 12 CSS files on test differed from git before this change (blog-card-blocks, card-states, content-blocks, site-shell, wugweb-blocks, article-post, blog-index, cta-band, faq-list, framework-loop, legal-hub, service-mid-cta). The comment change was applied on the server copies in place, so test and git still differ there. Reconcile before go-live.
 - Header matches UAT (8 Dec): no Home pill (desktop and mobile menu), no arrow on Let's Talk (the site-wide button arrow now skips .site-header). Menu copyright stays "Copyright 2020-2025" as on UAT: it carries a dash and an old year, update both sites together if wanted. Same edit made in place on test's wugweb-blocks.css (one of the drifted files).
+
+## 11 Dec 2026, open audit items checked live
+
+- **Buttons, done.** `.btn-ghost` has a visible 1px edge (inset `--line-strong`, so the 44px height holds). `.btn-solid` hover lifts 2px and adds `--shadow-sm` (hovered live: hero CTA and footer CTA button). Footer button lightens (#000 to #1A1A1A). The hero CTA's own hover rule makes its yellow darker, not lighter; left as is, for the owner to rule.
+- **Borders, done.** `--color-border-subtle` resolves to `--neutral-7` #2B2B2B (owner, 10 Dec) on 87 rules. Other borders use `--line` (white 5%) and `--line-strong` (white 12%), which `borders.md` lists as their own tokens.
+- **Contact form corners, done.** Text, email, phone and message fields 8px; pillar tiles (`.selector-content`) 8px; radio chips 8px (owner: chips 4 to 8px). The 0px field is the hidden honeypot.
+- **Panel corners, done.** `--radius-2xl` is 24px; no element on the homepage uses 20px any more. The footer CTA panel is 24px. The 50px values are the Venn circles (50%).
+- **Sitemap check, done.** All 111 addresses in the six sitemaps return 200 on test (was 113 earlier). The sitemap index on test lists www.wugweb.com addresses; they were mapped to test, and production was not requested.
+- **For the owner:** a checked pillar tile on the contact form glows yellow (`--shadow-glow-yellow-soft`), outside the three yellow places. `.is-sentence` chips would fill yellow, but no page uses that mode. Nothing changed.
+
