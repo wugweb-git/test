@@ -30,7 +30,7 @@
 
   .hero-content {
     position: relative;
-    z-index: 2;
+    z-index: var(--layer-raised);
     /* Was margin-top: auto, which pinned the block to the foot of a
        full-height hero and put the headline 70-82% down the first screen.
        The old site sits it at ~35%; centring lands near that without

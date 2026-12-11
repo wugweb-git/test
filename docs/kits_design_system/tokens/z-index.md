@@ -2,6 +2,8 @@
 
 > **Owner confirmed, 10 Dec 2026:** `--layer-skip-link` is 9999; the skip link sits on it.
 
+> **Owner decision, 11 Dec 2026:** `--layer-raised` (2) added so no z-index is typed by hand.
+
 > **Owner decision, 9 Dec 2026:** `--layer-nav` is 40 and `--layer-sticky` 20 (below), not 10 as in the 19 Nov doc.
 
 
@@ -13,6 +15,7 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode z-index.
 |---|---|---|
 | `--layer-background` | `0` | Page background |
 | `--layer-base` | `1` | Base content |
+| `--layer-raised` | `2` | One element raised above a sibling on `--layer-base` (owner, 11 Dec 2026) |
 | `--layer-card` | `10` | Cards |
 | `--layer-sticky` | `20` | Sticky bars inside the page (blog filters and toolbar), above cards |
 | `--layer-nav` | `40` | Site header and its mobile menu, above cards and sticky bars |

@@ -316,7 +316,7 @@
     letter-spacing: var(--tracking-label);
     padding: var(--p-3) var(--p-6);
     border-radius: var(--radius-sm);
-    z-index: 2;
+    z-index: var(--layer-raised);
   }
 
   .missing-industry-section{ /* ─────────────────────────────────────────────────────────────────────

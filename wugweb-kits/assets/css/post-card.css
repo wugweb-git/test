@@ -150,7 +150,7 @@
 .date-icon{flex:0 0 12px;opacity:var(--opacity-70)}
 
 .pc-thumb-wrap,.featured-visual{ /* Category chip overlaid on the thumbnail (top-left). Cards are one link, so the chip is a label, not a nested anchor. */ position:relative}
-.pc-chip{position:absolute;top:var(--gap-3);left:var(--gap-3);z-index:2;display:inline-flex;align-items:center;max-width:calc(100% - var(--gap-6));padding:var(--gap-1) var(--gap-2);border-radius:var(--radius-sm);background:color-mix(in srgb,var(--neutral-0) 6%,transparent);-webkit-backdrop-filter:blur(var(--blur-sm)) saturate(1.2);backdrop-filter:blur(var(--blur-sm)) saturate(1.2);border:0;color:var(--neutral-1);text-shadow:var(--shadow-text-on-media);font-family:var(--font-body);font-size:var(--fluid-label);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc-chip{position:absolute;top:var(--gap-3);left:var(--gap-3);z-index:var(--layer-raised);display:inline-flex;align-items:center;max-width:calc(100% - var(--gap-6));padding:var(--gap-1) var(--gap-2);border-radius:var(--radius-sm);background:color-mix(in srgb,var(--neutral-0) 6%,transparent);-webkit-backdrop-filter:blur(var(--blur-sm)) saturate(1.2);backdrop-filter:blur(var(--blur-sm)) saturate(1.2);border:0;color:var(--neutral-1);text-shadow:var(--shadow-text-on-media);font-family:var(--font-body);font-size:var(--fluid-label);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .post-card:hover .pc-chip,.featured-card:hover .pc-chip,.post-card:focus-visible .pc-chip{background:var(--line-strong)}
 .pc-thumb-wrap:has(.pc-chip) .pc-dot{display:none}
 

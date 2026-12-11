@@ -407,7 +407,7 @@
     font-size: var(--t-micro);
     letter-spacing: 0.1em;
     padding: 2px 6px;
-    border-radius: 2px;
+    border-radius: var(--r-1);
     background-color: color-mix(in srgb,var(--neutral-0) 2%,transparent);
     /* --color-text-secondary, not --color-text-muted: 10px text on a surface
        lightened by the 2% white overlay measures 4.37:1 with muted, under the
@@ -738,7 +738,7 @@
     flex-direction: column;
     align-items: center;
     gap: var(--gap-2);
-    z-index: 2;
+    z-index: var(--layer-raised);
   }
 
   .node-bullet {
@@ -875,7 +875,7 @@
   .accordion-panel, .faq-panel {
     max-height: 0;
     overflow: hidden;
-    transition: max-height var(--duration-normal) cubic-bezier(0, 1, 0, 1);  }
+    transition: max-height var(--duration-normal) var(--easing-snap-open);  }
 
   .accordion-panel p, .faq-panel p {
     padding-bottom: var(--p-5);
@@ -887,7 +887,7 @@
 
   .accordion-item.active .accordion-panel, .faq-item.active .faq-panel {
     max-height: 1000px;
-    transition: max-height var(--duration-normal) cubic-bezier(1, 0, 1, 0);  }
+    transition: max-height var(--duration-normal) var(--easing-snap-close);  }
 
   .accordion-item.active .accordion-icon, .faq-item.active .faq-icon {
     transform: rotate(45deg);
@@ -1253,7 +1253,7 @@
     background-color: color-mix(in srgb,var(--color-blue) 10%,transparent);
     color: var(--color-blue);
     padding: 3px var(--gap-2);
-    border-radius: 3px;
+    border-radius: var(--r-1);
   }
 
   .gateway-amount {

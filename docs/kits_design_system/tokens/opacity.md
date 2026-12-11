@@ -39,3 +39,5 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode opacity.
 - `.svc-num`, logo grids → `var(--opacity-soft)` (`.7`)
 - `.svc-tab` default → `var(--opacity-subtle)` (`.5`), hover → `var(--opacity-hover)`
 - `.post-thumb-initials`, work placeholder initials → `var(--opacity-strong)` (`.92`)
+
+> **Owner decision, 11 Dec 2026:** opacities between steps use the nearest step token: .12 to 10, .35 to 40, .45 to 50, .72 to 70, .75 to 80, .85 to 90.

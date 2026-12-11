@@ -10,7 +10,7 @@
 .wugweb-scope-header{display:flex;justify-content:space-between;gap:var(--grid-gap,16px)}
 .wugweb-scope-chip{display:grid;text-align:left;gap:4px}
 .wugweb-scope-label{font-weight:600}
-.wugweb-scope-desc{font-size:var(--wp--preset--font-size--body-sm);opacity:.75}
+.wugweb-scope-desc{font-size:var(--wp--preset--font-size--body-sm);opacity:var(--opacity-80)}
 .wugweb-scope-cta{display:inline-flex;align-items:center;min-height:44px;background:var(--wp--preset--color--neutral-2);color:var(--wp--preset--color--ash);padding:8px 20px;border-radius:var(--radius-sm);text-decoration:none;font-weight:500}
 .wugweb-scope-cta:hover{filter:brightness(1.05)}.wugweb-scope-cta:active{transform:scale(.97)}
 @media(prefers-reduced-motion:reduce){.wugweb-pillar-scope *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}

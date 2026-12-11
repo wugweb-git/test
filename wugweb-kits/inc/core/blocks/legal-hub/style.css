@@ -126,5 +126,5 @@
 .legal-body :is(ul,ol){margin:0;padding-left:var(--p-6);display:flex;flex-direction:column;gap:.625rem;color:var(--fg-muted);max-width:72ch}
 .legal-body li{line-height:var(--lh-body);margin:0}
 .legal-body a{color:var(--color-accent-primary);text-decoration:underline;text-underline-offset:3px;transition:color var(--duration-ms-150) ease,opacity var(--duration-ms-150) ease}
-.legal-body a:hover{opacity:.85;text-decoration-thickness:var(--stroke-regular)}
+.legal-body a:hover{opacity:var(--opacity-90);text-decoration-thickness:var(--stroke-regular)}
 .legal-body code{font-family:var(--font-body);background:color-mix(in srgb,var(--neutral-0) 7%,transparent);color:var(--color-accent-primary);padding:.15em .45em;border-radius:var(--radius-xs);font-size:var(--fluid-body-sm);border:0}

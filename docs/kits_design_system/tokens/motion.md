@@ -98,3 +98,5 @@ Reduced motion is respected (elements just appear).
 | `--cursor-dragging` | `grabbing` |
 | `--cursor-disabled` | `not-allowed` |
 | `--cursor-loading` | `progress` |
+
+> **Owner decision, 11 Dec 2026:** tokens added so no timing or curve is typed by hand: `--easing-snap-open` `cubic-bezier(0, 1, 0, 1)` and `--easing-snap-close` `cubic-bezier(1, 0, 1, 0)` (accordion height), `--duration-ms-1500` `1500ms` (line draws and pulses, 1.5s and 1.6s), `--duration-marquee` `28s` (marquee loop). Durations between steps use the nearest step: 350ms and 450ms to 300 and 400, 550ms and 600ms to 500, 120ms to 100.

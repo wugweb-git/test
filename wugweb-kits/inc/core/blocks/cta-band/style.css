@@ -39,7 +39,7 @@
     height: 180%;
     z-index: 0;
     pointer-events: none;
-    opacity: 0.45;
+    opacity: var(--opacity-50);
     background: linear-gradient(
       100deg,
       transparent 0%,
@@ -50,7 +50,7 @@
     filter: blur(var(--blur-lg));
     transition: opacity var(--duration-slow) var(--easing-smooth);
   }
-  .global-final-cta:hover .cta-sheen { opacity: 0.75; }
+  .global-final-cta:hover .cta-sheen { opacity: var(--opacity-80); }
 
   .global-final-cta .final-cta-inner { position: relative; z-index: var(--layer-card); }
 

@@ -34,3 +34,5 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode border radius.
 - **Buttons** = `--radius-sm` (8px): `.btn` + variants, `.nav-cta`, `.svc-btn`, form submit, subscribe.
 - **Chips / tags / pills** = `--radius-full`: filter chips, industry tags, toolkit chips, service tags, bento-stack chips.
 - Cards / media = `--radius-md` → `--radius-lg` (12–16px) depending on size.
+
+> **Owner decision, 11 Dec 2026:** corners between steps use the nearest step token: 1px, 2px and 3px to `--r-1` (4px), 6px to `--r-2` (8px), 999px to `--r-full`.
