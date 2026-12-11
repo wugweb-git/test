@@ -13,6 +13,7 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode z-index.
 
 | Token | Value | Use |
 |---|---|---|
+| `--layer-behind` | `-1` | Behind its section (hero backgrounds), owner 11 Dec 2026 |
 | `--layer-background` | `0` | Page background |
 | `--layer-base` | `1` | Base content |
 | `--layer-raised` | `2` | One element raised above a sibling on `--layer-base` (owner, 11 Dec 2026) |

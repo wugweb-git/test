@@ -315,7 +315,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 
 .wp-block-group.is-style-layered{ /* ── Layered: every child sits in the same spot, text over the image. ── */ display:grid!important;place-items:center;isolation:isolate;width:100%}
 .wp-block-group.is-style-layered>*{grid-area:1/1;margin:0!important;max-width:100%}
-.wp-block-group.is-style-layered>.wp-block-image{width:var(--layer-media,56%);z-index:0}
+.wp-block-group.is-style-layered>.wp-block-image{width:var(--layer-media,56%);z-index:var(--layer-background)}
 .wp-block-group.is-style-layered>.wp-block-image img{width:100%;height:auto}
 .wp-block-group.is-style-layered>.wp-block-image figcaption{display:none}
 .wp-block-group.is-style-layered>:not(.wp-block-image){z-index:var(--layer-base);width:100%;color:inherit;mix-blend-mode:var(--layer-blend,difference);pointer-events:none}

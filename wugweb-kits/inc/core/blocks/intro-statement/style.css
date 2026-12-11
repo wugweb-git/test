@@ -84,7 +84,7 @@
     0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--fg) 40%, transparent); }
     50% { box-shadow: 0 0 0 .9em color-mix(in srgb, var(--fg) 0%, transparent); }
   }
-  .venn[data-active] .venn-c{ /* Hovering or tapping one circle brings it forward and quiets the others. */  opacity: .38; }
+  .venn[data-active] .venn-c{ /* Hovering or tapping one circle brings it forward and quiets the others. */  opacity: var(--opacity-40); }
   .venn[data-active="1"] .venn-c1, .venn[data-active="2"] .venn-c2, .venn[data-active="3"] .venn-c3 {
     opacity: 1; --s: 1.08; background: color-mix(in srgb, var(--h) 52%, transparent); mix-blend-mode: normal; z-index: var(--layer-base);
   }

@@ -34,7 +34,7 @@
 .quick-sla{display:inline-flex;align-items:center;gap:var(--gap-1);font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted)}
 .not-found{ /* 404 / thank you */ position:relative;isolation:isolate;overflow:hidden;padding-block:var(--space-section-xl);text-align:center;display:flex;flex-direction:column;align-items:center}
 .not-found h1{font-size:var(--t-h1);margin-block:var(--gap-3)}
-.not-found .nf-code{position:absolute;inset:var(--gap-6) 0 auto;z-index:-1;margin:0;font-size:var(--type-graphic-xl);font-weight:var(--font-weight-bold);line-height:.8;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:var(--stroke-thin) var(--line);pointer-events:none;user-select:none}
+.not-found .nf-code{position:absolute;inset:var(--gap-6) 0 auto;z-index:var(--layer-behind);margin:0;font-size:var(--type-graphic-xl);font-weight:var(--font-weight-bold);line-height:.8;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:var(--stroke-thin) var(--line);pointer-events:none;user-select:none}
 .not-found .nf-lede{margin:0 0 var(--gap-2);color:var(--fg-muted)}
 .not-found .nf-path{margin:0 0 var(--gap-8);font-size:var(--fluid-label);color:var(--fg-muted)}
 .not-found .nf-path code{font-family:inherit;color:var(--fg);overflow-wrap:anywhere}
@@ -60,7 +60,7 @@
 .is-narrow h1{margin-top:var(--gap-4)}
 .is-narrow .hero-lead{margin-top:var(--gap-5);color:var(--fg-muted);font-size:var(--fluid-body-lg);line-height:var(--core-line-height-relaxed)}
 .detail-hero{ /* service detail */ padding-block:var(--space-section-xl) var(--space-section-md);position:relative;overflow:hidden}
-.hero-glow{position:absolute;top:-10%;left:50%;transform:translateX(-50%);width:80vw;height:80vh;background:radial-gradient(circle,color-mix(in srgb,var(--theme-base,var(--color-accent-primary)) 15%,transparent) 0%,transparent 70%);z-index:-1;pointer-events:none}
+.hero-glow{position:absolute;top:-10%;left:50%;transform:translateX(-50%);width:80vw;height:80vh;background:radial-gradient(circle,color-mix(in srgb,var(--theme-base,var(--color-accent-primary)) 15%,transparent) 0%,transparent 70%);z-index:var(--layer-behind);pointer-events:none}
 .detail-hero h1{margin-top:var(--gap-4);max-width:16ch;color:var(--neutral-1)}
 .hero-sub{font-size:var(--t-xl);color:var(--neutral-1);margin-top:var(--gap-2);line-height:var(--lh-xl);font-weight:var(--font-weight-semibold)}
 .hero-text{margin-top:var(--gap-6);max-width:55ch;font-size:var(--t-l);line-height:var(--lh-l);color:color-mix(in srgb,var(--neutral-0) 80%,transparent)}

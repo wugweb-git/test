@@ -37,7 +37,7 @@
     left: -30%;
     width: 60%;
     height: 180%;
-    z-index: 0;
+    z-index: var(--layer-background);
     pointer-events: none;
     opacity: var(--opacity-50);
     background: linear-gradient(
