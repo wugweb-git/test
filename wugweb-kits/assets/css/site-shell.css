@@ -1026,7 +1026,7 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 ::selection{background:var(--selection-brand);color:var(--neutral-9)}
 /* Nav CTA: 16px WhatsApp icon before the label (components.md, SiteHeader). */
 .nav-cta .wp-block-button__link{display:inline-flex;align-items:center;gap:var(--gap-2)}
-.nav-cta .wp-block-button__link[href*='wa.me']::before{content:"";flex:none;width:16px;height:16px;background:currentColor;-webkit-mask:url(../icons/whatsapp.svg) center/contain no-repeat;mask:url(../icons/whatsapp.svg) center/contain no-repeat}
+
 /* Mobile menu: links fade and rise in, ~40ms apart (layout-shell.md). */
 @keyframes wugweb-nav-in{from{opacity:0;transform:translateY(var(--gap-3))}to{opacity:1;transform:none}}
 @media (max-width:767.98px) and (prefers-reduced-motion:no-preference){
