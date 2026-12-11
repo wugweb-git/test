@@ -422,3 +422,16 @@ Services tree audit, offline page font (`system-ui`), admin bar font, contact fo
 - **Saved for later (owner, 11 Dec 2026):** the impact page closing block has 20px corners and a yellow background set in the page content itself (database), not the theme. Yellow there is outside the three allowed places. Do not edit until the owner asks.
 - **Open:** the 9 Dec audit did not cover all 37 docs value by value; a full per-doc check is running.
 
+## 11 Dec 2026, theme.json made the token record; full audit fixed (owner yes)
+
+- **Tokens:** 110 Kits tokens that lived only in CSS are now in theme.json `settings.custom` (line heights, opacity, stroke, blur, durations, easings, breakpoints, layers, service colours, glows, noise, focus offset), plus spacing presets Gap 7, 9, 11, 12. The CSS tokens read them, with the old values as fallbacks.
+- **Fixed per `docs/kits-audit-2026-12-11-full.md`:** 55 of 58 theme.json/Styles items and all theme CSS items, plus about 20 yellow uses in CSS that the audit missed (KPI strip, service CTA, scope CTA, bento icons, inline CTA, sticky bar, sector icon hover, placeholders, details hover).
+- **Yellow now only on:** nav CTA, hero CTA, footer CTA panel (`.global-final-cta`, `.footer-cta`), focus rings, skip link.
+- **Not changed, for the owner:**
+  - T57 `styles.spacing.blockGap` (16 to 24 fluid). The doc's 16/24/32 is the column gap; blockGap also sets vertical spacing between blocks site-wide, so changing it moves every page.
+  - T58 `settings.viewport` 767/1199. A plugin reads it for the `@tablet`/`@mobile` styles; .98 values untested.
+  - Industries page final panel (`.final-inner`) stays yellow: is it a footer CTA panel?
+  - Buttons an editor sets to yellow by hand (`has-yellow-background-color`) keep their yellow.
+  - Impact page closing block: saved for later (owner).
+- Backup: `theme-full-before-tokens-20261211-093049.tar` (whole theme). Commit `9e9b18c`. theme.json 444 again.
+
