@@ -413,3 +413,12 @@ Services tree audit, offline page font (`system-ui`), admin bar font, contact fo
 - **Saved patterns** in `patterns/saved/` still carry `--wp--custom--radius--xl` in block markup; they only affect new insertions. Left as is.
 - **Note:** theme.json on the server is 644, not 444 as the 9 Dec lock says.
 
+## 11 Dec 2026, theme.json and Styles synced (owner yes)
+
+- theme.json and 11 style variation files now match the theme CSS: every border that used white alpha (`--line`, `--line-strong`, `--wp--custom--line`, hand-mixed white) uses `--color-border-subtle` #2B2B2B at rest and `--color-border-strong` on hover, active and expanded states. Covers section top dividers, cookie banner, link card, stat card, separator, table, code, pullquote, accordion, tabs, file, chips, inputs, and the landing styles (window, price card, CTA panel, steps, tabs, lines, timeline, filter grid).
+- Corners: cookie banner, landing CTA panel and window `--radius-2xl` (24px); price card, tile, notched card, blog featured and landscape cards `--radius-lg` (16px).
+- The Styles post in the database is empty, so theme.json is the only source. theme.json set back to 444 on the server. Backup: `themejson-styles-before-20261211-090606.tar`.
+- Live at 375, 768 and 1200 on 9 pages: no visible white borders left (the few still reported are transparent, alpha 0), no overflow.
+- **Open, owner:** the impact page closing block has 20px corners and a yellow background set in the page content itself (database), not the theme. Yellow there is outside the three allowed places.
+- **Open:** the 9 Dec audit did not cover all 37 docs value by value; a full per-doc check is running.
+

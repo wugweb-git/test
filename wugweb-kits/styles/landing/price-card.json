@@ -11,10 +11,10 @@
       "background": "var(--wp--preset--color--neutral-8)"
     },
     "border": {
-      "radius": "var(--wp--custom--radius--xl)",
+      "radius": "var(--wp--custom--radius--lg)",
       "width": "1px",
       "style": "solid",
-      "color": "var(--wp--custom--line-strong)"
+      "color": "var(--color-border-subtle)"
     },
     "shadow": "var(--wp--preset--shadow--xl)",
     "spacing": {

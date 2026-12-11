@@ -14,7 +14,7 @@
       "radius": "var(--wp--custom--radius--lg)",
       "width": "1px",
       "style": "solid",
-      "color": "var(--wp--custom--line-strong)"
+      "color": "var(--color-border-subtle)"
     },
     "spacing": {
       "padding": {
