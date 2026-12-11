@@ -138,8 +138,8 @@ add_filter('robots_txt', function ($out) {
 
 /* ── 2. Test host out of search: OFF since 7 Dec 2026 (owner: "Lift on test now") ── */
 // The test host is indexable; canonical and og URLs still point to the production origin (section 1).
-// To hide the test host again: add_filter('wugweb_test_noindex', '__return_true') or flip the default below.
-function wugweb_test_noindex() { return wugweb_is_test_host() && (bool) apply_filters('wugweb_test_noindex', false); }
+// Test host is noindex again since wugweb.com went live (owner, 11 Dec 2026). To open it: add_filter('wugweb_test_noindex', '__return_false').
+function wugweb_test_noindex() { return wugweb_is_test_host() && (bool) apply_filters('wugweb_test_noindex', true); }
 add_filter('wp_robots', function ($r) {
     if (!wugweb_test_noindex()) return $r;
     unset($r['index'], $r['follow'], $r['max-image-preview']);
