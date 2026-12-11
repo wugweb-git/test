@@ -22,7 +22,8 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 - Contact form: test enquiry (entry 6, form 3) saved with the visitor's real IP and arrived at hello@wugweb.com.
 - Site Kit on live errored because the database copy carried test.wugweb.com's Site Kit registration. Reset on live only (`wp google-site-kit reset`; old options in `~/wugweb-test-backups/live-sitekit-options-before-reset-20261211.tsv`); test keeps its own. The compatibility check now passes on wugweb.com.
 - Rank Math Search Console profile set to sc-domain:wugweb.com (was https://wugweb.com/; backup `live-rankmath-gsc-profile-before-20261211.json`); 158 Rank Math internal links and one RankWeb check moved from www to wugweb.com.
-- Open, owner: set up Site Kit on live from scratch (Sign in with Google, then pick Search Console sc-domain:wugweb.com, Analytics property 517403901 stream G-W5WJ1PMTKD, Tag Manager GTM-KV9JWXZ); cancel the Framer site and plan.
+- Site Kit uninstalled on live (owner, 11 Dec), plugin folder backed up as `~/wugweb-test-backups/live-google-site-kit-plugin-20261211.tgz`. GA4 still loads through GTM; Rank Math holds the Search Console link. InsightWeb's Google reports on live stay empty without it. Caches purged (RankWeb, LiteSpeed, object cache, Cloudflare everything).
+- Open, owner: cancel the Framer site and plan.
 - InsightWeb on live reads wugweb.com everywhere: site address https://wugweb.com/, its domain setting `insightweb_drv_domain` wugweb.com, Search Console property sc-domain:wugweb.com (from Site Kit); 452 stored link rows moved from test addresses. Bing works again (314 rows, was NotAuthorized since about 1 Dec). Search Console and GA4 data come through Site Kit, so they return once the owner reconnects Site Kit. Test keeps its own InsightWeb on test.wugweb.com.
 
 ## 11 Dec 2026: wugweb.com copy built (DNS since switched, see above)
