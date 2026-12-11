@@ -32,6 +32,7 @@ still not the brand-yellow one.
 - **`.btn-ghost`** — Secondary/understated. Transparent/tinted
   (`color-mix(...--neutral-0...)`) with a visible border, for actions that
   shouldn't compete with the content next to them.
+  Owner decision, 11 Dec 2026: the ghost border is 12% white (`--line-strong`) at rest and on hover, an exception to the #2B2B2B border rule.
 
 **Yellow-as-fill rule: `.btn-solid` (Brand) only.** `.btn` and `.btn-ghost`
 never carry yellow as a *resting-state fill* — that's what keeps Brand
