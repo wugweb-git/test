@@ -428,8 +428,8 @@ Services tree audit, offline page font (`system-ui`), admin bar font, contact fo
 - **Fixed per `docs/kits-audit-2026-12-11-full.md`:** 55 of 58 theme.json/Styles items and all theme CSS items, plus about 20 yellow uses in CSS that the audit missed (KPI strip, service CTA, scope CTA, bento icons, inline CTA, sticky bar, sector icon hover, placeholders, details hover).
 - **Yellow now only on:** nav CTA, hero CTA, footer CTA panel (`.global-final-cta`, `.footer-cta`), focus rings, skip link.
 - **Not changed, for the owner:**
-  - T57 `styles.spacing.blockGap` (16 to 24 fluid). The doc's 16/24/32 is the column gap; blockGap also sets vertical spacing between blocks site-wide, so changing it moves every page.
-  - T58 `settings.viewport` 767/1199. A plugin reads it for the `@tablet`/`@mobile` styles; .98 values untested.
+  - T57 `styles.spacing.blockGap` stays `clamp(16px, 2vw, 24px)` (owner, 11 Dec 2026: "keep as is"). The doc's 16/24/32 is the column gap, which `--grid-gap` already matches.
+  - T58 `settings.viewport` stays 767/1199 (breakpoints). Owner prefers svw/svh for viewport sizes (11 Dec 2026); converting the 29 `vw` and 8 `vh` size values is not done yet.
   - Industries page final panel (`.final-inner`) stays yellow: is it a footer CTA panel?
   - Buttons an editor sets to yellow by hand (`has-yellow-background-color`) keep their yellow.
   - Impact page closing block: saved for later (owner).
