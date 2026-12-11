@@ -258,7 +258,7 @@
 
   .transfer-diagram{ /* Diagram styles */ 
     background-color: var(--neutral-8);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     padding: var(--p-8);
     border-radius: var(--radius-2xl);
     display: flex;
@@ -277,7 +277,7 @@
 
   .diag-node {
     background-color: var(--color-surface-page);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     padding: var(--p-3) var(--p-5);
     border-radius: var(--radius-sm);
     font-family: var(--font-body);
@@ -288,14 +288,12 @@
   }
 
   .diag-node.outline {
-    border-color: var(--color-border-subtle);
     color: var(--color-text-secondary);
   }
 
   .diag-node.active {
     background-color: var(--color-accent-primary);
     color: var(--neutral-9);
-    border-color: var(--color-accent-primary);
     font-weight: var(--font-weight-bold);
   }
 
@@ -329,7 +327,7 @@
 
   .missing-inner {
     background-color: var(--neutral-8);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     color: var(--color-text-primary, var(--neutral-0));
     border-radius: var(--radius-2xl);
     padding: var(--p-8);
@@ -364,17 +362,13 @@
   .btn.btn-light {
     background-color: var(--neutral-0);
     color: var(--neutral-9);
-    border-color: var(--neutral-0);
   }
 
   .btn.btn-light:hover {
-    background-color: var(--surface-2);
-    border-color: var(--color-border-subtle);
-  }
+    background-color: var(--surface-2);box-shadow:var(--shadow-sm)}
 
   .missing-inner .btn-ghost {
     color: var(--neutral-1);
-    border-color: var(--color-border-subtle);
   }
 
   .missing-actions {

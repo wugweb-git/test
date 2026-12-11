@@ -1,6 +1,6 @@
   .glass-panel{ /* Base Glass Panel Utilities */ 
     background: color-mix(in srgb, var(--neutral-8) 60%, transparent);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     backdrop-filter: var(--glass-medium);
     -webkit-backdrop-filter: var(--glass-medium);
     border-radius: var(--radius-lg);
@@ -8,9 +8,7 @@
     overflow: hidden;
     transition: border-color var(--duration-normal) ease, transform var(--duration-normal) ease;  }
   
-  .glass-panel:hover {
-    border-color: color-mix(in srgb, var(--neutral-0) 22%, transparent);
-  }
+  .glass-panel:hover {box-shadow:var(--shadow-md)}
 
   .detail-hero{ /* Typography Enhancements */  
     padding-block: var(--space-section-xl) var(--space-section-md); 
@@ -46,7 +44,7 @@
     font-family: var(--font-body); 
     font-size: var(--t-micro); 
     padding: var(--gap-2) var(--gap-5); 
-    border: var(--stroke-thin) solid var(--color-border-subtle); 
+    border:0; 
     border-radius: var(--radius-sm); 
     color: var(--fg);
     background: color-mix(in srgb, var(--neutral-0) 12%, transparent);
@@ -54,9 +52,7 @@
     -webkit-backdrop-filter: var(--glass-light);
     transition: background var(--duration-normal) ease, border-color var(--duration-normal) ease;  }
   .service-tags li:hover {
-    background: color-mix(in srgb, var(--neutral-0) 20%, transparent);
-    border-color: color-mix(in srgb, var(--neutral-0) 40%, transparent);
-  }
+    background: color-mix(in srgb, var(--neutral-0) 20%, transparent);box-shadow:var(--shadow-sm)}
   
   .detail-hero .btn { margin-top: var(--gap-4); display: inline-flex; }
 
@@ -77,7 +73,6 @@
   .svc-stats ul:hover .stat-card{ /* Same interaction-as-hierarchy rule the rest of the page uses. */  filter: brightness(0.7); }
   .svc-stats ul:hover .stat-card:hover { filter: none; }
   .stat-card:hover {
-    border-color: color-mix(in srgb, var(--neutral-0) 22%, transparent);
     box-shadow: var(--shadow-md);
     z-index: var(--layer-card);
   }

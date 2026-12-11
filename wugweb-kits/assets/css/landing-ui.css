@@ -18,16 +18,16 @@
 
 :is(.wp-site-blocks,.editor-styles-wrapper) .is-style-hero-service h1.page-title{ /* Hero heading: keep the two-line measure of the reference */ max-width:16ch}
 
-.editor-styles-wrapper .is-style-filter-grid .request-detail{ /* Editor: show each request cards pop-up content so it can be edited in place */ display:block;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--wp--custom--line)}
+.editor-styles-wrapper .is-style-filter-grid .request-detail{ /* Editor: show each request cards pop-up content so it can be edited in place */ display:block;margin-top:1rem;padding-top:1rem;border-top:0}
 
-:is(dialog.lp-dialog){ /* Request pop-up: a native <dialog> filled from the cards hidden .request-detail group */ width:min(560px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);margin:auto;padding:0;border:1px solid var(--color-border-subtle);border-radius:var(--wp--custom--radius--2-xl);background:var(--wp--preset--color--neutral-8);color:var(--wp--preset--color--neutral-1);box-shadow:var(--wp--preset--shadow--xl);overflow:auto}
+:is(dialog.lp-dialog){ /* Request pop-up: a native <dialog> filled from the cards hidden .request-detail group */ width:min(560px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);margin:auto;padding:0;border:0;border-radius:var(--wp--custom--radius--2-xl);background:var(--wp--preset--color--neutral-8);color:var(--wp--preset--color--neutral-1);box-shadow:var(--wp--preset--shadow--xl);overflow:auto}
 :is(dialog.lp-dialog)::backdrop{background:color-mix(in srgb,var(--wp--preset--color--neutral-9) 72%,transparent);backdrop-filter:blur(var(--blur-sm))}
 :is(dialog.lp-dialog)[open]{animation:lp-rise var(--wp--custom--motion--normal,300ms) var(--lp-ease) both}
 :is(dialog.lp-dialog)[open]::backdrop{animation:lp-fade var(--wp--custom--motion--normal,300ms) var(--lp-ease) both}
 :is(dialog.lp-dialog) .lp-dialog-body{display:grid;gap:1rem;padding:2rem}
 :is(dialog.lp-dialog) .lp-dialog-body > *{margin:0}
 :is(dialog.lp-dialog) h3{padding-right:2.5rem;font-size:var(--wp--preset--font-size--h-4,1.5rem);letter-spacing:-.01em}
-:is(dialog.lp-dialog) .request-facts{display:grid;gap:.75rem;padding:1rem 0;border-top:1px solid var(--wp--custom--line);border-bottom:1px solid var(--wp--custom--line)}
+:is(dialog.lp-dialog) .request-facts{display:grid;gap:.75rem;padding:1rem 0;border-top:0;border-bottom:0}
 :is(dialog.lp-dialog) .request-facts > *{margin:0}
 :is(dialog.lp-dialog) .request-facts strong{display:block;margin-bottom:.25rem;font-size:var(--type-caption);font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--wp--preset--color--neutral-4)}
 :is(dialog.lp-dialog) .request-note{font-size:var(--wp--preset--font-size--body-sm,.875rem);color:var(--wp--preset--color--neutral-4)}

@@ -3,7 +3,7 @@
     overflow: hidden;
     border-radius: var(--radius-lg);
     background: color-mix(in srgb, var(--neutral-8) 62%, transparent);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     box-shadow: var(--shadow-highlight);
     padding: var(--gap-6);
   }
@@ -86,8 +86,8 @@
     font-size: var(--fluid-label);
     color: var(--fg-muted);
     text-decoration: none;
-    border-bottom: var(--stroke-thin) solid color-mix(in srgb, var(--fg-muted) 40%, transparent);
+    border-bottom:0;
     transition: color var(--duration-normal) var(--easing-out),                border-color var(--duration-normal) var(--easing-out);
   }
-  .approach-cta-link:hover { color: var(--fg); border-color: var(--fg); }
+  .approach-cta-link:hover { color: var(--fg); }
 @media (max-width: 767.98px) { .approach-cta-link { min-height: 44px; display: inline-flex; align-items: center; } }

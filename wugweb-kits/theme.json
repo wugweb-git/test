@@ -1049,7 +1049,7 @@
         "variations": {
           "outline": {
             "border": {
-              "width": "1px",
+              "width": "0",
               "style": "solid",
               "color": "var(--color-border-subtle)"
             },
@@ -1183,7 +1183,7 @@
           "chip": {
             "border": {
               "radius": "var(--wp--custom--radius--sm)",
-              "width": "1px",
+              "width": "0",
               "style": "solid",
               "color": "var(--color-border-subtle)"
             },
@@ -1207,7 +1207,7 @@
           "pill": {
             "border": {
               "radius": "var(--wp--custom--radius--sm)",
-              "width": "1px",
+              "width": "0",
               "style": "solid",
               "color": "var(--color-border-subtle)"
             },
@@ -1252,7 +1252,7 @@
             },
             "border": {
               "radius": "var(--wp--custom--radius--lg)",
-              "width": "1px",
+              "width": "0",
               "style": "solid",
               "color": "var(--color-border-subtle)"
             },
@@ -1296,7 +1296,7 @@
             },
             "border": {
               "radius": "var(--wp--custom--radius--lg)",
-              "width": "1px",
+              "width": "0",
               "style": "solid",
               "color": "var(--color-border-subtle)"
             },
@@ -1437,7 +1437,7 @@
             "css": "&{--tile-bg:var(--wp--preset--color--neutral-2);--tile-fg:var(--wp--preset--color--neutral-10);--tile-counter-color:var(--wp--preset--color--neutral-10)}"
           },
           "tile-dark": {
-            "css": "&{--tile-bg:var(--wp--preset--color--neutral-10);--tile-fg:var(--wp--preset--color--neutral-0);--tile-counter-color:var(--wp--preset--color--neutral-2);box-shadow:inset 0 0 0 1px var(--color-border-subtle)}"
+            "css": "&{--tile-bg:var(--wp--preset--color--neutral-10);--tile-fg:var(--wp--preset--color--neutral-0);--tile-counter-color:var(--wp--preset--color--neutral-2);box-shadow:none}"
           },
           "tile-logo": {
             "css": "&{--tile-bg:var(--wp--preset--color--neutral-7);--tile-fg:var(--wp--preset--color--neutral-0);--logo-width:60%;--logo-max-height:3.5rem}"
@@ -1657,7 +1657,7 @@
         "border": {
           "width": "1px"
         },
-        "css": "&{border:0;border-top:var(--stroke-thin) solid var(--color-border-subtle);opacity:1}"
+        "css": "&{border:0;border-top:0;opacity:1}"
       },
       "core/site-title": {
         "typography": {
@@ -1754,7 +1754,7 @@
       "core/quote": {
         "border": {
           "color": "var(--wp--preset--color--neutral-2)",
-          "width": "0 0 0 3px",
+          "width": "0",
           "style": "solid",
           "radius": "0 var(--wp--custom--radius--lg) var(--wp--custom--radius--lg) 0"
         },
@@ -1803,7 +1803,7 @@
             },
             "border": {
               "radius": "var(--wp--custom--radius--lg)",
-              "width": "1px",
+              "width": "0",
               "style": "solid",
               "color": "var(--color-border-subtle)"
             },
@@ -1826,7 +1826,7 @@
         "border": {
           "radius": "var(--wp--custom--radius--lg)",
           "color": "var(--color-border-subtle)",
-          "width": "1px",
+          "width": "0",
           "style": "solid"
         },
         "typography": {
@@ -1847,7 +1847,7 @@
             },
             "border": {
               "radius": "var(--wp--custom--radius--lg)",
-              "width": "1px",
+              "width": "0",
               "style": "solid",
               "color": "var(--color-border-subtle)"
             },
@@ -1948,7 +1948,7 @@
           "fontSize": "var(--wp--preset--font-size--body-sm)",
           "fontWeight": "400"
         },
-        "css": "& table{width:100%;border-collapse:collapse}& th{background:var(--wp--preset--color--ash);text-align:left;font-weight:600}& th,& td{padding:var(--wp--preset--spacing--g-3) var(--wp--preset--spacing--g-4);border:var(--stroke-thin) solid var(--color-border-subtle)}& figcaption{color:var(--wp--preset--color--neutral-3);font-size:var(--wp--preset--font-size--caption)}",
+        "css": "& table{width:100%;border-collapse:collapse}& th{background:var(--wp--preset--color--ash);text-align:left;font-weight:600}& th,& td{padding:var(--wp--preset--spacing--g-3) var(--wp--preset--spacing--g-4);border:0}& figcaption{color:var(--wp--preset--color--neutral-3);font-size:var(--wp--preset--font-size--caption)}",
         "variations": {
           "data": {
             "typography": {
@@ -2007,12 +2007,12 @@
         "border": {
           "top": {
             "color": "var(--color-border-subtle)",
-            "width": "1px",
+            "width": "0",
             "style": "solid"
           },
           "bottom": {
             "color": "var(--color-border-subtle)",
-            "width": "1px",
+            "width": "0",
             "style": "solid"
           }
         },
@@ -2027,12 +2027,12 @@
             "border": {
               "radius": "0",
               "top": {
-                "width": "2px",
+                "width": "0",
                 "style": "solid",
                 "color": "var(--color-border-subtle)"
               },
               "bottom": {
-                "width": "2px",
+                "width": "0",
                 "style": "solid",
                 "color": "var(--color-border-subtle)"
               }
@@ -2104,7 +2104,7 @@
         "border": {
           "radius": "var(--wp--custom--radius--lg)",
           "color": "var(--color-border-subtle)",
-          "width": "1px",
+          "width": "0",
           "style": "solid"
         },
         "spacing": {
@@ -2181,7 +2181,7 @@
         "border": {
           "radius": "var(--wp--custom--radius--lg)",
           "color": "var(--color-border-subtle)",
-          "width": "1px",
+          "width": "0",
           "style": "solid"
         },
         "spacing": {
@@ -2216,7 +2216,7 @@
           "chip": {
             "border": {
               "radius": "var(--wp--custom--radius--sm)",
-              "width": "1px",
+              "width": "0",
               "style": "solid",
               "color": "var(--color-border-subtle)"
             },
@@ -2240,7 +2240,7 @@
           "pill": {
             "border": {
               "radius": "var(--wp--custom--radius--sm)",
-              "width": "1px",
+              "width": "0",
               "style": "solid",
               "color": "var(--color-border-subtle)"
             },
@@ -3733,7 +3733,7 @@
       "wugweb/testimonial-card": {
         "border": {
           "left": {
-            "width": "3px",
+            "width": "0",
             "style": "solid",
             "color": "var(--color-border-subtle)"
           },
@@ -3981,7 +3981,7 @@
         "border": {
           "radius": "24px",
           "color": "var(--color-border-subtle)",
-          "width": "1px",
+          "width": "0",
           "style": "solid"
         },
         "spacing": {
@@ -4407,7 +4407,7 @@
         "border": {
           "color": "var(--color-border-subtle)",
           "style": "solid",
-          "width": "1px",
+          "width": "0",
           "radius": "var(--wp--custom--radius--2-xl)"
         },
         "shadow": "var(--wp--preset--shadow--xl)",

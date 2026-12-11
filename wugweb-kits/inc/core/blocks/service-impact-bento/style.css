@@ -190,7 +190,7 @@
   .bento-tile.is-accent .bento-stat-label { color: var(--neutral-9); opacity: var(--opacity-soft); }
 
   .bento-stack { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-2); }
-  .bento-stack li { font-family: var(--font-body); font-size: var(--fluid-caption); padding: var(--gap-2) var(--gap-3); border: var(--stroke-thin) solid var(--color-border-subtle); border-radius: var(--radius-sm); color: var(--fg-muted); display: inline-flex; align-items: center; gap: var(--gap-2); }
+  .bento-stack li { font-family: var(--font-body); font-size: var(--fluid-caption); padding: var(--gap-2) var(--gap-3); border:0; border-radius: var(--radius-sm); color: var(--fg-muted); display: inline-flex; align-items: center; gap: var(--gap-2); }
   .bento-stack li img { width: var(--gap-5); height: var(--gap-5); object-fit: contain; flex-shrink: 0; }
   .bento-tile.is-slim .bento-stack{ /* A slim tile is 172 units tall by weight; unbounded chips were pushing it to
      249 and flattening the column’s rhythm. Clip the overflow row instead. */  max-height: 6.5rem; overflow: hidden; }
@@ -239,7 +239,7 @@
     align-items: center;
     gap: var(--gap-3);
     padding-block: var(--gap-3);
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
+    border-top:0;
     font-size: var(--fluid-body-sm);
   }
   .bento-list li:first-child { border-top: 0; }
@@ -359,7 +359,7 @@
 .bento-note{ /* Notification card on a text tile (services variant, owner 8 Dec 2026: the wugweb.com storytelling tile’s card, in
    this block’s tokens): a dimmed card behind, the live one in front, at the top of the tile. */ position:relative;z-index:var(--layer-base);display:grid;margin-bottom:auto;padding-top:var(--gap-4);padding-bottom:var(--gap-6)}
 .bento-note-back{justify-self:center;width:85%;padding:var(--gap-2) var(--gap-4) var(--gap-6);border-radius:var(--radius-lg) var(--radius-lg) 0 0;background:var(--surface-2);font-size:var(--fluid-caption);letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--fg-subtle)}
-.bento-note-card{display:flex;align-items:center;gap:var(--gap-4);margin-top:calc(var(--gap-4) * -1);padding:var(--gap-3);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-lg);background:var(--neutral-9);box-shadow:var(--shadow-lg)}
+.bento-note-card{display:flex;align-items:center;gap:var(--gap-4);margin-top:calc(var(--gap-4) * -1);padding:var(--gap-3);border:0;border-radius:var(--radius-lg);background:var(--neutral-9);box-shadow:var(--shadow-lg)}
 .bento-note-icon{display:grid;place-items:center;inline-size:var(--gap-12);block-size:var(--gap-12);border-radius:var(--radius-md);background:var(--neutral-10);color:var(--accent)}
 .bento-note-text{display:grid;gap:var(--gap-1)}
 .bento-note-text em{font-style:normal;font-size:var(--fluid-caption);color:var(--accent)}
@@ -367,7 +367,7 @@
 .bento-note-text small{font-size:var(--fluid-body-sm);color:var(--fg-subtle)}
 
 .bento-tile.stack-icons .bento-stack{ /* Services ”Why Wugweb?” (owner, 8 Dec 2026, as on wugweb.com): the tool stack as round logo icons, names kept for screen readers only, and the light tile’s picture square, filling the tile’s width. */ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap-3);max-height:none;overflow:visible;justify-items:center}
-.bento-tile.stack-icons .bento-stack li{inline-size:calc(var(--gap-12) + var(--gap-4));block-size:calc(var(--gap-12) + var(--gap-4));padding:0;justify-content:center;border-radius:50%;background:var(--surface-2);border-color:var(--color-border-subtle)}
+.bento-tile.stack-icons .bento-stack li{inline-size:calc(var(--gap-12) + var(--gap-4));block-size:calc(var(--gap-12) + var(--gap-4));padding:0;justify-content:center;border-radius:50%;background:var(--surface-2);}
 .bento-tile.stack-icons .bento-stack li img{inline-size:var(--gap-8);block-size:var(--gap-8)}
 .bento-tile.stack-icons .bento-stack-name{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .bento-tile.media-square .bento-media.is-inset img{aspect-ratio:1/1;object-fit:cover;object-position:top}

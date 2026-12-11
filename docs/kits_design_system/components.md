@@ -252,3 +252,6 @@ Client logic: `src/lib/case-rail.ts` (rail), `src/lib/case-lightbox.ts` (lightbo
 - [x] **Radius Rules**: Buttons (`--radius-sm`), Chips (`--radius-full`), Cards (`--radius-lg`), Panels (`--radius-2xl`).
 - [x] **Yellow Capping**: ≤10% visual surface per page (accent elements & CTA buttons only).
 - [x] **Motion Standard**: All entry transitions use GSAP `[data-reveal]` or `[data-scroll]`.
+
+> **Owner decision, 11 Dec 2026: no outlines or strokes.** Cards, chips, buttons, accordions, panels, tiles, sections and the footer carry no border: the width is 0 (`--stroke-card`, `--stroke-button`, `--stroke-divider`, `--stroke-hero` are 0). Depth and hover come from shadow, not a stroke. Kept: form fields (`--stroke-input`), focus rings (yellow), the ghost button's 12% white edge (owner, 11 Dec), accent bars on quotes and callouts, the tab indicator, the Separator block and the process map.
+

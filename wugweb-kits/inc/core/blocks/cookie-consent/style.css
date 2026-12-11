@@ -14,14 +14,14 @@
 .cookie-banner-wrap .btn-sm-cookie{width:100%;justify-content:center;text-align:center;border-radius:var(--radius-sm);min-height:44px;line-height:1.2}
 .btn-sm-cookie{padding:var(--gap-2) var(--gap-4)!important;font-size:var(--fluid-body-sm)!important}
 .cookie-modal-overlay{position:fixed;inset:0;background-color:color-mix(in srgb,var(--neutral-10) 85%,transparent);z-index:var(--layer-overlay,140);display:flex;justify-content:center;align-items:center;padding:var(--gap-4);overscroll-behavior:contain}
-.cookie-modal-box{background-color:var(--neutral-9);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-2xl);width:100%;max-width:500px;max-height:calc(100dvh - 2 * var(--gap-4));overflow-y:auto;padding:var(--gap-6);position:relative;box-shadow:var(--shadow-2xl)}
+.cookie-modal-box{background-color:var(--neutral-9);border:0;border-radius:var(--radius-2xl);width:100%;max-width:500px;max-height:calc(100dvh - 2 * var(--gap-4));overflow-y:auto;padding:var(--gap-6);position:relative;box-shadow:var(--shadow-2xl)}
 @media (min-width:768px){.cookie-modal-box{padding:var(--gap-8)}}
 .cookie-modal-close-btn{position:absolute;top:var(--gap-4);right:var(--gap-4);background:none;border:none;color:var(--color-text-secondary);font-size:var(--glyph-xl);cursor:pointer;line-height:1;min-width:44px;min-height:44px}
 .cookie-modal-close-btn:hover{color:var(--fg)}
 .cookie-modal-box h2{font-size:var(--fluid-h3);margin:0 0 var(--gap-3);color:var(--color-text-primary);padding-right:48px}
 .cookie-modal-intro{margin:0 0 var(--gap-6);font-size:var(--fluid-body-sm);color:var(--color-text-secondary);line-height:var(--lh-body,1.5)}
 .cookie-options-list{display:flex;flex-direction:column;gap:var(--gap-4);margin-bottom:var(--gap-8)}
-.cookie-opt-row{display:flex;justify-content:space-between;align-items:center;gap:var(--gap-4);border-bottom:var(--stroke-thin) solid var(--color-border-subtle);padding-bottom:var(--gap-4)}
+.cookie-opt-row{display:flex;justify-content:space-between;align-items:center;gap:var(--gap-4);border-bottom:0;padding-bottom:var(--gap-4)}
 .cookie-opt-row:last-child{border-bottom:none}
 .opt-desc h3{font-size:var(--fluid-body-md);line-height:var(--core-line-height-normal);font-weight:var(--font-weight-semibold);margin:0 0 var(--gap-1);color:var(--color-text-primary)}
 .opt-desc p{margin:0;font-size:var(--fluid-caption);color:var(--color-text-muted);line-height:var(--lh-caption,1.5);max-width:38ch}

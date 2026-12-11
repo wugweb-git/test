@@ -60,7 +60,7 @@
        front — two titles and two + chips visible at once. A card in a stack
        has to occlude what is under it. */
     background: color-mix(in srgb, var(--neutral-8) 97%, var(--bg));
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     border-radius: var(--radius-lg);
     cursor: pointer;
     /* GSAP owns `transform`, `opacity` and `filter` here for the deck reveal,
@@ -168,7 +168,6 @@
   .approach-cards:hover .approach-card { filter: brightness(0.66); }
   .approach-cards:hover .approach-card:hover { filter: none; }
   .approach-card:hover {
-    border-color: color-mix(in srgb, var(--neutral-0) 22%, transparent);
     background: color-mix(in srgb, var(--neutral-8) 100%, var(--bg));
     box-shadow: var(--shadow-md);
     z-index: var(--layer-card);
@@ -186,7 +185,7 @@
     overflow: hidden;
     border-radius: var(--radius-lg);
     background: color-mix(in srgb, var(--neutral-8) 62%, transparent);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     box-shadow: var(--shadow-highlight);
     padding: var(--gap-6);
   }
@@ -269,10 +268,10 @@
     font-size: var(--fluid-label);
     color: var(--fg-muted);
     text-decoration: none;
-    border-bottom: var(--stroke-thin) solid color-mix(in srgb, var(--fg-muted) 40%, transparent);
+    border-bottom:0;
     transition: color var(--duration-normal) var(--easing-out),                border-color var(--duration-normal) var(--easing-out);
   }
-  .approach-cta-link:hover { color: var(--fg); border-color: var(--fg); }
+  .approach-cta-link:hover { color: var(--fg); }
 
   @media (prefers-reduced-motion: reduce) {
     .approach-card, .approach-seg, .approach-rule,

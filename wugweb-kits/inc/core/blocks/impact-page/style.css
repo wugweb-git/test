@@ -35,7 +35,7 @@
     position: relative;
     width: 100%;
     background-color: var(--neutral-8);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     border-radius: var(--radius-lg);
     overflow: hidden;
     transition: border-color var(--duration-normal) ease, transform var(--duration-normal) ease;  }
@@ -81,9 +81,8 @@
   }
 
   .visual-container:hover{ /* Hover states for slots */ 
-    border-color: color-mix(in srgb, var(--color-accent-primary) 30%, transparent);
-    transform: scale(1.01);
-  }
+    ;
+    transform: scale(1.01);box-shadow:var(--shadow-md)}
 
   .link-cta{ /* CTA Links */ 
     display: inline-flex;
@@ -174,7 +173,7 @@
     grid-template-columns: 1fr;
     gap: var(--gap-4);
     background-color: var(--neutral-8);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     padding: var(--p-8);
     border-radius: var(--radius-lg);
   }
@@ -275,13 +274,10 @@
   }
 
   .btn.btn-light:hover {
-    background-color: var(--surface-2);
-    border-color: var(--color-border-subtle);
-  }
+    background-color: var(--surface-2);box-shadow:var(--shadow-sm)}
 
   .banner-visual-slot .visual-container {
     background-color: var(--neutral-1);
-    border-color: var(--neutral-2);
   }
 
   .advocacy-section{ /* ─────────────────────────────────────────────────────────────────────
@@ -294,7 +290,7 @@
     display: grid;
     gap: var(--gap-8);
     background-color: var(--neutral-8);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     border-radius: var(--radius-2xl);
     padding: var(--p-6);
   }
@@ -354,14 +350,14 @@
   }
 
   .contributions-list {
-    border-top: var(--stroke-thin) solid var(--color-border-subtle);
+    border-top:0;
   }
 
   .contribution-row {
     display: grid;
     gap: var(--gap-6);
     padding-block: var(--p-8);
-    border-bottom: var(--stroke-thin) solid var(--color-border-subtle);
+    border-bottom:0;
     align-items: center;
   }
 
@@ -469,7 +465,7 @@
 
   .action-card {
     background-color: var(--neutral-8);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     border-radius: var(--radius-lg);
     overflow: hidden;
     display: flex;
@@ -477,9 +473,7 @@
     transition: transform var(--duration-normal) ease, border-color var(--duration-normal) ease;  }
 
   .action-card:hover {
-    border-color: var(--color-accent-primary);
-    transform: translateY(-4px);
-  }
+    transform: translateY(-4px);box-shadow:var(--shadow-md)}
 
   .card-content {
     padding: var(--p-6);
@@ -517,7 +511,7 @@
 
   .recognised-inner {
     background-color: var(--neutral-8);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     border-radius: var(--radius-2xl);
     padding: var(--p-8);
     display: grid;
@@ -569,7 +563,7 @@
 
   .final-cta-inner-impact {
     background-color: var(--neutral-8);
-    border: var(--stroke-thin) solid var(--color-border-subtle);
+    border:0;
     border-radius: var(--radius-2xl);
     padding: var(--p-8) var(--p-6);
     text-align: center;

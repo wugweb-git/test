@@ -29,7 +29,7 @@
   height: 40px;
   border-radius: var(--radius-full);
   object-fit: cover;
-  border: var(--stroke-thin) solid var(--color-border-subtle);
+  border:0;
 }
 .pt-quote-meta {
   display: flex;

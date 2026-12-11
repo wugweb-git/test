@@ -39,7 +39,7 @@ main>.wp-block-group.alignwide+.wp-block-group.alignwide,.wugweb-canvas>.wp-bloc
 .wugweb-site-header .wp-block-navigation{font-size:var(--control-text);font-weight:400;gap:12px}
 .wugweb-site-header .wp-block-navigation .wp-block-navigation-item__content{padding:10px 12px;font-size:var(--control-text);font-weight:400;border-radius:var(--radius-sm);background:var(--wp--preset--color--neutral-6);color:var(--wp--preset--color--neutral-1);text-decoration:none;transition:background var(--duration-spring,400ms) var(--ease-spring,ease),color var(--duration-spring,400ms) var(--ease-spring,ease)}
 .wugweb-site-header .wp-block-navigation .wp-block-navigation-item__content:hover,.wugweb-site-header .wp-block-navigation .current-menu-item>.wp-block-navigation-item__content{background:var(--wugweb-surface-hover)}
-.wugweb-site-header .wp-block-navigation__submenu-container{background:var(--wp--preset--color--neutral-7);border:1px solid var(--wugweb-line-strong);border-radius:var(--radius-md);padding:8px;box-shadow:var(--shadow-nav)}
+.wugweb-site-header .wp-block-navigation__submenu-container{background:var(--wp--preset--color--neutral-7);border:0;border-radius:var(--radius-md);padding:8px;box-shadow:var(--shadow-nav)}
 .wugweb-site-header .wugweb-desktop-cta .wp-block-button__link{padding:10px 12px;font-size:var(--control-text);font-weight:400}
 .wugweb-site-header .wp-block-navigation__responsive-container-open{ /* Mobile toggle chip: light 44px chip, black bars (Nav Bar 04X) */ width:44px;height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center;border-radius:var(--radius-sm);background:var(--wp--preset--color--neutral-3);color:var(--wp--preset--color--neutral-9)}
 .wugweb-site-header .wp-block-navigation__responsive-container-open svg{fill:currentColor}
@@ -79,7 +79,7 @@ main>.wp-block-group.alignwide+.wp-block-group.alignwide,.wugweb-canvas>.wp-bloc
 .wp-block-group.alignfull{ /* Section rhythm: one token, hairline between full-width sections */ padding-block:var(--section-y)}.wp-block-group.alignfull.service-page-stack{padding-block:0}
 
 .wp-block-columns+.wp-block-spacer{ /* Spacers between rows follow the grid gap */ height:var(--grid-gap)!important}
-.wp-block-group.has-border-color{ /* Cards: any bordered group is a card */ border-color:var(--wugweb-line-strong)!important;background-color:var(--wp--preset--color--ash);padding:var(--grid-gap);transition:background var(--duration-normal,300ms) var(--wugweb-out)}
+.wp-block-group.has-border-color{ /* Cards: any bordered group is a card */ ;background-color:var(--wp--preset--color--ash);padding:var(--grid-gap);transition:background var(--duration-normal,300ms) var(--wugweb-out)}
 .wp-block-group.has-border-color:hover{background-color:var(--wp--preset--color--neutral-7)}
 h1.wp-block-heading{ /* Headings: display marketing axis */ max-width:16ch;letter-spacing:normal;margin-inline:0!important;line-height:1.2!important}
 .wp-block-heading,h1,h2,h3,h4,h5,h6{letter-spacing:normal}
@@ -156,8 +156,8 @@ body a{color:inherit}
 .wp-site-blocks :is(input,textarea,select):disabled{opacity:var(--wp--custom--input--disabledOpacity);cursor:not-allowed}
 .wp-site-blocks :is(input,textarea,select)[aria-invalid=true],.wp-site-blocks .ff-el-is-error .ff-el-form-control{border-color:var(--wp--custom--input--error)}
 
-.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip{ /* Review fixes: one chip style for blog + work (readable selected state, 40px hit area), accent focus ring, tighter page-head spacing. */ display:inline-flex;align-items:center;min-height:44px;padding:0 var(--gap-4);font-family:var(--font-body);font-size:var(--t-sm);line-height:1.2;color:var(--fg-muted);background:transparent;border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-sm);white-space:nowrap;cursor:pointer;text-decoration:none}
-.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip:hover{color:var(--fg);border-color:var(--line-strong)}
+.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip{ /* Review fixes: one chip style for blog + work (readable selected state, 40px hit area), accent focus ring, tighter page-head spacing. */ display:inline-flex;align-items:center;min-height:44px;padding:0 var(--gap-4);font-family:var(--font-body);font-size:var(--t-sm);line-height:1.2;color:var(--fg-muted);background:transparent;border:0;border-radius:var(--radius-sm);white-space:nowrap;cursor:pointer;text-decoration:none}
+.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip:hover{color:var(--fg);box-shadow:var(--shadow-sm)}
 .wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip.active,.wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip[aria-current=page]{background:var(--fg);color:var(--bg);border-color:transparent}
 .wp-site-blocks :is(.wugweb-blog-index,.work-grid-section,.wugweb-article-post,.wugweb-case-study,.wp-block-wugweb-work-index) :is(a,button,summary,[tabindex],.filter-chip):focus-visible{outline:2px solid var(--color-yellow);outline-offset:3px;border-radius:var(--radius-sm)}
 .wp-site-blocks :is(.blog-filters,.work-filters) .filter-chip:focus-visible{border-radius:var(--radius-sm)}
@@ -202,7 +202,7 @@ button,input,select,textarea,optgroup{ /* Form controls never fall back to the b
 .wp-block-icon svg{display:block;width:var(--icon-size,var(--chip-glyph));height:auto;fill:currentColor;transition:color var(--duration-fast) var(--easing-out)}
 .wp-block-icon:is(.is-style-chip,.is-style-pill,.is-style-blend){display:inline-grid;place-items:center;width:var(--chip-size);height:var(--chip-size);border-radius:var(--radius-sm);transition:background-color var(--duration-fast) var(--easing-out)}
 .wp-block-icon:is(.is-style-chip,.is-style-pill,.is-style-blend) svg{width:var(--chip-glyph)}
-.wp-block-icon.is-style-chip{box-shadow:inset 0 0 0 var(--stroke-thin) var(--line)}
+.wp-block-icon.is-style-chip{box-shadow:none}
 .wp-block-icon.is-style-pill{background:var(--color-surface-elevated);color:var(--fg-muted)}
 .wp-block-icon.is-style-blend{background:color-mix(in srgb,var(--color-surface-page) calc(var(--opacity-50) * 100%),transparent);-webkit-backdrop-filter:var(--glass-light);backdrop-filter:var(--glass-light)}
 @media (hover:hover){a:hover>.wp-block-icon.is-style-chip,a:hover .wp-block-icon.is-style-chip{background:var(--color-surface-elevated)}a:hover .wp-block-icon.is-style-pill{background:var(--surface-2);color:var(--fg)}}

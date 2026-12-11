@@ -26,7 +26,7 @@
     text-decoration: none;
     transition: border-color var(--duration-fast);
   }
-  .case-related-link:hover { border-color: var(--color-text-secondary); }
+  .case-related-link:hover { }
   .case-related-link:focus-visible {
     outline: 2px solid var(--color-yellow);
     outline-offset: 2px;
@@ -111,7 +111,7 @@
     display: inline-block;
     margin-top: var(--gap-3);
     padding: var(--gap-1) var(--gap-3);
-    border: var(--stroke-thin) solid color-mix(in srgb, var(--color-accent-primary) 40%, transparent);
+    border:0;
     border-radius: var(--radius-sm);
   }
 

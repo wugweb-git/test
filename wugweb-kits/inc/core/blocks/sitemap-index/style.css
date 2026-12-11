@@ -4,7 +4,7 @@
   .sitemap-grid { display: grid; gap: var(--gap-8); margin-top: var(--space-section-lg); padding-top: var(--space-section-md); }
   @media (min-width: 640px) { .sitemap-grid { grid-template-columns: repeat(2, 1fr); } }
   @media (min-width: 1024px) { .sitemap-grid { grid-template-columns: repeat(3, 1fr); } }
-  .sitemap-col-head { display: flex; align-items: baseline; gap: var(--gap-3); border-bottom: var(--stroke-thin) solid var(--color-border-subtle); padding-bottom: var(--gap-3); margin-bottom: var(--gap-4); }
+  .sitemap-col-head { display: flex; align-items: baseline; gap: var(--gap-3); border-bottom:0; padding-bottom: var(--gap-3); margin-bottom: var(--gap-4); }
   .sitemap-n { font-family: var(--font-body); font-size: var(--t-micro); color: var(--color-accent-primary); letter-spacing: 0.06em; }
   .sitemap-col h2 { font-size: var(--t-h5); font-weight: var(--font-weight-semibold); }
   .sitemap-col ul { list-style: none; margin: 0; padding: 0; }
