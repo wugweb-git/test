@@ -48,3 +48,7 @@
 @media (prefers-reduced-motion:reduce){.wugweb-bc .bc-media::before,.wugweb-bc .bc-media::after{transition:none}}
 /* Blog cards (owner, 8 Dec 2026): 12px between the title and the excerpt, the same as date to title (was 8px). */
 .wugweb-bc.wugweb-bc:not(.is-style-featured,.is-style-landscape,.is-style-landscape-right) .bc-body > .bc-excerpt{margin-top:var(--gap-1)}
+/* Card meta (owner, 11 Dec 2026): title case, no tracking, one line: "03, Oct, 25 | 3 Min Read". */
+.wugweb-bc .bc-meta{flex-wrap:nowrap;white-space:nowrap}
+:is(.bc-date,.bc-read).bc-date,:is(.bc-date,.bc-read).bc-read{text-transform:none;letter-spacing:0}
+.bc-read.bc-read{text-transform:capitalize}

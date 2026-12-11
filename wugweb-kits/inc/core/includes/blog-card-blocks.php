@@ -95,10 +95,20 @@ function wugweb_bc_render($post_id, $style = 'standard', $extra_class = '', $id 
 
 /** Time to Read reads "5 min read" (as on the reference site), not "5 minutes". */
 add_filter('render_block_core/post-time-to-read', function ($html) {
-    return preg_replace('/>\s*(\d+)\s+minutes?\s*</i', '>$1 min read<', $html);
+    return preg_replace('/>\s*(\d+)\s+minutes?\s*</i', '>$1 Min Read<', $html);
 });
 
 /** Map a block style class (is-style-row, is-style-featured ...) to a blog card style. */
 function wugweb_bc_style_from_class($class) {
     return preg_match('/is-style-(row|featured|landscape-right|landscape)\b/', (string) $class, $m) ? $m[1] : 'standard';
 }
+
+/* Card meta (owner, 11 Dec 2026): the date on every blog card reads dd, mmm, yy (03, Oct, 25),
+   in title case like the read time, so the row stays on one line at every width.
+   Set here so cards saved in the database get it too. */
+add_filter('render_block_data', function ($block) {
+    if (($block['blockName'] ?? '') === 'core/post-date' && preg_match('/(^|\s)bc-date(\s|$)/', $block['attrs']['className'] ?? '')) {
+        $block['attrs']['format'] = 'd, M, y';
+    }
+    return $block;
+});

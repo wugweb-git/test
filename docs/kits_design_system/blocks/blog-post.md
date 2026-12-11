@@ -58,3 +58,5 @@ from 768. Grid: 1 column, 2 at md, 3 at lg. Card states (hover lift and zoom,
 focus, row press) come from PostCard; nothing is restyled here.
 
 > **Owner decision, 8 Dec 2026:** 1 column below 768, then 3; never two in a row.
+
+> **Owner decision, 11 Dec 2026:** on blog cards the date reads dd, mmm, yy (`07, Dec, 26`) and the read time `2 Min Read`, both in title case with no letter spacing, on one line at every width.
