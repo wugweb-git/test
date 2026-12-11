@@ -893,7 +893,7 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 .footer-tagline{font-size:var(--fluid-h3,1.75rem);font-weight:var(--font-weight-semibold);color:var(--fg);max-width:18ch;line-height:1.1;margin:0}
 .footer-brand{gap:var(--gap-4)}
 .footer-email{font-size:var(--fluid-body-md);text-decoration:none}
-.footer-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--gap-6);border-radius:var(--radius-sm);background:var(--color-yellow);color:var(--color-ash);font-weight:var(--font-weight-semibold);font-size:var(--fluid-body-sm);text-decoration:none;transition:transform var(--duration-normal,.3s) var(--easing-out,ease)}
+.footer-cta{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--gap-6);border-radius:var(--radius-sm);background:var(--color-yellow);color:var(--color-ash);font-weight:var(--font-weight-semibold);font-size:var(--fluid-body-sm);text-decoration:none;transition:transform var(--duration-normal) var(--easing-out,ease)}
 .footer-cta:hover{transform:var(--hover-button-transform)}
 .footer-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap-8) var(--gap-6);padding-top:var(--gap-8);}
 .footer-col ul{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-3)}
@@ -913,7 +913,7 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 .footer-links a::after{display:none}
 .footer-links a:hover{color:var(--fg)}
 .footer-wa{display:inline-flex;align-items:center;gap:var(--gap-2)}
-.footer-ext{opacity:.6;flex:none}
+.footer-ext{opacity:var(--opacity-60);flex:none}
 .footer-bottom{align-items:center}
 .footer-copy{margin:0;margin-right:auto}
 .footer-legal{color:var(--fg-muted);text-decoration:none;font-size:var(--t-micro)}
@@ -930,7 +930,7 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 :is(a.btn,main a.wp-block-button__link):is([target='_blank'],[href^='mailto:'],[href^='tel:']):not(.no-external-icon)::after{content:"\2197";display:inline-block;margin-left:.3em;font-size:.85em;transform:translateY(-.05em)}
 :is(.wp-block-post-date,.wp-block-post-time-to-read){display:inline-flex;align-items:center;gap:var(--gap-1)}
 :is(.wp-block-post-date,.wp-block-post-time-to-read) :is(a,time){text-decoration:none}
-:is(.wp-block-post-date,.wp-block-post-time-to-read)::before{content:"";flex:0 0 .9em;width:.9em;height:.9em;opacity:.7;background:currentColor;-webkit-mask:var(--icon-calendar) center/contain no-repeat;mask:var(--icon-calendar) center/contain no-repeat}
+:is(.wp-block-post-date,.wp-block-post-time-to-read)::before{content:"";flex:0 0 .9em;width:.9em;height:.9em;opacity:var(--opacity-70);background:currentColor;-webkit-mask:var(--icon-calendar) center/contain no-repeat;mask:var(--icon-calendar) center/contain no-repeat}
 .wp-block-post-time-to-read::before{-webkit-mask-image:var(--icon-clock);mask-image:var(--icon-clock)}
 @media (prefers-reduced-motion:reduce){:is(a.btn,main a.wp-block-button__link)::after{transition:none}}
 .is-style-hero-service{ /* ===== end Icons ===== */  /* ── Hero: Service (pattern from core blocks; Styles > Blocks > Group > ”Hero: Service” holds colour and padding). */ position:relative;overflow:hidden;isolation:isolate}
@@ -972,13 +972,13 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 .service-tools-cat .service-tools-label{margin-bottom:var(--gap-4);font-size:var(--t-micro);color:var(--fg-muted);text-transform:uppercase;letter-spacing:var(--tracking-label)}
 .service-tools-cat ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:var(--gap-2)}
 .service-tools-cat li{margin:0;display:inline-flex;align-items:center;gap:var(--gap-2);font-size:var(--fluid-label);padding:var(--gap-1) var(--gap-3);border:0;border-radius:var(--radius-sm);color:var(--fg-muted);background:color-mix(in srgb,var(--neutral-8) 40%,transparent);transition:border-color var(--duration-fast) var(--easing-out),color var(--duration-fast) var(--easing-out),background-color var(--duration-fast) var(--easing-out)}
-.service-tools-cat li img{width:16px;height:16px;flex-shrink:0;opacity:.9}
+.service-tools-cat li img{width:16px;height:16px;flex-shrink:0;opacity:var(--opacity-90)}
 .service-tools-cat li:hover{background:color-mix(in srgb,var(--neutral-8) 75%,transparent);color:var(--fg);box-shadow:var(--shadow-sm)}
 .service-tools-cat li:hover img{opacity:1}
 :is(.wp-site-blocks,.editor-styles-wrapper) .is-style-service-cta{ /* CTA band */  /* Same 1200px column and side gutter as the other sections. */ padding-inline:max(var(--shell-gutter),calc((100% - 1200px) / 2))}
 .is-style-service-cta > .wp-block-group{display:flex;flex-direction:column;padding:var(--gap-6);border-radius:var(--radius-lg);background:var(--wp--preset--color--neutral-2);color:var(--wp--preset--color--neutral-9);position:relative;overflow:clip;isolation:isolate}
 .is-style-service-cta > .wp-block-group > *{margin-block:0}
-.is-style-service-cta > .wp-block-group > :not(.cta-sheen){position:relative;z-index:1}
+.is-style-service-cta > .wp-block-group > :not(.cta-sheen){position:relative;z-index:var(--layer-base)}
 .is-style-service-cta > .wp-block-group:hover .cta-sheen{opacity:.75}
 .is-style-service-cta .wp-block-image{margin-bottom:var(--gap-5)}
 .is-style-service-cta .wp-block-image img{ /* The block holds the wide wordmark (light file): sized so it reads, and drawn dark on yellow. */ width:6rem;height:auto;display:block;filter:brightness(0)}
@@ -1015,7 +1015,7 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 .wp-site-blocks > header.wp-block-template-part { view-transition-name: site-header; }
 @keyframes wugweb-vt-out { to { opacity: 0; } }
 @keyframes wugweb-vt-in { from { opacity: 0; translate: 0 16px; } }
-::view-transition-old(root) { animation: wugweb-vt-out var(--duration-fast, 200ms) var(--easing-out, ease-out) both; }
+::view-transition-old(root) { animation: wugweb-vt-out var(--duration-fast) var(--easing-out, ease-out) both; }
 ::view-transition-new(root) { animation: wugweb-vt-in var(--duration-slow) var(--easing-out, ease-out) both; }
 ::view-transition-group(site-header) { animation: none; }
 @media (prefers-reduced-motion: reduce) {

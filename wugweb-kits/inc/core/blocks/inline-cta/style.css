@@ -6,7 +6,7 @@
 .wugweb-inline-cta :is(.inline-cta-title,.inline-cta-text){margin:0;max-width:56ch}
 .wugweb-inline-cta .inline-cta-title{color:inherit;font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);line-height:1.25}
 .wugweb-inline-cta .inline-cta-text{font-size:var(--fluid-body-md);line-height:1.6;color:var(--fg-muted)}
-.wugweb-inline-cta .inline-cta-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:var(--gap-2);padding:0 var(--gap-6);border-radius:var(--radius-sm);background:var(--accent);color:var(--neutral-9);font-weight:var(--font-weight-semibold);text-decoration:none;transition:filter var(--duration-fast,.2s) var(--easing-out,ease-out)}
+.wugweb-inline-cta .inline-cta-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:var(--gap-2);padding:0 var(--gap-6);border-radius:var(--radius-sm);background:var(--accent);color:var(--neutral-9);font-weight:var(--font-weight-semibold);text-decoration:none;transition:filter var(--duration-fast) var(--easing-out,ease-out)}
 .wugweb-inline-cta .inline-cta-btn:hover{filter:brightness(1.08)}
 .wugweb-inline-cta.is-tone-light{background:var(--neutral-1);border-color:transparent;color:var(--neutral-9)}
 .wugweb-inline-cta.is-tone-light .inline-cta-text{color:color-mix(in srgb,var(--neutral-10) 72%,transparent)}

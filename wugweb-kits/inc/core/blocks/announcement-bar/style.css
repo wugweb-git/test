@@ -16,6 +16,6 @@
   .wugweb-announcement-slot{margin-block:var(--gap-6)}
   :where(.wugweb-announcement){border-radius:var(--radius-sm)}
 }
-.wugweb-announcement.is-floating{ /* Mobile and tablet: the bar is moved to <body> by view.js and rides the bottom. The slot keeps no space. */ position:fixed;left:0;right:0;bottom:var(--ann-bottom,0px);z-index:var(--layer-toast,60);padding-bottom:calc(var(--gap-2) + env(safe-area-inset-bottom,0px));transform:translateY(calc(100% + var(--ann-bottom,0px)));visibility:hidden;transition:transform var(--duration-normal,.3s) var(--easing-out,ease-out),visibility 0s linear var(--duration-normal,.3s)}
-.wugweb-announcement.is-floating.is-shown{transform:none;visibility:visible;transition:transform var(--duration-normal,.3s) var(--easing-out,ease-out),visibility 0s}
+.wugweb-announcement.is-floating{ /* Mobile and tablet: the bar is moved to <body> by view.js and rides the bottom. The slot keeps no space. */ position:fixed;left:0;right:0;bottom:var(--ann-bottom,0px);z-index:var(--layer-toast,60);padding-bottom:calc(var(--gap-2) + env(safe-area-inset-bottom,0px));transform:translateY(calc(100% + var(--ann-bottom,0px)));visibility:hidden;transition:transform var(--duration-normal) var(--easing-out,ease-out),visibility 0s linear var(--duration-normal)}
+.wugweb-announcement.is-floating.is-shown{transform:none;visibility:visible;transition:transform var(--duration-normal) var(--easing-out,ease-out),visibility 0s}
 @media (prefers-reduced-motion:reduce){.wugweb-announcement.is-floating,.wugweb-announcement.is-floating.is-shown{transition:none}}

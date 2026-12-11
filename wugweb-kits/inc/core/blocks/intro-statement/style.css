@@ -43,7 +43,7 @@
     border: var(--stroke-thin) solid color-mix(in srgb, var(--h) 80%, transparent);
     mix-blend-mode: screen;
     transform: translate(calc(var(--px) * var(--k, 1) * 1px), calc(var(--py) * var(--k, 1) * 1px)) translate(var(--ox, 0), var(--oy, 0)) scale(var(--s, 1));
-    transition: transform var(--duration-slow, .6s) var(--easing-out, var(--easing-smooth)), background var(--duration-normal, .3s) ease, opacity var(--duration-normal, .3s) ease;
+    transition: transform var(--duration-slow, .6s) var(--easing-out, var(--easing-smooth)), background var(--duration-normal) ease, opacity var(--duration-normal) ease;
     cursor: pointer;
   }
   .venn-c1 { left: 21%; top: 0; --k: -.5; }
@@ -77,7 +77,7 @@
     font-weight: var(--font-weight-bold);
     white-space: nowrap;
     z-index: 2;
-    transition: transform var(--duration-normal, .3s) var(--easing-out, ease), box-shadow var(--duration-normal, .3s) ease;
+    transition: transform var(--duration-normal) var(--easing-out, ease), box-shadow var(--duration-normal) ease;
     animation: venn-pulse var(--duration-loop-pulse) ease-in-out infinite;
   }
   @keyframes venn-pulse {
@@ -86,7 +86,7 @@
   }
   .venn[data-active] .venn-c{ /* Hovering or tapping one circle brings it forward and quiets the others. */  opacity: .38; }
   .venn[data-active="1"] .venn-c1, .venn[data-active="2"] .venn-c2, .venn[data-active="3"] .venn-c3 {
-    opacity: 1; --s: 1.08; background: color-mix(in srgb, var(--h) 52%, transparent); mix-blend-mode: normal; z-index: 1;
+    opacity: 1; --s: 1.08; background: color-mix(in srgb, var(--h) 52%, transparent); mix-blend-mode: normal; z-index: var(--layer-base);
   }
   @media (prefers-reduced-motion: reduce) {
     .venn-c, .venn-core { transition: none; animation: none; }

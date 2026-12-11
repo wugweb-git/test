@@ -29,7 +29,7 @@
 .wugweb-bc .wp-block-post-date :is(a,time){text-decoration:none}
 .wugweb-bc .bc-title{color:inherit;transition:color var(--card-dur) ease}
 .wugweb-bc .bc-title a{color:inherit;text-decoration:none}
-.wugweb-bc .bc-title a::after{content:"";position:absolute;inset:0;z-index:1}
+.wugweb-bc .bc-title a::after{content:"";position:absolute;inset:0;z-index:var(--layer-base)}
 .wugweb-bc .bc-excerpt p{margin:0;font-size:var(--t-sm);line-height:var(--lh-s);color:var(--fg-muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .wugweb-bc .wp-block-post-excerpt__more-text{display:none}
 

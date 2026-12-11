@@ -182,7 +182,7 @@
 .submit-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--gap-2);padding:var(--gap-3) var(--gap-6);min-height:48px;border-radius:var(--radius-sm);background:var(--accent-warm);color:var(--neutral-9);font-weight:600;border:0;cursor:pointer;transition:var(--transition-fast)}
 .submit-btn:hover{transform:var(--hover-button-transform);box-shadow:var(--shadow-sm)}
 .submit-btn:focus-visible{outline:var(--focus-input);outline-offset:3px}
-.submit-btn[disabled]{opacity:.6;cursor:progress;transform:none}
+.submit-btn[disabled]{opacity:var(--opacity-60);cursor:progress;transform:none}
 @media (prefers-reduced-motion:reduce){.submit-btn:hover{transform:none}}
 .hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
 .hp-field input{border-radius:var(--radius-sm)} /* Same corners as the visible fields (8px), though it is never shown. */

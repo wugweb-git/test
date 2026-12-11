@@ -47,5 +47,5 @@
 }
 
 .svc-tools{margin-top:var(--gap-6);display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3)}
-.svc-tools-label{font-family:var(--font-body);font-size:var(--t-micro);text-transform:uppercase;letter-spacing:var(--tracking-label);opacity:.8}
+.svc-tools-label{font-family:var(--font-body);font-size:var(--t-micro);text-transform:uppercase;letter-spacing:var(--tracking-label);opacity:var(--opacity-80)}
 .svc-tools .wugweb-chip{border-color:currentColor}

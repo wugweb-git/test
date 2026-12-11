@@ -5,7 +5,7 @@
 .share-link:hover { color: var(--fg); }
 
 .article-newsletter { margin-top: var(--gap-10); padding: var(--gap-8); text-align: center; background: var(--color-surface-elevated); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
-.article-newsletter * { position: relative; z-index: 1; }
+.article-newsletter * { position: relative; z-index: var(--layer-base); }
 .article-newsletter .eyebrow { display: block; margin-bottom: var(--gap-3); color: var(--accent); }
 .article-newsletter h2 { font-size: var(--t-h4); max-width: 24ch; margin-inline: auto; color: var(--fg); }
 .article-newsletter p:not(.eyebrow) { margin-top: var(--gap-2); color: var(--fg-muted); }

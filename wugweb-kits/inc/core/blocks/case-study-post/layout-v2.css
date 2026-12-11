@@ -332,7 +332,7 @@
   border:0;
   border-radius: var(--radius-md);
   background: var(--color-surface-elevated);
-  transition: border-color 0.2s;
+  transition: border-color var(--duration-fast);
 }
 .case-related-link:hover { }
 .case-related-link:focus-visible { outline: var(--focus-primary); outline-offset: 2px; }
@@ -471,7 +471,7 @@
 }
 .case-rail-btn:hover { background: var(--color-surface-hover); }
 .case-rail-btn:focus-visible { outline: var(--focus-primary); outline-offset: 2px; }
-.case-rail-btn[disabled] { opacity: 0.4; cursor: not-allowed; }
+.case-rail-btn[disabled] { opacity: var(--opacity-40); cursor: not-allowed; }
 .case-rail-counter { min-inline-size: 6ch; text-align: center; font-variant-numeric: tabular-nums; }
 .case-rail-track {
   list-style: none;
@@ -645,7 +645,7 @@
 }
 .case-lightbox-btn:hover { background: var(--color-surface-hover); }
 .case-lightbox-btn:focus-visible { outline: var(--focus-primary); outline-offset: 2px; }
-.case-lightbox-btn[disabled] { opacity: 0.4; cursor: not-allowed; }
+.case-lightbox-btn[disabled] { opacity: var(--opacity-40); cursor: not-allowed; }
 .case-lightbox-close { inset-block-start: var(--space-page-xs); inset-inline-end: var(--space-page-xs); }
 .case-lightbox-prev{ /* On a phone; previous and next sit beside the counter; under the thumb. */  inset-block-end: var(--space-page-xs); inset-inline-start: var(--space-page-xs); }
 .case-lightbox-next { inset-block-end: var(--space-page-xs); inset-inline-end: var(--space-page-xs); }

@@ -1,6 +1,6 @@
 .article-ai{ /* ”Get summary on” row, shared by blog posts and case studies. */ display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-2) var(--gap-3);margin-top:var(--gap-5);padding-top:var(--gap-4);border-top:0;max-width:720px}
 .ai-label{font-size:var(--t-sm);color:var(--fg-muted)}
-.ai-link{display:inline-flex;align-items:center;min-height:36px;padding:0 var(--gap-4);border:0;border-radius:var(--radius-sm);color:var(--fg);font-size:var(--t-sm);text-decoration:none;transition:background var(--duration-fast,.2s) var(--easing-out,ease-out),border-color var(--duration-fast,.2s) var(--easing-out,ease-out)}
+.ai-link{display:inline-flex;align-items:center;min-height:36px;padding:0 var(--gap-4);border:0;border-radius:var(--radius-sm);color:var(--fg);font-size:var(--t-sm);text-decoration:none;transition:background var(--duration-fast) var(--easing-out,ease-out),border-color var(--duration-fast) var(--easing-out,ease-out)}
 .ai-link{gap:var(--gap-2)}
 .ai-ico{flex:none;width:16px;height:16px}
 .ai-link:hover{background:var(--color-surface-elevated);}
