@@ -127,7 +127,7 @@
 .wp-block-group.is-style-link-card :is(h2,h3,h4){font-size:var(--fluid-h5);line-height:var(--core-line-height-snug)}
 .wp-block-group.is-style-link-card :is(h2,h3,h4)::after{content:" \2197";display:inline-block;color:var(--wb-muted);transition:translate var(--wb-fast) var(--wb-ease)}
 @media (hover:hover){
-  .wp-block-group.is-style-link-card:hover{border-color:var(--color-border-strong);translate:0 var(--wb-lift)}
+  .wp-block-group.is-style-link-card:hover{border-color:var(--card-border-hover,var(--line-strong));translate:0 var(--wb-lift)}
   .wp-block-group.is-style-link-card:hover :is(h2,h3,h4)::after{translate:2px -2px}
 }
 .wp-block-group.is-style-link-card:active{scale:var(--wb-press)}

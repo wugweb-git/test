@@ -39,13 +39,13 @@
   .faq-list:hover .faq-card.is-open { filter: none; }
 
   .faq-card:hover {
-    border-color: var(--color-border-strong);
+    border-color: color-mix(in srgb, var(--neutral-0) 22%, transparent);
     box-shadow: var(--shadow-md);
     z-index: var(--layer-card);
   }
   .faq-card.is-open {
     background: color-mix(in srgb, var(--neutral-8) 80%, transparent);
-    border-color: var(--color-border-strong);
+    border-color: color-mix(in srgb, var(--neutral-0) 16%, transparent);
     box-shadow: var(--shadow-xl);
     z-index: var(--layer-card);
   }

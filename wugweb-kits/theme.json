@@ -1270,7 +1270,7 @@
             "typography": {
               "fontSize": "var(--wp--preset--font-size--body-md)"
             },
-            "css": "&{--card-border-hover:var(--color-border-strong)}"
+            "css": "&{--card-border-hover:var(--wp--custom--line-strong)}"
           },
           "metric": {
             "color": {

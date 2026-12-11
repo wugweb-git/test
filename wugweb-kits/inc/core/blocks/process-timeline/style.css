@@ -168,7 +168,7 @@
   .approach-cards:hover .approach-card { filter: brightness(0.66); }
   .approach-cards:hover .approach-card:hover { filter: none; }
   .approach-card:hover {
-    border-color: var(--color-border-strong);
+    border-color: color-mix(in srgb, var(--neutral-0) 22%, transparent);
     background: color-mix(in srgb, var(--neutral-8) 100%, var(--bg));
     box-shadow: var(--shadow-md);
     z-index: var(--layer-card);

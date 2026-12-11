@@ -7,14 +7,17 @@ $used_ind = $pillar ? wugweb_core_service_terms($pillar, 'industry') : array();
 // Content panel (section-query.php): picked or page terms choose the sectors; industries under each follow the same filter, or the card setting when filtering by sector.
 $sq = wugweb_sq_section_terms($attributes, 'sector');
 if ($sq) { $pillar = 'query'; $used_sec = $sq; $sqq = wugweb_sq_get($attributes); $used_ind = $sqq['taxonomy'] === 'sector' ? ($sqq['source'] === 'page' ? (wugweb_core_page_terms('industry') ?: null) : null) : (wugweb_sq_section_terms($attributes, 'industry') ?: null); }
-if ($pillar && !$used_sec) { $pillar = ''; } // no mapped case studies yet: show the full showcase
+$one_row = $pillar && count($used_sec) < 2; // owner, 11 Dec 2026: fewer than 2 mapped sectors shows one row of the showcase
+if ($pillar && (!$used_sec || $one_row)) { $pillar = ''; } // no mapped case studies yet: show the full showcase
 $sectors = array();
 foreach ((array) get_terms(array('taxonomy' => 'sector', 'hide_empty' => false)) as $t) {
     if ($pillar ? !isset($used_sec[$t->term_id]) : !get_term_meta($t->term_id, 'wugweb_sector_show', true)) continue;
     $sectors[] = array('t' => $t, 'order' => (int) (get_term_meta($t->term_id, 'wugweb_sector_order', true) ?: 99), 'icon' => (string) get_term_meta($t->term_id, 'wugweb_sector_icon', true));
 }
 usort($sectors, function ($a, $b) { return $a['order'] <=> $b['order']; });
-if (!$pillar) { $sectors = array_slice($sectors, 0, 8); } // sector-showcase.md: the full showcase is 8 cards, in Order (Sector > Order); the Industries page lists every shown sector
+/* Owner decision, 11 Dec 2026 (sector-showcase.md): the showcase is the 12 shown sectors in Order; a service page never shows more
+   than that and always an even number (the last cards in Order drop); fewer than 2 mapped shows one row of 6. */
+$sectors = $pillar ? array_slice($sectors, 0, min(12, count($sectors) - count($sectors) % 2)) : array_slice($sectors, 0, !empty($one_row) ? 6 : 12);
 $inds = (array) get_terms(array('taxonomy' => 'industry', 'hide_empty' => false, 'orderby' => 'name'));
 /* Card order (sector-showcase.md): the industry's "Order on the sector card" first, then A to Z. */
 usort($inds, function ($a, $b) { $oa = get_term_meta($a->term_id, 'wugweb_industry_order', true); $ob = get_term_meta($b->term_id, 'wugweb_industry_order', true); $oa = $oa === '' ? PHP_INT_MAX : (int) $oa; $ob = $ob === '' ? PHP_INT_MAX : (int) $ob; return $oa <=> $ob ?: strcasecmp($a->name, $b->name); });

@@ -57,6 +57,8 @@ Server-rendered. All styles live only in `SectorShowcase.astro`.
 | Tablet | 768 ≤ x < 1024 | 4 col | Vertical, compact |
 | Desktop | x ≥ 1024 | 4 col | Vertical, full padding |
 
+> **Owner decision, 11 Dec 2026:** the homepage and Services show the 12 shown sectors (Sector > Show), in Order, not 8. A service page shows its mapped sectors, never more than 12 and always an even number: the last ones in Order drop. A service page with fewer than 2 mapped sectors shows one row: the first 6 shown sectors.
+
 > **Owner decision, 9 Dec 2026:** 2 / 4 / 6 columns at 375 / 768 / 1200 (6 in a row on desktop, not 4). This replaces the grid column above.
 
 ## 4. Card states
