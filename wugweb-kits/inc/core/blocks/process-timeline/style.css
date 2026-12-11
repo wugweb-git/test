@@ -227,7 +227,6 @@
   .approach-cta{ /* A single hairline of light along the top edge — the same bevel the Bento
      tiles and the Process Map panel carry, so the ad belongs to the set. */ 
     box-shadow:
-      inset 0 1px 0 color-mix(in srgb, var(--neutral-0) 12%, transparent),
       var(--shadow-md);
   }
   .approach-cta-inner { position: relative; z-index: var(--layer-base); }

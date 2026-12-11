@@ -287,20 +287,14 @@
      cast shadow outside it. Both insets are hairlines — at any more it reads as
      a 2008 button rather than a milled edge. */ 
     box-shadow:
-      inset 0 1px 0 color-mix(in srgb, var(--neutral-0) 9%, transparent),
-      inset 0 -1px 0 color-mix(in srgb, var(--neutral-10) 45%, transparent),
       var(--shadow-md);
   }
   .bento-tile:hover {
     box-shadow:
-      inset 0 1px 0 color-mix(in srgb, var(--neutral-0) 16%, transparent),
-      inset 0 -1px 0 color-mix(in srgb, var(--neutral-10) 55%, transparent),
       var(--shadow-xl);
   }
   .bento-tile.is-light {
     box-shadow:
-      inset 0 1px 0 color-mix(in srgb, var(--neutral-0) 70%, transparent),
-      inset 0 -1px 0 color-mix(in srgb, var(--color-ash) 18%, transparent),
       var(--shadow-md);
   }
   .bento-tile.is-link:hover { background: var(--surface-2); }

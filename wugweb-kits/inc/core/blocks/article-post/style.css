@@ -491,7 +491,7 @@
 .wugweb-article-post .article-meta-row .byline-author .byline-sub{display:none}
 .wugweb-article-post .article-meta-row .byline-author:hover .wp-block-post-author-name{color:var(--color-accent-primary)}
 /* Meta row: a mild separator above and below, as in the reference (owner, 8 Dec 2026). */
-.wugweb-article-post .article-meta-row{padding-block:var(--gap-4);border-top:var(--stroke-thin) solid var(--color-border-subtle);border-bottom:var(--stroke-thin) solid var(--color-border-subtle)}
+.wugweb-article-post .article-meta-row{padding-block:var(--gap-4);border-top:0;border-bottom:0}
 /* In this article: desktop sidebar only; hidden on phones and tablets (below 1200px) (owner, 8 Dec 2026). */
 @media (max-width:1199.98px){.wugweb-article-post .article-toc{display:none}}
 /* Sidebar fits the screen (owner, 8 Dec 2026): the In this article list is clipped under the mask to the height left over, and the blocks sit closer together, so Share and the newsletter stay visible. */
