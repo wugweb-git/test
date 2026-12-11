@@ -14,7 +14,7 @@
 <p class="is-style-chip">Strategy</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><a href="https://test.wugweb.com/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/">Valyu.ai</a></h3>
+<h3 class="wp-block-heading"><a href="/work/valyu-ai-empowering-indias-workforce-with-on-demand-earned-wages/">Valyu.ai</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"is-style-counter"} -->
 <p class="is-style-counter">1M+</p>
@@ -32,7 +32,7 @@
 <p class="is-style-chip">UX Design</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><a href="https://test.wugweb.com/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/">Kia</a></h3>
+<h3 class="wp-block-heading"><a href="/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/">Kia</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"is-style-counter"} -->
 <p class="is-style-counter">1 week</p>

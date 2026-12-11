@@ -13,7 +13,7 @@ function wugweb_rank_math_active() { return defined('RANK_MATH_VERSION') || clas
 /** Production origin to present, or '' when the site is served from its real host. WUGWEB_SEO_ORIGIN overrides (empty string = off). */
 function wugweb_seo_origin() {
     if (defined('WUGWEB_SEO_ORIGIN')) { return untrailingslashit((string) WUGWEB_SEO_ORIGIN); }
-    return wugweb_is_test_host() ? 'https://www.wugweb.com' : '';
+    return wugweb_is_test_host() ? 'https://wugweb.com' : ''; // canonical host is the bare domain (owner, 11 Dec 2026)
 }
 function wugweb_is_test_host() {
     $h = strtolower((string) wp_parse_url(home_url('/'), PHP_URL_HOST));
