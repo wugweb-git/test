@@ -169,7 +169,7 @@
   .approach-cards:hover .approach-card:hover { filter: none; }
   .approach-card:hover {
     background: color-mix(in srgb, var(--neutral-8) 100%, var(--bg));
-    box-shadow: var(--shadow-md);
+    box-shadow: var(--hover-card-shadow);
     z-index: var(--layer-card);
   }
   .approach-card:hover .approach-rule { transform: scaleY(1); }
@@ -207,7 +207,7 @@
     transform: scale(1.02);
     transition: transform var(--duration-ms-900) var(--easing-smooth), filter var(--duration-slow) var(--easing-smooth);  }
   .approach-cta:hover .approach-cta-bg {
-    transform: scale(1.06);
+    transform: var(--hover-image);
     filter: grayscale(0.85) contrast(1.16) brightness(0.78) sepia(0.14);
   }
   .approach-cta::after{ /* Scrim: transparent over the picture, opaque under the copy. Two stops do

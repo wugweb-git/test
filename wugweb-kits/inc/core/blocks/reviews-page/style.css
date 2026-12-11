@@ -30,7 +30,7 @@
     text-decoration: none;
     transition: box-shadow var(--duration-normal) var(--easing-out), transform var(--duration-normal) var(--easing-out);
   }
-  .platform-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+  .platform-card:hover { transform: var(--hover-card-transform); box-shadow: var(--hover-card-shadow); }
   .platform-logo-ph { width: 120px; border-radius: 6px; }
   .platform-name { font-weight: var(--font-weight-semibold); color: var(--fg); font-size: var(--fluid-body-md); }
   .platform-sub { color: var(--fg-muted); font-size: var(--fluid-body-sm); }

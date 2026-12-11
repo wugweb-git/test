@@ -25,5 +25,5 @@
 .wugweb-cs-framer :is(.case-figure, .case-pair-item, .case-mosaic-item) { overflow: hidden; border-radius: var(--radius-md); }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .wugweb-cs-framer :is(.case-figure-media, .case-pair-media, .case-mosaic-media) { transition: scale var(--duration-ms-700) var(--appear-ease); }
-  .wugweb-cs-framer :is(.case-figure, .case-pair-item, .case-mosaic-item):hover img { scale: 1.05; }
+  .wugweb-cs-framer :is(.case-figure, .case-pair-item, .case-mosaic-item):hover img { scale: var(--hover-image-scale); }
 }

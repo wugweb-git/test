@@ -8,7 +8,7 @@
     overflow: hidden;
     transition: border-color var(--duration-normal) ease, transform var(--duration-normal) ease;  }
   
-  .glass-panel:hover {box-shadow:var(--shadow-md)}
+  .glass-panel:hover {box-shadow:var(--hover-card-shadow)}
 
   .detail-hero{ /* Typography Enhancements */  
     padding-block: var(--space-section-xl) var(--space-section-md); 
@@ -73,7 +73,7 @@
   .svc-stats ul:hover .stat-card{ /* Same interaction-as-hierarchy rule the rest of the page uses. */  filter: brightness(0.7); }
   .svc-stats ul:hover .stat-card:hover { filter: none; }
   .stat-card:hover {
-    box-shadow: var(--shadow-md);
+    box-shadow: var(--hover-card-shadow);
     z-index: var(--layer-card);
   }
   .svc-stat-n { display: block; font-family: var(--font-body); font-size: var(--fluid-h2); font-weight: var(--font-weight-extrabold); line-height: var(--core-line-height-tight); color: var(--fg); }

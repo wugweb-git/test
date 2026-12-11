@@ -19,7 +19,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .wp-block-group.is-style-surface{ /* Surface card (.is-style-surface) and existing ash cards */ background:var(--surface-bg,var(--wp--preset--color--ash));border-radius:var(--surface-radius,var(--radius-lg));padding:var(--surface-pad,var(--wp--preset--spacing--40));transition:background var(--duration-normal,300ms) var(--wugweb-out)}
 .wp-block-group.is-style-surface:hover{background:var(--surface-hover,var(--wp--preset--color--neutral-7))}
 .wp-block-post-template .wp-block-group.has-ash-background-color{transition:background var(--duration-normal,300ms) var(--wugweb-out),transform var(--duration-normal,300ms) var(--easing-smooth)}
-.wp-block-post-template .wp-block-group.has-ash-background-color:hover{background:var(--wp--preset--color--neutral-7);transform:translateY(-2px)}
+.wp-block-post-template .wp-block-group.has-ash-background-color:hover{background:var(--wp--preset--color--neutral-7);transform:var(--hover-card-transform)}
 .wp-block-post-template .wp-block-post-featured-image img{aspect-ratio:16/10;object-fit:cover;border-radius:var(--radius-lg)}
 
 .wp-block-post-terms,.wp-block-post-date{ /* Mono eyebrow labels (design: .work-client / .intro-tags) */ font-family:var(--wp--preset--font-family--body);font-size:var(--wp--preset--font-size--caption);letter-spacing:var(--tracking-label);text-transform:uppercase}

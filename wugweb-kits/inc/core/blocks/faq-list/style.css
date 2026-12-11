@@ -39,7 +39,7 @@
   .faq-list:hover .faq-card.is-open { filter: none; }
 
   .faq-card:hover {
-    box-shadow: var(--shadow-md);
+    box-shadow: var(--hover-card-shadow);
     z-index: var(--layer-card);
   }
   .faq-card.is-open {

@@ -73,7 +73,7 @@
     z-index: var(--layer-card);
     box-shadow: var(--shadow-xl);
   }
-  .team-card:hover .team-photo img { transform: scale(1.06); filter: grayscale(0); }
+  .team-card:hover .team-photo img { transform: var(--hover-image); filter: grayscale(0); }
 
   @media (hover: none) {
     .team-photo img { filter: none; }

@@ -89,7 +89,7 @@
 .wugweb-blog-index .related-card{ /* case-study card (same look as the related-card used on articles) */ text-decoration:none;display:flex;flex-direction:column;height:100%;border-radius:var(--radius-lg);overflow:hidden;background:var(--color-surface-elevated)}
 .wugweb-blog-index .related-visual{width:100%;aspect-ratio:16/10;overflow:hidden;position:relative;background:color-mix(in srgb,var(--neutral-10) 20%,transparent)}
 .wugweb-blog-index .related-visual img{width:100%;height:100%;object-fit:cover;display:block;transition:transform var(--duration-reveal) var(--easing-editorial)}
-.wugweb-blog-index .related-card:hover .related-visual img{transform:scale(1.04)}
+.wugweb-blog-index .related-card:hover .related-visual img{transform:var(--hover-image)}
 .wugweb-blog-index .related-visual-empty{position:absolute;inset:0;background:linear-gradient(160deg,var(--color-surface-elevated),var(--color-surface-page))}
 .wugweb-blog-index .related-content{padding:var(--gap-5) var(--gap-6) var(--gap-6);display:flex;flex-direction:column;gap:var(--gap-2)}
 .wugweb-blog-index .related-kicker{font-size:var(--fluid-label);text-transform:uppercase;letter-spacing:var(--tracking-label);color:var(--fg-muted)}

@@ -98,7 +98,7 @@
   /* Hover as on wugweb.com: the card surface lifts a step (ash to neutral-7) and the name softens to
      neutral-2, over 200ms. No jump or shadow. The icon takes the yellow accent, never at rest. */
   @media (hover: hover) and (pointer: fine) {
-    .sector-card:hover { background: var(--surface-2); transform: translateY(var(--wp--custom--card--lift, -4px)); } /* Slight lift, sector-showcase.md */
+    .sector-card:hover { background: var(--surface-2); transform: var(--hover-card-transform); } /* Slight lift, sector-showcase.md */
     .sector-card:hover .sector-name { color: var(--neutral-2); }
     .sector-card:hover .sector-icon-tile { color: var(--accent); background: var(--surface); }
   }

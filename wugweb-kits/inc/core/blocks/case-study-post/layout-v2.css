@@ -445,7 +445,7 @@
   font-size: var(--fluid-body-sm);
   text-decoration: none;
 }
-.case-figure-full:hover {box-shadow:var(--shadow-md)}
+.case-figure-full:hover {box-shadow:var(--hover-card-shadow)}
 .case-figure-full:focus-visible { outline: var(--focus-primary); outline-offset: 2px; }
 
 .case-rail{ /* Rail (CaseRailastro): W3C carousel. The scroller scrolls inside itself; never the page. */  margin: var(--space-page-lg) 0; display: grid; gap: var(--space-page-md); min-inline-size: 0; max-inline-size: 100%; }

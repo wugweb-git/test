@@ -127,7 +127,7 @@
 .wp-block-group.is-style-link-card :is(h2,h3,h4){font-size:var(--fluid-h5);line-height:var(--core-line-height-snug)}
 .wp-block-group.is-style-link-card :is(h2,h3,h4)::after{content:" \2197";display:inline-block;color:var(--wb-muted);transition:translate var(--wb-fast) var(--wb-ease)}
 @media (hover:hover){
-  .wp-block-group.is-style-link-card:hover{translate:0 var(--wb-lift);box-shadow:var(--shadow-md)}
+  .wp-block-group.is-style-link-card:hover{translate:0 var(--wb-lift);box-shadow:var(--hover-card-shadow)}
   .wp-block-group.is-style-link-card:hover :is(h2,h3,h4)::after{translate:2px -2px}
 }
 .wp-block-group.is-style-link-card:active{scale:var(--wb-press)}
@@ -206,7 +206,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 .wp-block-columns:has(.is-style-value-card) .wp-block-cover img{transition:scale var(--wb-slow) var(--wb-ease)}
 @media (hover:hover){
   .wp-block-group:is(.is-style-stat-card,.is-style-value-card):hover{background-color:var(--card-hover-bg,var(--neutral-1));color:var(--card-hover-fg,var(--neutral-9))}
-  .wp-block-columns:has(.is-style-value-card) .wp-block-cover:hover img{scale:1.04}
+  .wp-block-columns:has(.is-style-value-card) .wp-block-cover:hover img{scale:var(--hover-image-scale)}
 }
 @media (max-width:767.98px){.wp-block-group.is-style-stat-card{min-height:11rem}.wp-block-group.is-style-value-card{min-height:15rem}.wp-block-columns:has(.is-style-value-card) .wp-block-cover{min-height:15rem}}
 

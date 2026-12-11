@@ -73,7 +73,7 @@
     transition: box-shadow var(--duration-normal) ease, transform var(--duration-normal) ease;  }
   .work-grid-section .work-grid a:hover {
     box-shadow: var(--shadow-lg);
-    transform: translateY(-4px);
+    transform: var(--hover-card-transform);
   }
 
   .work-grid-section .work-grid video {
@@ -82,7 +82,7 @@
     object-fit: cover;
     display: block;
     transition: transform var(--duration-xslow) var(--easing-editorial);  }
-  .work-grid-section .work-grid a:hover video { transform: scale(1.04); }
+  .work-grid-section .work-grid a:hover video { transform: var(--hover-image); }
 
   .work-placeholder {
     width: 100%;

@@ -1,5 +1,7 @@
 # Interaction
 
+> **Owner decision, 11 Dec 2026:** the hover tokens are applied through one part per CSS property, same values: `--hover-card-transform` translateY(-4px), `--hover-card-translate` 0 -4px, `--hover-card-shadow` `--shadow-md`, `--hover-button-transform` scale(1.02), `--hover-button-shadow` `--shadow-xs`, `--hover-image` scale(1.03), `--hover-image-scale` 1.03. Every card, button and image hover uses them; none are typed by hand.
+
 > **Owner decision, 10 Dec 2026:** every focus ring is yellow (`--color-yellow`): primary, secondary, brand, input and button. Input borders also turn yellow on focus.
 
 > **Owner confirmed, 10 Dec 2026:** `--hover-link` and `--selection-brand` are `#DFDFDF` (`--neutral-2`); `::selection` uses `--selection-brand` site-wide.

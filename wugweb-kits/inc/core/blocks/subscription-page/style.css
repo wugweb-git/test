@@ -244,7 +244,7 @@
   }
 
   .step-card:hover {
-    transform: translateY(-2px);box-shadow:var(--shadow-md)}
+    transform: var(--hover-card-transform);box-shadow:var(--hover-card-shadow)}
 
   .step-header {
     display: flex;
@@ -596,7 +596,7 @@
     transition: border-color var(--duration-normal), transform var(--duration-normal);  }
 
   .explorer-item:hover {
-    transform: translateY(-2px);box-shadow:var(--shadow-sm)}
+    transform: var(--hover-card-transform);box-shadow:var(--shadow-sm)}
 
   .item-arrow {
     color: var(--color-text-muted);
@@ -918,7 +918,7 @@
     box-shadow: var(--shadow-dark-lg);
     transition: border-color var(--duration-normal) ease;  }
 
-  .pricing-card:hover {box-shadow:var(--shadow-md)}
+  .pricing-card:hover {box-shadow:var(--hover-card-shadow)}
 
   .pricing-eyebrow {
     font-family: var(--font-body);

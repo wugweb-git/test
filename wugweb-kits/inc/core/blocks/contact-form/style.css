@@ -118,7 +118,7 @@
   transition: var(--transition-fast);
 }
 .form-card .ff-btn-submit:hover {
-  transform: translateY(-2px);
+  transform: var(--hover-button-transform);
   box-shadow: var(--shadow-sm); /* Same hover as .btn-solid; yellow only on the three CTAs (owner). */
 }
 
@@ -180,7 +180,7 @@
 .checkbox-optin input[type=checkbox]{margin-top:0;width:24px;height:24px;flex:none}
 .checkbox-optin a{color:var(--accent-warm)}
 .submit-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--gap-2);padding:var(--gap-3) var(--gap-6);min-height:48px;border-radius:var(--radius-sm);background:var(--accent-warm);color:var(--neutral-9);font-weight:600;border:0;cursor:pointer;transition:var(--transition-fast)}
-.submit-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.submit-btn:hover{transform:var(--hover-button-transform);box-shadow:var(--shadow-sm)}
 .submit-btn:focus-visible{outline:var(--focus-input);outline-offset:3px}
 .submit-btn[disabled]{opacity:.6;cursor:progress;transform:none}
 @media (prefers-reduced-motion:reduce){.submit-btn:hover{transform:none}}

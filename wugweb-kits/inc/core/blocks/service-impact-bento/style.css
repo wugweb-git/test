@@ -139,7 +139,7 @@
     transition: transform var(--duration-ms-450) var(--easing-smooth);
   }
   .bento-tile:hover .bento-media img,
-  .bento-tile:hover .bento-media video { transform: scale(1.06); }
+  .bento-tile:hover .bento-media video { transform: var(--hover-image); }
 
   .bento-caption{ /* Caption: held under the tile’s own copy, rising in on hover. */ 
     display: block;
@@ -321,7 +321,7 @@
     .bento-tile.is-link:hover { transform: none; }
     .bento-caption { opacity: var(--opacity-100); transform: none; }
     .bento-tile:hover .bento-media img,
-    .bento-tile:hover .bento-media video { transform: scale(1.015); }
+    .bento-tile:hover .bento-media video { transform: var(--hover-image); }
   }
 
 .bento-media.is-cover .wugweb-ph{display:block;width:100%;height:100%;aspect-ratio:auto;border-radius:0}

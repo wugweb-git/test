@@ -11,13 +11,13 @@
 .stat-card-wrap .stat-suffix{color:var(--color-ash);font-size:1em}
 .stat-n .stat-num{font-variant-numeric:tabular-nums}
 .stat-card-wrap.is-style-dark{ /* Dark (about counters) */ background:color-mix(in srgb,var(--neutral-8) 55%,transparent);border:0;padding:var(--gap-6);display:flex;flex-direction:column}
-.stat-card-wrap.is-style-dark:hover{transform:none;background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--shadow-md)}
+.stat-card-wrap.is-style-dark:hover{transform:none;background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--hover-card-shadow)}
 .is-style-dark .stat-n{display:flex;align-items:baseline;gap:.02em;font-family:var(--font-body);font-size:var(--fluid-h1);line-height:1;letter-spacing:-.03em;color:var(--fg)}
 .is-style-dark .stat-suffix{color:var(--fg-muted);font-size:var(--fluid-h3);font-weight:var(--font-weight-semibold)}
 .is-style-dark .stat-label{margin-top:var(--gap-4);padding-top:var(--gap-4);border-top:0;color:var(--fg);font-weight:var(--font-weight-semibold)}
 .is-style-dark .stat-copy{color:var(--fg-muted)}
 .value-card{ /* Value card */ position:relative;z-index:var(--layer-base);background:color-mix(in srgb,var(--neutral-8) 55%,transparent);border:0;border-radius:var(--radius-lg);padding:var(--gap-6);height:100%;transition:border-color var(--duration-normal) var(--easing-smooth),background-color var(--duration-normal) var(--easing-smooth),box-shadow var(--duration-normal) var(--easing-smooth)}
-.value-card:hover{background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--shadow-md)}
+.value-card:hover{background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--hover-card-shadow)}
 .value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:.06em}
 .value-card h3{font-size:var(--fluid-h4);color:var(--fg);margin:0}
 .value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--core-line-height-relaxed)}
@@ -38,7 +38,7 @@
 .stat-card-wrap.is-style-inverse .stat-plus{background:var(--neutral-9);color:var(--neutral-1)}
 @media (hover:hover) and (pointer:fine){
   .stat-card-wrap.is-counter:hover .stat-plus{rotate:90deg}
-  .stat-card-wrap.is-style-dark:hover{color:var(--neutral-1);box-shadow:var(--shadow-md)}
+  .stat-card-wrap.is-style-dark:hover{color:var(--neutral-1);box-shadow:var(--hover-card-shadow)}
 }
 @media (prefers-reduced-motion:reduce){.stat-card-wrap.is-counter,.stat-card-wrap.is-counter .stat-plus{transition:none}}
 
