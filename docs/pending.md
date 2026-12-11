@@ -419,6 +419,6 @@ Services tree audit, offline page font (`system-ui`), admin bar font, contact fo
 - Corners: cookie banner, landing CTA panel and window `--radius-2xl` (24px); price card, tile, notched card, blog featured and landscape cards `--radius-lg` (16px).
 - The Styles post in the database is empty, so theme.json is the only source. theme.json set back to 444 on the server. Backup: `themejson-styles-before-20261211-090606.tar`.
 - Live at 375, 768 and 1200 on 9 pages: no visible white borders left (the few still reported are transparent, alpha 0), no overflow.
-- **Open, owner:** the impact page closing block has 20px corners and a yellow background set in the page content itself (database), not the theme. Yellow there is outside the three allowed places.
+- **Saved for later (owner, 11 Dec 2026):** the impact page closing block has 20px corners and a yellow background set in the page content itself (database), not the theme. Yellow there is outside the three allowed places. Do not edit until the owner asks.
 - **Open:** the 9 Dec audit did not cover all 37 docs value by value; a full per-doc check is running.
 
