@@ -4,7 +4,7 @@
   place-items: center;
   overflow: hidden;
   border:0;
-  border-radius: var(--radius-lg);
+  border-radius:var(--radius-lg);
   background: color-mix(in srgb, var(--neutral-0) 2%, var(--neutral-8));
   transition: background-color var(--duration-normal) var(--easing-smooth), border-color var(--duration-normal) var(--easing-smooth);
 }

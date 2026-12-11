@@ -10,12 +10,12 @@
 }
 .logos { width: 100%; display: flex; flex-direction: column; justify-content: center; }
 .logos-heading {
-  margin: 0;
+  margin:0;
   text-align: center;
-  font-size: var(--fluid-h2);
-  letter-spacing: -0.02em;
-  font-weight: var(--font-weight-regular);
-  line-height: var(--core-line-height-tight);
+  font-size:var(--fluid-h2);
+  letter-spacing:var(--wp--custom--tracking--tight);
+  font-weight:var(--font-weight-regular);
+  line-height:var(--core-line-height-tight);
   color: var(--fg);
 }
 .logos-heading span { display: block; color: var(--fg-muted); }
@@ -28,15 +28,15 @@
 }
 .logo-grid {
   list-style: none;
-  margin: 0;
-  padding: 0;
+  margin:0;
+  padding:0;
   display: flex;
   flex-wrap: wrap;
   container-type: inline-size;
   --logo-col: calc((100cqw - (var(--logo-cols) - 1) * var(--gap-3)) / var(--logo-cols));
   justify-content: center;
   align-items: flex-start;
-  gap: var(--gap-3);
+  gap:var(--gap-3);
   --logo-cols: 4;
 }
 @media (min-width: 640px) { .logo-grid { --logo-cols: 6; } }
@@ -44,9 +44,9 @@
 
 /* Phones (4 across): 32 logos, 12 above the title (full rows), the title on its own row, then 20. */
 @media (max-width: 639.98px) {
-  .logo-grid { gap: var(--gap-2); }
+  .logo-grid { gap:var(--gap-2); }
   .logos-heading span { display: inline; }
-  .logo-grid-title { flex-basis: 100%; height: auto; padding-block: var(--gap-6); }
+  .logo-grid-title { flex-basis: 100%; height: auto; padding-block:var(--gap-6); }
   .logo-grid-title { order: 1; }
   .logo-grid > .logo-tile.is-phone-after { order: 2; }
   .logo-grid > .logo-tile.is-phone-off { display: none; }
@@ -64,7 +64,7 @@
   place-items: center;
   overflow: hidden;
   border:0;
-  border-radius: var(--radius-lg);
+  border-radius:var(--radius-lg);
   background: color-mix(in srgb, var(--neutral-0) 2%, var(--neutral-8));
   transition: background-color var(--duration-normal) var(--easing-smooth), border-color var(--duration-normal) var(--easing-smooth);
 }

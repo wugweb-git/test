@@ -8,7 +8,7 @@
 .work-grid :is(img,video){width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
 .work-grid video{background:var(--neutral-5)}
 .work-content{padding:var(--gap-4) var(--gap-6) var(--gap-6);background:var(--color-surface-elevated)}
-.work-client{margin:0;font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);text-transform:uppercase;letter-spacing:.04em}
+.work-client{margin:0;font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);text-transform:uppercase;letter-spacing:var(--wp--custom--tracking--wide)}
 .work-grid h3{font-size:var(--t-h5);font-weight:var(--font-weight-semibold);margin-top:var(--gap-2);line-height:var(--lh-h5);color:var(--fg)}
 .work-category{font-family:var(--font-body);font-size:var(--t-micro);color:var(--color-accent-primary);display:inline-block;margin-top:var(--gap-3);padding:var(--gap-1) var(--gap-3);border:0;border-radius:var(--radius-sm)}
 .work-grid li.hidden{display:none}

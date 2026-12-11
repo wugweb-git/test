@@ -4,14 +4,14 @@
   }
 
   .intro h2 {
-    font-size: var(--t-h2);
+    font-size:var(--t-h2);
     max-width: 20ch;
   }
 
   .intro-body {
     display: grid;
-    gap: var(--gap-10);
-    margin-top: var(--gap-10);
+    gap:var(--gap-10);
+    margin-top:var(--gap-10);
   }
 
   @media (min-width: 1024px) {
@@ -21,10 +21,10 @@
   }
 
   .intro-copy p + p {
-    margin-top: var(--gap-4);
+    margin-top:var(--gap-4);
   }
 
-  .venn{ /* Venn: three overlapping circles, the team where they meet. */  margin: 0; display: grid; place-items: center; }
+  .venn{ /* Venn: three overlapping circles, the team where they meet. */  margin:0; display: grid; place-items: center; }
   .venn-stage {
     --d: min(100%, 26rem);
     position: relative;
@@ -37,7 +37,7 @@
     position: absolute;
     width: 58%;
     aspect-ratio: 1;
-    border-radius: 50%;
+    border-radius:50%;
     display: grid;
     background: color-mix(in srgb, var(--h) 34%, transparent);
     border: var(--stroke-thin) solid color-mix(in srgb, var(--h) 80%, transparent);
@@ -54,27 +54,27 @@
   .venn:not(.is-in) .venn-c3 { --ox: 18%; --s: .7; opacity: 0; }
   .venn-l {
     font-family: var(--font-body);
-    font-size: var(--fluid-body-md);
-    font-weight: var(--font-weight-semibold);
+    font-size:var(--fluid-body-md);
+    font-weight:var(--font-weight-semibold);
     text-transform: lowercase;
     color: var(--fg);
     place-self: start center;
-    margin-top: 14%;
+    margin-top:14%;
     pointer-events: none;
   }
-  .venn-c2 .venn-l { place-self: center start; margin: 0 0 0 14%; }
-  .venn-c3 .venn-l { place-self: center end; margin: 0 14% 0 0; }
+  .venn-c2 .venn-l { place-self: center start; margin:0 0 0 14%; }
+  .venn-c3 .venn-l { place-self: center end; margin:0 14% 0 0; }
   .venn-core {
     position: absolute;
     left: 50%; top: 54%;
     translate: -50% -50%;
-    padding: .4em .9em;
-    border-radius: var(--radius-sm);
+    padding:.4em .9em;
+    border-radius:var(--radius-sm);
     background: var(--fg);
     color: var(--bg);
     font-family: var(--font-body);
-    font-size: var(--t-micro);
-    font-weight: var(--font-weight-bold);
+    font-size:var(--t-micro);
+    font-weight:var(--font-weight-bold);
     white-space: nowrap;
     z-index: var(--layer-raised);
     transition: transform var(--duration-normal) var(--easing-out, ease), box-shadow var(--duration-normal) ease;

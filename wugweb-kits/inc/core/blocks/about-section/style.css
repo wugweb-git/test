@@ -1,10 +1,10 @@
   .culture{ /* Culture */    }
-  .culture-head { display: flex; gap: var(--gap-8); align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
-  .culture-head h2 { font-size: var(--t-h2); }
-  .culture-head p { margin-top: var(--gap-5); max-width: 60ch; color: var(--fg-muted); }
-  .culture-visual { width: min(var(--culture-visual), 100%); aspect-ratio: 1/1.1; object-fit: cover; border-radius: var(--radius-md); border:0; }
-  .culture-grid { list-style: none; margin: var(--gap-8) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--gap-3); }
-  .culture-grid li{ /* Culture values: light pills. On the light surface use --color-ash (--fg-muted measured 1.76:1 against #F4F4F4). */  background: var(--neutral-1); border:0; border-radius: var(--radius-sm); padding: var(--gap-3) var(--gap-6); font-family: var(--font-body); font-size: var(--fluid-label); color: color-mix(in srgb, var(--color-ash) 82%, transparent); transition: border-color var(--duration-normal) ease, color var(--duration-normal) ease; }
+  .culture-head { display: flex; gap:var(--gap-8); align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
+  .culture-head h2 { font-size:var(--t-h2); }
+  .culture-head p { margin-top:var(--gap-5); max-width: 60ch; color: var(--fg-muted); }
+  .culture-visual { width: min(var(--culture-visual), 100%); aspect-ratio: 1/1.1; object-fit: cover; border-radius:var(--radius-md); border:0; }
+  .culture-grid { list-style: none; margin:var(--gap-8) 0 0; padding:0; display: flex; flex-wrap: wrap; gap:var(--gap-3); }
+  .culture-grid li{ /* Culture values: light pills. On the light surface use --color-ash (--fg-muted measured 1.76:1 against #F4F4F4). */  background: var(--neutral-1); border:0; border-radius:var(--radius-sm); padding:var(--gap-3) var(--gap-6); font-family: var(--font-body); font-size:var(--fluid-label); color: color-mix(in srgb, var(--color-ash) 82%, transparent); transition: border-color var(--duration-normal) ease, color var(--duration-normal) ease; }
   .culture-grid li:hover { color: var(--fg);box-shadow:var(--shadow-sm)}
 
   .reviews {  }
@@ -13,16 +13,16 @@
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: var(--gap-6);
-    padding: var(--gap-8);
+    gap:var(--gap-6);
+    padding:var(--gap-8);
     background: var(--color-surface-elevated);
     box-shadow: var(--shadow-sm);
-    border-radius: var(--radius-lg);
+    border-radius:var(--radius-lg);
     text-decoration: none;
     transition: box-shadow var(--duration-normal) var(--easing-out), transform var(--duration-normal) var(--easing-out);  }
   .reviews-teaser:hover { transform: var(--hover-card-transform); box-shadow: var(--hover-card-shadow); }
-  .reviews-teaser h2 { font-size: var(--t-h2); max-width: 20ch; color: var(--fg); }
-  .reviews-teaser p { margin-top: var(--gap-2); color: var(--fg-muted); max-width: 45ch; }
+  .reviews-teaser h2 { font-size:var(--t-h2); max-width: 20ch; color: var(--fg); }
+  .reviews-teaser p { margin-top:var(--gap-2); color: var(--fg-muted); max-width: 45ch; }
 
 .culture-visual.wugweb-ph{aspect-ratio:1/1.1;border-radius:var(--radius-md)}
 
@@ -37,7 +37,7 @@
 .values-list:hover .value-card:hover{filter:none}
 .value-card:hover{background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--hover-card-shadow);z-index:var(--layer-card)}
 .values-lede{margin-top:var(--gap-5);max-width:60ch;font-size:var(--fluid-body-lg);line-height:var(--lh-xl,1.6);color:var(--fg-muted)}
-.value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:.06em}
+.value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:var(--wp--custom--tracking--wider)}
 .value-card h3{font-size:var(--fluid-h4);color:var(--fg)}
 .value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--core-line-height-relaxed)}
 .value-n{ /* wugweb.com About look: stat cards with label and 01–04 on top, big light number, short line at the bottom; slow light flip on hover. */ color:var(--fg-muted);font-size:var(--fluid-label);font-variant-numeric:tabular-nums;letter-spacing:0}

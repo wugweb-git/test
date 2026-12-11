@@ -7,7 +7,7 @@
     border:0;
     backdrop-filter: var(--glass-medium);
     -webkit-backdrop-filter: var(--glass-medium);
-    border-radius: var(--radius-lg);
+    border-radius:var(--radius-lg);
     position: relative;
     overflow: hidden;
     transition: border-color var(--duration-normal) ease, transform var(--duration-normal) ease;  }
@@ -17,8 +17,8 @@
 
   .showcase {
     position: relative;
-    margin-top: var(--gap-8);
-    padding-block: var(--gap-12);
+    margin-top:var(--gap-8);
+    padding-block:var(--gap-12);
     isolation: isolate;
   }
 
@@ -76,16 +76,16 @@
     position: relative;
     z-index: var(--layer-base);
     max-width: 48rem;
-    margin-inline: auto;
-    padding: var(--gap-4);
+    margin-inline:auto;
+    padding:var(--gap-4);
     display: grid;
-    gap: var(--gap-2);
-    border-radius: var(--radius-2xl);
+    gap:var(--gap-2);
+    border-radius:var(--radius-2xl);
   }
   /* The shell’s desktop tier (1200). Below it a dense list stays one column
      at 48rem, the same stacked layout every other pillar uses at 768 to 1199. */
   @media (min-width: 1200px) {
-    .showcase-panel[data-dense] { max-width: 76rem; grid-template-columns: 1fr 1fr; gap: var(--gap-2) var(--gap-6); }
+    .showcase-panel[data-dense] { max-width: 76rem; grid-template-columns: 1fr 1fr; gap:var(--gap-2) var(--gap-6); }
   }
 
   .showcase-card {
@@ -95,15 +95,15 @@
     grid-template-columns: auto 1fr;
     grid-template-areas: 'media meta';
     align-items: center;
-    column-gap: var(--gap-6);
-    padding: var(--gap-2);
+    column-gap:var(--gap-6);
+    padding:var(--gap-2);
     /* Reserve the expanded thumbnail’s height so growing one row never shifts
        its neighbours — a vertical hover list that moves under the cursor
        re-triggers hover on the next row and flickers. */
     /* = expanded thumb (8.36rem) + expanded padding (2 × --gap-4). Anything less
        and activating a row grows it, nudging every row below. */
     min-height: 10.5rem;
-    border-radius: var(--radius-lg);
+    border-radius:var(--radius-lg);
     overflow: hidden;
     transition:      background-color var(--duration-normal) var(--easing-smooth),
       padding var(--duration-slow) var(--easing-editorial);
@@ -116,7 +116,7 @@
     align-self: center;
     width: 8.5rem;
     aspect-ratio: 11 / 8;
-    border-radius: var(--radius-lg);
+    border-radius:var(--radius-lg);
     overflow: hidden;
     display: block;
     transition: width var(--duration-slow) var(--easing-editorial);  }
@@ -140,11 +140,11 @@
     height: var(--control-size);
     display: grid;
     place-items: center;
-    padding: 0;
-    margin: 0;
+    padding:0;
+    margin:0;
     appearance: none;
     border: 0;
-    border-radius: var(--radius-sm);
+    border-radius:var(--radius-sm);
     background: color-mix(in srgb, var(--neutral-9) 60%, transparent);
     backdrop-filter: var(--glass-light);
     -webkit-backdrop-filter: var(--glass-light);
@@ -189,9 +189,9 @@
   }
   .showcase-placeholder-n {
     font-family: var(--font-body);
-    font-size: var(--t-h5);
-    font-weight: var(--font-weight-extrabold);
-    line-height: var(--core-line-height-none);
+    font-size:var(--t-h5);
+    font-weight:var(--font-weight-extrabold);
+    line-height:var(--core-line-height-none);
     color: color-mix(in srgb, var(--color-accent-primary) 60%, transparent);
   }
 
@@ -204,13 +204,13 @@
     z-index: var(--layer-base);
     display: grid;
     grid-template-rows: auto auto 0fr;
-    row-gap: var(--gap-1);
+    row-gap:var(--gap-1);
     min-width: 0;
     transition: grid-template-rows var(--duration-normal) var(--easing-editorial);  }
   .showcase-n {
     font-family: var(--font-body);
-    font-size: var(--fluid-label);
-    letter-spacing: var(--tracking-label);
+    font-size:var(--fluid-label);
+    letter-spacing:var(--tracking-label);
     color: var(--fg-muted);
     transition: color var(--duration-normal) var(--easing-smooth);  }
 
@@ -235,10 +235,10 @@
   }
 
   .showcase-title {
-    margin: 0;
-    font-size: var(--fluid-h3);
-    font-weight: var(--font-weight-semibold);
-    line-height: var(--core-line-height-tight);
+    margin:0;
+    font-size:var(--fluid-h3);
+    font-weight:var(--font-weight-semibold);
+    line-height:var(--core-line-height-tight);
     color: var(--fg);
     text-wrap: balance;
   }
@@ -249,8 +249,8 @@
     -webkit-line-clamp: 2;
     line-clamp: 2;
     overflow: hidden;
-    font-size: var(--fluid-body-md);
-    line-height: var(--core-line-height-normal);
+    font-size:var(--fluid-body-md);
+    line-height:var(--core-line-height-normal);
     color: var(--fg-muted);
     /* Revealed only on the active row, as in the reference. The row reserves
        its height either way (min-height), so this never shifts the layout. */
@@ -266,9 +266,9 @@
     font: inherit;
     background: none;
     border: 0;
-    padding: 0;
-    margin: 0;
-    border-radius: var(--radius-lg);
+    padding:0;
+    margin:0;
+    border-radius:var(--radius-lg);
     cursor: var(--cursor-pointer);
   }
   .showcase-toggle:focus { outline: none; }
@@ -283,7 +283,7 @@
      signature move. This is an explicit light-surface pair (never --neutral-1
      left to inherit --fg, which is the site’s live 1:1-contrast bug). */ 
     background-color: var(--neutral-1);
-    padding: var(--gap-4);
+    padding:var(--gap-4);
   }
   .showcase-card:hover .showcase-title,
   .showcase-card:focus-within .showcase-title,
@@ -310,13 +310,13 @@
   /* Phone: the thumbnail and title share the top line, the supporting copy drops
      to its own full-width line rather than being squeezed into ~200px. */
   @media (max-width: 639.98px) {
-    .showcase { padding-block: var(--gap-8); }
-    .showcase-panel { padding: var(--gap-3); }
+    .showcase { padding-block:var(--gap-8); }
+    .showcase-panel { padding:var(--gap-3); }
     .showcase-card{ /* No supporting copy on phones — thumbnail and title only. The title is
        free to run to two lines; the row reserves enough height for that plus
        the active state’s larger thumbnail, so scroll-spotlighting a row never
        nudges the ones below it. */ 
-      column-gap: var(--gap-4);
+      column-gap:var(--gap-4);
       min-height: 7.5rem;
     }
     .showcase-media { width: 6rem; }
@@ -348,4 +348,4 @@
   }
 
   .capabilities-section{ /* Capabilities — original grouped panels (every pillar except brand) */   position: relative; overflow: clip; }
-  .caps-heading{ /* h2 carrying the eyebrow’s look — reset the heading defaults it inherits. */  margin: 0; font-weight: inherit; }
+  .caps-heading{ /* h2 carrying the eyebrow’s look — reset the heading defaults it inherits. */  margin:0; font-weight:inherit; }

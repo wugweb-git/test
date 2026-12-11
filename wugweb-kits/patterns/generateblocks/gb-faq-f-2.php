@@ -19,9 +19,9 @@ defined('ABSPATH') || exit;
 <p class="gb-text gb-text-5f9f7764">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
 <!-- /wp:generateblocks/text -->
 
-<!-- wp:generateblocks/element {"uniqueId":"cc27e520","tagName":"div","styles":{"display":"grid","gridTemplateColumns":"repeat(2, minmax(0, 1fr))","columnGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002ds-md)","rowGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-12)","@media (max-width:767px)":{"gridTemplateColumns":"1fr"},"marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-12)"},"css":".gb-element-cc27e520{column-gap:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002ds-md);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-12);row-gap:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-12)}@media (max-width:767px){.gb-element-cc27e520{grid-template-columns:1fr}}"} -->
+<!-- wp:generateblocks/element {"uniqueId":"cc27e520","tagName":"div","styles":{"display":"grid","gridTemplateColumns":"repeat(2, minmax(0, 1fr))","columnGap":"4em","rowGap":"3em","@media (max-width:767px)":{"gridTemplateColumns":"1fr"},"marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-12)"},"css":".gb-element-cc27e520{column-gap:4em;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-12);row-gap:3em}@media (max-width:767px){.gb-element-cc27e520{grid-template-columns:1fr}}"} -->
 <div class="gb-element-cc27e520"><!-- wp:generateblocks/element {"uniqueId":"833634fb","tagName":"div"} -->
-<div><!-- wp:generateblocks/text {"uniqueId":"faf98761","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5)","fontWeight":"700","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"},"css":".gb-text-faf98761{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5);font-weight:700;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)}"} -->
+<div><!-- wp:generateblocks/text {"uniqueId":"faf98761","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5)","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"},"css":".gb-text-faf98761{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)}"} -->
 <div class="gb-text gb-text-faf98761">Here is a question</div>
 <!-- /wp:generateblocks/text -->
 
@@ -31,7 +31,7 @@ defined('ABSPATH') || exit;
 <!-- /wp:generateblocks/element -->
 
 <!-- wp:generateblocks/element {"uniqueId":"c12ab6df","tagName":"div"} -->
-<div><!-- wp:generateblocks/text {"uniqueId":"7ee99d42","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5)","fontWeight":"700","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"},"css":".gb-text-7ee99d42{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5);font-weight:700;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)}"} -->
+<div><!-- wp:generateblocks/text {"uniqueId":"7ee99d42","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5)","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"},"css":".gb-text-7ee99d42{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)}"} -->
 <div class="gb-text gb-text-7ee99d42">Here is a question</div>
 <!-- /wp:generateblocks/text -->
 
@@ -41,7 +41,7 @@ defined('ABSPATH') || exit;
 <!-- /wp:generateblocks/element -->
 
 <!-- wp:generateblocks/element {"uniqueId":"28618aa9","tagName":"div"} -->
-<div><!-- wp:generateblocks/text {"uniqueId":"b53e3fd7","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5)","fontWeight":"700","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"},"css":".gb-text-b53e3fd7{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5);font-weight:700;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)}"} -->
+<div><!-- wp:generateblocks/text {"uniqueId":"b53e3fd7","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5)","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"},"css":".gb-text-b53e3fd7{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)}"} -->
 <div class="gb-text gb-text-b53e3fd7">Here is a question</div>
 <!-- /wp:generateblocks/text -->
 
@@ -51,7 +51,7 @@ defined('ABSPATH') || exit;
 <!-- /wp:generateblocks/element -->
 
 <!-- wp:generateblocks/element {"uniqueId":"be8a743e","tagName":"div"} -->
-<div><!-- wp:generateblocks/text {"uniqueId":"5b7cee52","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5)","fontWeight":"700","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"},"css":".gb-text-5b7cee52{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5);font-weight:700;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)}"} -->
+<div><!-- wp:generateblocks/text {"uniqueId":"5b7cee52","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5)","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"},"css":".gb-text-5b7cee52{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh5);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)}"} -->
 <div class="gb-text gb-text-5b7cee52">Here is a question</div>
 <!-- /wp:generateblocks/text -->
 

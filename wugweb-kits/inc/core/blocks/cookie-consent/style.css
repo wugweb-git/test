@@ -7,18 +7,18 @@
 .cookie-banner-text .cookie-title{font-family:var(--font-body);line-height:var(--core-line-height-normal);font-size:var(--fluid-body-lg);font-weight:var(--font-weight-bold);margin:0 0 var(--gap-1);color:inherit}
 .cookie-by{font-size:var(--fluid-caption);color:var(--fg-muted)}
 .cookie-banner-text p.cookie-body{margin:0;font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--lh-body,1.5)}
-.cookie-more{display:inline;padding:13px 10px;margin:-13px -10px;background:none;border:0;font:inherit;color:var(--fg);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;border-radius:var(--radius-sm)}
+.cookie-more{display:inline;padding:var(--wp--preset--spacing--g-3) var(--wp--preset--spacing--g-3);margin:-13px -10px;background:none;border:0;font:inherit;color:var(--fg);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;border-radius:var(--radius-sm)}
 .cookie-policy-link{color:var(--fg);text-decoration:underline;text-underline-offset:.2em}
 .cookie-banner-actions{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap-2)}
 @media (min-width:768px){.cookie-banner-actions{grid-template-columns:1fr}}
-.cookie-banner-wrap .btn-sm-cookie{width:100%;justify-content:center;text-align:center;border-radius:var(--radius-sm);min-height:44px;line-height:1.2}
+.cookie-banner-wrap .btn-sm-cookie{width:100%;justify-content:center;text-align:center;border-radius:var(--radius-sm);min-height:44px;line-height:var(--wp--custom--line-height--tight)}
 .btn-sm-cookie{padding:var(--gap-2) var(--gap-4)!important;font-size:var(--fluid-body-sm)!important}
 .cookie-modal-overlay{position:fixed;inset:0;background-color:color-mix(in srgb,var(--neutral-10) 85%,transparent);z-index:var(--layer-overlay,140);display:flex;justify-content:center;align-items:center;padding:var(--gap-4);overscroll-behavior:contain}
 .cookie-modal-box{background-color:var(--neutral-9);border:0;border-radius:var(--radius-2xl);width:100%;max-width:500px;max-height:calc(100dvh - 2 * var(--gap-4));overflow-y:auto;padding:var(--gap-6);position:relative;box-shadow:var(--shadow-2xl)}
 @media (min-width:768px){.cookie-modal-box{padding:var(--gap-8)}}
-.cookie-modal-close-btn{position:absolute;top:var(--gap-4);right:var(--gap-4);background:none;border:none;color:var(--color-text-secondary);font-size:var(--glyph-xl);cursor:pointer;line-height:1;min-width:44px;min-height:44px}
+.cookie-modal-close-btn{position:absolute;top:var(--gap-4);right:var(--gap-4);background:none;border:none;color:var(--color-text-secondary);font-size:var(--glyph-xl);cursor:pointer;line-height:var(--wp--custom--line-height--none);min-width:44px;min-height:44px}
 .cookie-modal-close-btn:hover{color:var(--fg)}
-.cookie-modal-box h2{font-size:var(--fluid-h3);margin:0 0 var(--gap-3);color:var(--color-text-primary);padding-right:48px}
+.cookie-modal-box h2{font-size:var(--fluid-h3);margin:0 0 var(--gap-3);color:var(--color-text-primary);padding-right:var(--wp--preset--spacing--g-12)}
 .cookie-modal-intro{margin:0 0 var(--gap-6);font-size:var(--fluid-body-sm);color:var(--color-text-secondary);line-height:var(--lh-body,1.5)}
 .cookie-options-list{display:flex;flex-direction:column;gap:var(--gap-4);margin-bottom:var(--gap-8)}
 .cookie-opt-row{display:flex;justify-content:space-between;align-items:center;gap:var(--gap-4);border-bottom:0;padding-bottom:var(--gap-4)}

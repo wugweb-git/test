@@ -26,8 +26,8 @@
 <div style="height:0px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer -->
 
-<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"700"}},"fontSize":"h4"} -->
-<h4 class="wp-block-heading alignfull has-h-4-font-size" style="font-style:normal;font-weight:700">The silent language: Why typography defines a brand</h4>
+<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)"}},"fontSize":"h4"} -->
+<h4 class="wp-block-heading alignfull has-h-4-font-size" style="font-style:normal;font-weight:var(--wp--custom--font-weight--bold)">The silent language: Why typography defines a brand</h4>
 <!-- /wp:heading --></div>
 <!-- /wp:group --></div></div>
 <!-- /wp:cover --></div>
@@ -52,8 +52,8 @@
 <div style="height:162px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer -->
 
-<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"700"}},"fontSize":"h4"} -->
-<h4 class="wp-block-heading alignfull has-h-4-font-size" style="font-style:normal;font-weight:700">Chrome &amp; Curves: The Timeless Appeal of Vintage Aesthetics</h4>
+<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)"}},"fontSize":"h4"} -->
+<h4 class="wp-block-heading alignfull has-h-4-font-size" style="font-style:normal;font-weight:var(--wp--custom--font-weight--bold)">Chrome &amp; Curves: The Timeless Appeal of Vintage Aesthetics</h4>
 <!-- /wp:heading --></div>
 <!-- /wp:group --></div></div>
 <!-- /wp:cover --></div>
@@ -76,8 +76,8 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"700"}},"fontSize":"label"} -->
-<h4 class="wp-block-heading alignfull has-label-font-size" style="font-style:normal;font-weight:700">The White Canvas: Alpine Architecture and Winter Minimalism.</h4>
+<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)"}},"fontSize":"label"} -->
+<h4 class="wp-block-heading alignfull has-label-font-size" style="font-style:normal;font-weight:var(--wp--custom--font-weight--bold)">The White Canvas: Alpine Architecture and Winter Minimalism.</h4>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
@@ -106,8 +106,8 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"700"}},"fontSize":"label"} -->
-<h4 class="wp-block-heading alignfull has-label-font-size" style="font-style:normal;font-weight:700">The Colour of Speed: Why Red Still Dominates Design</h4>
+<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)"}},"fontSize":"label"} -->
+<h4 class="wp-block-heading alignfull has-label-font-size" style="font-style:normal;font-weight:var(--wp--custom--font-weight--bold)">The Colour of Speed: Why Red Still Dominates Design</h4>
 <!-- /wp:heading -->
 
 <!-- wp:spacer {"height":"28px","style":{"layout":{"selfStretch":"fixed","flexSize":"8px"}}} -->
@@ -136,8 +136,8 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"700"}},"fontSize":"label"} -->
-<h4 class="wp-block-heading alignfull has-label-font-size" style="font-style:normal;font-weight:700">Form Follows Function: Redesigning the Classics for 2026</h4>
+<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)"}},"fontSize":"label"} -->
+<h4 class="wp-block-heading alignfull has-label-font-size" style="font-style:normal;font-weight:var(--wp--custom--font-weight--bold)">Form Follows Function: Redesigning the Classics for 2026</h4>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
@@ -172,8 +172,8 @@
 <div style="height:0px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer -->
 
-<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"700"}},"fontSize":"h4"} -->
-<h4 class="wp-block-heading alignfull has-h-4-font-size" style="font-style:normal;font-weight:700">Beyond the Screen: The Rise of Immersive Interfaces</h4>
+<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)"}},"fontSize":"h4"} -->
+<h4 class="wp-block-heading alignfull has-h-4-font-size" style="font-style:normal;font-weight:var(--wp--custom--font-weight--bold)">Beyond the Screen: The Rise of Immersive Interfaces</h4>
 <!-- /wp:heading --></div>
 <!-- /wp:group --></div></div>
 <!-- /wp:cover --></div>
@@ -198,8 +198,8 @@
 <div style="height:162px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer -->
 
-<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"700"}},"fontSize":"h4"} -->
-<h4 class="wp-block-heading alignfull has-h-4-font-size" style="font-style:normal;font-weight:700">Alistair Thorne: Merging Fine Arts with Digital Reality</h4>
+<!-- wp:heading {"level":4,"align":"full","style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)"}},"fontSize":"h4"} -->
+<h4 class="wp-block-heading alignfull has-h-4-font-size" style="font-style:normal;font-weight:var(--wp--custom--font-weight--bold)">Alistair Thorne: Merging Fine Arts with Digital Reality</h4>
 <!-- /wp:heading --></div>
 <!-- /wp:group --></div></div>
 <!-- /wp:cover --></div>

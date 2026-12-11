@@ -24,6 +24,6 @@
         "right": "var:preset|spacing|g-8"
       }
     },
-    "css": "&{text-align:center}&>*{margin:0 auto}& h2{letter-spacing:-.02em}& p{margin-top:1rem;max-width:46ch;color:var(--wp--preset--color--neutral-3)}& .wp-block-buttons{margin-top:2rem;justify-content:center}"
+    "css": "&{text-align:center}&>*{margin:0 auto}& h2{letter-spacing:var(--wp--custom--tracking--tight)}& p{margin-top:var(--wp--preset--spacing--g-4);max-width:46ch;color:var(--wp--preset--color--neutral-3)}& .wp-block-buttons{margin-top:var(--wp--preset--spacing--g-8);justify-content:center}"
   }
 }

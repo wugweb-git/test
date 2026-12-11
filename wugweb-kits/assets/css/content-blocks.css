@@ -1,15 +1,15 @@
-:where(.wp-block-quote),.is-style-wugweb-ash-quote{background:var(--wp--preset--color--ash);border-left:3px solid var(--wp--preset--color--neutral-2);border-radius:0 var(--radius-lg) var(--radius-lg) 0;padding:1.25rem 1.5rem;margin-block:1.75rem;color:var(--wp--preset--color--neutral-1)}
-.is-style-wugweb-details{border:0;border-radius:var(--radius-lg);background:var(--wp--preset--color--ash);padding:1rem}
+:where(.wp-block-quote),.is-style-wugweb-ash-quote{background:var(--wp--preset--color--ash);border-left:3px solid var(--wp--preset--color--neutral-2);border-radius:0 var(--radius-lg) var(--radius-lg) 0;padding:var(--wp--preset--spacing--g-5) var(--wp--preset--spacing--g-6);margin-block:var(--wp--preset--spacing--g-7);color:var(--wp--preset--color--neutral-1)}
+.is-style-wugweb-details{border:0;border-radius:var(--radius-lg);background:var(--wp--preset--color--ash);padding:var(--wp--preset--spacing--g-4)}
 .wugweb-kpi-strip{padding-block:var(--wp--preset--spacing--50)}
-.wugweb-kpi-strip .wp-block-column{padding:1.25rem;border:0;border-radius:var(--radius-lg);background:var(--wp--preset--color--ash)}
-.wugweb-kpi-strip strong{display:block;color:var(--wp--preset--color--neutral-2);font-size:var(--wp--preset--font-size--display);line-height:1;font-weight:800}
+.wugweb-kpi-strip .wp-block-column{padding:var(--wp--preset--spacing--g-5);border:0;border-radius:var(--radius-lg);background:var(--wp--preset--color--ash)}
+.wugweb-kpi-strip strong{display:block;color:var(--wp--preset--color--neutral-2);font-size:var(--wp--preset--font-size--display);line-height:var(--wp--custom--line-height--none);font-weight:var(--wp--custom--font-weight--extrabold)}
 .wugweb-kpi-strip p{color:var(--fg-muted)}
 .wugweb-case-study-chapter{padding-block:var(--wp--preset--spacing--50)}
 .wugweb-case-study-chapter .wp-block-image img{border-radius:var(--radius-lg)}
 .wugweb-form-shell{max-width:760px;padding:var(--wp--preset--spacing--50);border:0;border-radius:var(--radius-2xl);background:var(--wp--preset--color--ash);color:var(--wp--preset--color--neutral-1)}
 .wugweb-form-shell .ff-el-form-control{background:var(--wp--preset--color--neutral-9)!important;color:var(--wp--preset--color--neutral-1)!important;border:1px solid var(--wp--preset--color--neutral-8)!important;border-radius:var(--radius-md)!important;min-height:48px}
 .wugweb-form-shell .ff-el-form-control:focus{border-color:var(--wp--preset--color--yellow)!important}
-.wugweb-form-shell .ff-btn-submit{background:var(--wp--preset--color--neutral-2)!important;color:var(--wp--preset--color--neutral-9)!important;border-radius:var(--radius-sm)!important;font-weight:600!important;padding:.85rem 1.75rem!important}
+.wugweb-form-shell .ff-btn-submit{background:var(--wp--preset--color--neutral-2)!important;color:var(--wp--preset--color--neutral-9)!important;border-radius:var(--radius-sm)!important;font-weight:var(--wp--custom--font-weight--semibold)!important;padding:var(--wp--preset--spacing--g-3) 1.75rem!important}
 .wp-block-gallery.has-nested-images figure.wp-block-image img{border-radius:var(--radius-lg)}
 :where(.wp-block-code,.wp-block-preformatted){border-radius:var(--radius-lg);background:var(--wp--preset--color--neutral-9);border:0}
 @media(max-width:767.98px){.wugweb-kpi-strip .wp-block-columns{flex-direction:column}.wugweb-form-shell{margin-inline:var(--shell-gutter,16px)}}
@@ -69,7 +69,7 @@
 @media (prefers-reduced-motion:reduce){.wp-block-table :is(th,td){transition:none}}
 
 .wp-block-quote.is-style-statement{ /* ── Quotes ─────────────────────────────────────────────────────────── */  /* Statement: one big line, no box. Size, weight and colour come from Styles; the mark uses --mark-color. */ position:relative;margin-block:var(--gap-10)}
-.wp-block-quote.is-style-statement::before{content:"\201C";position:absolute;left:0;top:-.12em;font-size:2.2em;line-height:1;font-weight:var(--font-weight-bold);color:var(--mark-color,var(--accent))}
+.wp-block-quote.is-style-statement::before{content:"\201C";position:absolute;left:0;top:-.12em;font-size:2.2em;line-height:var(--wp--custom--line-height--none);font-weight:var(--font-weight-bold);color:var(--mark-color,var(--accent))}
 .wp-block-quote:is(.is-style-statement,.is-style-testimonial) p{font-size:inherit;line-height:inherit;font-weight:inherit;letter-spacing:inherit;color:inherit;font-style:normal;margin:0}
 .wp-block-quote.is-style-statement cite{display:block;margin-top:var(--gap-4);font-size:var(--fluid-label);font-weight:var(--font-weight-regular);letter-spacing:0;font-style:normal;color:var(--fg-muted)}
 .wp-block-quote.is-style-testimonial cite{ /* Testimonial: card with the person underneath. */ display:flex;align-items:center;gap:var(--gap-2);margin-top:var(--gap-5);padding-top:var(--gap-4);border-top:0;font-size:var(--fluid-body-md);font-style:normal;font-weight:var(--font-weight-semibold);color:inherit}
@@ -211,7 +211,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 @media (max-width:767.98px){.wp-block-group.is-style-stat-card{min-height:11rem}.wp-block-group.is-style-value-card{min-height:15rem}.wp-block-columns:has(.is-style-value-card) .wp-block-cover{min-height:15rem}}
 
 .wp-block-group.is-style-cta-split .wp-block-columns{ /* ── CTA split card: text left, image right; stacks on phones (colours and padding in Styles) ── */ align-items:center;gap:var(--gap-8);margin:0}
-.wp-block-group.is-style-cta-split :is(h2,h3){font-size:var(--fluid-h2);line-height:1.2;margin:var(--gap-5) 0 0}
+.wp-block-group.is-style-cta-split :is(h2,h3){font-size:var(--fluid-h2);line-height:var(--wp--custom--line-height--tight);margin:var(--gap-5) 0 0}
 .wp-block-group.is-style-cta-split p:not(.is-style-chip){margin-top:var(--gap-4)}
 .wp-block-group.is-style-cta-split .wp-block-buttons{margin-top:var(--gap-6)}
 .wp-block-group.is-style-cta-split img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-md)}
@@ -220,8 +220,8 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 .wp-block-group.is-style-notched{ /* ── Notched tile: the bottom-left corner is cut out as a ring, with an arrow in the corner.
    A link in the tile makes the whole tile clickable. Size: --notch. ── */ --notch-in:calc(var(--notch,4rem) - .55rem);position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap-6);min-height:18rem;padding-bottom:calc(var(--notch,4rem) + var(--gap-4))!important;-webkit-mask:radial-gradient(circle at 0 100%,#000 var(--notch-in),#0000 calc(var(--notch-in) + .5px) var(--notch,4rem),#000 calc(var(--notch,4rem) + .5px));mask:radial-gradient(circle at 0 100%,#000 var(--notch-in),#0000 calc(var(--notch-in) + .5px) var(--notch,4rem),#000 calc(var(--notch,4rem) + .5px));transition:translate var(--wb-fast) var(--wb-ease)}
 .wp-block-group.is-style-notched>*{margin:0}
-.wp-block-group.is-style-notched::after{content:"\2197";position:absolute;left:0;bottom:0;width:var(--notch-in);height:var(--notch-in);display:grid;place-items:center;padding:0 .9rem .9rem 0;box-sizing:border-box;font-size:var(--glyph-notch);line-height:1;color:var(--notch-icon-fg,var(--neutral-0));background:radial-gradient(circle at 0 100%,var(--notch-icon-bg,var(--neutral-9)) 0 calc(var(--notch-in) - .5px),#0000 var(--notch-in));transition:rotate var(--wb-mid) var(--wb-spring);transform-origin:0 100%}
-.wp-block-group.is-style-notched :is(h1,h2,h3){font-size:var(--fluid-h2);line-height:1.1;font-weight:var(--font-weight-extrabold);letter-spacing:-.02em;text-transform:uppercase}
+.wp-block-group.is-style-notched::after{content:"\2197";position:absolute;left:0;bottom:0;width:var(--notch-in);height:var(--notch-in);display:grid;place-items:center;padding:0 var(--wp--preset--spacing--g-4) var(--wp--preset--spacing--g-4) 0;box-sizing:border-box;font-size:var(--glyph-notch);line-height:var(--wp--custom--line-height--none);color:var(--notch-icon-fg,var(--neutral-0));background:radial-gradient(circle at 0 100%,var(--notch-icon-bg,var(--neutral-9)) 0 calc(var(--notch-in) - .5px),#0000 var(--notch-in));transition:rotate var(--wb-mid) var(--wb-spring);transform-origin:0 100%}
+.wp-block-group.is-style-notched :is(h1,h2,h3){font-size:var(--fluid-h2);line-height:var(--wp--custom--line-height--tight);font-weight:var(--font-weight-extrabold);letter-spacing:var(--wp--custom--tracking--tight);text-transform:uppercase}
 .wp-block-group.is-style-notched p:not(.is-style-counter,.is-style-chip){color:var(--wb-muted)}
 .wp-block-group.is-style-notched a{color:inherit;text-decoration:none}
 .wp-block-group.is-style-notched a::before{content:"";position:absolute;inset:0;z-index:var(--layer-base)}
@@ -291,7 +291,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 @media (max-width:639.98px){.wp-block-list.is-style-tilted-stack{--tilt:1deg}.wp-block-list.is-style-tilted-stack>li{padding:var(--gap-3) var(--gap-4)}.wp-block-list.is-style-tilted-stack>li:nth-child(even){margin-left:var(--gap-3);margin-right:0}.wp-block-list.is-style-tilted-stack>li:nth-child(3n){margin-left:0;margin-right:var(--gap-3)}}
 
 .wp-block-button.is-style-icon-pill .wp-block-button__link{ /* ── Button: pill with a round icon at the end (--icon-bg, --icon-fg). The arrow turns on hover. ── */  /* The theme forces an 8px button radius with !important (wugweb-blocks.css); this style stays round. Change it in Styles → Button → Pill with icon → --pill-radius. */ display:inline-flex;align-items:center;gap:var(--gap-3);border-radius:var(--pill-radius,var(--r-full))!important;transition:scale var(--wb-fast) var(--wb-ease),filter var(--wb-fast) var(--wb-ease)}
-.wp-block-buttons .wp-block-button.is-style-icon-pill .wp-block-button__link.wp-element-button:not(#wb-pill)::after{ /* Beats the theme’s ”→” on every button link (wugweb-blocks.css). */  /* :not(#wb-pill) lifts this above the site-wide button arrow (site-shell.css) */ content:"\2197";mask:none;-webkit-mask:none;vertical-align:middle;margin:0;transform:none;flex:none;display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:50%;background:var(--icon-bg,var(--neutral-9));color:var(--icon-fg,var(--neutral-0));font-size:var(--chip-glyph);line-height:1;transition:rotate var(--wb-mid) var(--wb-spring)}
+.wp-block-buttons .wp-block-button.is-style-icon-pill .wp-block-button__link.wp-element-button:not(#wb-pill)::after{ /* Beats the theme’s ”→” on every button link (wugweb-blocks.css). */  /* :not(#wb-pill) lifts this above the site-wide button arrow (site-shell.css) */ content:"\2197";mask:none;-webkit-mask:none;vertical-align:middle;margin:0;transform:none;flex:none;display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:50%;background:var(--icon-bg,var(--neutral-9));color:var(--icon-fg,var(--neutral-0));font-size:var(--chip-glyph);line-height:var(--wp--custom--line-height--none);transition:rotate var(--wb-mid) var(--wb-spring)}
 @media (hover:hover){.wp-block-button.is-style-icon-pill .wp-block-button__link:hover{filter:brightness(.94)}.wp-block-buttons .wp-block-button.is-style-icon-pill .wp-block-button__link.wp-element-button:not(#wb-pill):hover::after{rotate:45deg;transform:none}}
 .wp-block-button.is-style-icon-pill .wp-block-button__link:active{scale:var(--wb-press)}
 .wp-block-button.is-style-icon-pill .wp-block-button__link:focus-visible{outline:var(--stroke-regular) solid var(--color-yellow);outline-offset:3px}
@@ -303,7 +303,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 .wp-block-group.is-style-swatches>:nth-child(3n){rotate:0deg}
 .wp-block-group.is-style-swatches>*>*{margin:0;color:inherit}
 .wp-block-group.is-style-swatches>*>:first-child{font-size:inherit;line-height:inherit;font-weight:inherit}
-.wp-block-group.is-style-swatches>*>:not(:first-child){margin-top:var(--gap-2);font-size:var(--wp--preset--font-size--label);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.wp-block-group.is-style-swatches>*>:not(:first-child){margin-top:var(--gap-2);font-size:var(--wp--preset--font-size--label);font-weight:var(--wp--custom--font-weight--semibold);letter-spacing:var(--wp--custom--tracking--label);text-transform:uppercase;font-variant-numeric:tabular-nums}
 @media (hover:hover){.wp-block-group.is-style-swatches>:hover{rotate:0deg;translate:var(--gap-4) 0;z-index:var(--layer-base)}}
 @media (max-width:639.98px){.wp-block-group.is-style-swatches{--tilt:2deg}.wp-block-group.is-style-swatches>*{padding:var(--gap-4) var(--gap-5)}}
 
@@ -324,7 +324,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 @media (max-width:639.98px){.wp-block-group.is-style-layered{--layer-media:78%}}
 
 .wp-block-columns.is-style-joined{ /* ── Joined columns: a round ”+” badge sits where the first two columns meet. ── */ position:relative;gap:calc(var(--join-size,4.5rem) * .6)!important}
-.wp-block-columns.is-style-joined::after{content:"+";position:absolute;z-index:var(--layer-raised);left:50%;top:50%;translate:-50% -50%;width:var(--join-size,4.5rem);height:var(--join-size,4.5rem);display:grid;place-items:center;border-radius:50%;font-size:calc(var(--join-size,4.5rem) * .5);font-weight:300;line-height:1;background:var(--join-bg,var(--neutral-1));color:var(--join-fg,var(--neutral-9));box-shadow:0 0 0 var(--join-ring,.6rem) var(--join-ring-color,var(--neutral-9));pointer-events:none;transition:rotate var(--wb-mid) var(--wb-spring)}
+.wp-block-columns.is-style-joined::after{content:"+";position:absolute;z-index:var(--layer-raised);left:50%;top:50%;translate:-50% -50%;width:var(--join-size,4.5rem);height:var(--join-size,4.5rem);display:grid;place-items:center;border-radius:50%;font-size:calc(var(--join-size,4.5rem) * .5);font-weight:var(--wp--custom--font-weight--regular);line-height:var(--wp--custom--line-height--none);background:var(--join-bg,var(--neutral-1));color:var(--join-fg,var(--neutral-9));box-shadow:0 0 0 var(--join-ring,.6rem) var(--join-ring-color,var(--neutral-9));pointer-events:none;transition:rotate var(--wb-mid) var(--wb-spring)}
 @media (hover:hover){.wp-block-columns.is-style-joined:hover::after{rotate:90deg}}
 @media (max-width:767.98px){.wp-block-columns.is-style-joined{--join-size:3.25rem}}
 

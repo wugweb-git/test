@@ -5,24 +5,24 @@
   }
 
   .services h2 {
-    font-size: var(--t-h2);
+    font-size:var(--t-h2);
     max-width: 18ch;
-    margin-top: var(--gap-3);
+    margin-top:var(--gap-3);
   }
 
   .services-lede {
     max-width: 55ch;
-    margin-top: var(--gap-5);
+    margin-top:var(--gap-5);
   }
 
   /* Kept from the removed pillar block: still applies to the remaining
      .glass-panel users on this page at small widths. */
-  @media (max-width: 767.98px) { .glass-panel { border-radius: var(--radius-lg); } }
+  @media (max-width: 767.98px) { .glass-panel { border-radius:var(--radius-lg); } }
 
   
 .tag-field {
     position: relative;
-    margin-top: var(--gap-10);
+    margin-top:var(--gap-10);
     min-height: clamp(24rem, 42vw, 34rem);
     /* Tags are lifted above siblings while dragged; keep that local. */
     isolation: isolate;
@@ -45,7 +45,7 @@
     max-width: min(26rem, calc(100% - var(--gap-4)));
     /* Fully round while collapsed — it reads as a tag. Squares off to a card
        radius once open, when it is holding media and copy. */
-    border-radius: var(--radius-full);
+    border-radius:var(--radius-full);
     /* Children must clip to whatever radius is current — without this the
        media’s square top corners poke outside the card’s rounded ones. */
     overflow: hidden;
@@ -70,12 +70,12 @@
     transition: box-shadow var(--duration-normal) var(--easing-smooth);
   }
   .tag:hover { box-shadow: var(--shadow-xl); }
-  .tag.is-open { box-shadow: var(--shadow-xl); border-radius: var(--radius-2xl); }
+  .tag.is-open { box-shadow: var(--shadow-xl); border-radius:var(--radius-2xl); }
   .tag.is-dragging { cursor: var(--cursor-dragging); box-shadow: var(--shadow-2xl); }
 
   .tag-echo{ /* Drag trail — a fading silhouette left behind the moving tag. */ 
     position: absolute;
-    border-radius: var(--radius-full);
+    border-radius:var(--radius-full);
     pointer-events: none;
     z-index: var(--layer-background);
     will-change: transform, opacity;
@@ -85,13 +85,13 @@
     appearance: none;
     font-family: var(--font-body);
     border: 0;
-    margin: 0;
+    margin:0;
     width: 100%;
     background: none;
     display: flex;
     align-items: center;
-    gap: var(--gap-4);
-    padding: var(--gap-4) var(--gap-5) var(--gap-4) var(--gap-6);
+    gap:var(--gap-4);
+    padding:var(--gap-4) var(--gap-5) var(--gap-4) var(--gap-6);
     color: var(--neutral-9);
     text-align: left;
     cursor: inherit;
@@ -99,29 +99,29 @@
   .tag-face:focus-visible {
     outline: var(--focus-brand);
     outline-offset: var(--focus-offset);
-    border-radius: var(--radius-2xl);
+    border-radius:var(--radius-2xl);
   }
   .tag-n{ /* The pillar’s own index, in the same mono numbering the rest of the site
      uses — secondary to the label, so it reads as an index not a heading. */ 
     font-family: var(--font-body);
-    font-size: var(--fluid-label);
-    letter-spacing: var(--tracking-label);
-    line-height: var(--core-line-height-none);
+    font-size:var(--fluid-label);
+    letter-spacing:var(--tracking-label);
+    line-height:var(--core-line-height-none);
     color: var(--neutral-9);
     align-self: flex-start;
-    padding-top: var(--gap-1);
+    padding-top:var(--gap-1);
   }
   .tag-label {
     font-family: var(--font-body);
     /* Was --fluid-h1, whose 32px floor is a reading size the pill cannot
        hold on a phone — that, plus overflow-wrap, is what split ”experience”
        across two lines. The graphic tier sizes to the field instead. */
-    font-size: var(--fluid-h1); /* service-tag-field.md: 32 / 40 / 48 */
-    font-weight: var(--font-weight-bold);
+    font-size:var(--fluid-h1); /* service-tag-field.md: 32 / 40 / 48 */
+    font-weight:var(--font-weight-bold);
     text-transform: lowercase;
     white-space: nowrap;
-    line-height: var(--core-line-height-none);
-    letter-spacing: -0.02em;
+    line-height:var(--core-line-height-none);
+    letter-spacing:var(--wp--custom--tracking--tight);
     /* Slightly held back from full ink so the pastel reads through. */
     color: color-mix(in srgb, var(--neutral-9) 82%, transparent); /* 82% ink, service-tag-field.md */
   }
@@ -130,7 +130,7 @@
   .tag-media{ /* Collapsed to zero rows; opening animates grid-template-rows (no height tween, no layout thrash). */  display: grid; grid-template-rows: 0fr; transition: grid-template-rows var(--duration-slow) var(--easing-out, var(--easing-smooth)); }
   .tag.is-open .tag-body,
   .tag.is-open .tag-media { grid-template-rows: 1fr; }
-  .tag-body-inner { min-height: 0; overflow: hidden; padding: 0 var(--gap-6); }
+  .tag-body-inner { min-height: 0; overflow: hidden; padding:0 var(--gap-6); }
   .tag-body-inner::after { content: ''; display: block; height: var(--gap-6); }
   .tag-body, .tag-media{ /* The clip is taller than its collapsed row; without overflow:hidden on the
      row it spilled over the whole pill and sank the label into it. */  overflow: hidden; }
@@ -155,29 +155,29 @@
     width: auto;
     height: auto;
     max-width: none;
-    border-radius: 0;
+    border-radius:0;
     z-index: var(--layer-modal);
     cursor: var(--cursor-loading);
   }
-  .tag.is-launching .tag-face { padding: var(--gap-10) var(--gap-8); }
+  .tag.is-launching .tag-face { padding:var(--gap-10) var(--gap-8); }
   .tag.is-launching .tag-toggle { opacity: var(--opacity-0); }
   .tag .tag-desc{ /* .tag .tag-desc, not .tag-desc: the Styles paragraph colour
      (:root :where(p)) has the same weight and prints later, so it painted
      this text #BABABA on the pastel card (1.2:1). */ 
-    margin: 0;
-    font-size: var(--fluid-body-md);
-    line-height: var(--core-line-height-normal);
+    margin:0;
+    font-size:var(--fluid-body-md);
+    line-height:var(--core-line-height-normal);
     color: color-mix(in srgb, var(--neutral-9) 82%, transparent); /* 82% ink, service-tag-field.md */
   }
   .tag-link {
     display: inline-flex;
-    margin-top: var(--gap-4);
-    padding: var(--gap-2) var(--gap-5);
-    border-radius: var(--radius-full);
+    margin-top:var(--gap-4);
+    padding:var(--gap-2) var(--gap-5);
+    border-radius:var(--radius-full);
     background: color-mix(in srgb, var(--neutral-0) 34%, transparent);
     color: var(--neutral-9);
-    font-size: var(--fluid-label);
-    font-weight: var(--font-weight-semibold);
+    font-size:var(--fluid-label);
+    font-weight:var(--font-weight-semibold);
     text-decoration: none;
   }
   .tag-link:hover { background: color-mix(in srgb, var(--neutral-0) 58%, transparent); }
@@ -186,14 +186,14 @@
   .tag-toggle{ /* Round chip that rotates 45° to a cross on open — the same affordance the
      About page’s stat cards use. */ 
     flex: 0 0 auto;
-    margin-left: auto;
+    margin-left:auto;
     /* Chip size is mapped per breakpoint alongside the label, so the two always
        scale together — see the tier map below. */
     width: var(--tag-chip, 2.75rem);
     height: var(--tag-chip, 2.75rem);
     display: grid;
     place-items: center;
-    border-radius: var(--radius-full);
+    border-radius:var(--radius-full);
     background: color-mix(in srgb, var(--neutral-10) 8%, transparent);
     color: var(--neutral-9);
     transition: background var(--duration-fast) var(--easing-out), transform var(--duration-normal) var(--easing-out);
@@ -228,7 +228,7 @@
      not a decision anyone made. */
   @media (max-width: 639.98px) {
     .tag-field { min-height: 30rem; }
-    .tag-face { padding: var(--gap-3) var(--gap-4); gap: var(--gap-3); }
+    .tag-face { padding:var(--gap-3) var(--gap-4); gap:var(--gap-3); }
   }
 
   @media (prefers-reduced-motion: reduce) {

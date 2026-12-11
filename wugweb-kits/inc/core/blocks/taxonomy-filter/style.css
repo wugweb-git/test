@@ -1,9 +1,9 @@
-.work-filters, .blog-filters { display: flex; gap: var(--gap-2); flex-wrap: wrap; margin-bottom: var(--gap-8); }
+.work-filters, .blog-filters { display: flex; gap:var(--gap-2); flex-wrap: wrap; margin-bottom:var(--gap-8); }
 .filter-chip { text-decoration: none; } .work-filters .filter-chip{ /* adapted: chips are links here, buttons in the source */  /* work/index.astro */ 
   font-family: var(--font-body);
-  font-size: var(--t-micro);
-  padding: var(--gap-2) var(--gap-5);
-  border-radius: var(--radius-sm);
+  font-size:var(--t-micro);
+  padding:var(--gap-2) var(--gap-5);
+  border-radius:var(--radius-sm);
   border: 0;
   background: transparent;
   color: var(--fg-muted);
@@ -16,6 +16,6 @@
   background: var(--fg);
 }
 
-.blog-filters .filter-chip{ /* blog/index.astro */  font-family: var(--font-body); font-size: var(--t-sm); padding: var(--gap-2) var(--gap-4); border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--fg-muted); cursor: pointer; transition: border-color var(--duration-fast) var(--easing-out), color var(--duration-fast) var(--easing-out), background var(--duration-fast) var(--easing-out); }
+.blog-filters .filter-chip{ /* blog/index.astro */  font-family: var(--font-body); font-size:var(--t-sm); padding:var(--gap-2) var(--gap-4); border: 0; border-radius:var(--radius-sm); background: transparent; color: var(--fg-muted); cursor: pointer; transition: border-color var(--duration-fast) var(--easing-out), color var(--duration-fast) var(--easing-out), background var(--duration-fast) var(--easing-out); }
 .blog-filters .filter-chip:hover { color: var(--fg); }
 .blog-filters .filter-chip.active { color: var(--fg); background: color-mix(in srgb, var(--neutral-0) 10%, transparent); }

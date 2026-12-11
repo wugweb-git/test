@@ -2,53 +2,53 @@
   position: relative;
   
   
-  margin: var(--gap-8) 0;
+  margin:var(--gap-8) 0;
   background: color-mix(in srgb, var(--color-accent-primary) 2%, transparent);
   display: flex;
   flex-direction: column;
-  gap: var(--gap-4);
+  gap:var(--gap-4);
 }
 .pt-quote-text {
-  margin: 0;
-  padding: 0;
+  margin:0;
+  padding:0;
   font-style: italic;
   color: var(--color-text-primary);
-  font-size: var(--fluid-body-lg);
+  font-size:var(--fluid-body-lg);
   line-height:var(--lh-body);
 }
 .pt-quote-text p {
-  margin: 0;
+  margin:0;
 }
 .pt-quote-author {
   display: flex;
   align-items: center;
-  gap: var(--gap-3);
+  gap:var(--gap-3);
 }
 .pt-quote-avatar {
   width: 40px;
   height: 40px;
-  border-radius: var(--radius-full);
+  border-radius:var(--radius-full);
   object-fit: cover;
   border:0;
 }
 .pt-quote-meta {
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap:var(--wp--preset--spacing--g-1);
 }
 .pt-quote-name {
   color: var(--color-text-primary);
-  font-size: var(--fluid-body-sm);
+  font-size:var(--fluid-body-sm);
 }
 .pt-quote-role {
   color: var(--color-text-muted);
-  font-size: var(--fluid-caption);
+  font-size:var(--fluid-caption);
 }
 
 /* mobile/responsive rules ported from components/PortableTextRenderer.astro */
 @media (min-width: 768px){
     .pt-two-cols {
-      gap: var(--gap-8);
+      gap:var(--gap-8);
     }
     .pt-two-cols.layout-50-50 { grid-template-columns: 1fr 1fr; }
     .pt-two-cols.layout-60-40 { grid-template-columns: 3fr 2fr; }

@@ -52,3 +52,5 @@ retired.
 | `--space-page-md` | `32px` |
 | `--space-page-lg` | `40px` |
 | `--space-page-xl` | `48px` |
+
+> **Owner decision, 11 Dec 2026:** spacing in theme CSS, patterns and saved content uses the spacing presets: 4px steps to 48px (`g-1` to `g-12`), then 70px (`s-md`) and 96px (`s-lg`); values in between take the nearest step. Spacing in `em`, percentages, viewport units, negatives and calc() stay as typed.

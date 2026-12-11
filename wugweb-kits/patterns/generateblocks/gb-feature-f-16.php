@@ -17,7 +17,7 @@ defined('ABSPATH') || exit;
 <!-- /wp:generateblocks/element -->
 
 <!-- wp:generateblocks/element {"uniqueId":"f7ae144d","tagName":"div","metadata":{"name":"content container","categories":[],"patternName":"core/block/5790"}} -->
-<div><!-- wp:generateblocks/text {"uniqueId":"b43b7bab","tagName":"p","styles":{"fontWeight":"600","fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"},"css":".gb-text-b43b7bab{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md);font-weight:600;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)}"} -->
+<div><!-- wp:generateblocks/text {"uniqueId":"b43b7bab","tagName":"p","styles":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)","fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"},"css":".gb-text-b43b7bab{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)}"} -->
 <p class="gb-text gb-text-b43b7bab">Tagline</p>
 <!-- /wp:generateblocks/text -->
 

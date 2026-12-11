@@ -15,7 +15,7 @@ defined('ABSPATH') || exit;
 <img class="gb-media-492649bb" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/placeholder.svg' ) ); ?>" title="placeholder1280x720"/>
 <!-- /wp:generateblocks/media -->
 
-<!-- wp:generateblocks/text {"uniqueId":"b43b7bab","tagName":"p","styles":{"fontWeight":"600","fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"},"css":".gb-text-b43b7bab{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md);font-weight:600;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)}"} -->
+<!-- wp:generateblocks/text {"uniqueId":"b43b7bab","tagName":"p","styles":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)","fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"},"css":".gb-text-b43b7bab{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)}"} -->
 <p class="gb-text gb-text-b43b7bab">Tagline</p>
 <!-- /wp:generateblocks/text -->
 
@@ -39,7 +39,7 @@ defined('ABSPATH') || exit;
 <img class="gb-media-17235052" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/placeholder.svg' ) ); ?>" title="placeholder1280x720"/>
 <!-- /wp:generateblocks/media -->
 
-<!-- wp:generateblocks/text {"uniqueId":"da7726db","tagName":"p","styles":{"fontWeight":"600","fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"},"css":".gb-text-da7726db{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md);font-weight:600;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)}"} -->
+<!-- wp:generateblocks/text {"uniqueId":"da7726db","tagName":"p","styles":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)","fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"},"css":".gb-text-da7726db{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)}"} -->
 <p class="gb-text gb-text-da7726db">Tagline</p>
 <!-- /wp:generateblocks/text -->
 
@@ -63,7 +63,7 @@ defined('ABSPATH') || exit;
 <img class="gb-media-d6e2aaa3" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/placeholder.svg' ) ); ?>" title="placeholder1280x720"/>
 <!-- /wp:generateblocks/media -->
 
-<!-- wp:generateblocks/text {"uniqueId":"b4fc073b","tagName":"p","styles":{"fontWeight":"600","fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"},"css":".gb-text-b4fc073b{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md);font-weight:600;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)}"} -->
+<!-- wp:generateblocks/text {"uniqueId":"b4fc073b","tagName":"p","styles":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)","fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"},"css":".gb-text-b4fc073b{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-md);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)}"} -->
 <p class="gb-text gb-text-b4fc073b">Tagline</p>
 <!-- /wp:generateblocks/text -->
 

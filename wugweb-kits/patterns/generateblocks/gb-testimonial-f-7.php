@@ -26,7 +26,7 @@ defined('ABSPATH') || exit;
 <img class="gb-media-73c8d00b" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/placeholder.svg' ) ); ?>" title="gb-logo-black-2"/>
 <!-- /wp:generateblocks/media -->
 
-<!-- wp:generateblocks/text {"uniqueId":"aa9c4d0e","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg)","fontWeight":"600","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)"},"css":".gb-text-aa9c4d0e{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg);font-weight:600;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)}"} -->
+<!-- wp:generateblocks/text {"uniqueId":"aa9c4d0e","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg)","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)"},"css":".gb-text-aa9c4d0e{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)}"} -->
 <div class="gb-text gb-text-aa9c4d0e">"Lorem ipsum dolr sit amet, consec tetur adipiscing elit. Suspendisse varius enim in eros elementum ristique. </div>
 <!-- /wp:generateblocks/text -->
 
@@ -36,7 +36,7 @@ defined('ABSPATH') || exit;
 <!-- /wp:generateblocks/media -->
 
 <!-- wp:generateblocks/element {"uniqueId":"ee7088f7","tagName":"div"} -->
-<div><!-- wp:generateblocks/text {"uniqueId":"c78ed4b1","tagName":"div","styles":{"fontWeight":"600"},"css":".gb-text-c78ed4b1{font-weight:600}"} -->
+<div><!-- wp:generateblocks/text {"uniqueId":"c78ed4b1","tagName":"div","styles":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)"},"css":".gb-text-c78ed4b1{font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)}"} -->
 <div class="gb-text gb-text-c78ed4b1">Customer name</div>
 <!-- /wp:generateblocks/text -->
 
@@ -52,7 +52,7 @@ defined('ABSPATH') || exit;
 <img class="gb-media-81000d1e" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/placeholder.svg' ) ); ?>" title="gb-logo-black-2"/>
 <!-- /wp:generateblocks/media -->
 
-<!-- wp:generateblocks/text {"uniqueId":"da9ffc4e","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg)","fontWeight":"600","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)"},"css":".gb-text-da9ffc4e{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg);font-weight:600;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)}"} -->
+<!-- wp:generateblocks/text {"uniqueId":"da9ffc4e","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg)","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)"},"css":".gb-text-da9ffc4e{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)}"} -->
 <div class="gb-text gb-text-da9ffc4e">"Lorem ipsum dolr sit amet, consec tetur adipiscing elit. Suspendisse varius enim in eros elementum ristique. </div>
 <!-- /wp:generateblocks/text -->
 
@@ -62,7 +62,7 @@ defined('ABSPATH') || exit;
 <!-- /wp:generateblocks/media -->
 
 <!-- wp:generateblocks/element {"uniqueId":"3f614e09","tagName":"div"} -->
-<div><!-- wp:generateblocks/text {"uniqueId":"4b63b9ee","tagName":"div","styles":{"fontWeight":"600"},"css":".gb-text-4b63b9ee{font-weight:600}"} -->
+<div><!-- wp:generateblocks/text {"uniqueId":"4b63b9ee","tagName":"div","styles":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)"},"css":".gb-text-4b63b9ee{font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)}"} -->
 <div class="gb-text gb-text-4b63b9ee">Customer name</div>
 <!-- /wp:generateblocks/text -->
 
@@ -78,7 +78,7 @@ defined('ABSPATH') || exit;
 <img class="gb-media-aa05a167" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/placeholder.svg' ) ); ?>" title="gb-logo-black-2"/>
 <!-- /wp:generateblocks/media -->
 
-<!-- wp:generateblocks/text {"uniqueId":"9a3c7028","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg)","fontWeight":"600","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)"},"css":".gb-text-9a3c7028{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg);font-weight:600;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)}"} -->
+<!-- wp:generateblocks/text {"uniqueId":"9a3c7028","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg)","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)"},"css":".gb-text-9a3c7028{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-lg);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)}"} -->
 <div class="gb-text gb-text-9a3c7028">"Lorem ipsum dolr sit amet, consec tetur adipiscing elit. Suspendisse varius enim in eros elementum ristique. </div>
 <!-- /wp:generateblocks/text -->
 
@@ -88,7 +88,7 @@ defined('ABSPATH') || exit;
 <!-- /wp:generateblocks/media -->
 
 <!-- wp:generateblocks/element {"uniqueId":"fb410f5d","tagName":"div"} -->
-<div><!-- wp:generateblocks/text {"uniqueId":"cf401e86","tagName":"div","styles":{"fontWeight":"600"},"css":".gb-text-cf401e86{font-weight:600}"} -->
+<div><!-- wp:generateblocks/text {"uniqueId":"cf401e86","tagName":"div","styles":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)"},"css":".gb-text-cf401e86{font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)}"} -->
 <div class="gb-text gb-text-cf401e86">Customer name</div>
 <!-- /wp:generateblocks/text -->
 

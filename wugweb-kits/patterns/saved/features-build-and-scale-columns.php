@@ -15,12 +15,12 @@
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 
-<!-- wp:heading {"level":1,"style":{"typography":{"fontStyle":"normal","fontWeight":"700","textAlign":"left"}},"textColor":"neutral-9","fontSize":"h3"} -->
-<h1 class="wp-block-heading has-text-align-left has-neutral-9-color has-text-color has-h-3-font-size" style="font-style:normal;font-weight:700">Build and Scale With Confidence.</h1>
+<!-- wp:heading {"level":1,"style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)","textAlign":"left"}},"textColor":"neutral-9","fontSize":"h3"} -->
+<h1 class="wp-block-heading has-text-align-left has-neutral-9-color has-text-color has-h-3-font-size" style="font-style:normal;font-weight:var(--wp--custom--font-weight--bold)">Build and Scale With Confidence.</h1>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"300","textAlign":"left"},"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-6)"}},"fontSize":"body-lg"} -->
-<p class="has-text-align-left has-text-color has-body-lg-font-size" style="color:var(--wp--preset--color--neutral-6);font-style:normal;font-weight:300">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vehicula, diam nec congue porttitor, ligula erat maximus lorem, et sagittis mi justo a ex.</p>
+<!-- wp:paragraph {"style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dregular)","textAlign":"left"},"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-6)"}},"fontSize":"body-lg"} -->
+<p class="has-text-align-left has-text-color has-body-lg-font-size" style="color:var(--wp--preset--color--neutral-6);font-style:normal;font-weight:var(--wp--custom--font-weight--regular)">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vehicula, diam nec congue porttitor, ligula erat maximus lorem, et sagittis mi justo a ex.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"left"}} -->

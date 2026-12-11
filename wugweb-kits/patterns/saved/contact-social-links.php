@@ -11,8 +11,8 @@
 <div style="height:60px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer -->
 
-<!-- wp:heading {"style":{"typography":{"fontWeight":"700"}},"fontSize":"h1"} -->
-<h2 class="wp-block-heading has-h-1-font-size" style="font-weight:700">Contact us</h2>
+<!-- wp:heading {"style":{"typography":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)"}},"fontSize":"h1"} -->
+<h2 class="wp-block-heading has-h-1-font-size" style="font-weight:var(--wp--custom--font-weight--bold)">Contact us</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"fontSize":"body-lg"} -->

@@ -7,8 +7,8 @@
  */
 ?>
 <!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002ds-md)","bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002ds-md)","left":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-10)","right":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-10)"}},"color":{"background":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-1)"}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
-<div class="wp-block-group alignfull has-background" style="background-color:var(--wp--preset--color--neutral-1);padding-top:var(--wp--preset--spacing--s-md);padding-right:var(--wp--preset--spacing--g-10);padding-bottom:var(--wp--preset--spacing--s-md);padding-left:var(--wp--preset--spacing--g-10)"><!-- wp:heading {"style":{"typography":{"fontStyle":"normal","fontWeight":"700","textAlign":"center"},"spacing":{"margin":{"bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002ds-sm)"}}},"fontSize":"h2"} -->
-<h2 class="wp-block-heading has-text-align-center has-h-2-font-size" style="margin-bottom:var(--wp--preset--spacing--s-sm);font-style:normal;font-weight:700">Why Choose Us</h2>
+<div class="wp-block-group alignfull has-background" style="background-color:var(--wp--preset--color--neutral-1);padding-top:var(--wp--preset--spacing--s-md);padding-right:var(--wp--preset--spacing--g-10);padding-bottom:var(--wp--preset--spacing--s-md);padding-left:var(--wp--preset--spacing--g-10)"><!-- wp:heading {"style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)","textAlign":"center"},"spacing":{"margin":{"bottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002ds-sm)"}}},"fontSize":"h2"} -->
+<h2 class="wp-block-heading has-text-align-center has-h-2-font-size" style="margin-bottom:var(--wp--preset--spacing--s-sm);font-style:normal;font-weight:var(--wp--custom--font-weight--bold)">Why Choose Us</h2>
 <!-- /wp:heading -->
 
 <!-- wp:columns {"isStackedOnMobile":false,"style":{"spacing":{"blockGap":{"left":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-6)"}}}} -->
@@ -18,8 +18,8 @@
 <p class="has-h-1-font-size" style="margin-bottom:var(--wp--preset--spacing--s-lg)">🚀</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"700"},"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-1)"}},"fontSize":"h3"} -->
-<h3 class="wp-block-heading has-text-color has-h-3-font-size" style="color:var(--wp--preset--color--neutral-1);font-style:normal;font-weight:700">Lightning Fast Performance</h3>
+<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)"},"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-1)"}},"fontSize":"h3"} -->
+<h3 class="wp-block-heading has-text-color has-h-3-font-size" style="color:var(--wp--preset--color--neutral-1);font-style:normal;font-weight:var(--wp--custom--font-weight--bold)">Lightning Fast Performance</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-1)"},"spacing":{"margin":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-3)"}}}} -->
@@ -34,8 +34,8 @@
 <p class="has-h-1-font-size" style="margin-bottom:var(--wp--preset--spacing--s-lg)">🔒</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"700"}},"fontSize":"h5"} -->
-<h3 class="wp-block-heading has-h-5-font-size" style="font-style:normal;font-weight:700">Bank-Level Security</h3>
+<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dbold)"}},"fontSize":"h5"} -->
+<h3 class="wp-block-heading has-h-5-font-size" style="font-style:normal;font-weight:var(--wp--custom--font-weight--bold)">Bank-Level Security</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-5)"},"spacing":{"margin":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"}}},"fontSize":"label"} -->
@@ -52,8 +52,8 @@
 <p class="has-h-3-font-size" style="margin-bottom:var(--wp--preset--spacing--g-10)">📊</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"600"},"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-1)"}},"fontSize":"body-lg"} -->
-<h3 class="wp-block-heading has-text-color has-body-lg-font-size" style="color:var(--wp--preset--color--neutral-1);font-style:normal;font-weight:600">Real-time Analytics</h3>
+<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)"},"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-1)"}},"fontSize":"body-lg"} -->
+<h3 class="wp-block-heading has-text-color has-body-lg-font-size" style="color:var(--wp--preset--color--neutral-1);font-style:normal;font-weight:var(--wp--custom--font-weight--semibold)">Real-time Analytics</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-4)"},"spacing":{"margin":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-1)"}}},"fontSize":"label"} -->
@@ -68,8 +68,8 @@
 <p class="has-h-3-font-size" style="margin-bottom:var(--wp--preset--spacing--g-10)">⚡</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"600"}},"fontSize":"body-lg"} -->
-<h3 class="wp-block-heading has-body-lg-font-size" style="font-style:normal;font-weight:600">Instant Setup</h3>
+<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)"}},"fontSize":"body-lg"} -->
+<h3 class="wp-block-heading has-body-lg-font-size" style="font-style:normal;font-weight:var(--wp--custom--font-weight--semibold)">Instant Setup</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dpeach)"},"spacing":{"margin":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-1)"}}},"fontSize":"label"} -->
@@ -84,8 +84,8 @@
 <p class="has-h-3-font-size" style="margin-bottom:var(--wp--preset--spacing--g-10)">🌍</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"600"}},"fontSize":"body-lg"} -->
-<h3 class="wp-block-heading has-body-lg-font-size" style="font-style:normal;font-weight:600">Global CDN</h3>
+<!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)"}},"fontSize":"body-lg"} -->
+<h3 class="wp-block-heading has-body-lg-font-size" style="font-style:normal;font-weight:var(--wp--custom--font-weight--semibold)">Global CDN</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"style":{"color":{"text":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-6)"},"spacing":{"margin":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-1)"}}},"fontSize":"label"} -->

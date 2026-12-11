@@ -1,5 +1,5 @@
 .source-note{ /* Source note: a highlighted line under a stat or claim. */ padding-block:var(--gap-4)}
-.source-note-line{margin:0;padding:var(--gap-3) var(--gap-4);border-left:var(--stroke-thick, 3px) solid var(--fg);background:var(--color-surface-elevated);color:var(--fg);font-size:var(--t-sm);line-height:1.5}
+.source-note-line{margin:0;padding:var(--gap-3) var(--gap-4);border-left:var(--stroke-thick, 3px) solid var(--fg);background:var(--color-surface-elevated);color:var(--fg);font-size:var(--t-sm);line-height:var(--wp--custom--line-height--normal)}
 .source-note-label{font-weight:var(--font-weight-semibold)}
 .source-note-name a{color:inherit;text-decoration:underline;text-underline-offset:0.2em}
 .source-note-name a:focus-visible{outline:var(--stroke-regular) solid var(--color-yellow);outline-offset:2px}

@@ -1,24 +1,24 @@
-.faq-block { padding-block: var(--space-section-xl); }
-  .faq-head h2 { font-size: var(--t-h2); max-width: 22ch; }
+.faq-block { padding-block:var(--space-section-xl); }
+  .faq-head h2 { font-size:var(--t-h2); max-width: 22ch; }
   .faq-lede {
-    margin-top: var(--gap-3); max-width: 46ch;
-    color: var(--fg-muted); font-size: var(--fluid-body-md);
+    margin-top:var(--gap-3); max-width: 46ch;
+    color: var(--fg-muted); font-size:var(--fluid-body-md);
     line-height:var(--lh-body);
   }
 
   .faq-list {
-    list-style: none; margin: var(--gap-10) 0 0; padding: 0;
-    display: grid; gap: var(--gap-3);
+    list-style: none; margin:var(--gap-10) 0 0; padding:0;
+    display: grid; gap:var(--gap-3);
     max-width: 52rem;
   }
-  .faq-list.is-bare{ /* Bare mode: the host page supplies the heading and the wrapper. */  margin-top: 0; max-width: none; }
+  .faq-list.is-bare{ /* Bare mode: the host page supplies the heading and the wrapper. */  margin-top:0; max-width: none; }
 
   .faq-card {
     position: relative;
     z-index: var(--layer-base);
     background: color-mix(in srgb, var(--neutral-8) 55%, transparent);
     border: 0; /* Accordions have no outline (owner, 11 Dec 2026). */
-    border-radius: var(--radius-lg);
+    border-radius:var(--radius-lg);
     /* The panel is clipped by the card, which is what lets the height animate
        without the answer spilling past the rounded corner. */
     overflow: hidden;
@@ -49,17 +49,17 @@
   }
   .faq-card:hover{ /* The card actually under the pointer wins over a merely-open one. */  z-index: var(--layer-popover); }
 
-  .faq-q { margin: 0; }
+  .faq-q { margin:0; }
   .faq-trigger {
     width: 100%;
-    display: flex; align-items: center; justify-content: space-between; gap: var(--gap-4);
-    padding: var(--gap-5) var(--gap-6);
+    display: flex; align-items: center; justify-content: space-between; gap:var(--gap-4);
+    padding:var(--gap-5) var(--gap-6);
     background: none; border: 0; cursor: pointer; text-align: left;
     color: var(--fg);
     font-family: inherit;
-    font-size: var(--fluid-body-md);
-    font-weight: var(--font-weight-semibold);
-    line-height: var(--core-line-height-tight);
+    font-size:var(--fluid-body-md);
+    font-weight:var(--font-weight-semibold);
+    line-height:var(--core-line-height-tight);
   }
   .faq-trigger:focus-visible { outline: var(--focus-primary); outline-offset: -2px; }
   .faq-q-text { min-width: 0; text-wrap: balance; }
@@ -74,14 +74,14 @@
     color: var(--neutral-9);
   }
 
-  .faq-panel { padding: 0 var(--gap-6) var(--gap-5); }
+  .faq-panel { padding:0 var(--gap-6) var(--gap-5); }
   .faq-panel p{ /* The answer rises in *behind* the height rather than being revealed by it,
      so opening reads as the card making room for something arriving. On the
      way out it leaves quickly — a fade that lingers looks like a stall.
      Safe to animate opacity/transform here: GSAP touches the card, not this. */ 
-    margin: 0; max-width: 62ch;
+    margin:0; max-width: 62ch;
     color: var(--fg-muted);
-    font-size: var(--fluid-body-sm);
+    font-size:var(--fluid-body-sm);
     line-height:var(--lh-body);
     opacity: var(--opacity-0);
     transform: translateY(6px);
@@ -102,7 +102,7 @@
      switch, so stepping it down to 768 only widens the range where the
      roomier padding applies — never narrows it. */
   @media (min-width: 768px) {
-    .faq-list { gap: var(--gap-4); }
-    .faq-trigger { padding: var(--gap-6); }
-    .faq-panel { padding: 0 var(--gap-6) var(--gap-6); }
+    .faq-list { gap:var(--gap-4); }
+    .faq-trigger { padding:var(--gap-6); }
+    .faq-panel { padding:0 var(--gap-6) var(--gap-6); }
   }

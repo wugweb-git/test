@@ -3,7 +3,7 @@
    Below 1200px: the same bar rides the very bottom of the screen while the reader is in its part of the page:
    it slides up when its place comes into view and slides away once its section has scrolled out. Left aligned. */ display:none}
 .wugweb-announcement{ /* Looks (padding, line height, corners) sit in :where() so values set in Appearance > Editor > Styles win. Behaviour states stay here. */ display:flex;align-items:center;justify-content:flex-start;gap:var(--gap-3);min-height:44px;text-align:left;position:relative}
-:where(.wugweb-announcement){padding:var(--gap-2) var(--gap-10) var(--gap-2) var(--gap-4);line-height:1.35}
+:where(.wugweb-announcement){padding:var(--gap-2) var(--gap-10) var(--gap-2) var(--gap-4);line-height:var(--wp--custom--line-height--snug)}
 .wugweb-announcement[hidden]{display:none}
 .wugweb-announcement .ann-text{margin:0;color:inherit}
 .wugweb-announcement .ann-link{color:inherit;font-weight:var(--font-weight-semibold);text-decoration:underline;text-underline-offset:3px}

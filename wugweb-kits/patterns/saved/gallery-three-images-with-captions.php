@@ -13,8 +13,8 @@
 <figure class="wp-block-image aligncenter size-full is-resized"><img src="https://images.rawpixel.com/image_1300/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvam9iNjgzLTAxMDItcC5wbmc.png" alt="" style="object-fit:cover;width:48px;height:48px"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.8","fontStyle":"normal","fontWeight":"300","textAlign":"center"},"spacing":{"margin":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)","bottom":"0px"}}},"fontSize":"caption"} -->
-<p class="has-text-align-center has-caption-font-size" style="margin-top:var(--wp--preset--spacing--g-4);margin-bottom:0px;font-style:normal;font-weight:300;line-height:1.8">Social media strategy</p>
+<!-- wp:paragraph {"style":{"typography":{"lineHeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dline-height\u002d\u002drelaxed)","fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dregular)","textAlign":"center"},"spacing":{"margin":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)","bottom":"0px"}}},"fontSize":"caption"} -->
+<p class="has-text-align-center has-caption-font-size" style="margin-top:var(--wp--preset--spacing--g-4);margin-bottom:0px;font-style:normal;font-weight:var(--wp--custom--font-weight--regular);line-height:var(--wp--custom--line-height--relaxed)">Social media strategy</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -25,8 +25,8 @@
 <figure class="wp-block-image aligncenter size-full is-resized"><img src="https://images.rawpixel.com/image_1300/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvam9iNjgzLTAxMDItcC5wbmc.png" alt="" style="object-fit:cover;width:48px;height:48px"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.8","fontStyle":"normal","fontWeight":"300","textAlign":"center"},"spacing":{"margin":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)","bottom":"0px"}}},"fontSize":"caption"} -->
-<p class="has-text-align-center has-caption-font-size" style="margin-top:var(--wp--preset--spacing--g-4);margin-bottom:0px;font-style:normal;font-weight:300;line-height:1.8">Content writing</p>
+<!-- wp:paragraph {"style":{"typography":{"lineHeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dline-height\u002d\u002drelaxed)","fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dregular)","textAlign":"center"},"spacing":{"margin":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)","bottom":"0px"}}},"fontSize":"caption"} -->
+<p class="has-text-align-center has-caption-font-size" style="margin-top:var(--wp--preset--spacing--g-4);margin-bottom:0px;font-style:normal;font-weight:var(--wp--custom--font-weight--regular);line-height:var(--wp--custom--line-height--relaxed)">Content writing</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
@@ -37,8 +37,8 @@
 <figure class="wp-block-image aligncenter size-full is-resized"><img src="https://images.rawpixel.com/image_1300/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvam9iNjgzLTAxMDItcC5wbmc.png" alt="" style="object-fit:cover;width:48px;height:48px"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.8","fontStyle":"normal","fontWeight":"300","textAlign":"center"},"spacing":{"margin":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)","bottom":"0px"}}},"fontSize":"caption"} -->
-<p class="has-text-align-center has-caption-font-size" style="margin-top:var(--wp--preset--spacing--g-4);margin-bottom:0px;font-style:normal;font-weight:300;line-height:1.8">SEO &amp; SEM</p>
+<!-- wp:paragraph {"style":{"typography":{"lineHeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dline-height\u002d\u002drelaxed)","fontStyle":"normal","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dregular)","textAlign":"center"},"spacing":{"margin":{"top":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-4)","bottom":"0px"}}},"fontSize":"caption"} -->
+<p class="has-text-align-center has-caption-font-size" style="margin-top:var(--wp--preset--spacing--g-4);margin-bottom:0px;font-style:normal;font-weight:var(--wp--custom--font-weight--regular);line-height:var(--wp--custom--line-height--relaxed)">SEO &amp; SEM</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>

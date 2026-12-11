@@ -7,16 +7,16 @@
     overflow: hidden;
     background: var(--color-yellow);
     border: var(--stroke-thin) solid transparent;
-    border-radius: var(--radius-2xl);
-    margin-block: var(--space-section-xl);
-    padding: var(--space-section-lg) var(--space-page-lg);
+    border-radius:var(--radius-2xl);
+    margin-block:var(--space-section-xl);
+    padding:var(--space-section-lg) var(--space-page-lg);
     /* Taller than the reference’s 350px: the disc field takes the bottom
        62%, so the copy needs room above it that the discs never drift into. */
     min-height: 480px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: var(--gap-10);
+    gap:var(--gap-10);
     transition: box-shadow var(--duration-slow) var(--easing-smooth),
                 filter var(--duration-normal) var(--easing-smooth);
     will-change: transform;
@@ -75,7 +75,7 @@
     aspect-ratio: 1;
     display: grid;
     place-items: center;
-    border-radius: var(--radius-full);
+    border-radius:var(--radius-full);
     background: var(--neutral-0);
     color: var(--neutral-9);
     box-shadow: var(--shadow-ball-1);
@@ -121,29 +121,29 @@
     align-items: flex-end;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: var(--gap-6);
-    margin-top: auto;
+    gap:var(--gap-6);
+    margin-top:auto;
   }
   .final-cta-copy { max-width: 60ch; }
   .global-final-cta h2{ /* The heading leads the panel; the supporting line sits with the button. */ 
     position: relative;
     z-index: var(--layer-card);
-    font-size: var(--fluid-h2);
+    font-size:var(--fluid-h2);
     max-width: 20ch;
     color: var(--neutral-9);
-    letter-spacing: -0.02em;
+    letter-spacing:var(--wp--custom--tracking--tight);
   }
   .global-final-cta p {
-    margin: 0;
+    margin:0;
     max-width: 52ch;
-    font-size: var(--fluid-body-md);
+    font-size:var(--fluid-body-md);
     color: color-mix(in srgb, var(--neutral-10) 78%, transparent);
   }
   .global-final-cta .btn{ /* Inverted against the panel: dark button on yellow, not yellow on dark. */ 
     background: var(--neutral-10);
     border-color: var(--neutral-10);
     color: var(--neutral-1);
-    border-radius: var(--radius-sm);
+    border-radius:var(--radius-sm);
     flex: 0 0 auto;
     transition: background var(--duration-normal) var(--easing-out),
                 color var(--duration-normal) var(--easing-out);
@@ -158,7 +158,7 @@
     .global-final-cta { min-height: 560px; }
   }
   @media (max-width: 767.98px) {
-    .global-final-cta { min-height: 400px; padding-block: var(--space-section-md); gap: var(--gap-8); }
+    .global-final-cta { min-height: 400px; padding-block:var(--space-section-md); gap:var(--gap-8); }
     .cta-laptop { bottom: -20%; width: 80%; }
     .cta-mobile { display: none; }
   }

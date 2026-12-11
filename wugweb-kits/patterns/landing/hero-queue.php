@@ -10,8 +10,8 @@
 <!-- wp:group {"tagName":"section","align":"full","layout":{"type":"constrained","justifyContent":"left"},"className":"is-style-hero-service"} -->
 <section class="wp-block-group alignfull is-style-hero-service"><!-- wp:columns {"verticalAlignment":"center","align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|g-10"}}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"52%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:52%"><!-- wp:heading {"level":1,"className":"page-title","style":{"typography":{"lineHeight":"0.96","letterSpacing":"-0.03em"}},"fontSize":"display"} -->
-<h1 class="wp-block-heading page-title has-display-font-size" style="line-height:0.96;letter-spacing:-0.03em">Your digital team, on subscription.</h1>
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:52%"><!-- wp:heading {"level":1,"className":"page-title","style":{"typography":{"lineHeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dline-height\u002d\u002dnone)","letterSpacing":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dtracking\u002d\u002dtighter)"}},"fontSize":"display"} -->
+<h1 class="wp-block-heading page-title has-display-font-size" style="line-height:var(--wp--custom--line-height--none);letter-spacing:var(--wp--custom--tracking--tighter)">Your digital team, on subscription.</h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"hero-text"} -->
 <p class="hero-text">Design, technology, strategy and growth support, continuously, without the overhead of hiring another team.</p>

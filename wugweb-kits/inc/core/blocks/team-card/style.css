@@ -5,10 +5,10 @@
     /* The stagger: every other card drops by a fixed amount, so the row reads
        as people rather than a table. Margin, not transform — `data-reveal` is a
        GSAP tween on this element and owns `transform` and `opacity` outright. */
-    margin-top: calc(var(--stagger, 0) * var(--gap-8));
+    margin-top:calc(var(--stagger, 0) * var(--gap-8));
     transition: box-shadow var(--duration-normal) var(--easing-smooth),                filter var(--duration-normal) var(--easing-smooth);
   }
-  @media (min-width: 1024px) { .team-card { margin-top: calc(var(--stagger, 0) * var(--gap-10)); } }
+  @media (min-width: 1024px) { .team-card { margin-top:calc(var(--stagger, 0) * var(--gap-10)); } }
 
   .team-photo{ /* Ratio fixed at every breakpoint; only the image scales inside it, and
      uniformly, so nothing is ever skewed (governance §8). */ 
@@ -27,7 +27,7 @@
   }
   .team-initials {
     font-family: var(--font-body);
-    font-size: var(--fluid-h4);
+    font-size:var(--fluid-h4);
     color: var(--fg-subtle);
   }
 
@@ -43,26 +43,26 @@
   .team-meta {
     position: absolute; inset: auto 0 0 0;
     z-index: var(--layer-base);
-    padding: var(--gap-4);
+    padding:var(--gap-4);
   }
   .team-name {
-    margin: 0;
+    margin:0;
     color: var(--neutral-1);
-    font-size: var(--fluid-body-md);
-    font-weight: var(--font-weight-semibold);
-    line-height: var(--core-line-height-tight);
+    font-size:var(--fluid-body-md);
+    font-weight:var(--font-weight-semibold);
+    line-height:var(--core-line-height-tight);
     text-wrap: balance;
   }
   .team-role {
-    margin: var(--gap-1) 0 0;
+    margin:var(--gap-1) 0 0;
     color: color-mix(in srgb, var(--neutral-0) 78%, transparent);
-    font-size: var(--fluid-label);
-    font-weight: var(--font-weight-semibold);
+    font-size:var(--fluid-label);
+    font-weight:var(--font-weight-semibold);
   }
   .team-suffix {
-    margin: 0;
+    margin:0;
     font-family: var(--font-body);
-    font-size: var(--t-micro);
+    font-size:var(--t-micro);
     color: color-mix(in srgb, var(--neutral-0) 52%, transparent);
   }
 

@@ -1,5 +1,5 @@
-  .approach-section{ /* Approach Stepper */  padding-block: var(--space-section-xl); }
-  .approach-section h2 { font-size: var(--t-h2); margin-top: var(--gap-3); max-width: 22ch; }
+  .approach-section{ /* Approach Stepper */  padding-block:var(--space-section-xl); }
+  .approach-section h2 { font-size:var(--t-h2); margin-top:var(--gap-3); max-width: 22ch; }
   /* Mobile is the app screen, not a slice of a scrolling document — this
      section had no height rule at all, so it was whatever the card
      count/padding happened to add up to, which made the deal-out
@@ -20,9 +20,9 @@
      so the height stays low and five of them read as a sequence rather than a
      wall. The Process Map sits directly below and is the page’s big diagram;
      tall portrait cards ahead of it would compete with it. */ 
-    margin-top: var(--gap-10);
+    margin-top:var(--gap-10);
     display: grid;
-    gap: var(--gap-6);
+    gap:var(--gap-6);
     grid-template-columns: 1fr;
     /* `stretch`, not `start`: the CTA matches the card column’s height rather
        than sitting as a short panel against a tall list. */
@@ -30,16 +30,16 @@
   }
   @media (min-width: 1024px) {
     .approach-layout{ /* Even split. The cards were on 1.55fr against the CTA’s 1fr, which read as
-       a main column with a sidebar bolted on rather than two halves. */  grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-6); }
+       a main column with a sidebar bolted on rather than two halves. */  grid-template-columns: repeat(2, minmax(0, 1fr)); gap:var(--gap-6); }
     .approach-layout--solo{ /* No standing CTA (showCta false): the page’s own CTA follows, so the cards take the full row. */  grid-template-columns: minmax(0, 1fr); }
   }
 
   .approach-cards {
     list-style: none;
-    margin: 0;
-    padding: 0;
+    margin:0;
+    padding:0;
     display: grid;
-    gap: var(--gap-3);
+    gap:var(--gap-3);
     /* The deck’s depth. Without a perspective the cards’ translateZ does
        nothing and the stack collapses to a flat pile. */
     perspective: 500px;
@@ -52,16 +52,16 @@
     /* Visual left, copy right. The visual keeps a fixed ratio at every
        breakpoint (governance §8) and the copy column takes the rest. */
     grid-template-columns: 6.5rem minmax(0, 1fr);
-    gap: var(--gap-4);
+    gap:var(--gap-4);
     align-items: stretch;
-    padding: var(--gap-4);
+    padding:var(--gap-4);
     /* Near-opaque on purpose. At 48% the cards were translucent, so while the
        deck was dealing the card behind showed straight through the one in
        front — two titles and two + chips visible at once. A card in a stack
        has to occlude what is under it. */
     background: color-mix(in srgb, var(--neutral-8) 97%, var(--bg));
     border:0;
-    border-radius: var(--radius-lg);
+    border-radius:var(--radius-lg);
     cursor: pointer;
     /* GSAP owns `transform`, `opacity` and `filter` here for the deck reveal,
        so hover uses none of the three — border, background and shadow only. */
@@ -74,7 +74,7 @@
   .approach-card-visual {
     position: relative;
     aspect-ratio: 4 / 3;
-    border-radius: calc(var(--radius-lg) - var(--gap-2));
+    border-radius:calc(var(--radius-lg) - var(--gap-2));
     overflow: hidden;
     background:
       radial-gradient(120% 100% at 30% 0%,
@@ -95,7 +95,7 @@
 
   .approach-visual-mark{ /* Icon tile. The mark is matched to the step’s own wording by
      `src/lib/step-icons.ts`, so ”Discovery” gets the same icon here as it does
-     in the Process Map. */  display: grid; gap: var(--gap-3); justify-items: center; }
+     in the Process Map. */  display: grid; gap:var(--gap-3); justify-items: center; }
   .approach-icon {
     width: 1.75rem; height: 1.75rem;
     fill: none;
@@ -106,23 +106,23 @@
     display: block;
   }
   .approach-meter{ /* Segment meter — fills to this step’s position, so the graphic reports
-     progress through the sequence rather than decorating. */  display: inline-flex; gap: 3px; }
+     progress through the sequence rather than decorating. */  display: inline-flex; gap:var(--wp--preset--spacing--g-1); }
   .approach-seg {
     width: 8px; height: 3px;
-    border-radius: var(--radius-full);
+    border-radius:var(--radius-full);
     background: color-mix(in srgb, var(--neutral-0) 16%, transparent);
     transition: background var(--duration-normal) var(--easing-out);  }
   .approach-seg.is-on { background: var(--fg-muted); }
 
   .approach-card-body{ /* Per the system’s ”Sub Service : Full” card: number above the title, the
-     description beneath, and the round + at the top right. */  display: grid; align-content: start; gap: var(--gap-1); min-width: 0; padding-top: var(--gap-1); }
+     description beneath, and the round + at the top right. */  display: grid; align-content: start; gap:var(--gap-1); min-width: 0; padding-top:var(--gap-1); }
   .approach-card-head{ /* Index and + on one row, both --chip-size tall, so the header keeps the
      same height whichever it carries. Both come from the site-wide `.u-index`
      / `.u-chip` pair in global.css. */ 
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--gap-3);
+    gap:var(--gap-3);
   }
   .approach-card-desc{ /* The description is what the + reveals. `grid-template-rows: 0fr → 1fr`
      animates a height the browser has to measure for itself, so there is no
@@ -136,7 +136,7 @@
   .approach-card.is-open .approach-card-desc {
     grid-template-rows: 1fr;
     opacity: var(--opacity-100);
-    margin-top: var(--gap-2);
+    margin-top:var(--gap-2);
   }
 
   .approach-card.is-open .approach-toggle {
@@ -145,21 +145,21 @@
     color: var(--neutral-9);
   }
   .approach-card h3 {
-    font-size: var(--fluid-body-md);
+    font-size:var(--fluid-body-md);
     color: var(--fg);
     text-wrap: balance;
   }
   .approach-card p {
-    font-size: var(--fluid-body-sm);
+    font-size:var(--fluid-body-sm);
     color: var(--fg-muted);
-    line-height: var(--core-line-height-relaxed);
+    line-height:var(--core-line-height-relaxed);
   }
 
   .approach-rule{ /* Hairline that draws down the left edge on hover. */ 
     position: absolute;
     left: 0; top: 0; bottom: 0;
     width: 2px;
-    border-radius: var(--radius-full);
+    border-radius:var(--radius-full);
     background: var(--fg);
     transform: scaleY(0);
     transform-origin: top center;
@@ -183,11 +183,11 @@
   .approach-cta{ /* ---- second column ---- */ 
     position: relative;
     overflow: hidden;
-    border-radius: var(--radius-lg);
+    border-radius:var(--radius-lg);
     background: color-mix(in srgb, var(--neutral-8) 62%, transparent);
     border:0;
     box-shadow: var(--shadow-highlight);
-    padding: var(--gap-6);
+    padding:var(--gap-6);
   }
   .approach-cta-bg{ /* Art-directed, not a background fill.
      The picture holds the top two-thirds at full strength and is cut away
@@ -233,11 +233,11 @@
   .approach-cta-mark {
     display: block;
     width: 2.25rem; height: auto;
-    margin-bottom: var(--gap-5);
+    margin-bottom:var(--gap-5);
     filter: drop-shadow(0 2px 12px color-mix(in srgb, var(--neutral-10) 70%, transparent));
   }
   @media (min-width: 1024px) {
-    .approach-cta { padding: var(--gap-8); }
+    .approach-cta { padding:var(--gap-8); }
     .approach-cta-inner{ /* Copy sits at the foot of the full-height panel, so the picture has room
        above it and the button lands level with the last card. */ 
       height: 100%;
@@ -245,26 +245,26 @@
       flex-direction: column;
       justify-content: flex-end;
     }
-    .approach-cta-mark{ /* The mark stays at the top while the copy holds the bottom. */  margin-bottom: auto; }
+    .approach-cta-mark{ /* The mark stays at the top while the copy holds the bottom. */  margin-bottom:auto; }
   }
   .approach-cta h3 {
-    font-size: var(--fluid-h3);
-    font-weight: var(--font-weight-semibold);
-    line-height: var(--core-line-height-tight);
-    letter-spacing: -0.02em;
+    font-size:var(--fluid-h3);
+    font-weight:var(--font-weight-semibold);
+    line-height:var(--core-line-height-tight);
+    letter-spacing:var(--wp--custom--tracking--tight);
     text-wrap: balance;
   }
   .approach-cta-body {
-    margin-top: var(--gap-3);
-    font-size: var(--fluid-body-sm);
+    margin-top:var(--gap-3);
+    font-size:var(--fluid-body-sm);
     color: var(--fg-muted);
-    line-height: var(--core-line-height-relaxed);
+    line-height:var(--core-line-height-relaxed);
   }
-  .approach-cta-btn { margin-top: var(--gap-6); display: inline-flex; }
+  .approach-cta-btn { margin-top:var(--gap-6); display: inline-flex; }
   .approach-cta-link {
     display: inline-block;
-    margin-top: var(--gap-4);
-    font-size: var(--fluid-label);
+    margin-top:var(--gap-4);
+    font-size:var(--fluid-label);
     color: var(--fg-muted);
     text-decoration: none;
     border-bottom:0;

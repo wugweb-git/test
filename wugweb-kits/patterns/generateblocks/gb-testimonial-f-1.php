@@ -14,7 +14,7 @@ defined('ABSPATH') || exit;
 <img class="gb-media-d6714f7b" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/placeholder.svg' ) ); ?>" title="gb-logo-black-2"/>
 <!-- /wp:generateblocks/media -->
 
-<!-- wp:generateblocks/text {"uniqueId":"38627b46","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh4)","fontWeight":"600","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)"},"css":".gb-text-38627b46{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh4);font-weight:600;margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)}"} -->
+<!-- wp:generateblocks/text {"uniqueId":"38627b46","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh4)","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)","marginBottom":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)"},"css":".gb-text-38627b46{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dh4);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold);margin-bottom:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-8)}"} -->
 <div class="gb-text gb-text-38627b46">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat."</div>
 <!-- /wp:generateblocks/text -->
 
@@ -24,7 +24,7 @@ defined('ABSPATH') || exit;
 <!-- /wp:generateblocks/media -->
 
 <!-- wp:generateblocks/element {"uniqueId":"ee7088f7","tagName":"div"} -->
-<div><!-- wp:generateblocks/text {"uniqueId":"c78ed4b1","tagName":"div","styles":{"fontWeight":"600"},"css":".gb-text-c78ed4b1{font-weight:600}"} -->
+<div><!-- wp:generateblocks/text {"uniqueId":"c78ed4b1","tagName":"div","styles":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)"},"css":".gb-text-c78ed4b1{font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)}"} -->
 <div class="gb-text gb-text-c78ed4b1">Customer name</div>
 <!-- /wp:generateblocks/text -->
 

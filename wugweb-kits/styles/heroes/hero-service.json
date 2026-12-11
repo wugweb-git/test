@@ -3,9 +3,18 @@
   "version": 3,
   "title": "Hero: Service",
   "slug": "hero-service",
-  "blockTypes": ["core/group"],
+  "blockTypes": [
+    "core/group"
+  ],
   "styles": {
-    "color": { "text": "var(--wp--preset--color--neutral-1)" },
-    "spacing": { "padding": { "top": "var:preset|spacing|s-lg", "bottom": "var:preset|spacing|s-md" } }
+    "color": {
+      "text": "var(--wp--preset--color--neutral-1)"
+    },
+    "spacing": {
+      "padding": {
+        "top": "var:preset|spacing|s-lg",
+        "bottom": "var:preset|spacing|s-md"
+      }
+    }
   }
 }

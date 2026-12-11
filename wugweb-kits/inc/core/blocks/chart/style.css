@@ -4,7 +4,7 @@
 .wugweb-chart .chart-body{min-width:0}
 .wugweb-chart ul{list-style:none;margin:0;padding:0}
 .chart-counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:var(--grid-gap)}
-.chart-count-n{display:block;font-size:var(--fluid-h1);font-weight:var(--font-weight-semibold);line-height:1.1;font-variant-numeric:tabular-nums}
+.chart-count-n{display:block;font-size:var(--fluid-h1);font-weight:var(--font-weight-semibold);line-height:var(--wp--custom--line-height--tight);font-variant-numeric:tabular-nums}
 .chart-count-l{display:block;margin-top:var(--gap-1);font-size:var(--fluid-body-sm);color:var(--fg-muted)}
 .chart-bars{display:flex;flex-direction:column;gap:var(--gap-3)}
 .chart-bars li{display:grid;grid-template-columns:minmax(5rem,10rem) 1fr auto;align-items:center;gap:var(--gap-3)}

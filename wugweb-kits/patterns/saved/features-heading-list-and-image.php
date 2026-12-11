@@ -11,8 +11,8 @@
 <div class="wp-block-columns alignwide are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"40%"} -->
 <div class="wp-block-column is-vertically-aligned-center" style="flex-basis:40%"><!-- wp:group {"style":{"spacing":{"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002ds-sm)"}},"layout":{"type":"constrained","contentSize":"520px","justifyContent":"left"}} -->
 <div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-5)"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
-<div class="wp-block-group"><!-- wp:heading {"style":{"typography":{"fontWeight":"500","lineHeight":"1.15","letterSpacing":"-0.01em"}},"fontSize":"h3"} -->
-<h2 class="wp-block-heading has-h-3-font-size" style="font-weight:500;letter-spacing:-0.01em;line-height:1.15">A clearer way to get where you are going.</h2>
+<div class="wp-block-group"><!-- wp:heading {"style":{"typography":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dmedium)","lineHeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dline-height\u002d\u002dtight)","letterSpacing":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dtracking\u002d\u002dsnug)"}},"fontSize":"h3"} -->
+<h2 class="wp-block-heading has-h-3-font-size" style="font-weight:var(--wp--custom--font-weight--medium);letter-spacing:var(--wp--custom--tracking--snug);line-height:var(--wp--custom--line-height--tight)">A clearer way to get where you are going.</h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
@@ -21,12 +21,12 @@
 <div class="wp-block-group"><!-- wp:icon {"icon":"core/map-marker","style":{"dimensions":{"width":"24px"}}} /-->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group"><!-- wp:heading {"level":3,"style":{"typography":{"fontWeight":"500","lineHeight":"1.3"}},"fontSize":"body-lg"} -->
-<h3 class="wp-block-heading has-body-lg-font-size" style="font-weight:500;line-height:1.3">Clear direction</h3>
+<div class="wp-block-group"><!-- wp:heading {"level":3,"style":{"typography":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dmedium)","lineHeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dline-height\u002d\u002dsnug)"}},"fontSize":"body-lg"} -->
+<h3 class="wp-block-heading has-body-lg-font-size" style="font-weight:var(--wp--custom--font-weight--medium);line-height:var(--wp--custom--line-height--snug)">Clear direction</h3>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.6"}}} -->
-<p style="line-height:1.6">Turn big ideas into focused priorities and simple next steps.</p>
+<!-- wp:paragraph {"style":{"typography":{"lineHeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dline-height\u002d\u002drelaxed)"}}} -->
+<p style="line-height:var(--wp--custom--line-height--relaxed)">Turn big ideas into focused priorities and simple next steps.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -39,12 +39,12 @@
 <div class="wp-block-group"><!-- wp:icon {"icon":"core/people","style":{"dimensions":{"width":"24px"}}} /-->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group"><!-- wp:heading {"level":3,"style":{"typography":{"fontWeight":"500","lineHeight":"1.3"}},"fontSize":"body-lg"} -->
-<h3 class="wp-block-heading has-body-lg-font-size" style="font-weight:500;line-height:1.3">Shared purpose</h3>
+<div class="wp-block-group"><!-- wp:heading {"level":3,"style":{"typography":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dmedium)","lineHeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dline-height\u002d\u002dsnug)"}},"fontSize":"body-lg"} -->
+<h3 class="wp-block-heading has-body-lg-font-size" style="font-weight:var(--wp--custom--font-weight--medium);line-height:var(--wp--custom--line-height--snug)">Shared purpose</h3>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.6"}}} -->
-<p style="line-height:1.6">Bring everyone together around the goals that matter most.</p>
+<!-- wp:paragraph {"style":{"typography":{"lineHeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dline-height\u002d\u002drelaxed)"}}} -->
+<p style="line-height:var(--wp--custom--line-height--relaxed)">Bring everyone together around the goals that matter most.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -57,12 +57,12 @@
 <div class="wp-block-group"><!-- wp:icon {"icon":"core/arrow-up-right","style":{"dimensions":{"width":"24px"}}} /-->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dspacing\u002d\u002dg-2)"}},"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-group"><!-- wp:heading {"level":3,"style":{"typography":{"fontWeight":"500","lineHeight":"1.3"}},"fontSize":"body-lg"} -->
-<h3 class="wp-block-heading has-body-lg-font-size" style="font-weight:500;line-height:1.3">Steady progress</h3>
+<div class="wp-block-group"><!-- wp:heading {"level":3,"style":{"typography":{"fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dmedium)","lineHeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dline-height\u002d\u002dsnug)"}},"fontSize":"body-lg"} -->
+<h3 class="wp-block-heading has-body-lg-font-size" style="font-weight:var(--wp--custom--font-weight--medium);line-height:var(--wp--custom--line-height--snug)">Steady progress</h3>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"style":{"typography":{"lineHeight":"1.6"}}} -->
-<p style="line-height:1.6">Keep track of what works and keep improving over time.</p>
+<!-- wp:paragraph {"style":{"typography":{"lineHeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dline-height\u002d\u002drelaxed)"}}} -->
+<p style="line-height:var(--wp--custom--line-height--relaxed)">Keep track of what works and keep improving over time.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

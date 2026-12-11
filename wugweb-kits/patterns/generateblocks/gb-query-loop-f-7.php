@@ -46,7 +46,7 @@ defined('ABSPATH') || exit;
 <!-- /wp:generateblocks/media -->
 
 <!-- wp:generateblocks/element {"uniqueId":"cd2daa6e","tagName":"div"} -->
-<div><!-- wp:generateblocks/text {"uniqueId":"d4d53345","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-sm)","fontWeight":"600"},"css":".gb-text-d4d53345{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-sm);font-weight:600}"} -->
+<div><!-- wp:generateblocks/text {"uniqueId":"d4d53345","tagName":"div","styles":{"fontSize":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-sm)","fontWeight":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)"},"css":".gb-text-d4d53345{font-size:var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dfont-size\u002d\u002dbody-sm);font-weight:var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dfont-weight\u002d\u002dsemibold)}"} -->
 <div class="gb-text gb-text-d4d53345">{{author_meta key:display_name}}</div>
 <!-- /wp:generateblocks/text -->
 

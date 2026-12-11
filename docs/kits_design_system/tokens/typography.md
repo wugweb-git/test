@@ -1,5 +1,7 @@
 # Typography
 
+> **Owner decision, 11 Dec 2026:** no type value is typed by hand. Letter spacing has its own scale (`--wp--custom--tracking--*` in theme.json): tighter `-0.03em`, tight `-0.02em`, snug `-0.01em`, wide `0.04em`, wider `0.06em`, label `0.08em`; `0` stays `0`. Line heights use the nearest of none 1, tight 1.2, snug 1.375, normal 1.5, relaxed 1.625, loose 2. Weights use regular 400 (300 also maps here), medium 500, semibold 600, bold 700, extrabold 800. Font sizes in px or rem use the nearest font-size preset by its 1200 value; sizes in `em` stay relative.
+
 > **Owner decision, 10 Dec 2026:** H2 is weight 700. There is no mono font: Inter Tight everywhere, `--core-font-family-mono` aliases the base family.
 
 > **Owner confirmed, 10 Dec 2026:** the display role is weight 800 (`--font-weight-extrabold`).

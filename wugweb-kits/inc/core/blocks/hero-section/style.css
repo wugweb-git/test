@@ -35,21 +35,21 @@
        full-height hero and put the headline 70-82% down the first screen.
        The old site sits it at ~35%; centring lands near that without
        hard-coding an offset that drifts as the copy changes. */
-    margin-block: auto;
-    padding-bottom: var(--space-section-lg);
+    margin-block:auto;
+    padding-bottom:var(--space-section-lg);
   }
 
   .hero-headline {
-    margin-block: var(--gap-4) var(--gap-8);
+    margin-block:var(--gap-4) var(--gap-8);
     max-width: 16ch;
   }
 
-  .hero-headline:has(+ .hero-sub) { margin-block-end: var(--gap-4); }
+  .hero-headline:has(+ .hero-sub) { margin-block-end:var(--gap-4); }
   .hero-sub{ /* Hero subcopy (restored 9 Dec 2026; text from the first hero, 25 Nov). Line length 35 to 60 characters. */
-    margin: 0 0 var(--gap-8);
+    margin:0 0 var(--gap-8);
     max-width: 52ch;
-    font-size: var(--fluid-body-lg);
-    line-height: var(--core-line-height-relaxed, 1.6);
+    font-size:var(--fluid-body-lg);
+    line-height:var(--core-line-height-relaxed, 1.6);
     color: var(--color-text-secondary);
   }
 
@@ -74,7 +74,7 @@
 
   .hero-ctas {
     display: flex;
-    gap: var(--gap-4);
+    gap:var(--gap-4);
     flex-wrap: wrap;
   }
 
