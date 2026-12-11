@@ -25,8 +25,8 @@
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 
-<!-- wp:paragraph {"style":{"layout":{"selfStretch":"fit","flexSize":null},"elements":{"link":{"color":{"text":"#000000cc"}}},"color":{"text":"#000000cc"}},"fontSize":"body-sm"} -->
-<p class="has-text-color has-link-color has-body-sm-font-size" style="color:#000000cc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor <strong><mark style="background-color:var(--wp--preset--color--neutral-1);color:var(--wp--preset--color--peach)" class="has-inline-color">incididunt ut</mark> </strong>labore et dolore magna aliqua. Ut enim exercitation <strong><mark style="background-color:var(--wp--preset--color--neutral-1);color:var(--wp--preset--color--peach)" class="has-inline-color">ullamco laboris</mark></strong> nisi ut aliquip ex ea commodo consequat.</p>
+<!-- wp:paragraph {"style":{"layout":{"selfStretch":"fit","flexSize":null},"elements":{"link":{"color":{"text":"color-mix(in srgb,var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-10) 80%,transparent)"}}},"color":{"text":"color-mix(in srgb,var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-10) 80%,transparent)"}},"fontSize":"body-sm"} -->
+<p class="has-text-color has-link-color has-body-sm-font-size" style="color:color-mix(in srgb,var(--wp--preset--color--neutral-10) 80%,transparent)">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor <strong><mark style="background-color:var(--wp--preset--color--neutral-1);color:var(--wp--preset--color--peach)" class="has-inline-color">incididunt ut</mark> </strong>labore et dolore magna aliqua. Ut enim exercitation <strong><mark style="background-color:var(--wp--preset--color--neutral-1);color:var(--wp--preset--color--peach)" class="has-inline-color">ullamco laboris</mark></strong> nisi ut aliquip ex ea commodo consequat.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->

@@ -23,7 +23,7 @@
 <p class="has-body-lg-font-size">Phone: +12345678900<br>Email: <a href="mailto:example@example.com">example@example.com</a></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:social-links {"iconColor":"neutral-0","iconColorValue":"#FFFFFF","iconBackgroundColor":"neutral-10","iconBackgroundColorValue":"#000000","className":"is-style-default"} -->
+<!-- wp:social-links {"iconColor":"neutral-0","iconColorValue":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-0)","iconBackgroundColor":"neutral-10","iconBackgroundColorValue":"var(\u002d\u002dwp\u002d\u002dpreset\u002d\u002dcolor\u002d\u002dneutral-10)","className":"is-style-default"} -->
 <ul class="wp-block-social-links has-icon-color has-icon-background-color is-style-default"><!-- wp:social-link {"url":"https://facebook.com","service":"facebook"} /-->
 
 <!-- wp:social-link {"url":"https://instagram.com","service":"instagram"} /-->
