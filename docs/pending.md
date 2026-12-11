@@ -8,6 +8,17 @@ Struck out lines (~~like this~~) were done or closed on 7 Dec by the cohort sess
 Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1 pending and enhancements, 2 content, 3 hygiene); one session per cohort, logs in `docs/cohorts/`.
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
+## 11 Dec 2026: wugweb.com copy built (DNS not switched)
+
+- Owner, 11 Dec: production is a duplicate of test, and the canonical host is the bare domain **wugweb.com** (not www). test.wugweb.com stays as staging.
+- Test now presents https://wugweb.com everywhere (theme origin c13dd89; 441 stored www addresses replaced in the test database).
+- Live copy: `~/domains/wugweb.com/public_html` (995 MB, from test; `_import`, `_review`, `test`, caches and `.bak` files left out). Same database as test, table prefix `wwl_` (69 tables; test keeps `wp_`), so no new database user or password was made. Move it to its own database later if wanted (create one in hPanel). `WP_CACHE_KEY_SALT` given a `live-` prefix.
+- Checked on the server before DNS: home, about, Experience, work, blog 200; canonicals https://wugweb.com; no test or www address in the pages; robots.txt and sitemaps on wugweb.com; www 301 to wugweb.com; sitemaps now list 107 posts and 29 case studies (test listed 4 and 1 because of its host).
+- Backups: database `~/wugweb-test-backups/db-before-live-copy-20261211.sql.gz`; the 2024 static site moved to `~/wugweb-com-static-site-2024/` and archived as `wugweb-com-static-site-20261211.tgz`.
+- Two databases from now on: content edits go to live; theme changes are built on test and deployed to both.
+- To switch (owner): in Cloudflare DNS, replace the Framer `@` (and `www`) records with the same target as test.wugweb.com's record, proxied like test. The server's SSL certificate for wugweb.com expired (Jun 2026); with Cloudflare proxy it works on Full mode, and Hostinger issues a new one once DNS points here. Then tell Claude to run the after-switch list.
+- After the switch: noindex test.wugweb.com; Cloudflare cache rule for HTML of logged-out visitors; Site Kit, GA4 address filter, Search Console and Bing on wugweb.com; OpenAI pixel debug off in GTM; submit the sitemap; confirm a contact enquiry reaches hello@wugweb.com.
+
 ## 11 Dec 2026: Kits fixes, open checks
 
 - Content panel "Picked items" (544fdb4) not checked in the editor: the host was overloaded (load about 41) and the editor never finished loading. The served panel script parses and has the option. To check: open Home in the editor, select the portfolio section, confirm Show = Picked items lists the six case studies in order, add and remove one, then put it back; do the same on a blog, industries and clients section.
