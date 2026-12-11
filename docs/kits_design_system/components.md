@@ -99,6 +99,7 @@ itself so every tier and size inherits them:
   - Mobile Menu Panel: `max-height: 100dvh`, single `overflow-y: auto` scroll container, `--breakpoint-md` (768px) hamburger toggle
 - **Accessibility**: Keyboard accessible focus states (`--focus-primary`), `aria-expanded` toggle for mobile drawer, screen-reader text for hamburger.
 - **Owner decision, 9 Dec 2026**: the nav keeps a Home link; the nav CTA is the WhatsApp button with its 16px icon, 16px on mobile too; on phones the header hides on scroll down and shows on scroll up.
+- **Owner decision, 11 Dec 2026** (replaces the WhatsApp CTA above and the WhatsApp CTA Button line): the nav CTA reads "Let's Talk" and opens `/contact-us/` in the same tab, on desktop and mobile, with no icon. The mobile menu shows email and WhatsApp (+91 92059 96219, WhatsApp icon); the desktop nav shows neither.
 - **Owner decision, 9 Dec 2026**: portfolio (case study) cards show at most 2 tags; the other tags stay in the data, mapped but not shown.
 
 ### `SiteFooter` — `src/components/SiteFooter.astro`
