@@ -24,6 +24,6 @@
         "left": "var:preset|spacing|g-6"
       }
     },
-    "css": "&{max-width:500px}&>*{margin:0}& .price{font-size:clamp(2.5rem,5vw,3.5rem);font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--wp--preset--color--neutral-1)}& .per{font-size:1rem;font-weight:400;letter-spacing:0;color:var(--wp--preset--color--neutral-3);margin-left:.35em}& .price-note{margin-top:1rem;font-size:var(--wp--preset--font-size--body-sm);color:var(--wp--preset--color--neutral-3)}"
+    "css": "&{max-width:500px}&>*{margin:0}& .price{font-size:var(--type-h1);font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--wp--preset--color--neutral-1)}& .per{font-size:1rem;font-weight:400;letter-spacing:0;color:var(--wp--preset--color--neutral-3);margin-left:.35em}& .price-note{margin-top:1rem;font-size:var(--wp--preset--font-size--body-sm);color:var(--wp--preset--color--neutral-3)}"
   }
 }

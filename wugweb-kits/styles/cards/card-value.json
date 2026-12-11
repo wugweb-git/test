@@ -8,7 +8,7 @@
   ],
   "styles": {
     "color": {
-      "background": "color-mix(in srgb,var(--wp--preset--color--neutral-8) 55%,transparent)"
+      "background": "color-mix(in srgb,var(--wp--preset--color--neutral-8) 42%,transparent)"
     },
     "border": {
       "radius": "var(--wp--custom--radius--lg)",

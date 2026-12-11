@@ -29,6 +29,6 @@
         "text": "var(--wp--preset--color--neutral-9)"
       }
     },
-    "css": "&{transition:background var(--wp--custom--motion--fast,200ms) cubic-bezier(.22,1,.36,1),transform var(--wp--custom--motion--fast,200ms) cubic-bezier(.22,1,.36,1)}&:active{transform:scale(.97)}&:focus-visible{outline:2px solid var(--wp--preset--color--neutral-1);outline-offset:3px}&[aria-disabled=true]{opacity:.4;pointer-events:none}"
+    "css": "&{transition:background var(--wp--custom--motion--fast,200ms) cubic-bezier(.22,1,.36,1),transform var(--wp--custom--motion--fast,200ms) cubic-bezier(.22,1,.36,1)}&:active{transform:scale(.97)}&:focus-visible{outline:2px solid var(--wp--preset--color--yellow);outline-offset:3px}&[aria-disabled=true]{opacity:.4;pointer-events:none}"
   }
 }

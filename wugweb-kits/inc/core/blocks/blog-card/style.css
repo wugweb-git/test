@@ -210,7 +210,7 @@
   .wp-block-wugweb-blog-card.is-style-row .post-card--row:hover{transform:none;background:var(--surface-2)}
 }
 .wp-block-wugweb-blog-card a.post-card:focus-visible,
-.wp-block-wugweb-blog-card :is(.post-card,.featured-card):has(.pc-link:focus-visible){outline:2px solid var(--color-accent-primary);outline-offset:3px}
+.wp-block-wugweb-blog-card :is(.post-card,.featured-card):has(.pc-link:focus-visible){outline:2px solid var(--color-yellow);outline-offset:3px}
 @media (prefers-reduced-motion:no-preference){
   .wp-block-wugweb-blog-card :is(.post-card,.featured-card):active{transform:scale(var(--card-press))}
 }

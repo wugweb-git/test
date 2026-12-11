@@ -20,8 +20,8 @@
 
 .editor-styles-wrapper .is-style-filter-grid .request-detail{ /* Editor: show each request cards pop-up content so it can be edited in place */ display:block;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--wp--custom--line)}
 
-:is(dialog.lp-dialog){ /* Request pop-up: a native <dialog> filled from the cards hidden .request-detail group */ width:min(560px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);margin:auto;padding:0;border:1px solid var(--wp--custom--line-strong);border-radius:var(--wp--custom--radius--2-xl);background:var(--wp--preset--color--neutral-8);color:var(--wp--preset--color--neutral-1);box-shadow:var(--wp--preset--shadow--xl);overflow:auto}
-:is(dialog.lp-dialog)::backdrop{background:color-mix(in srgb,var(--wp--preset--color--neutral-9) 72%,transparent);backdrop-filter:blur(6px)}
+:is(dialog.lp-dialog){ /* Request pop-up: a native <dialog> filled from the cards hidden .request-detail group */ width:min(560px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);margin:auto;padding:0;border:1px solid var(--color-border-subtle);border-radius:var(--wp--custom--radius--2-xl);background:var(--wp--preset--color--neutral-8);color:var(--wp--preset--color--neutral-1);box-shadow:var(--wp--preset--shadow--xl);overflow:auto}
+:is(dialog.lp-dialog)::backdrop{background:color-mix(in srgb,var(--wp--preset--color--neutral-9) 72%,transparent);backdrop-filter:blur(var(--blur-sm))}
 :is(dialog.lp-dialog)[open]{animation:lp-rise var(--wp--custom--motion--normal,300ms) var(--lp-ease) both}
 :is(dialog.lp-dialog)[open]::backdrop{animation:lp-fade var(--wp--custom--motion--normal,300ms) var(--lp-ease) both}
 :is(dialog.lp-dialog) .lp-dialog-body{display:grid;gap:1rem;padding:2rem}
@@ -35,7 +35,7 @@
 :is(dialog.lp-dialog) .lp-dialog-close{position:absolute;top:1rem;right:1rem;display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:color-mix(in srgb,var(--wp--preset--color--neutral-0) 8%,transparent);color:var(--wp--preset--color--neutral-1);font:inherit;font-size:var(--glyph-lg);line-height:1;cursor:pointer;transition:background var(--wp--custom--motion--fast,200ms) var(--lp-ease),transform var(--wp--custom--motion--fast,200ms) var(--lp-ease)}
 :is(dialog.lp-dialog) .lp-dialog-close:hover{background:color-mix(in srgb,var(--wp--preset--color--neutral-0) 16%,transparent)}
 :is(dialog.lp-dialog) .lp-dialog-close:active{transform:scale(.94)}
-:is(dialog.lp-dialog) .lp-dialog-close:focus-visible{outline:2px solid var(--wp--preset--color--neutral-1);outline-offset:2px}
+:is(dialog.lp-dialog) .lp-dialog-close:focus-visible{outline:2px solid var(--color-yellow);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){
 	:is(dialog.lp-dialog)[open],:is(dialog.lp-dialog)[open]::backdrop{animation:none}
 	:is(dialog.lp-dialog) .lp-dialog-close{transition:none}

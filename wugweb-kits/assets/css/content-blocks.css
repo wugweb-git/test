@@ -1,20 +1,20 @@
-:where(.wp-block-quote),.is-style-wugweb-ash-quote{background:var(--wp--preset--color--ash);border-left:3px solid var(--wp--preset--color--yellow);border-radius:0 var(--radius-lg) var(--radius-lg) 0;padding:1.25rem 1.5rem;margin-block:1.75rem;color:var(--wp--preset--color--neutral-1)}
+:where(.wp-block-quote),.is-style-wugweb-ash-quote{background:var(--wp--preset--color--ash);border-left:3px solid var(--wp--preset--color--neutral-2);border-radius:0 var(--radius-lg) var(--radius-lg) 0;padding:1.25rem 1.5rem;margin-block:1.75rem;color:var(--wp--preset--color--neutral-1)}
 .is-style-wugweb-details{border:1px solid var(--color-border-subtle);border-radius:var(--radius-lg);background:var(--wp--preset--color--ash);padding:1rem}
 .wugweb-kpi-strip{padding-block:var(--wp--preset--spacing--50)}
 .wugweb-kpi-strip .wp-block-column{padding:1.25rem;border:1px solid var(--color-border-subtle);border-radius:var(--radius-lg);background:var(--wp--preset--color--ash)}
-.wugweb-kpi-strip strong{display:block;color:var(--wp--preset--color--yellow);font-size:var(--wp--preset--font-size--display);line-height:1;font-weight:800}
+.wugweb-kpi-strip strong{display:block;color:var(--wp--preset--color--neutral-2);font-size:var(--wp--preset--font-size--display);line-height:1;font-weight:800}
 .wugweb-kpi-strip p{color:var(--fg-muted)}
 .wugweb-case-study-chapter{padding-block:var(--wp--preset--spacing--50)}
 .wugweb-case-study-chapter .wp-block-image img{border-radius:var(--radius-lg)}
 .wugweb-form-shell{max-width:760px;padding:var(--wp--preset--spacing--50);border:1px solid var(--color-border-subtle);border-radius:var(--radius-2xl);background:var(--wp--preset--color--ash);color:var(--wp--preset--color--neutral-1)}
 .wugweb-form-shell .ff-el-form-control{background:var(--wp--preset--color--neutral-9)!important;color:var(--wp--preset--color--neutral-1)!important;border:1px solid var(--wp--preset--color--neutral-8)!important;border-radius:var(--radius-md)!important;min-height:48px}
 .wugweb-form-shell .ff-el-form-control:focus{border-color:var(--wp--preset--color--yellow)!important}
-.wugweb-form-shell .ff-btn-submit{background:var(--wp--preset--color--yellow)!important;color:var(--wp--preset--color--neutral-9)!important;border-radius:var(--radius-sm)!important;font-weight:600!important;padding:.85rem 1.75rem!important}
+.wugweb-form-shell .ff-btn-submit{background:var(--wp--preset--color--neutral-2)!important;color:var(--wp--preset--color--neutral-9)!important;border-radius:var(--radius-sm)!important;font-weight:600!important;padding:.85rem 1.75rem!important}
 .wp-block-gallery.has-nested-images figure.wp-block-image img{border-radius:var(--radius-lg)}
 :where(.wp-block-code,.wp-block-preformatted){border-radius:var(--radius-lg);background:var(--wp--preset--color--neutral-9);border:1px solid var(--color-border-subtle)}
 @media(max-width:767.98px){.wugweb-kpi-strip .wp-block-columns{flex-direction:column}.wugweb-form-shell{margin-inline:var(--shell-gutter,16px)}}
 
-.wp-block-group.is-style-callout{ /* Group style: Callout (key takeaways, notes). */ padding:var(--callout-pad,var(--gap-6));border-radius:var(--callout-radius,var(--radius-lg));background:var(--callout-bg,var(--color-surface-elevated));border:var(--stroke-thin,1px) solid var(--color-border-subtle);border-left:4px solid var(--callout-accent,var(--color-yellow))}
+.wp-block-group.is-style-callout{ /* Group style: Callout (key takeaways, notes). */ padding:var(--callout-pad,var(--gap-6));border-radius:var(--callout-radius,var(--radius-lg));background:var(--callout-bg,var(--color-surface-elevated));border:var(--stroke-thin,1px) solid var(--color-border-subtle);border-left:4px solid var(--callout-accent,var(--accent))}
 .wp-block-group.is-style-callout>:first-child{margin-top:0}
 .wp-block-group.is-style-callout>:last-child{margin-bottom:0}
 
@@ -47,7 +47,7 @@
 .wp-block-table figcaption,.wp-block-table .wp-element-caption{margin:0;padding:var(--gap-3) var(--gap-4);line-height:var(--lh-caption);text-align:left}
 .wp-block-table.is-style-data :is(th,td){ /* Data: compact rows, single-line cells. */ padding-block:var(--gap-3);white-space:nowrap}
 .wp-block-table:is(.is-style-matrix,.is-style-pricing) :is(th,td):nth-child(2){ /* Feature matrix and Pricing: the second column is the picked one. */ background:var(--pick-bg,color-mix(in srgb,var(--color-yellow) calc(var(--opacity-10) * 100%),transparent))}
-.wp-block-table:is(.is-style-matrix,.is-style-pricing) thead :is(th,td):nth-child(2){color:var(--pick-fg,var(--color-yellow))}
+.wp-block-table:is(.is-style-matrix,.is-style-pricing) thead :is(th,td):nth-child(2){color:var(--pick-fg,var(--accent))}
 .wp-block-table.is-style-pricing tbody tr:first-child td{color:var(--fg);font-size:var(--t-h4);font-weight:var(--font-weight-bold)}
 .wp-block-table.is-style-spec table{ /* Spec sheet: label and value, no header band. */ min-width:0}
 .wp-block-table.is-style-spec thead :is(th,td){color:var(--fg-muted)}
@@ -69,7 +69,7 @@
 @media (prefers-reduced-motion:reduce){.wp-block-table :is(th,td){transition:none}}
 
 .wp-block-quote.is-style-statement{ /* ── Quotes ─────────────────────────────────────────────────────────── */  /* Statement: one big line, no box. Size, weight and colour come from Styles; the mark uses --mark-color. */ position:relative;margin-block:var(--gap-10)}
-.wp-block-quote.is-style-statement::before{content:"\201C";position:absolute;left:0;top:-.12em;font-size:2.2em;line-height:1;font-weight:var(--font-weight-bold);color:var(--mark-color,var(--color-yellow))}
+.wp-block-quote.is-style-statement::before{content:"\201C";position:absolute;left:0;top:-.12em;font-size:2.2em;line-height:1;font-weight:var(--font-weight-bold);color:var(--mark-color,var(--accent))}
 .wp-block-quote:is(.is-style-statement,.is-style-testimonial) p{font-size:inherit;line-height:inherit;font-weight:inherit;letter-spacing:inherit;color:inherit;font-style:normal;margin:0}
 .wp-block-quote.is-style-statement cite{display:block;margin-top:var(--gap-4);font-size:var(--fluid-label);font-weight:var(--font-weight-regular);letter-spacing:0;font-style:normal;color:var(--fg-muted)}
 .wp-block-quote.is-style-testimonial cite{ /* Testimonial: card with the person underneath. */ display:flex;align-items:center;gap:var(--gap-2);margin-top:var(--gap-5);padding-top:var(--gap-4);border-top:var(--stroke-thin) solid var(--color-border-subtle);font-size:var(--fluid-body-md);font-style:normal;font-weight:var(--font-weight-semibold);color:inherit}
@@ -102,7 +102,7 @@
   .wp-block-gallery.is-style-circles.has-nested-images figure.wp-block-image:hover{z-index:1;translate:0 -6px;background:var(--circle-hover,var(--neutral-7))}
   .wp-block-gallery.is-style-circles.has-nested-images figure.wp-block-image:hover img{filter:none}
 }
-.wp-block-gallery.is-style-circles.has-nested-images figure.wp-block-image:focus-within{z-index:1;outline:var(--stroke-regular) solid var(--color-accent-primary);outline-offset:3px}
+.wp-block-gallery.is-style-circles.has-nested-images figure.wp-block-image:focus-within{z-index:1;outline:var(--stroke-regular) solid var(--color-yellow);outline-offset:3px}
 @media (max-width:639.98px){.wp-block-gallery.is-style-circles{--circle-size:5.25rem}}
 
 .wp-block-image:is(.is-style-circle,.is-style-clover){ /* ── Images: circle and clover masks (square crop; the shape opens as it scrolls in) ── */ overflow:visible}
@@ -121,7 +121,7 @@
 .wp-block-group.is-style-link-card a{color:inherit;text-decoration:none}
 .wp-block-group.is-style-link-card a::after{content:"";position:absolute;inset:0;border-radius:inherit}
 .wp-block-group.is-style-link-card a:focus-visible{outline:none}
-.wp-block-group.is-style-link-card:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-accent-primary);outline-offset:2px}
+.wp-block-group.is-style-link-card:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-yellow);outline-offset:2px}
 .wp-block-group.is-style-link-card p:first-child{font-size:var(--fluid-caption);color:var(--wb-muted)}
 .wp-block-group.is-style-link-card p:not(:first-child){color:var(--wb-muted)}
 .wp-block-group.is-style-link-card :is(h2,h3,h4){font-size:var(--fluid-h5);line-height:var(--core-line-height-snug)}
@@ -225,7 +225,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 .wp-block-group.is-style-notched p:not(.is-style-counter,.is-style-chip){color:var(--wb-muted)}
 .wp-block-group.is-style-notched a{color:inherit;text-decoration:none}
 .wp-block-group.is-style-notched a::before{content:"";position:absolute;inset:0;z-index:1}
-.wp-block-group.is-style-notched:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-accent-primary);outline-offset:-5px}
+.wp-block-group.is-style-notched:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-yellow);outline-offset:-5px}
 .wp-block-group.is-style-notched a:focus-visible{outline:none}
 @media (hover:hover){.wp-block-group.is-style-notched:has(a):hover{translate:0 var(--wb-lift)}.wp-block-group.is-style-notched:hover::after{rotate:45deg}}
 .wp-block-group.is-style-notched:has(a):active{scale:var(--wb-press)}
@@ -238,14 +238,14 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 .wp-block-group.is-style-pinned-row>:not(.block-list-appender){position:relative;flex:0 0 min(72%,15.5rem);margin:0!important;padding:var(--gap-3) var(--gap-3) var(--gap-5);background:var(--card-bg,var(--neutral-0));color:var(--card-fg,var(--neutral-9));border-radius:var(--radius-lg);box-shadow:var(--shadow-md);scroll-snap-align:center;transform-origin:50% -.75rem;rotate:calc(var(--tilt,4deg) * -1);display:flex;flex-direction:column;gap:var(--gap-2);transition:rotate var(--wb-mid) var(--wb-spring),translate var(--wb-mid) var(--wb-spring)}
 .wp-block-group.is-style-pinned-row>:nth-child(even){rotate:var(--tilt,4deg);margin-top:var(--gap-4)!important}
 .wp-block-group.is-style-pinned-row>:nth-child(3n){rotate:calc(var(--tilt,4deg) * -.4)}
-.wp-block-group.is-style-pinned-row>:not(.block-list-appender)::before{content:"";position:absolute;top:-.7rem;left:50%;width:.9rem;height:1.3rem;translate:-50% 0;border-radius:3px;background:var(--pin-color,var(--color-yellow));box-shadow:inset 0 -.45rem 0 color-mix(in srgb,var(--neutral-10) 18%,transparent)}
+.wp-block-group.is-style-pinned-row>:not(.block-list-appender)::before{content:"";position:absolute;top:-.7rem;left:50%;width:.9rem;height:1.3rem;translate:-50% 0;border-radius:3px;background:var(--pin-color,var(--accent));box-shadow:inset 0 -.45rem 0 color-mix(in srgb,var(--neutral-10) 18%,transparent)}
 .wp-block-group.is-style-pinned-row>*>*{margin:0}
 .wp-block-group.is-style-pinned-row .wp-block-image img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-md)!important}
 .wp-block-group.is-style-pinned-row :is(h2,h3,h4){font-size:var(--fluid-h5);line-height:var(--core-line-height-snug);margin-top:var(--gap-2)!important}
 .wp-block-group.is-style-pinned-row p{font-size:var(--fluid-label);color:var(--wb-muted)}
 .wp-block-group.is-style-pinned-row a{color:inherit;text-decoration:none}
 .wp-block-group.is-style-pinned-row a::after{content:"";position:absolute;inset:0;border-radius:inherit}
-.wp-block-group.is-style-pinned-row>:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-accent-primary);outline-offset:3px;rotate:0deg}
+.wp-block-group.is-style-pinned-row>:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-yellow);outline-offset:3px;rotate:0deg}
 .wp-block-group.is-style-pinned-row a:focus-visible{outline:none}
 @media (hover:hover){.wp-block-group.is-style-pinned-row>:not(.block-list-appender):hover{rotate:0deg;translate:0 -6px;z-index:1}}
 @media (min-width:1024px){.wp-block-group.is-style-pinned-row{justify-content:safe center}}
@@ -259,7 +259,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 .wp-block-group.is-style-folder .is-style-counter{font-weight:var(--font-weight-regular)}
 .wp-block-group.is-style-folder a{color:inherit;text-decoration:none}
 .wp-block-group.is-style-folder a::before{content:"";position:absolute;inset:calc(var(--tab-height,1.5rem) * -1) 0 0}
-.wp-block-group.is-style-folder:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-accent-primary);outline-offset:3px}
+.wp-block-group.is-style-folder:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-yellow);outline-offset:3px}
 .wp-block-group.is-style-folder a:focus-visible{outline:none}
 @media (hover:hover){
   .wp-block-group.is-style-folder:hover::before{width:calc(var(--tab-width,42%) + 8%)}
@@ -285,16 +285,16 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 .wp-block-list.is-style-tilted-stack>li:last-child{margin-bottom:0}
 .wp-block-list.is-style-tilted-stack a{color:inherit;text-decoration:none}
 .wp-block-list.is-style-tilted-stack a::after{content:"";position:absolute;inset:0}
-.wp-block-list.is-style-tilted-stack>li:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-accent-primary);outline-offset:2px;z-index:1}
+.wp-block-list.is-style-tilted-stack>li:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-yellow);outline-offset:2px;z-index:1}
 .wp-block-list.is-style-tilted-stack a:focus-visible{outline:none}
-@media (hover:hover){.wp-block-list.is-style-tilted-stack>li:hover{z-index:1;rotate:0deg;translate:var(--gap-4) 0;background:var(--bar-hover-bg,var(--color-yellow));color:var(--bar-hover-fg,var(--neutral-10))}}
+@media (hover:hover){.wp-block-list.is-style-tilted-stack>li:hover{z-index:1;rotate:0deg;translate:var(--gap-4) 0;background:var(--bar-hover-bg,var(--accent));color:var(--bar-hover-fg,var(--neutral-10))}}
 @media (max-width:639.98px){.wp-block-list.is-style-tilted-stack{--tilt:1deg}.wp-block-list.is-style-tilted-stack>li{padding:var(--gap-3) var(--gap-4)}.wp-block-list.is-style-tilted-stack>li:nth-child(even){margin-left:var(--gap-3);margin-right:0}.wp-block-list.is-style-tilted-stack>li:nth-child(3n){margin-left:0;margin-right:var(--gap-3)}}
 
 .wp-block-button.is-style-icon-pill .wp-block-button__link{ /* ── Button: pill with a round icon at the end (--icon-bg, --icon-fg). The arrow turns on hover. ── */  /* The theme forces an 8px button radius with !important (wugweb-blocks.css); this style stays round. Change it in Styles → Button → Pill with icon → --pill-radius. */ display:inline-flex;align-items:center;gap:var(--gap-3);border-radius:var(--pill-radius,9999px)!important;transition:scale var(--wb-fast) var(--wb-ease),filter var(--wb-fast) var(--wb-ease)}
 .wp-block-buttons .wp-block-button.is-style-icon-pill .wp-block-button__link.wp-element-button:not(#wb-pill)::after{ /* Beats the theme’s ”→” on every button link (wugweb-blocks.css). */  /* :not(#wb-pill) lifts this above the site-wide button arrow (site-shell.css) */ content:"\2197";mask:none;-webkit-mask:none;vertical-align:middle;margin:0;transform:none;flex:none;display:grid;place-items:center;width:2.25rem;height:2.25rem;border-radius:50%;background:var(--icon-bg,var(--neutral-9));color:var(--icon-fg,var(--neutral-0));font-size:var(--chip-glyph);line-height:1;transition:rotate var(--wb-mid) var(--wb-spring)}
 @media (hover:hover){.wp-block-button.is-style-icon-pill .wp-block-button__link:hover{filter:brightness(.94)}.wp-block-buttons .wp-block-button.is-style-icon-pill .wp-block-button__link.wp-element-button:not(#wb-pill):hover::after{rotate:45deg;transform:none}}
 .wp-block-button.is-style-icon-pill .wp-block-button__link:active{scale:var(--wb-press)}
-.wp-block-button.is-style-icon-pill .wp-block-button__link:focus-visible{outline:var(--stroke-regular) solid var(--color-accent-primary);outline-offset:3px}
+.wp-block-button.is-style-icon-pill .wp-block-button__link:focus-visible{outline:var(--stroke-regular) solid var(--color-yellow);outline-offset:3px}
 
 .wp-block-group.is-style-swatches{ /* ── Colour swatches: child groups stack as rounded, alternately tilted bars. Each bar’s colour is set on the bar itself (Color panel). ── */ display:flex!important;flex-direction:column;gap:0!important;width:100%;max-width:var(--swatch-width,34rem);margin-inline:auto;padding-block:var(--gap-6)}
 .wp-block-group.is-style-swatches>*{margin:calc(var(--swatch-overlap,.75rem) * -1) 0 0!important;padding:var(--gap-5) var(--gap-6);border-radius:var(--swatch-radius,2rem);background-color:var(--swatch-bg);color:var(--swatch-fg);rotate:var(--tilt,3deg);box-shadow:var(--shadow-dark-md);transition:rotate var(--wb-mid) var(--wb-spring),translate var(--wb-mid) var(--wb-spring)}

@@ -4,7 +4,7 @@
 .ai-link{gap:var(--gap-2)}
 .ai-ico{flex:none;width:16px;height:16px}
 .ai-link:hover{background:var(--color-surface-elevated);border-color:var(--fg-muted)}
-.ai-link:focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:2px}
+.ai-link:focus-visible{outline:2px solid var(--color-yellow);outline-offset:2px}
 @media (pointer:coarse){.ai-link{min-height:44px}}
 .ai-link{border-radius:var(--radius-md)}
 .ai-link.ai-icon{justify-content:center;width:40px;height:40px;padding:0}

@@ -1245,7 +1245,7 @@
   }
 
   .form-group input:focus, .ob-textarea:focus {
-    outline: var(--stroke-regular) solid var(--color-accent-primary);
+    outline: var(--stroke-regular) solid var(--color-yellow);
     outline-offset: 2px;
   }
 

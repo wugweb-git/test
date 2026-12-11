@@ -47,7 +47,7 @@
       color-mix(in srgb, var(--neutral-0) 42%, transparent) 55%,
       transparent 100%
     );
-    filter: blur(28px);
+    filter: blur(var(--blur-lg));
     transition: opacity var(--duration-slow) var(--easing-smooth);
   }
   .global-final-cta:hover .cta-sheen { opacity: 0.75; }

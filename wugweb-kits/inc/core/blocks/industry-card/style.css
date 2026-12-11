@@ -94,7 +94,7 @@
   @media (hover: hover) and (pointer: fine) {
     .sector-card:hover { background: var(--surface-2); }
     .sector-card:hover .sector-name { color: var(--neutral-2); }
-    .sector-card:hover .sector-icon-tile { color: var(--color-yellow); background: var(--surface); }
+    .sector-card:hover .sector-icon-tile { color: var(--accent); background: var(--surface); }
   }
   .sector-card:focus-visible {
     outline: var(--focus-primary);
@@ -109,7 +109,7 @@
     box-shadow: var(--elevation-1);
     transform: scale(0.98);
   }
-  .sector-card:active .sector-icon-tile { color: var(--color-yellow); }
+  .sector-card:active .sector-icon-tile { color: var(--accent); }
 
   @media (prefers-reduced-motion: reduce) {
     .sector-card, .sector-icon-tile { transition: none; }

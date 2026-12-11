@@ -8,7 +8,7 @@
 @media (hover:none) and (prefers-reduced-motion:no-preference){
   :is(.post-card,.featured-card,.work-grid > li > a,.related-card,.case-related-link,a.media-card):active{transform:scale(var(--card-press))}
 }
-:is(.featured-card,.related-card):has(:focus-visible),:is(.work-grid > li > a,.case-related-link,a.media-card,.sector-card):focus-visible{outline:2px solid var(--color-accent-primary);outline-offset:3px}
+:is(.featured-card,.related-card):has(:focus-visible),:is(.work-grid > li > a,.case-related-link,a.media-card,.sector-card):focus-visible{outline:2px solid var(--color-yellow);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){:is(.post-card,.featured-card,.work-grid > li > a,.related-card,.case-related-link,a.media-card,.stat-card-wrap,.case-related-media,.media-card-media img,.pc-thumb,.featured-visual img,.work-grid img,.work-grid video,.related-visual img,.related-visual video){transition:none;transform:none!important}}
 
 :is(.is-style-card-logo,.is-style-card-team,.is-style-card-stat,.is-style-card-value,.is-style-card-testimonial,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study){ /* ── Card patterns built from core blocks (Site Editor > Patterns > Cards).
@@ -18,7 +18,7 @@
 /* Clickable cards: lift on hover, press on click, ring on keyboard focus. */
 @media (hover:hover) and (pointer:fine){:is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study):has(a):hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}}
 :is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study):has(a:active){transform:scale(.98)}
-:is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study):has(:focus-visible){outline:2px solid var(--color-accent-primary);outline-offset:3px}
+:is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study):has(:focus-visible){outline:2px solid var(--color-yellow);outline-offset:3px}
 :is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study) a:focus-visible{outline:none}
 :is(.is-style-card-media,.is-style-card-industry,.is-style-card-case-study) :is(h2,h3,h4,p) a::after{ /* Whole card clickable: the first link stretches over the card. */ content:"";position:absolute;inset:0;z-index:1}
 :is(.is-style-card-media,.is-style-card-industry,.is-style-card-case-study) a{color:inherit;text-decoration:none}
@@ -46,7 +46,7 @@
 .is-style-card-stat .card-stat-label{margin-top:var(--gap-3);font-size:var(--fluid-body-md);font-weight:var(--font-weight-medium)}
 .is-style-card-stat .card-stat-copy{margin-top:var(--gap-2);font-size:var(--fluid-body-sm);line-height:var(--lh-body);opacity:.72}
 
-.is-style-card-value{ /* Value */ height:100%}
+.is-style-card-value{ /* Value: glass per glass.md (tint in Styles) */ height:100%;-webkit-backdrop-filter:var(--glass-light);backdrop-filter:var(--glass-light)}
 .is-style-card-value:hover{border-color:var(--color-border-strong);box-shadow:var(--shadow-md)}
 .is-style-card-value .card-value-number{margin-bottom:var(--gap-4);font-size:var(--t-micro);letter-spacing:.06em;color:var(--fg-muted)}
 .is-style-card-value h3{font-size:var(--fluid-h4);font-weight:var(--font-weight-semibold)}
@@ -94,7 +94,7 @@
   :is(.is-style-card-impact,.is-style-card-impact-expanded):hover{background-color:color-mix(in srgb,var(--wp--preset--color--neutral-8) 92%,var(--wp--preset--color--neutral-0))}
   :is(.is-style-card-impact,.is-style-card-impact-expanded):hover .impact-slot .wp-block-cover__image-background{transform:scale(var(--card-zoom))}
 }
-:is(.is-style-card-impact,.is-style-card-impact-expanded):has(:focus-visible){outline:2px solid var(--color-accent-primary);outline-offset:3px}
+:is(.is-style-card-impact,.is-style-card-impact-expanded):has(:focus-visible){outline:2px solid var(--color-yellow);outline-offset:3px}
 .impact-slot--stat .wp-block-cover__inner-container{ /* Figures: inside media slots only, bottom left, never larger than the card heading. In body text they are bold. */ display:flex;flex-direction:column;gap:var(--gap-1)}
 .impact-slot--stat .wp-block-cover__inner-container>*{text-align:left;margin-left:0!important;margin-right:auto!important;align-self:flex-start}
 .impact-slot--stat .is-style-counter{line-height:var(--core-line-height-tight);display:block}

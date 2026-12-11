@@ -28,7 +28,7 @@
   }
   .case-related-link:hover { border-color: var(--color-text-secondary); }
   .case-related-link:focus-visible {
-    outline: 2px solid var(--color-text-primary);
+    outline: 2px solid var(--color-yellow);
     outline-offset: 2px;
   }
   .case-related-media {
@@ -92,7 +92,7 @@
     justify-content: space-between;
     padding: var(--gap-5);
     background:
-      radial-gradient(120% 80% at 100% 0%, color-mix(in srgb, var(--color-yellow) 22%, transparent), transparent 55%),
+      radial-gradient(120% 80% at 100% 0%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 55%),
       linear-gradient(160deg, var(--color-surface-elevated) 0%, var(--color-surface-page) 100%);
   }
   .work-placeholder-initials { font-family: var(--font-body); font-size: var(--t-h2); font-weight: var(--font-weight-extrabold); line-height: var(--core-line-height-none); color: var(--fg); opacity: var(--opacity-strong); }

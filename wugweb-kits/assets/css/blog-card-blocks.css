@@ -18,14 +18,14 @@
 .wugweb-bc:not([class*="is-style-"]) .bc-media::before{background:var(--fg)}
 .wugweb-bc:not([class*="is-style-"]) .bc-media::after{background:var(--color-surface-page);-webkit-mask:var(--bc-arrow) center/14px no-repeat;mask:var(--bc-arrow) center/14px no-repeat}
 
-.wugweb-bc .bc-chip{ /* Category chip on the image */ position:absolute;top:var(--gap-3);left:var(--gap-3);z-index:2;display:inline-flex;align-items:center;max-width:calc(100% - var(--gap-6));padding:var(--gap-1) var(--gap-2);border-radius:var(--radius-sm);background:color-mix(in srgb,var(--neutral-0) 6%,transparent);-webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2);border:0;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background-color var(--card-dur) ease;text-shadow:var(--shadow-text-on-media)}
+.wugweb-bc .bc-chip{ /* Category chip on the image */ position:absolute;top:var(--gap-3);left:var(--gap-3);z-index:2;display:inline-flex;align-items:center;max-width:calc(100% - var(--gap-6));padding:var(--gap-1) var(--gap-2);border-radius:var(--radius-sm);background:color-mix(in srgb,var(--neutral-0) 6%,transparent);-webkit-backdrop-filter:blur(var(--blur-sm)) saturate(1.2);backdrop-filter:blur(var(--blur-sm)) saturate(1.2);border:0;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background-color var(--card-dur) ease;text-shadow:var(--shadow-text-on-media)}
 .wugweb-bc .bc-chip a{text-decoration:none}
 .wugweb-bc .bc-chip a:not(:first-of-type),.wugweb-bc .bc-chip .wp-block-post-terms__separator{display:none}
 
 .wugweb-bc .bc-body{ /* Text: date (calendar icon) above title, title, 2-line excerpt */ display:flex;flex-direction:column;flex:1;gap:var(--gap-2);padding:var(--gap-5) var(--gap-1) 0}
 .wugweb-bc .bc-meta{ /* Meta row: date (calendar icon) | read time */ display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3);margin-bottom:var(--gap-1)}
 .wugweb-bc .bc-meta > *{margin:0}
-.wugweb-bc .bc-meta > :not(:last-child)::after{content:"";display:inline-block;width:1px;height:.85em;background:var(--line-strong);margin-left:var(--gap-3);vertical-align:-.1em}
+.wugweb-bc .bc-meta > :not(:last-child)::after{content:"";display:inline-block;width:1px;height:.85em;background:var(--color-border-subtle);margin-left:var(--gap-3);vertical-align:-.1em}
 .wugweb-bc .wp-block-post-date :is(a,time){text-decoration:none}
 .wugweb-bc .bc-title{color:inherit;transition:color var(--card-dur) ease}
 .wugweb-bc .bc-title a{color:inherit;text-decoration:none}

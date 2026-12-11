@@ -338,7 +338,7 @@
 .bento-top{ /* Tag and number row (values variant, owner 8 Dec 2026): an icon tag on the left, the value’s number on the right,
    at the top of the tile; the title and line stay at the bottom. */ position:relative;z-index:var(--layer-base);display:flex;align-items:center;justify-content:space-between;gap:var(--gap-3);margin-bottom:auto;padding-bottom:var(--gap-6)}
 .bento-tag{display:inline-flex;align-items:center;gap:var(--gap-2);min-height:var(--chip-size);padding:0 var(--gap-4);border-radius:var(--radius-full);background:color-mix(in srgb,var(--neutral-0) 10%,transparent);font-size:var(--fluid-body-sm);color:var(--fg)}
-.bento-tag svg{flex:0 0 auto;inline-size:var(--chip-glyph);block-size:var(--chip-glyph);color:var(--color-yellow)}
+.bento-tag svg{flex:0 0 auto;inline-size:var(--chip-glyph);block-size:var(--chip-glyph);color:var(--accent)}
 .bento-top-n{font-size:var(--fluid-body-md);font-variant-numeric:tabular-nums;color:var(--fg-muted)}
 .bento-tile.is-light .bento-tag{background:color-mix(in srgb,var(--color-ash) 8%,transparent);color:var(--color-ash)}
 .bento-tile.is-light .bento-tag svg{color:var(--color-ash)}
@@ -360,9 +360,9 @@
    this block’s tokens): a dimmed card behind, the live one in front, at the top of the tile. */ position:relative;z-index:var(--layer-base);display:grid;margin-bottom:auto;padding-top:var(--gap-4);padding-bottom:var(--gap-6)}
 .bento-note-back{justify-self:center;width:85%;padding:var(--gap-2) var(--gap-4) var(--gap-6);border-radius:var(--radius-lg) var(--radius-lg) 0 0;background:var(--surface-2);font-size:var(--fluid-caption);letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--fg-subtle)}
 .bento-note-card{display:flex;align-items:center;gap:var(--gap-4);margin-top:calc(var(--gap-4) * -1);padding:var(--gap-3);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-lg);background:var(--neutral-9);box-shadow:var(--shadow-lg)}
-.bento-note-icon{display:grid;place-items:center;inline-size:var(--gap-12);block-size:var(--gap-12);border-radius:var(--radius-md);background:var(--neutral-10);color:var(--color-yellow)}
+.bento-note-icon{display:grid;place-items:center;inline-size:var(--gap-12);block-size:var(--gap-12);border-radius:var(--radius-md);background:var(--neutral-10);color:var(--accent)}
 .bento-note-text{display:grid;gap:var(--gap-1)}
-.bento-note-text em{font-style:normal;font-size:var(--fluid-caption);color:var(--color-yellow)}
+.bento-note-text em{font-style:normal;font-size:var(--fluid-caption);color:var(--accent)}
 .bento-note-text strong{font-weight:var(--font-weight-regular);font-size:var(--fluid-body-lg);color:var(--fg)}
 .bento-note-text small{font-size:var(--fluid-body-sm);color:var(--fg-subtle)}
 
