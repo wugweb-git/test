@@ -8,7 +8,21 @@ Struck out lines (~~like this~~) were done or closed on 7 Dec by the cohort sess
 Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1 pending and enhancements, 2 content, 3 hygiene); one session per cohort, logs in `docs/cohorts/`.
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
-## 11 Dec 2026: wugweb.com copy built (DNS not switched)
+## 11 Dec 2026: wugweb.com is live (DNS switched)
+
+- DNS (Cloudflare): `wugweb.com` A 46.28.45.135 and `www` CNAME wugweb.com, both proxied; the Framer records are gone. SSL stays Full (strict). Hostinger issued a new certificate (valid to 11 Mar 2027). Checked through Cloudflare: home and core pages 200, canonical https://wugweb.com/, www and http 301 to https://wugweb.com with the path kept.
+- Impact (55), Reviews (56) and Subscription (57) unpublished on live (drafts), 404 there; still published on test. The footer hides links to unpublished pages (`inc/footer-links.php`, dac728d), so live shows FAQs, Industries, Sitemap and Legal only. The live footer menu (navigation 80) also lost those three links (backup `~/wugweb-test-backups/live-footer-menu-80-before-20261211.html`).
+- Fixed: live /contact/ redirected to test.wugweb.com/contact-us/ (Rank Math redirection copied from test). 952 test addresses replaced in live redirect and link tables; form submissions and 404 logs left as history.
+- Test is noindex again (caf38d2): X-Robots-Tag and robots meta noindex, nofollow on test only.
+- Cloudflare cache rule "Cache HTML for logged-out visitors on wugweb.com": GET on wugweb.com, skips paths with /wp-, ?preview and the logged-in, password and comment cookies; edge TTL 1 hour (ignores origin cache-control). Checked: second visit HIT, wp-login and logged-in DYNAMIC. Content edits can take up to an hour to show; purge in Cloudflare > Caching > Configuration to see them at once.
+- Plugins on live: LiteSpeed Cache 7.9.4 to 7.9.5 (the only update). Backups `live-db-before-plugin-update-20261211.sql.gz`, `live-litespeed-cache-7.9.4.tgz`.
+- GTM: OpenAI pixel debug false, published as version 3.
+- Search Console: https://wugweb.com/sitemap_index.xml submitted to sc-domain:wugweb.com. Old sitemaps (www, test, demo) still listed there; remove when wanted.
+- Bing: wugweb.com verified by meta tag (Rank Math bing_verify on live); sitemap_index.xml submitted.
+- Contact form: test enquiry (entry 6, form 3) saved with the visitor's real IP and arrived at hello@wugweb.com.
+- Open, owner: reconnect Site Kit on live (Google sign-in; settings already point at GA4 G-W5WJ1PMTKD and sc-domain:wugweb.com, so the GA4 address filter is right once connected); cancel the Framer site and plan; InsightWeb site address to repoint to wugweb.com.
+
+## 11 Dec 2026: wugweb.com copy built (DNS since switched, see above)
 
 - Owner, 11 Dec: production is a duplicate of test, and the canonical host is the bare domain **wugweb.com** (not www). test.wugweb.com stays as staging.
 - Test now presents https://wugweb.com everywhere (theme origin c13dd89; 441 stored www addresses replaced in the test database).
