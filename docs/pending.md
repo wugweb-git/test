@@ -20,7 +20,8 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 - Search Console: https://wugweb.com/sitemap_index.xml submitted to sc-domain:wugweb.com. Old sitemaps (www, test, demo) still listed there; remove when wanted.
 - Bing: wugweb.com verified by meta tag (Rank Math bing_verify on live); sitemap_index.xml submitted.
 - Contact form: test enquiry (entry 6, form 3) saved with the visitor's real IP and arrived at hello@wugweb.com.
-- Open, owner: reconnect Site Kit on live (Google sign-in; settings already point at GA4 G-W5WJ1PMTKD and sc-domain:wugweb.com, so the GA4 address filter is right once connected); cancel the Framer site and plan; InsightWeb site address to repoint to wugweb.com.
+- Open, owner: reconnect Site Kit on live (Google sign-in; settings already point at GA4 G-W5WJ1PMTKD and sc-domain:wugweb.com, so the GA4 address filter is right once connected); cancel the Framer site and plan.
+- InsightWeb on live reads wugweb.com everywhere: site address https://wugweb.com/, its domain setting `insightweb_drv_domain` wugweb.com, Search Console property sc-domain:wugweb.com (from Site Kit); 452 stored link rows moved from test addresses. Bing works again (314 rows, was NotAuthorized since about 1 Dec). Search Console and GA4 data come through Site Kit, so they return once the owner reconnects Site Kit. Test keeps its own InsightWeb on test.wugweb.com.
 
 ## 11 Dec 2026: wugweb.com copy built (DNS since switched, see above)
 
