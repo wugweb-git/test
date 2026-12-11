@@ -180,7 +180,7 @@
 .article-summary li a{text-decoration:underline}
 .table-scroll{overflow-x:auto;margin:var(--gap-6) 0;-webkit-overflow-scrolling:touch} .article-faq{ /* tables: assets/css/content-blocks.css */ margin-top:var(--gap-10)}
 .article-faq>h2{margin-top:0!important}
-.faq-item{border-bottom:var(--stroke-thin) solid var(--color-border-subtle)}
+
 .faq-item summary{cursor:pointer;list-style:none;padding:var(--gap-4) 0;font-size:var(--type-body-lg);font-weight:500;color:var(--fg);display:flex;justify-content:space-between;gap:var(--gap-4)}
 .faq-item summary::-webkit-details-marker{display:none}
 .faq-item summary::after{content:"+";color:var(--fg-muted);flex-shrink:0}

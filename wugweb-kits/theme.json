@@ -1001,10 +1001,7 @@
     "blocks": {
       "core/details": {
         "border": {
-          "radius": "var(--wp--custom--radius--lg)",
-          "color": "var(--color-border-subtle)",
-          "width": "1px",
-          "style": "solid"
+          "radius": "var(--wp--custom--radius--lg)"
         },
         "spacing": {
           "padding": "var(--grid-gap,16px)",
@@ -2070,10 +2067,7 @@
           "background": "var(--wp--preset--color--ash)"
         },
         "border": {
-          "radius": "var(--wp--custom--radius--lg)",
-          "color": "var(--color-border-subtle)",
-          "width": "1px",
-          "style": "solid"
+          "radius": "var(--wp--custom--radius--lg)"
         },
         "spacing": {
           "padding": "var(--grid-gap,16px)"
