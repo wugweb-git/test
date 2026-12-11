@@ -4,6 +4,8 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode border widths o
 
 ## Stroke Width Scale
 
+> **Owner decision, 11 Dec 2026:** no outlines or strokes. `--stroke-card`, `--stroke-button`, `--stroke-divider` and `--stroke-hero` are 0; hover uses shadow, not a border. `--stroke-input` and `--stroke-focus` stay for form fields and focus rings.
+
 | Token | Value |
 |---|---|
 | `--stroke-hairline` | `0.5px` |
@@ -17,12 +19,12 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode border widths o
 
 | Token | Value |
 |---|---|
-| `--stroke-card` | `var(--stroke-thin)` |
-| `--stroke-button` | `var(--stroke-thin)` |
+| `--stroke-card` | `0` (no strokes, owner 11 Dec 2026) |
+| `--stroke-button` | `0` (no strokes, owner 11 Dec 2026) |
 | `--stroke-input` | `var(--stroke-thin)` |
 | `--stroke-focus` | `var(--stroke-regular)` |
-| `--stroke-divider` | `var(--stroke-thin)` |
-| `--stroke-hero` | `var(--stroke-thin)` |
+| `--stroke-divider` | `0` (no strokes, owner 11 Dec 2026) |
+| `--stroke-hero` | `0` (no strokes, owner 11 Dec 2026) |
 
 ## Border Colors
 

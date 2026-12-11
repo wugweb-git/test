@@ -15,7 +15,7 @@ Source of truth: `src/styles/global.css` `:root`. Never hardcode border radius.
 | `--r-4` | `16px` | `--radius-lg` |
 | `--r-5` | `20px` | `--radius-xl` |
 | `--r-6` | `24px` | `--radius-2xl` |
-| `--r-8` | `32px` | `--radius-3xl` |
+| `--r-8` | `24px` (capped at 24px, owner 10 Dec 2026) | `--radius-3xl` |
 | `--r-full` | `9999px` | `--radius-full` |
 
 ## Legacy Radius Aliases
