@@ -103,12 +103,12 @@ function wugweb_bc_style_from_class($class) {
     return preg_match('/is-style-(row|featured|landscape-right|landscape)\b/', (string) $class, $m) ? $m[1] : 'standard';
 }
 
-/* Card meta (owner, 11 Dec 2026): the date on every blog card reads dd, mmm, yy (03, Oct, 25),
+/* Card meta (owner, 11 Dec 2026): the date on every blog card reads dd mmm, yy (03 Oct, 25),
    in title case like the read time, so the row stays on one line at every width.
    Set here so cards saved in the database get it too. */
 add_filter('render_block_data', function ($block) {
     if (($block['blockName'] ?? '') === 'core/post-date' && preg_match('/(^|\s)bc-date(\s|$)/', $block['attrs']['className'] ?? '')) {
-        $block['attrs']['format'] = 'd, M, y';
+        $block['attrs']['format'] = 'd M, y';
     }
     return $block;
 });
