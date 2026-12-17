@@ -4,6 +4,7 @@ Standing decisions and rules moved out of `pending.md` on 18 Dec 2026 (owner: pe
 
 ## Owner rulings in force
 
+- 18 Dec: the 18 platforms with no icon stay without one (no source found or no website on record).
 - 18 Dec: the Industries page final panel (`.final-inner`) stays yellow, as it is.
 - 18 Dec: work done on test counts as done on production too; pending.md keeps no list of work to copy to wugweb.com.
 - 18 Dec: unused saved patterns (534, 654, 655, 663, 3012, 3013, about 85 drafts) and the 47 `patterns/saved/` files with no database copy stay on test as they are (no publish, no retire).

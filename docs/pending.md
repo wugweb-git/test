@@ -52,7 +52,6 @@ Clean-up and repos
 - 22 files exist only on the test theme folder (macOS `._` files, `.bak` copies, `admin-columns.php`, `admin-icons.php`); the stray `parts/._header.html` shows in the editor as a template part. Delete after a backup on the owner's yes (status not confirmed).
 - Public repo: the hosting account user name is in backup paths on 10 lines in 8 files (`docs/cohorts/` logs and their `docs/martech/inbox/` copies), and two Meta account IDs are in `docs/martech/recommendations-2026-12-11.md` (lines 40, 46). Also in git history. Remove or keep: owner.
 - Theme auto-deploy is off: the deploy workflow skips itself because the repository secrets (SSH key, host, port, user, theme path) are not set, so a push does not reach test; AGENTS.md says it does. Theme files reach test only when copied by hand. Add the secrets or correct AGENTS.md: owner.
-- Platform icons: 18 platforms have none. No source found for AmbitionBox, Instahyre, Skill India, Sur.ly, Tinhte, Tofler, UpCity and Wugweb Website (Brandfetch has none; no Wugweb logo in R2); no website on record for Agency Vista, Best Digital Agency, CrowdReviews, DesignerListings, Digital Uncovered, EasyLeadz, GoodTroopers, ReputedFirms, Vedanshu Srivastava Website and Website. The 21 category parents have no icon by design. Owner to supply files, or leave.
 
 ## Open: work (Claude can do on the owner's go)
 
@@ -68,7 +67,6 @@ Clean-up and repos
 - Blog 3, 4 and 5 templates (`single-research`, `single-blog-4`, `single-blog-5`) render like Blog 1 until the article block gets layouts (status not confirmed).
 - Spacing: 139 other uses of section spacing in 23 block stylesheets each need a value decision (status not confirmed).
 - svw/svh: owner prefers them for viewport sizes (11 Dec); converting the 29 `vw` and 8 `vh` size values is not done yet.
-- `wugweb_lead` reaching GA4 as generate_lead is not confirmed (status not confirmed).
 - LiteSpeed loads 21 separate script files and about 144 KB of inline CSS per page: combining them could speed pages but needs a careful check.
 - Repo copy on test is blocked by the root .htaccess rule; better long term: deploy the repo outside public_html.
 - RankWeb CSS pruner: comments inside media blocks or before a rule drop rules; root fix belongs in RankWeb (`rankweb/PENDING.md` item 2).
