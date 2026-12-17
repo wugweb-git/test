@@ -223,6 +223,7 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 3 users, user meta | Saved hidden-column settings for the post, page, case study and client lists removed (owner asked Screen Options to match the table columns) | `screen-options-hidden-test-20261218.tsv` |
 | 18 Dec | 75 term meta values | Empty term fields filled from Notion (year, country, order, notes, Notion links); none overwritten | `term-fill-notion-test-20261218.json` |
 | 18 Dec | 2 client terms | Gratify and NTUC U Care Fund given the Notion data of their twins Gratifi and NTUC (owner: same client), empty fields only | `client-twins-test-20261218.json` |
+| 18 Dec | 1 client term | ABCD (unused duplicate) merged into Aditya Birla Capital and removed (owner) | `client-abcd-merged-test-20261218.json` |
 
 48 writes in all, to 34 records: 19 pages, 14 saved patterns and 1 FAQ field. Plus 19 Rank Math SEO title writes to 18 pages' post meta (18 Dec; Reviews twice). Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
