@@ -44,14 +44,14 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 - ~~157 and 158 (design careers): the AI impact and skills material overlaps heavily.~~ Owner, 17 Dec: different posts, both kept.
 
 **Partial overlap (consider consolidating):** Owner, 17 Dec: all kept as they are.
-- 133, 195 and 130: "AI augments designers", with the same conclusion in 133 and 195.
-- 121, 125 and 126: the accessibility trio, with 126 and 121 both using curb-cut and situational-disability points.
-- 145 and 178: product thinking definitions.
-- 168, 187 and 212: tech stack and APIs for designers.
-- 119, 120 and 112: the same two-typefaces, 8px-spacing and type-scale advice.
-- 124, 200 and 146: design handoff. (124 restructured on test 17 Dec, see below.)
-- 122 and 172: generic branding.
-- 198, 202 and 203: they share template text. 198 and 203 share two verbatim sentences, and 198 and 202 share the persona paragraph.
+- ~~133, 195 and 130: "AI augments designers", with the same conclusion in 133 and 195.~~ Owner, 17 Dec: kept as is.
+- ~~121, 125 and 126: the accessibility trio, with 126 and 121 both using curb-cut and situational-disability points.~~ Owner, 17 Dec: kept as is.
+- ~~145 and 178: product thinking definitions.~~ Owner, 17 Dec: kept as is.
+- ~~168, 187 and 212: tech stack and APIs for designers.~~ Owner, 17 Dec: kept as is.
+- ~~119, 120 and 112: the same two-typefaces, 8px-spacing and type-scale advice.~~ Owner, 17 Dec: kept as is.
+- ~~124, 200 and 146: design handoff. (124 restructured on test 17 Dec, see below.)~~ Owner, 17 Dec: kept as is.
+- ~~122 and 172: generic branding.~~ Owner, 17 Dec: kept as is.
+- ~~198, 202 and 203: they share template text. 198 and 203 share two verbatim sentences, and 198 and 202 share the persona paragraph.~~ Owner, 17 Dec: kept as is.
 
 ~~**Text repeated inside the same post:** 124, 200 and 185 paste their whole body twice, once as a wall of text and once as bullets. 168 repeats its opening paragraph, 182 repeats a sentence, and 185's Refero blurb appears four times.~~ All removed on test 17 Dec (rewrites, section 3).
 
@@ -71,27 +71,27 @@ Still for the owner:
 - 191: short (467 words; was 631) once the unsourced 49%, 51% and 36% were cut. No source on test, UAT or wugweb.com. Owner to give the source to put them back.
 - ~~Changed heading anchors in 191 and 193; inbound links to old anchors not checked.~~ Fixed 17 Dec: the old anchors are back on the new headings (5 in 191, 11 in 193); no published page on test links to any of them. Three 193 anchors have no heading now (intro, Wii video, Project Soli) and land at the top of the post.
 
-**Rewrite or remove (15):**
-- 124, 200, 185: body pasted twice, empty headings and nonsense wording. ~~200 says "hangovers" for handovers~~ (fixed on test 17 Dec), and 124 has two empty sections. 124 done on test 17 Dec: the body pasted twice is now one copy; intro, five H2 sections (Functionality, Feasibility, Familiarity, Flexibility, Finesse) each with its own paragraphs, a "What I look for" H3 and its checklist, an "Example: links" H3, and "Closing thoughts". Wording kept, except: the title repeated at the start removed; the sentence about an unlinked coding essay removed; broken sentences mended ("This is a vast arena…", "I’m neither an accessibility…", "Design patterns are mostly constant…", "stick close to existing conventions").
-- 168: garbled, machine-reworded text with outdated tools.
-- 160: reads like a Smashing Magazine piece, with ~~leftover "(Large preview)" captions~~ and broken sentences. (17 Dec: the 4 "(Large preview)" links removed on test.)
-- 162: stats from 2014 to 2018, "Published initially on Goodvidio Blog", and unrelated paragraphs pasted in.
-- 143: looks copied from another glossary, with ~~a nonsense "Game up bonuses" heading~~. (17 Dec: empty heading removed on test.)
-- 159: ~~leftover promo line "Try Design System Manager"~~, a 2023 title, and ~~an empty "Languages:" field~~. (17 Dec: both removed on test; the 2023 title is unchanged.)
-- 186: mislabelled "Config 2023" updates. It contains a correction note that says most of the items shipped earlier.
-- 164: garbled grammar and 2015-era references.
-- 135: a database post with a collapsed table and ~~leftover hashtags~~. (17 Dec: hashtag line removed on test.)
-- 166: a personal Netlify rant that names support staff and admits lying and blaming a junior. It's a reputational risk for an agency blog.
-- 191: hype with no data. Its "Data Speaks" section has no numbers.
-- 182: lifted jokes, a repeated sentence and an unrelated NN/g quote.
-- 196: ASOB entry cut off mid-sentence, and ~~vendor blurbs reading "our absurd illustrations"~~. (17 Dec: now "these absurd illustrations" on test; the cut-off ASOB entry is unchanged.)
+**Rewrite or remove (15):** owner, 17 Dec: fix all.
+- ~~124, 200, 185: body pasted twice, empty headings and nonsense wording. 200 says "hangovers" for handovers (fixed on test 17 Dec), and 124 has two empty sections. 124 done on test 17 Dec: the body pasted twice is now one copy; intro, five H2 sections (Functionality, Feasibility, Familiarity, Flexibility, Finesse) each with its own paragraphs, a "What I look for" H3 and its checklist, an "Example: links" H3, and "Closing thoughts". Wording kept, except: the title repeated at the start removed; the sentence about an unlinked coding essay removed; broken sentences mended ("This is a vast arena…", "I’m neither an accessibility…", "Design patterns are mostly constant…", "stick close to existing conventions").~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~168: garbled, machine-reworded text with outdated tools.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~160: reads like a Smashing Magazine piece, with leftover "(Large preview)" captions and broken sentences. (17 Dec: the 4 "(Large preview)" links removed on test.)~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~162: stats from 2014 to 2018, "Published initially on Goodvidio Blog", and unrelated paragraphs pasted in.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~143: looks copied from another glossary, with a nonsense "Game up bonuses" heading. (17 Dec: empty heading removed on test.)~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~159: leftover promo line "Try Design System Manager", a 2023 title, and an empty "Languages:" field. (17 Dec: both removed on test; the 2023 title is unchanged.)~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~186: mislabelled "Config 2023" updates. It contains a correction note that says most of the items shipped earlier.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~164: garbled grammar and 2015-era references.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~135: a database post with a collapsed table and leftover hashtags. (17 Dec: hashtag line removed on test.)~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~166: a personal Netlify rant that names support staff and admits lying and blaming a junior. It's a reputational risk for an agency blog.~~ Owner, 17 Dec: his own post, keep it (Netlify named as written). Rewritten on test 17 Dec.
+- ~~191: hype with no data. Its "Data Speaks" section has no numbers.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~182: lifted jokes, a repeated sentence and an unrelated NN/g quote.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~196: ASOB entry cut off mid-sentence, and vendor blurbs reading "our absurd illustrations". (17 Dec: now "these absurd illustrations" on test; the cut-off ASOB entry is unchanged.)~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
 
-**Off-topic or stale, decide keep or cut (7):**
-- 188: a Gandhi and Epstein summary.
-- 189, 190, 194: marketing and AI-search pieces. 194 uses July 2025 stats, has no intro, and says "our research shows" with nothing behind it.
-- 193: stale Zero-UI stats and a missing video.
-- 197: "trends for 2023".
-- 208: Milkbasket review with stale figures and invented acronyms.
+**Off-topic or stale, decide keep or cut (7):** owner, 17 Dec: keep and fix all.
+- ~~188: a Gandhi and Epstein summary.~~ Owner, 17 Dec: his own post, keep it. Rewritten on test 17 Dec. Epstein attribution still open (above).
+- ~~189, 190, 194: marketing and AI-search pieces. 194 uses July 2025 stats, has no intro, and says "our research shows" with nothing behind it.~~ Owner, 17 Dec: fix it; 189 and 190 are different posts. All three rewritten on test 17 Dec.
+- ~~193: stale Zero-UI stats and a missing video.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~197: "trends for 2023".~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
+- ~~208: Milkbasket review with stale figures and invented acronyms.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
 
 ## Metadata gaps (from the earlier scan)
 
