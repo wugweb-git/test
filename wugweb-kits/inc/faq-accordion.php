@@ -11,6 +11,7 @@
  */
 defined('ABSPATH') || exit;
 
+/** Slots saved in the FAQ block (the synced pattern and the inserter variation). Not a limit: a page with more rows gets the extra items when it renders (no maximum, owner 18 Dec 2026). */
 const WUGWEB_FAQ_MAX = 12;
 
 /** The page's FAQ rows as array( array('q' => , 'a' => ), ... ): RankWeb FAQ rows on pages, the SCF FAQ field on posts and case studies. */
@@ -23,7 +24,7 @@ function wugweb_faq_rows($post_id) {
     if (!$rows && function_exists('wugweb_faq_field_items')) {
         foreach (wugweb_faq_field_items($post_id) as $r) { $rows[] = array('q' => $r[0], 'a' => $r[1]); }
     }
-    return $cache[$post_id] = array_slice($rows, 0, WUGWEB_FAQ_MAX);
+    return $cache[$post_id] = array_values($rows); // every row: no maximum (owner, 18 Dec 2026)
 }
 
 /** Row N of the current post, or null. */
@@ -97,7 +98,7 @@ function wugweb_faq_item_template($i) {
     ));
 }
 
-/* The FAQ variation in the inserter: Accordion, Lines style, h3 questions, one item per FAQ row (up to 12). */
+/* The FAQ variation in the inserter: Accordion, Lines style, h3 questions, 12 items to start; a page with more rows shows them all. */
 add_filter('get_block_type_variations', function ($variations, $block_type) {
     if ($block_type->name !== 'core/accordion') return $variations;
     $items = array();
@@ -117,19 +118,39 @@ add_filter('get_block_type_variations', function ($variations, $block_type) {
 }, 10, 2);
 
 /** Block markup of the FAQ variation, for the synced pattern and for moving pages off the old FAQ List. */
-function wugweb_faq_markup() {
-    $o = '<!-- wp:accordion {"headingLevel":3,"className":"wugweb-faq is-style-lines"} --><div role="group" class="wp-block-accordion wugweb-faq is-style-lines">';
-    for ($i = 0; $i < WUGWEB_FAQ_MAX; $i++) {
+/** Block markup of one FAQ item bound to row $i. */
+function wugweb_faq_item_markup($i) {
         $n = $i + 1;
         $hb = wp_json_encode(array('title' => "Question $n", 'level' => 3, 'metadata' => array('bindings' => array('title' => array('source' => 'wugweb/faq', 'args' => array('index' => $i, 'part' => 'q'))))));
         $pb = wp_json_encode(array('metadata' => array('bindings' => array('content' => array('source' => 'wugweb/faq', 'args' => array('index' => $i, 'part' => 'a'))))));
-        $o .= '<!-- wp:accordion-item --><div class="wp-block-accordion-item">'
+        return '<!-- wp:accordion-item --><div class="wp-block-accordion-item">'
             . '<!-- wp:accordion-heading ' . $hb . ' --><h3 class="wp-block-accordion-heading"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Question ' . $n . '</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3><!-- /wp:accordion-heading -->'
             . '<!-- wp:accordion-panel --><div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph ' . $pb . ' --><p>Answer ' . $n . '</p><!-- /wp:paragraph --></div><!-- /wp:accordion-panel -->'
             . '</div><!-- /wp:accordion-item -->';
-    }
+}
+
+function wugweb_faq_markup() {
+    $o = '<!-- wp:accordion {"headingLevel":3,"className":"wugweb-faq is-style-lines"} --><div role="group" class="wp-block-accordion wugweb-faq is-style-lines">';
+    for ($i = 0; $i < WUGWEB_FAQ_MAX; $i++) { $o .= wugweb_faq_item_markup($i); }
     return $o . '</div><!-- /wp:accordion -->';
 }
+
+/* No maximum (owner, 18 Dec 2026): a page with more FAQ rows than the block has slots gets the extra items when it renders. */
+add_filter('render_block_data', function ($parsed) {
+    if (!wugweb_is_faq_accordion($parsed)) return $parsed;
+    $have = count((array) ($parsed['innerBlocks'] ?? array()));
+    $need = count(wugweb_faq_rows(get_the_ID()));
+    if ($need <= $have || !is_array($parsed['innerContent'] ?? null)) return $parsed;
+    $close = array_pop($parsed['innerContent']);
+    for ($i = $have; $i < $need; $i++) {
+        $b = parse_blocks(wugweb_faq_item_markup($i));
+        if (empty($b[0]['blockName'])) break;
+        $parsed['innerBlocks'][] = $b[0];
+        $parsed['innerContent'][] = null;
+    }
+    $parsed['innerContent'][] = $close;
+    return $parsed;
+});
 
 /* The editor shows the page's own FAQ rows in the FAQ accordion (assets/js/wugweb-faq-binding.js), not the source's label. */
 add_action('enqueue_block_editor_assets', function () {

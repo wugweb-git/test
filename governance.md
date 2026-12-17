@@ -78,6 +78,7 @@ Hostinger's own must-use plugins (`hostinger-auto-updates`, `hostinger-preview-d
 - Service page minimums (17 Dec): at least 4 posts, 3 case studies, 12 clients and 12 sectors. When a page's own mapped clients or sectors fall short, the home page set fills the rest (client wall in wall order, showcase sectors in Order).
 - A number or quota from the owner is not permission to change the UI or theme code. Meet it with content first; change code or layout only when the owner says so (17 Dec: the shared blog went to 4 posts and the fill rule was added unasked, then undone).
 - Clip files are named after their service item (17 Dec). Old files stay in R2 until the owner says they can go.
+- FAQs have no maximum number of questions (18 Dec): the theme shows every approved RankWeb row and RankWeb's "Most questions shown" is 999. The minimum stays 3.
 - Case study titles stay in Title Case as written, for example "Crafting Digital Authority for an AI Loyalty Platform" (17 Dec); the sentence case rule does not apply to them.
 - Docs live in `docs/`; SEO and related docs (SEO, martech, tracking) live in `docs/martech/` (18 Dec).
 
@@ -192,8 +193,23 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 11 pages, 10 saved patterns | Pages point at saved hero patterns; patterns 642 to 647, 650, 652, 654, 655 rewritten and published | `hero-synced-before-test-20261218.json` |
 | 18 Dec | 10 pages, 3 saved patterns, 1 new saved pattern | Service, Impact and Subscription heroes (653, 648, 649); video band (new, 4102) | `hero-recycle2-before-test-20261218.json` |
 | 18 Dec | 1 page, 1 RankWeb FAQ field | Services hub FAQ | `page-19-faq-before-test-20261218.json` |
+| 18 Dec | 1 page (17), post meta | Home: Rank Math SEO title | `rankmath-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (18), post meta | About: Rank Math SEO title | `rankmath-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (53), post meta | Contact: Rank Math SEO title | `rankmath-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (51), post meta | Blog: Rank Math SEO title | `rankmath-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (56), post meta | Reviews (interim title): Rank Math SEO title | `rankmath-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (52), post meta | FAQ: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (57), post meta | Subscription: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (54), post meta | Industries: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (55), post meta | Impact: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (56), post meta | Reviews (v2 title): Rank Math SEO title | `seo-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (61), post meta | Terms of use: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (3), post meta | Privacy policy: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (59), post meta | Cookie policy: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (62), post meta | Refund policy: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (58), post meta | Sitemap: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
 
-48 writes in all, to 34 records: 19 pages, 14 saved patterns and 1 FAQ field. Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+48 writes in all, to 34 records: 19 pages, 14 saved patterns and 1 FAQ field. Plus 15 Rank Math SEO title writes to 14 pages' post meta (18 Dec; Reviews twice). Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above.
 
