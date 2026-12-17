@@ -1,11 +1,12 @@
 # test.wugweb.com: pending
 
-Updated 17 Dec 2026; done items removed (see git history and the Notion build record).
+Updated 18 Dec 2026; older done items removed (see git history and the Notion build record).
 
 ## Open: owner (decisions and things only the owner can do)
 
 Sites and accounts
 - Sign in the Cloudflare connector with cache purge (/mcp) before an agent can purge wugweb.com.
+- Cloudflare: purge Everything (or wait an hour) after the 18 Dec SEO title changes on test.
 - Search Console: old sitemaps (www, test, demo) still listed under sc-domain:wugweb.com; remove when wanted.
 - Google service account for InsightWeb (about 15 minutes: Google Cloud, add its email to Search Console and GA4, paste the key in InsightWeb Settings) (status not confirmed).
 - GA4, on a yes: mark `generate_lead` (contact form submit) as a key event, and add an internal traffic filter (Delhi includes the team's own visits) (status not confirmed).
@@ -49,12 +50,18 @@ SEO
 - Growth capabilities against the Notion Sub Service table: Notion lists SEO, Performance marketing and campaigns, Content strategy, Social media marketing, none of which the page shows; the page's Growth operations and AI-powered growth are not in Notion. Align one to the other.
 - Spam links: disavow file once the referring-domain list is exported.
 - Keyword data: OpenSEO and OpenRush out of credits, Ahrefs plan too small, SE Ranking needs sign-in through /mcp. Any one unlocks volumes, Search Console by query and a keyword gap.
+- SEO proposals, not applied (diffs in the 18 Dec session; `docs/martech/inbox/2026-12-18-corrections-check.md`): og:type `article` for case studies (`seo-engine.php` line 102); drop the Home FAQPage, whose 5 questions are not on the page (`seo-engine.php` line 212, owner decision of 6 Dec); `aria-label` instead of SVG `<title>` in the framework-loop diagrams (Strategy 9, Experience 8, Engineering 11, Growth 11, Operations 3).
+- Title suffix: governance says " | Wugweb" is added only when it fits in 60; in fact Rank Math always adds it when an item has no SEO title of its own, and stored SEO titles render as stored. Correct the rule or the behaviour.
+- Test sitemaps: test lists 5 posts and 0 case studies (Rank Math cache from 17 Dec evening; case study sitemap 404). Clear the Rank Math sitemap cache on test, or leave (`docs/martech/inbox/2026-12-18-sitemap-check.md`). Production matches its database: 107 posts, 19 case studies, 19 pages.
+- Notion one-pass update (martech chat). The 11 Dec martech files stay in the repo until it is done; they carry outdated claims (listed in the corrections check).
 
 Clean-up and repos
 - Clean-up on test: drop the 7 empty `wp_aw_*` tables; remove the SCF Design System field group and options page 2857 (Inactive, empty), or keep it off (status not confirmed).
 - `wugweb_site`: restore or commit the 145 deleted backups, including `backups/_unsorted-remaining.json` (status not confirmed).
 - Voice samples S-001 to S-007 (`wugweb_site/.claude/skills/wugweb-voice/`, uncommitted): for each, unedited, edited by others, or AI-assisted? And commit the four files to wugweb_site? (status not confirmed)
 - 22 files exist only on the test theme folder (macOS `._` files, `.bak` copies, `admin-columns.php`, `admin-icons.php`); the stray `parts/._header.html` shows in the editor as a template part. Delete after a backup on the owner's yes (status not confirmed).
+- Public repo: the hosting account user name is in backup paths on 10 lines in 8 files (`docs/cohorts/` logs and their `docs/martech/inbox/` copies), and two Meta account IDs are in `docs/martech/recommendations-2026-12-11.md` (lines 40, 46). Also in git history. Remove or keep: owner.
+- Untracked files: 7 in `docs/martech/inbox/` (29 Nov, 11 Dec, 17 Dec) and 5 at the repo root (GA4 and Search Console CSVs, SEO report). Commit, move or delete: owner.
 - Platform icons: 5 in R2 `assets/platforms/` with no icon field on the 112 platform terms (SCF term field, needs a yes) (status not confirmed).
 
 ## Open: work (Claude can do on the owner's go)
@@ -76,22 +83,27 @@ Clean-up and repos
 - Contact form (PWA): answers are not saved if the app is closed mid-form (no draft storage).
 - `wugweb_lead` reaching GA4 as generate_lead is not confirmed (status not confirmed).
 - LiteSpeed loads 21 separate script files and about 144 KB of inline CSS per page: combining them could speed pages but needs a careful check.
-- Done on test 17 Dec: post 141 page title and SEO title "Color" to "Colour" (slug unchanged; backup `post-141-title-test-20261217.json`). Its body still has 43 "color" (not changed).
-- Done on test 17 Dec: 156 internal links in 99 posts given the trailing slash (backup `links-trailing-slash-test-20261217.sql.gz`); HSTS header (max-age 1 year, no subdomains, no preload) in test's root .htaccess (backup `test-htaccess-before-hsts-20261217`). Other security headers not added.
-- Done on test 18 Dec: SEO titles from `docs/martech/inbox/2026-12-11-wugweb-page-seo.csv`. Rank Math title on Home (17) "UI/UX design agency in Noida, Delhi and India | Wugweb", About (18) "About: the team behind a digital experience agency | Wugweb", Contact (53) "Contact: start a project or book a strategy call | Wugweb", Blog (51) "Blog: UI/UX design and digital strategy insights | Wugweb", Reviews (56) "Client reviews on verified platforms | Wugweb"; /work title in `seo-head.php` (both filters) "Case studies: UI/UX, brand and product work | Wugweb". Backups `rankmath-titles-test-20261218.tsv`, `seo-head-test-20261218.php`. All 22 pages 200, rendered titles 60 or fewer. Skipped: Industries title (owner to confirm), descriptions and focus keywords (unchanged by instruction). Proposed, not applied: og:type article on case studies, removing Home FAQPage (schema-only questions), aria-label instead of SVG `<title>` in framework-loop.
-- Done 18 Dec: `docs/case-studies-export-test-2026-12-18.csv`, every case study on test (69: 19 published, 50 drafts including the 19 `-presync` copies) with status, title, slug, SEO title and description, excerpt, dates and terms. Read-only export; nothing on either site changed.
-- Done on test 18 Dec: SEO titles to v2 (`docs/martech/inbox/2026-12-18-wugweb-page-seo-v2.csv`) on 10 pages in Rank Math: FAQ, Subscription, Industries, Impact, Reviews, Terms of use, Privacy policy, Cookie policy, Refund policy, Sitemap (backup `seo-titles-test-20261218.tsv`). 18 of 22 pages now render v2. Not applied: the 4 service titles (Services, Strategy, Brand, Growth); editing `service-data.json` would make its sync also overwrite Experience title, description and focus and the Services description, which differ from the database. Site cache purged; Cloudflare not purged (no access here), checked with a cache-buster. Sitemap check (read only): `docs/martech/inbox/2026-12-18-sitemap-check.md`.
-- Done on test 18 Dec: the 4 service SEO titles to v2 (Services, Strategy, Brand, Growth) through `service-data.json` and `wp wugweb seo-sync`. In the same file, Experience title, description and focus and the Services description were set to their database values so the sync changed nothing else (checked before and after: only the 4 titles changed). Backup `seo-service-titles-test-20261218` (JSON file, the 7 pages' values, the sync hash). `service-data.json` committed by owner exception (governance). Site cache purged; Cloudflare left to the owner. Rank Math sitemap cache not cleared (owner to decide).
 - Repo copy on test is blocked by the root .htaccess rule; better long term: deploy the repo outside public_html.
 - RankWeb CSS pruner: comments inside media blocks or before a rule drop rules; root fix belongs in RankWeb (`rankweb/PENDING.md` item 2).
 - Data still to fetch for the collective SEO pass: OpenSEO exports (competitors, prompts, local, audit), Semrush reports (Domain Overview, backlinks, AI visibility), Google suggestions and Trends for the shared phrases.
 - InsightWeb keyword data: conflicts on product designer, design systems and product strategy; 129 rising terms unreviewed (status not confirmed).
 - Weekly SEO check and monthly AI citation check, once OpenSEO has credits (Wugweb cited in 0 of 15 prompts, 19 Nov).
 - Mobile speed check, once the PageSpeed quota is back.
+- The 4 service pages (Services, Strategy, Brand, Growth) lost their stored Rank Math score in the 18 Dec sync; check they are scored again after RankWeb's daily run.
 - Notion, optional: link Capability Area to Table 20 Service Sub-Group.
+
+## Done (17 and 18 Dec)
+
+- Done on test 17 Dec: post 141 page title and SEO title "Color" to "Colour" (slug unchanged; backup `post-141-title-test-20261217.json`). Its body still has 43 "color" (not changed).
+- Done on test 17 Dec: 156 internal links in 99 posts given the trailing slash (backup `links-trailing-slash-test-20261217.sql.gz`); HSTS header (max-age 1 year, no subdomains, no preload) in test's root .htaccess (backup `test-htaccess-before-hsts-20261217`). Other security headers not added.
+- Done on test 18 Dec: SEO titles from `docs/martech/inbox/2026-12-11-wugweb-page-seo.csv`. Rank Math title on Home (17) "UI/UX design agency in Noida, Delhi and India | Wugweb", About (18) "About: the team behind a digital experience agency | Wugweb", Contact (53) "Contact: start a project or book a strategy call | Wugweb", Blog (51) "Blog: UI/UX design and digital strategy insights | Wugweb", Reviews (56) "Client reviews on verified platforms | Wugweb"; /work title in `seo-head.php` (both filters) "Case studies: UI/UX, brand and product work | Wugweb". Backups `rankmath-titles-test-20261218.tsv`, `seo-head-test-20261218.php`. All 22 pages 200, rendered titles 60 or fewer. Skipped: Industries title (owner to confirm), descriptions and focus keywords (unchanged by instruction). Proposed, not applied: og:type article on case studies, removing Home FAQPage (schema-only questions), aria-label instead of SVG `<title>` in framework-loop.
+- Done 18 Dec: `docs/case-studies-export-test-2026-12-18.csv`, every case study on test (69: 19 published, 50 drafts including the 19 `-presync` copies) with status, title, slug, SEO title and description, excerpt, dates and terms. Read-only export; nothing on either site changed.
+- Done on test 18 Dec: SEO titles to v2 (`docs/martech/inbox/2026-12-18-wugweb-page-seo-v2.csv`) on 10 pages in Rank Math: FAQ, Subscription, Industries, Impact, Reviews, Terms of use, Privacy policy, Cookie policy, Refund policy, Sitemap (backup `seo-titles-test-20261218.tsv`). 18 of 22 pages now render v2. Not applied: the 4 service titles (Services, Strategy, Brand, Growth); editing `service-data.json` would make its sync also overwrite Experience title, description and focus and the Services description, which differ from the database. Site cache purged; Cloudflare not purged (no access here), checked with a cache-buster. Sitemap check (read only): `docs/martech/inbox/2026-12-18-sitemap-check.md`.
+- Done on test 18 Dec: the 4 service SEO titles to v2 (Services, Strategy, Brand, Growth) through `service-data.json` and `wp wugweb seo-sync`. In the same file, Experience title, description and focus and the Services description were set to their database values so the sync changed nothing else (checked before and after: only the 4 titles changed). Backup `seo-service-titles-test-20261218` (JSON file, the 7 pages' values, the sync hash). `service-data.json` committed by owner exception (governance). Site cache purged; Cloudflare left to the owner. Rank Math sitemap cache not cleared (owner to decide).
 
 ## Waiting to copy to wugweb.com (owner's go)
 
+- SEO titles (18 Dec): 22 pages at v2 on test (Rank Math titles on 15 pages, the /work title in `seo-head.php`, 4 service titles in `service-data.json`). Production still has the old titles (home says "for Noida").
 - Blog work done on test: rewrites, small fixes, excerpts, 211 merged into 209, 124 restructured, 159 back to its 2023 address, 186 retitled, 191 figures back, tags and disciplines, dash fixes in posts 3375, 197, 122, 153, 127, 113, 196, 166.
 - Philips post 3375 cover (attachment 3000).
 - Theme fix 6e1d285 (case study hero leaves out an empty Client and a Partner stored as a dash).
