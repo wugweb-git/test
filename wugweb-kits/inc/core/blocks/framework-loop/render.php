@@ -131,8 +131,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
 
     <div class="pm-scroll">
      <div class="pm-figure" data-pm-sensitivity="<?php echo esc_attr($f($sensitivity)); ?>" data-pm-return="<?php echo esc_attr($f($return_speed)); ?>" data-pm-oscillation="<?php echo esc_attr($f($oscillation)); ?>" style="--pm-line-w:<?php echo esc_attr($f($line_w)); ?>">
-      <svg viewBox="0 0 <?php echo (int) $W; ?> <?php echo (int) $H; ?>" class="pm-svg" role="group" aria-labelledby="<?php echo esc_attr($uid); ?>-t">
-        <title id="<?php echo esc_attr($uid); ?>-t"><?php echo esc_html($summary); ?></title>
+      <svg viewBox="0 0 <?php echo (int) $W; ?> <?php echo (int) $H; ?>" class="pm-svg" role="group" aria-label="<?php echo esc_attr($summary); ?>">
         <g aria-hidden="true">
           <?php foreach ($hubs as $h) : ?>
             <circle cx="<?php echo $f($h['x']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- numeric SVG geometry (number_format / integer constants) ?>" cy="<?php echo $f($h['y']); ?>" r="<?php echo $ORBIT[0]; ?>" class="pm-ring" data-pm-phase="<?php echo (int) $h['i']; ?>" />
@@ -160,7 +159,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
         <g aria-hidden="true">
 
           <?php foreach ($sats as $s) : ?>
-            <circle cx="<?php echo $f($s['x']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- numeric SVG geometry (number_format / integer constants) ?>" cy="<?php echo $f($s['y']); ?>" r="<?php echo $s['labelled'] ? '3.5' : '2.5'; ?>" class="pm-dot<?php echo $s['labelled'] ? '' : ' is-quiet'; ?>"<?php if ($s['labelled']) : ?> data-pm-dot data-pm-order="<?php echo (int) $s['order']; ?>"<?php else : ?> data-pm-order="-1"<?php endif; ?> data-pm-phase="<?php echo (int) $s['phaseIndex']; ?>"><?php if (!$s['labelled']) : ?><title><?php echo esc_html($s['label']); ?></title><?php endif; ?></circle>
+            <circle cx="<?php echo $f($s['x']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- numeric SVG geometry (number_format / integer constants) ?>" cy="<?php echo $f($s['y']); ?>" r="<?php echo $s['labelled'] ? '3.5' : '2.5'; ?>" class="pm-dot<?php echo $s['labelled'] ? '' : ' is-quiet'; ?>"<?php if ($s['labelled']) : ?> data-pm-dot data-pm-order="<?php echo (int) $s['order']; ?>"<?php else : ?> data-pm-order="-1"<?php endif; ?> data-pm-phase="<?php echo (int) $s['phaseIndex']; ?>"></circle>
           <?php endforeach; ?>
 
           <?php if ($has_loop) : ?>
