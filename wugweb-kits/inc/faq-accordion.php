@@ -130,3 +130,12 @@ function wugweb_faq_markup() {
     }
     return $o . '</div><!-- /wp:accordion -->';
 }
+
+/* The editor shows the page's own FAQ rows in the FAQ accordion (assets/js/wugweb-faq-binding.js), not the source's label. */
+add_action('enqueue_block_editor_assets', function () {
+    $id = isset($_GET['post']) ? (int) $_GET['post'] : 0; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read only
+    $rows = $id ? wugweb_faq_rows($id) : array();
+    $f = 'assets/js/wugweb-faq-binding.js';
+    wp_enqueue_script('wugweb-faq-binding', get_theme_file_uri($f), array('wp-blocks'), (string) filemtime(get_theme_file_path($f)), true);
+    wp_add_inline_script('wugweb-faq-binding', 'window.wugwebFaqRows = ' . wp_json_encode(array_values(array_map(function ($r) { return array('q' => (string) $r['q'], 'a' => (string) $r['a']); }, $rows))) . ';', 'before');
+});

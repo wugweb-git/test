@@ -179,7 +179,7 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | RankWeb (its own FAQ accordion off; import prefixes) | 2 filters | `inc/seo-engine.php` |
 | Core block output (`render_block` and per block: video, group, accordion, featured image, excerpt, time to read, HTML, template part) | 29 filters | `inc/core-heroes.php`, `inc/faq-accordion.php` and others |
 | Core block settings and bindable attributes | 6 filters | `block_bindings_supported_attributes` (accordion title, video file and poster), `register_block_type_args` |
-| Block binding sources (text a block reads from a field) | 5 | `wugweb/hero`, `wugweb/faq`, `wugweb/post-meta`, `wugweb/record-field`, `wugweb/term-field` |
+| Block binding sources (text a block reads from a field; `wugweb/faq` also shows its rows in the editor, `assets/js/wugweb-faq-binding.js`) | 5 | `wugweb/hero`, `wugweb/faq`, `wugweb/post-meta`, `wugweb/record-field`, `wugweb/term-field` |
 | Block styles | 22 | registered by the theme |
 | Robots, sitemaps, canonical redirect | 5 filters | `wp_robots`, `wp_sitemaps_*`, `redirect_canonical` |
 
