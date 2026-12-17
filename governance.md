@@ -111,7 +111,7 @@ All four follow the copy rules below. Two pages never target the same phrase; th
 | Term archive title | The term's own Rank Math title is used only when it is 60 or fewer | `docs/seo-audit-2026-12-07.md` |
 | Text line length | 35 to 60 characters (typography) | `docs/kits_design_system/tokens/sizing.md` |
 | Tracking label | 80 characters or fewer | `docs/tracking-events.md` |
-| Page title (the post or case study title shown as the h1) | 100 characters or fewer, the same rule for posts and case studies (owner, 17 Dec). Google sets no length for titles or headings | Owner |
+| Page title (the post or case study title shown as the h1) | 60 to 100 characters, the same rule for posts and case studies (owner, 17 Dec). Google sets no length for titles or headings | Owner |
 | Excerpt, alt text, other headings, share (OG) title | Not set by the owner yet. Do not invent one | |
 
 ## Accessibility (owner, 17 Dec 2026)
