@@ -20,14 +20,14 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 **Complete (54):** 113, 117, 119, 120, 121, 125, 126, 129, 130, 131, 132, 133, 134, 136, 137, 138, 139, 142, 144, 145, 146, 147, 148, 150, 151, 152, 154, 155, 156, 157, 158, 165, 167, 170, 171, 173, 175 to 181, 183, 184, 187, 204 to 207, 209, 212 to 214
 
 **Pending, minor (27):**
-- 110: the title has literal `A\*\*hole` backslashes.
-- 123: the excerpt shows a literal `\$0`.
+- ~~110: the title has literal `A\*\*hole` backslashes.~~ Fixed on test (checked 17 Dec).
+- ~~123: the excerpt shows a literal `\$0`.~~ Fixed on test (checked 17 Dec).
 - 111, 112, 116, 119: a leaked excerpt sentence is pasted into the body.
-- 116: a shortcut key is missing ("Cmd + " with nothing after it).
-- 118: it has 15 items for a "10" title, an empty heading and no intro.
-- 127: it says XD is in maintenance mode, then predicts XD will thrive. It also has a dangling "And to address the burning question".
-- 140: it has no outcome, and an image caption reads "SHÖRÜÜMMĖ (unverified)".
-- 192: the intro says "an agency like can help", with the name missing.
+- ~~116: a shortcut key is missing ("Cmd + " with nothing after it).~~ Fixed on test (checked 17 Dec).
+- 118: it has 15 items for a "10" title, ~~an empty heading~~ and no intro. (17 Dec: no empty heading left; item count and intro not checked.)
+- 127: it says XD is in maintenance mode, then predicts XD will thrive. ~~It also has a dangling "And to address the burning question".~~ (17 Dec: the dangling line is gone; the XD point not checked.)
+- 140: it has no outcome, ~~and an image caption reads "SHÖRÜÜMMĖ (unverified)"~~. (17 Dec: caption gone; outcome not checked.)
+- ~~192: the intro says "an agency like can help", with the name missing.~~ Fixed on test (checked 17 Dec).
 - 128, 141, 149, 153, 163, 169, 172, 195, 201, 210, 211: these are generic filler. 210 is also wrong that HTML sitemaps tell search engines about a new site.
 - 122: generic.
 - 161: looks lifted, with a "Pendo" caption.
@@ -83,10 +83,10 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 - **Average completion:** 94%. 33 posts are at 100%.
 - **Body and title:** none are missing.
 - **Taxonomies:** 34 posts have none of the 9 custom ones (client, industry and so on).
-- **Tags:** 11 posts have none.
-- **Excerpts:** 9 are under 40 characters.
-- **SEO titles:** 38 lack the "Wugweb" suffix.
-- **Schema:** 2 posts (159, 163) have no BlogPosting schema.
+- **Tags:** 11 posts have none. (17 Dec: 3.)
+- **Excerpts:** 9 are under 40 characters. (17 Dec: 5.)
+- **SEO titles:** 38 lack the "Wugweb" suffix. (17 Dec: 41 of 107 published posts.)
+- ~~**Schema:** 2 posts (159, 163) have no BlogPosting schema.~~ Both show BlogPosting on test (checked 17 Dec).
 - **Indexing:** all 103 are `noindex`, which is expected on a test site.
 
 ## Metadata scores per post (29 November scan)
