@@ -52,7 +52,7 @@ SEO
 - Keyword data: OpenSEO and OpenRush out of credits, Ahrefs plan too small, SE Ranking needs sign-in through /mcp. Any one unlocks volumes, Search Console by query and a keyword gap.
 - og:type `article` for case studies (`seo-engine.php` line 102): apply or leave (proposal, 18 Dec). Home FAQPage: keep as it is, the 5 questions stay in the schema and hidden on the page (owner, 18 Dec: "dont touch it keep it hidden").
 - Title suffix: governance says " | Wugweb" is added only when it fits in 60; in fact Rank Math always adds it when an item has no SEO title of its own, and stored SEO titles render as stored. Correct the rule or the behaviour.
-- Test sitemaps: test lists 5 posts and 0 case studies (Rank Math cache from 17 Dec evening; case study sitemap 404). Clear the Rank Math sitemap cache on test, or leave (`docs/martech/inbox/2026-12-18-sitemap-check.md`). Production matches its database: 107 posts, 19 case studies, 19 pages.
+- Test sitemaps (owner said yes 18 Dec; cache cleared on test, backup `rankmath-sitemap-cache-test-20261218.tgz`): the rebuild gave the same 5 posts and no case study sitemap, so the cache was not the cause. Cause: Rank Math skips items whose stored canonical differs from their address; on test 101 posts and all 19 case studies carry production canonicals copied with the content. Not changed; owner to decide whether test should be fixed (`docs/martech/inbox/2026-12-18-sitemap-check.md`).
 - Notion one-pass update (martech chat). The 11 Dec martech files stay in the repo until it is done; they carry outdated claims (listed in the corrections check).
 
 Clean-up and repos

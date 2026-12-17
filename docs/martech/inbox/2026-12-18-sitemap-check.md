@@ -46,3 +46,21 @@ Finding out would mean running Rank Math's sitemap build, which writes new cache
 Not tried (it needs a write and the owner's go): clear Rank Math's sitemap cache on test, then fetch the three sitemaps again. If the counts come back as 106, 19 and 22, the cause was a stale cache built during the 17 Dec work. If they do not, the cause is in the build itself.
 
 Impact: low. Test is noindex, and its robots.txt and sitemap index point to production's sitemaps, not test's.
+
+## Follow-up, 18 Dec (owner said yes to clearing test's sitemap cache)
+
+Done on test only. Rank Math's sitemap cache was backed up (`rankmath-sitemap-cache-test-20261218.tgz` and the cache list option) and cleared. The sitemaps were rebuilt fresh (new cache files; Cloudflare reported the response as not cached) and came back the same: 5 posts, 22 pages, and the case study sitemap still returns 404.
+
+Cause found (read only on test): when Rank Math builds a sitemap it skips any item whose stored canonical URL is different from its own address. On test:
+
+| Type | Published | With a stored canonical | Canonical points at |
+|---|---|---|---|
+| Posts | 106 | 102 | production for 101, test for 1 |
+| Case studies | 19 | 19 | production |
+| Pages | 25 | 0 | none |
+
+The 5 posts listed are the 4 with no stored canonical and the 1 whose canonical points at test. The canonicals were copied from production with the content, so on production they match each item's address and nothing is skipped there; on test they do not match, so the items drop out. The cache was not the cause.
+
+Not changed: the 121 stored canonicals. Changing them (or adding a test-only rule) is a separate decision for the owner. Impact stays low: test is noindex, and its robots.txt and sitemap index point to production's sitemaps.
+
+Noticed: one test post (`future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023`) has a stored canonical on the test host.
