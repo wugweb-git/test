@@ -102,6 +102,17 @@ add_action( 'admin_init', function () {
 } );
 
 /*
+ * Client list: Date, Notes and Order on the logo wall start hidden (owner, 18 Dec).
+ * Each user can still show them in Screen Options.
+ */
+add_filter( 'default_hidden_columns', function ( $hidden, $screen ) {
+	if ( $screen && $screen->id === 'edit-client' ) {
+		$hidden = array_merge( (array) $hidden, array( 'wtc_wugweb_date', 'wtc_wugweb_notes', 'wtc_wugweb_wall_order' ) );
+	}
+	return $hidden;
+}, 10, 2 );
+
+/*
  * Full-width term lists (owner, 18 Dec): the table takes the whole screen, like the post lists,
  * and the native add form opens above it from an "Add" button beside the title. WordPress and
  * SCF have no setting for this layout, so it is set here: styling only, plus the button, which

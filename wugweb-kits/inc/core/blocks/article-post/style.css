@@ -94,8 +94,8 @@
   .related-head{ /* Related — own sections at the 1200 content width. */  display: flex; justify-content: space-between; align-items: center; gap:var(--gap-4); margin-bottom:var(--gap-6); }
   .related-head h2 { font-size:var(--t-h2); margin:0; color: var(--fg); }
   .related-grid { list-style: none; margin:0; padding:0; display: grid; gap:var(--grid-gap); grid-template-columns: 1fr; }
-  /* Posts: PostCard’s own contract, 1 (row cards) / 2 at md / 3 at lg. */
-  @media (min-width: 1200px) { .related-grid.is-posts { grid-template-columns: repeat(3, 1fr); } }
+  /* Posts: one on phones, three from 768px. */
+  @media (min-width: 768px) { .related-grid.is-posts { grid-template-columns: repeat(3, minmax(0, 1fr)); } } /* never two in a row (owner, 8 Dec) */
   .related-grid.is-posts > li { display: flex; min-width: 0; }
   .related-grid.is-posts > li > .post-card { flex: 1; }
   .related-card { text-decoration: none; display: flex; flex-direction: column; height: 100%; border-radius:var(--radius-lg); overflow: hidden; background: var(--color-surface-elevated); box-shadow: var(--shadow-sm); transition: box-shadow var(--duration-normal) ease, transform var(--duration-normal) ease; }

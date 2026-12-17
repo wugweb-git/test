@@ -5,11 +5,11 @@ Updated 18 Dec 2026. Pending items only: done items are in git history, the gove
 ## Open: owner (decisions and things only the owner can do)
 
 Sites and accounts
-- GA4 internal traffic (18 Dec, owner is the team): rule "Owner" added in the Google tag (owner's current IPv4 and IPv6 /64, not recorded here as the repo is public). The Internal Traffic data filter is still Testing; Google warns activating it cannot be undone. Owner to say activate. A changing home IP needs the rule updated.
-- DMARC: p=quarantine waits for clean reports (Cloudflare, 11 to 17 Dec: 2 pass, 8 fail; most from an unknown sender, 1 from Tech Futures Interactive). MTA-STS record has no policy page.
-- R2 dashed file names: 73 dashed originals and the 24 old clip and poster files from 17 Dec are no longer used on test (new names in use since 18 Dec). Remove them when production is updated from test (R2 is shared, so removing them earlier breaks images on the live site). Lists: `r2-dash-renames-test-20261218.tsv`, `r2-unused-dashed-originals-test-20261218.txt`.
+- GA4 internal traffic (checked 18 Dec in GA4): the "Owner" rule is in the Google tag; the Internal Traffic data filter is still Testing. Google warns activating it cannot be undone. Owner to say activate. A changing home IP needs the rule updated.
+- DMARC (checked 18 Dec): the record is still p=none; p=quarantine waits for clean reports (11 to 17 Dec: 2 pass, 8 fail; most from an unknown sender, 1 from Tech Futures Interactive). MTA-STS: the TXT record exists but mta-sts.wugweb.com does not answer, so there is no policy page.
+- R2 dashed file names (checked 18 Dec): both the dashed originals and the new hyphen names are still in R2, for example `assets/unsorted/ar – 1.png` and `ar-1.png`. 73 dashed originals and the 24 old clip and poster names from 17 Dec: remove or keep, owner (no media deleted without a yes). Lists: `r2-dash-renames-test-20261218.tsv`, `r2-unused-dashed-originals-test-20261218.txt`.
 - R2 unreferenced files: the owner views the remaining unsorted, personal, audit and old blog files on the R2 `_audit/` pages (`docs/r2-unreferenced-2026-12-07.txt`).
-- Test form entries on wugweb.com (not checked).
+- Form entries on wugweb.com (checked 18 Dec, read only): Fluent Forms holds 5 Contact enquiry entries (#4 to #8, from 10 days to 9 hours ago), all unread. Not opened, so they stay unread. Owner to read them and say which are tests.
 
 Case studies
 - Media for the 16 case studies with none (drafted 8 Dec: 443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469); Claude then fills Cover image URL, Thumbnail video URL and Thumbnail poster URL. To bring one back: `wp post update <ID> --post_status=publish` (old status in `~/wugweb-test-backups/cs-unpublish-20261208.txt`).
@@ -27,16 +27,12 @@ Pages and copy
 - Page titles outside the 50 to 60 rule (test, 18 Dec): privacy policy 23, services 49, strategy 47, brand 45, growth 49, FAQ 46, industries 28, impact 29, reviews 45, subscription 47, sitemap 16, cookie policy 22, terms 21, refund 39, contact error 44, thank you 34, offline 24; offline has no description. `/our-work/` and `/offline/` titles are typed in theme code (`inc/seo-head.php`, `pwa-endpoints.php`). Owner to decide on any fix. Posts and case studies not checked.
 - Term data nobody has entered (empty on test and in Notion): client Website and Date, most icons, platform details on the 23 unlinked platforms, every SEO title, description and focus keyword; project types have no data. Owner to supply, or leave empty. Notion client logos still use the old r2.dev address.
 - Term links left for the owner: the 49 tool and 20 platform `cat-*` group terms match rows in Notion's Categories database, not Tools or Platforms, so they are not linked. Near-miss names not linked: Airtel Xstream Play (Notion: Airtel Xstream), Hyatt Restaurants (Hyatt), LinkedIn Sales Navigator (LinkedIn), Stayweb PMS (Stayweb), Wugweb Kits (Kits by Wugweb), tag Data Visualisation (Data Visualization), atomic service Performance Optimisation (Performance Optimization). Japan, Taiwan and Switzerland and one industry are in Notion with no term on test, so Nipro, Koung Sheen and Philip Morris have no country and Philip Morris no industry. Sector persona is "TBD" in Notion.
-- 14 tools have no category: Appsheet, Bitbucket, C#, Cloudwatch, DigitalOcean, ES6, Heroku, Jitter, Keep, Redux, Serverless, SQL, UIPath, Wix (owner to place).
-- Client fields (proposal, 18 Dec, no answer yet): delete the empty Logo alt text field (alt lives in the Media Library); hide Date, Notes and Order on the logo wall by default; merge "Logo for the home logo wall" and "Logo" into one Media Library image.
+- Client logo fields: "Logo for the home logo wall" (28 clients, the grey wall files) and "Logo" (320, full colour) hold different files, so they were not merged; turning them into Media Library images would mean uploading, which the media rules forbid. Keep both, or say which one wins.
 - Brand FAQ, not on the page (from the old saved copy, backup `faq-list-copies-test-20261218.json`, page 21): topics RankWeb's 8 do not cover, to add later as RankWeb rows if wanted: price; who we partner with; brand consistency; unique branding needs; motion and sound. No answers written.
 - impact-page and subscription-page blocks are used only by the drafts `impact-old` and `subscription-old` and one pattern; the published Impact and Subscription pages do not use them: convert or retire.
 - Impact page (55) images: campaign banner, poster, social post; Animal Writes cover (the draft animal testing one); Nawabi Tails; Robin Hood Army.
 - Brand page: wugweb.com's last FAQ answer is cut off ("We spearhead brand activation,"); ours reads "We spearhead brand activation." until the owner gives the full line.
-- About reviews band: give real ratings if you want numbers there.
-- About partnership picture (media 3922) shows two people meeting, not the team: swap it for a real team photo if there is one.
-- Industries page final panel (`.final-inner`) stays yellow: is it a footer CTA panel?
-- Blog index and related-posts grids use the older one-column rule up to 1023px: bound them like the home teaser (two from 768px), or leave.
+- About partnership picture (media 3922) shows two people meeting, not the team. Owner said use "this image" on 18 Dec, but no image came with the message: send it, or name its R2 file.
 
 SEO
 - "wugweb": Home or About keeps it.

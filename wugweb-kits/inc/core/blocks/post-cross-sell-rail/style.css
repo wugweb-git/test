@@ -1,9 +1,8 @@
 .related-head{ display: flex; justify-content: space-between; align-items: center; gap:var(--gap-4); margin-bottom:var(--gap-6); }
 .related-head h2{ font-size:var(--t-h2); margin:0; color: var(--fg); }
 .related-grid{ list-style: none; margin:0; padding:0; display: grid; gap:var(--grid-gap); grid-template-columns: 1fr; }
-@media (min-width: 768px){.related-grid.is-posts{ grid-template-columns: repeat(2, 1fr); }}
-@media (min-width: 1200px){.related-grid.is-posts{ grid-template-columns: repeat(3, 1fr); }}
+/* Never two in a row (owner, 8 Dec 2026; applied here 18 Dec): one on phones, three from 768px, like the home teaser and blog index. */
+@media (min-width: 768px){.related-grid.is-posts{ grid-template-columns: repeat(3, minmax(0, 1fr)); }}
 .related-grid.is-posts > li{ display: flex; min-width: 0; }
 .related-grid.is-posts > li > .wugweb-bc{ flex: 1; }
 @media (min-width: 640px){.article-prevnext{ grid-template-columns: 1fr 1fr; }}
-@media (min-width: 1200px){.related-grid.is-posts{ grid-template-columns: repeat(3, 1fr); }}

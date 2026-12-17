@@ -230,6 +230,8 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 19 post meta rows, 6 term meta rows | `wugweb_cs_framer` (Framer layout data) and duplicate `wugweb_service_order` removed (owner) | `framer-data-service-order-test-20261218.json` |
 | 18 Dec | 2 client terms | Gratify and NTUC U Care Fund given the Notion data of their twins Gratifi and NTUC (owner: same client), empty fields only | `client-twins-test-20261218.json` |
 | 18 Dec | 1 client term | ABCD (unused duplicate) merged into Aditya Birla Capital and removed (owner) | `client-abcd-merged-test-20261218.json` |
+| 18 Dec | 14 tool terms | Parent category set for the 14 tools that had none (owner: place them; checked on Google) | `tool-parents-test-20261218.tsv` |
+| 18 Dec | 1 page (About, 18) | Clutch link reads "Rated 4.8 from 30 reviews" (Clutch profile, 18 Dec) | `about-reviews-clutch-test-20261218.html` |
 
 48 writes in all, to 34 records: 19 pages, 14 saved patterns and 1 FAQ field. Plus 19 Rank Math SEO title writes to 18 pages' post meta (18 Dec; Reviews twice). Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
