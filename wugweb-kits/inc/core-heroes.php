@@ -209,3 +209,9 @@ add_filter('render_block', function ($html, $block) {
     }
     return $html;
 }, 9, 2);
+
+/* Saved patterns may override a video's file and poster per page (the About and Services video band); core lists no video attributes. */
+add_filter('block_bindings_supported_attributes', function ($attrs, $name) {
+    if ($name === 'core/video') { foreach (array('src', 'poster') as $a) { if (!in_array($a, (array) $attrs, true)) { $attrs[] = $a; } } }
+    return $attrs;
+}, 10, 2);

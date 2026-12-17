@@ -143,7 +143,7 @@ One chain, top to bottom: **tokens, then theme.json, then Styles (Appearance > E
 
 ## Hardcoded blocks still in use (checked 17 Dec 2026)
 
-Rule: a section shows what its Content panel or its data says, never a hidden list (`section-query.php`). The blog post hero, the case study hero and the page hero are core blocks (17 Dec); they read the post's own fields through the "Wugweb hero" binding source (`inc/core-heroes.php`). These blocks still carry typed copy, lists or links in code. "Why" is the reason recorded in `wugweb-kits/docs/block-map.md`; where none is recorded it says so. None is changed without the owner's go.
+Rule: a section shows what its Content panel or its data says, never a hidden list (`section-query.php`). The blog post hero, the case study hero and every page hero are core blocks (17 and 18 Dec; the page hero block is no longer used in content or theme files); they read the post's own fields through the "Wugweb hero" binding source (`inc/core-heroes.php`). These blocks still carry typed copy, lists or links in code. "Why" is the reason recorded in `wugweb-kits/docs/block-map.md`; where none is recorded it says so. None is changed without the owner's go.
 
 | Block | Typed in code | Where used | Editable in the editor | Why still hardcoded |
 |---|---|---|---|---|
@@ -161,7 +161,6 @@ Rule: a section shows what its Content panel or its data says, never a hidden li
 | form-status | Success and error messages | Contact form | No | Not recorded |
 | marquee | Brand names (text source) | 2 saved patterns | No (logo source is data) | Not recorded |
 | work-index | Pillar filter chips | Work archive, 2 patterns | No | Not recorded |
-| page-hero | Split and service layouts | Saved patterns 648, 649, 653 and their 3 theme files, not on any published page | Title and text yes | Other heroes are core blocks and hidden patterns since 18 Dec |
 | industries-directory | Intro paragraph | Industries pattern | No | Not recorded |
 | cookie-consent | Banner copy (block defaults) | Printed by code, not placed | No in practice | Not recorded |
 | article-share-newsletter | Share links | Post template | n/a | Functional links, not copy |
