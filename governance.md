@@ -13,18 +13,18 @@ Both run the same theme (`wugweb-kits`) and the same plugins, on the same host a
 
 ## The working order (owner, 17 Dec 2026)
 
-1. **Fix on test first.** Make the change on test.wugweb.com and check it there.
-2. **Then update production.** Only after the owner says go, apply the same change to wugweb.com.
-3. **Keep them level.** When a change is made on production (urgent fix, owner request), apply it to test the same day, so test is never behind production.
+1. **Agents fix test only.** All changes are made and checked on test.wugweb.com. Agents do not change wugweb.com.
+2. **Production is updated separately**, when the owner decides, from what is finished on test.
+3. **Test is never behind production.** If production ever gets a change, it is applied to test the same day.
 
-Test may be ahead of production (work not yet released). It must never be behind.
+Test may be ahead of production (work not yet released).
 
 ## Before any change
 
 - **Back up first.** Database rows or tables before a database write, files before a file write. Backups go in the backup folder on the server, named `<what>-<site>-<yyyymmdd>`.
 - **Least destructive option.** Unpublish or draft rather than delete; trash rather than delete for good. Permanent deletion needs the owner's yes for that item.
 - **No media deletion.** The media hold (`wugweb-media-hold.php`) refuses every attachment delete until the owner decides.
-- **Production needs the owner's go.** Anything on wugweb.com that a visitor can see, or that changes data, waits for the owner.
+- **Hands off production.** Agents read wugweb.com to compare or check, never write to it.
 
 ## After any change
 
@@ -69,7 +69,7 @@ Hostinger's own must-use plugins (`hostinger-auto-updates`, `hostinger-preview-d
 
 ## Never
 
-- Change production without the owner's go, or leave test behind production.
+- Change production (agents work on test only), or leave test behind production.
 - Delete media, or delete anything for good without the owner's yes.
 - Put passwords, keys, tokens, server addresses or account IDs in this repo. It is public.
 - Enter passwords, accept terms or grant sign-ins on the owner's behalf.

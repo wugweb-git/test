@@ -4,8 +4,8 @@ This repo holds the Wugweb WordPress theme (`wugweb-kits/`), the must-use plugin
 
 **Read `governance.md` before changing anything.** It is binding. The short version:
 
-1. Fix on test first, check it there, then update production only on the owner's go.
-2. Test is never behind production. A change made on production is applied to test the same day.
+1. Fix test only. Agents do not change wugweb.com; production is updated separately, when the owner decides.
+2. Test is never behind production.
 3. Back up before every write. Least destructive option. Never delete media.
 4. Record every change in `docs/pending.md`, then commit and push.
 
@@ -27,7 +27,7 @@ This repo holds the Wugweb WordPress theme (`wugweb-kits/`), the must-use plugin
 
 ## Do not
 
-- Change production without the owner's go.
+- Change wugweb.com. Reading it to compare or check is fine.
 - Edit `assets/js/wugweb-motion.js` or re-add the skip link.
 - Touch the Animal Writes production site, or treat wugweb_site and Sanity as writable.
 - Enter passwords, accept terms or grant sign-ins for the owner.
