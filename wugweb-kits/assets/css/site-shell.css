@@ -821,7 +821,7 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 }
 
 
-.t-display, .type-display{ /* extra global classes from global.css */ font-family: var(--core-font-family-base); font-size:var(--fluid-display); line-height:var(--core-line-height-tight); letter-spacing:0;}:is(.t-display, .type-display, .has-display-font-size){font-weight:var(--font-weight-extrabold);}
+.t-display, .type-display{ /* extra global classes from global.css */ font-family: var(--core-font-family-base); font-size:var(--fluid-display); line-height:var(--core-line-height-tight); letter-spacing:0;}:is(.t-display, .type-display, .has-display-font-size):not(:is(h1,h2,h3,h4,h5,h6)){font-weight:var(--font-weight-extrabold);}
 .u-index{display: inline-flex; align-items: center; height: var(--chip-size); min-width: var(--chip-size); font-family: var(--font-body); font-size:var(--t-micro); letter-spacing:var(--tracking-label); color: var(--fg-muted);}
 
 .footer-links a, .footer-action-btn, .footer-email a{ /* 44px hit area for footer text controls: padding grown, margin pulled back, so layout and look are unchanged (axe target-size counts the element box). */  display: inline-block; padding:var(--wp--preset--spacing--g-4) var(--wp--preset--spacing--g-3); margin:-15px -10px; }
@@ -945,7 +945,7 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 .is-style-hero-service .service-tags li{margin:0;font-size:var(--fluid-label);line-height:var(--core-line-height-tight);padding:var(--gap-2) var(--gap-4);border:0;border-radius:var(--radius-sm);background:color-mix(in srgb,var(--neutral-0) 12%,transparent);backdrop-filter:var(--glass-light);transition:background var(--duration-normal) ease,border-color var(--duration-normal) ease}
 .is-style-hero-service .service-tags li:hover{background:color-mix(in srgb,var(--neutral-0) 20%,transparent);box-shadow:var(--shadow-sm)}
 .is-style-hero-service > .wp-block-buttons{margin-top:var(--gap-4)}
-.is-style-hero-service .wp-block-button__link{padding:var(--nav-link-pad-y,10px) var(--gap-3);border-radius:var(--radius-sm);background:var(--accent);color:var(--color-surface-page);font-size:var(--fluid-body-md);font-weight:var(--font-weight-medium);line-height:var(--core-line-height-normal);transition:background var(--duration-fast) var(--easing-out),transform var(--duration-instant) var(--easing-out)}
+.is-style-hero-service .wp-block-button__link{border-radius:var(--radius-sm);background:var(--accent);color:var(--color-surface-page);font-size:var(--fluid-body-md);transition:background var(--duration-fast) var(--easing-out),transform var(--duration-instant) var(--easing-out)}
 .is-style-hero-service .wp-block-button__link:hover{background:var(--neutral-2);color:var(--color-surface-page);transform:var(--hover-button-transform)}
 .is-style-hero-service .wp-block-button__link:active{transform:scale(.97)}
 @media (prefers-reduced-motion:reduce){.is-style-hero-service .service-tags li{transition:none}}

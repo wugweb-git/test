@@ -14,8 +14,6 @@
   text-align: center;
   font-size:var(--fluid-h2);
   letter-spacing:var(--wp--custom--tracking--tight);
-  font-weight:var(--font-weight-regular);
-  line-height:var(--core-line-height-tight);
   color: var(--fg);
 }
 .logos-heading span { display: block; color: var(--fg-muted); }

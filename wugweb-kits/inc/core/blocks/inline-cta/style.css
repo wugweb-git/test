@@ -4,7 +4,7 @@
 .wugweb-inline-cta .inline-cta-logo{height:40px;width:auto;max-width:180px;object-fit:contain;object-position:left}
 .wugweb-inline-cta .inline-cta-chip{display:inline-flex;align-items:center;min-height:32px;padding:0 var(--gap-4);border-radius:var(--radius-sm);background:color-mix(in srgb,currentColor 12%,transparent);font-size:var(--t-sm);font-weight:var(--font-weight-medium)}
 .wugweb-inline-cta :is(.inline-cta-title,.inline-cta-text){margin:0;max-width:56ch}
-.wugweb-inline-cta .inline-cta-title{color:inherit;font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);line-height:var(--wp--custom--line-height--tight)}
+.wugweb-inline-cta .inline-cta-title{color:inherit;font-size:var(--fluid-h5);}
 .wugweb-inline-cta .inline-cta-text{font-size:var(--fluid-body-md);line-height:var(--wp--custom--line-height--relaxed);color:var(--fg-muted)}
 .wugweb-inline-cta .inline-cta-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:var(--gap-2);padding:0 var(--gap-6);border-radius:var(--radius-sm);background:var(--accent);color:var(--neutral-9);font-weight:var(--font-weight-semibold);text-decoration:none;transition:filter var(--duration-fast) var(--easing-out,ease-out)}
 .wugweb-inline-cta .inline-cta-btn:hover{filter:brightness(1.08)}
@@ -23,4 +23,4 @@
 .wugweb-inline-cta .inline-cta-body{display:flex;flex-direction:column;align-items:flex-start;gap:var(--gap-3)}
 .wugweb-inline-cta .inline-cta-media{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-md)}
 @media (min-width:768px){.wugweb-inline-cta.has-media{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap-8)}}
-.wugweb-inline-cta-band .inline-cta-title{ /* As a page section (headingTag h2): the heading takes the section heading size, as the other About sections. */ font-size:var(--t-h2);line-height:var(--lh-h3)}
+.wugweb-inline-cta-band .inline-cta-title{ /* As a page section (headingTag h2): the heading takes the section heading size, as the other About sections. */ font-size:var(--t-h2);}

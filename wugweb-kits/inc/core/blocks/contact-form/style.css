@@ -188,7 +188,7 @@
 .hp-field input{border-radius:var(--radius-sm)} /* Same corners as the visible fields (8px), though it is never shown. */
 .sidebar-cards{display:flex;flex-direction:column;gap:var(--gap-6)}
 .glass-panel{background:var(--surface-elevated);box-shadow:var(--shadow-sm);border:0;border-radius:var(--radius-lg);padding:var(--gap-6)}
-.card-title{font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);text-transform:uppercase;letter-spacing:var(--wp--custom--tracking--label);margin:0 0 var(--gap-4);font-weight:var(--wp--custom--font-weight--regular)}
+.card-title{font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);text-transform:uppercase;letter-spacing:var(--wp--custom--tracking--label);margin:0 0 var(--gap-4);}
 .info-list,.info-addresses{display:flex;flex-direction:column;gap:var(--gap-4)}
 @media (min-width:640px){.info-addresses{flex-direction:row;gap:var(--gap-6)}.info-addresses .info-item{flex:1;min-width:0}}
 .info-item{display:flex;flex-direction:column;gap:var(--gap-1)}

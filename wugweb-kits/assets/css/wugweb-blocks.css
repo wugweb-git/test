@@ -140,7 +140,7 @@ body a{color:inherit}
 .u-tag{ /* Small text-label pill (global.css .u-tag) */ display:inline-flex;align-self:flex-start;font-size:var(--fluid-body-sm);color:var(--fg-muted);background:color-mix(in srgb,var(--neutral-0) 8%,transparent);padding:var(--wp--preset--spacing--g-1) var(--wp--preset--spacing--g-2);border-radius:var(--radius-sm);transition:background var(--duration-fast) var(--easing-out),color var(--duration-fast) var(--easing-out)}
 .u-tag:hover{background:color-mix(in srgb,var(--neutral-0) 16%,transparent);color:var(--fg)}
 
-.eyebrow{font-family:var(--font-body);font-size:var(--fluid-caption);font-weight:var(--font-weight-medium);line-height:var(--core-line-height-normal);letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--accent)}
+.eyebrow{font-family:var(--font-body);font-size:var(--fluid-caption);letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--accent)}.eyebrow:not(:is(h1,h2,h3,h4,h5,h6)){font-weight:var(--font-weight-medium);line-height:var(--core-line-height-normal)}
 .wugweb-case-study .more-cases-head{flex-wrap:nowrap}
 
 .wp-site-blocks :is(.services-hero-content,.work-hero-content,.blog-hero-content) h1.page-title{ /* Specificity fixes found in the uat computed-style diff */ margin-bottom:var(--gap-5)}
