@@ -141,7 +141,7 @@ One chain, top to bottom: **tokens, then theme.json, then Styles (Appearance > E
 
 ## Hardcoded blocks still in use (checked 17 Dec 2026)
 
-Rule: a section shows what its Content panel or its data says, never a hidden list (`section-query.php`). These blocks still carry typed copy, lists or links in code. "Why" is the reason recorded in `wugweb-kits/docs/block-map.md`; where none is recorded it says so. None is changed without the owner's go.
+Rule: a section shows what its Content panel or its data says, never a hidden list (`section-query.php`). The blog post hero and the case study hero are sections (`article-post` and `case-study-post` with `part: hero`); they read the post's own fields and are not hardcoded. These blocks still carry typed copy, lists or links in code. "Why" is the reason recorded in `wugweb-kits/docs/block-map.md`; where none is recorded it says so. None is changed without the owner's go.
 
 | Block | Typed in code | Where used | Editable in the editor | Why still hardcoded |
 |---|---|---|---|---|
@@ -165,6 +165,7 @@ Rule: a section shows what its Content panel or its data says, never a hidden li
 | industries-directory | Intro paragraph | Industries pattern | No | Not recorded |
 | cookie-consent | Banner copy (block defaults) | Printed by code, not placed | No in practice | Not recorded |
 | article-share-newsletter | Share links | Post template | n/a | Functional links, not copy |
+| Footer (`parts/footer.html`, below the yellow CTA) | Tagline, email, WhatsApp number, footer links, copyright, typed as one Custom HTML block | Every page | Only as raw HTML in the Site Editor | Not recorded. The theme hides links to unpublished pages (Reviews, Impact, Subscription) |
 
 ## Copy rules for anything visitors read
 
