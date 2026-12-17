@@ -10,7 +10,7 @@
     },
     {
       "name": "case-study-split",
-      "title": "Case study 1: Split hero",
+      "title": "Case study 1: Default",
       "postTypes": [
         "case_study",
         "post"
@@ -18,7 +18,7 @@
     },
     {
       "name": "case-study-stacked",
-      "title": "Case study 2: Stacked hero, panel body",
+      "title": "Case study 2: Panels",
       "postTypes": [
         "case_study",
         "post"
