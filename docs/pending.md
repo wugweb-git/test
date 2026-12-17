@@ -28,7 +28,6 @@ Pages and copy
 - Page titles outside the 50 to 60 rule (test, 18 Dec): privacy policy 23, services 49, strategy 47, brand 45, growth 49, FAQ 46, industries 28, impact 29, reviews 45, subscription 47, sitemap 16, cookie policy 22, terms 21, refund 39, contact error 44, thank you 34, offline 24; offline has no description. `/our-work/` and `/offline/` titles are typed in theme code (`inc/seo-head.php`, `pwa-endpoints.php`). Owner to decide on any fix. Posts and case studies not checked.
 - Term data Notion does not have (left empty): client Website and Date, most icons, platform details on the 23 unlinked platforms, every SEO title, description and focus keyword; project types have no data at all. Notion client logos use the old r2.dev address.
 - Term links left for the owner: the 49 tool and 20 platform `cat-*` group terms match rows in Notion's Categories database, not Tools or Platforms, so they are not linked. Near-miss names not linked: Airtel Xstream Play (Notion: Airtel Xstream), Hyatt Restaurants (Hyatt), LinkedIn Sales Navigator (LinkedIn), Stayweb PMS (Stayweb), Wugweb Kits (Kits by Wugweb), tag Data Visualisation (Data Visualization), atomic service Performance Optimisation (Performance Optimization). Japan, Taiwan and Switzerland and one industry are in Notion with no term on test, so Nipro, Koung Sheen and Philip Morris have no country and Philip Morris no industry. Sector persona is "TBD" in Notion.
-- Client twins Gratifi (705) and NTUC (736): now used by nothing (their data is on Gratify 786 and NTUC U Care Fund 792). Merge or keep: owner.
 - 14 tools have no category: Appsheet, Bitbucket, C#, Cloudwatch, DigitalOcean, ES6, Heroku, Jitter, Keep, Redux, Serverless, SQL, UIPath, Wix (owner to place).
 - Client fields (proposal, 18 Dec, no answer yet): delete the empty Logo alt text field (alt lives in the Media Library); hide Date, Notes and Order on the logo wall by default; merge "Logo for the home logo wall" and "Logo" into one Media Library image.
 - Brand FAQ, not on the page (from the old saved copy, backup `faq-list-copies-test-20261218.json`, page 21): topics RankWeb's 8 do not cover, to add later as RankWeb rows if wanted: price; who we partner with; brand consistency; unique branding needs; motion and sound. No answers written.
@@ -65,7 +64,6 @@ Clean-up and repos
 
 - Service pages: body links to /services/ and sibling services.
 - Service pages: use the agreed discipline to sub service map as keywords (read the service page build first; shown to the owner before deploying) (status not confirmed).
-- Alt text: 9 published case studies still have generic image alt ("case study image", "Image N"); the rest are written.
 - Post and blog share image alt is still the post title.
 - Rank Math: focus keyword against title on 10 pages, minify CSS and JS, `www.test` DNS record, links ratio.
 - Taxonomy: tool source field (client terms and post tags done: every published case study has a client, every post has tags).
@@ -76,8 +74,6 @@ Clean-up and repos
 - Blog 3, 4 and 5 templates (`single-research`, `single-blog-4`, `single-blog-5`) render like Blog 1 until the article block gets layouts (status not confirmed).
 - Spacing: 139 other uses of section spacing in 23 block stylesheets each need a value decision (status not confirmed).
 - svw/svh: owner prefers them for viewport sizes (11 Dec); converting the 29 `vw` and 8 `vh` size values is not done yet.
-- Drift: 12 CSS files on test differed from git on 8 Dec (blog-card-blocks, card-states, content-blocks, site-shell, wugweb-blocks, article-post, blog-index, cta-band, faq-list, framework-loop, legal-hub, service-mid-cta). Reconcile (status not confirmed).
-- Contact form (PWA): answers are not saved if the app is closed mid-form (no draft storage).
 - `wugweb_lead` reaching GA4 as generate_lead is not confirmed (status not confirmed).
 - LiteSpeed loads 21 separate script files and about 144 KB of inline CSS per page: combining them could speed pages but needs a careful check.
 - Repo copy on test is blocked by the root .htaccess rule; better long term: deploy the repo outside public_html.
@@ -86,7 +82,6 @@ Clean-up and repos
 - InsightWeb keyword data: conflicts on product designer, design systems and product strategy; 129 rising terms unreviewed (status not confirmed).
 - Weekly SEO check and monthly AI citation check, once OpenSEO has credits (Wugweb cited in 0 of 15 prompts, 19 Nov).
 - Mobile speed check, once the PageSpeed quota is back.
-- The 4 service pages (Services, Strategy, Brand, Growth) lost their stored Rank Math score in the 18 Dec sync; check they are scored again after RankWeb's daily run.
 - Notion, optional: link Capability Area to Table 20 Service Sub-Group.
 
 ## Owner rulings in force
@@ -129,8 +124,6 @@ Deferred
 Parked (content and numbers)
 - Case studies: 32 project types, tool source on most (`taxonomy-move-list-4_case_studies.csv`, `taxonomy-move-list-2_platform.csv`).
 - Posts: missing taxonomy assignments (`taxonomy-move-list-3_posts.csv`).
-- Service hero stats with no source: Strategy 70%; Brand 306% and 71%; Experience $1→$100; Engineering 50ms; Growth 451% and 8%; Operations "0 unplanned downtime".
-- About and /services counts disagree: "112+ brands", "45+ industries", "Forty-four industries", "6+ years".
 - Cookie policy: lists only Google Tag Manager, Google Analytics and Razorpay; update after all integrations are in (owner, 6 Dec).
 - Skipped 3 Dec: Growth thin industries strip and work grid; unrelated related posts on Operations and Engineering; blog section B merges and 410s.
 - Location page (later): location searches ("best ui ux agency noida" and similar) rank 1 to 2 with no clicks.
