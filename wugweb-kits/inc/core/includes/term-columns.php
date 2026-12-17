@@ -103,8 +103,10 @@ add_action( 'admin_init', function () {
 
 /*
  * Full-width term lists (owner, 18 Dec): the table takes the whole screen, like the post lists,
- * and the add form opens from an "Add new" button beside the page title. SCF has no setting for
- * this layout; it is WordPress core's, so it is set here, for the same taxonomies as above.
+ * and the native add form opens above it from an "Add" button beside the title. WordPress and
+ * SCF have no setting for this layout, so it is set here: styling only, plus the button, which
+ * WordPress gives no hook for. The form, fields and saving stay native; if WordPress changes the
+ * screen, it falls back to the native two columns.
  */
 function wugweb_term_list_is_ours() {
 	$s = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
@@ -112,30 +114,15 @@ function wugweb_term_list_is_ours() {
 }
 add_action( 'admin_head-edit-tags.php', function () {
 	if ( ! wugweb_term_list_is_ours() ) { return; }
-	echo '<style>#col-container{display:block}#col-left,#col-right{float:none;width:100%}#col-left{display:none}#col-left.is-open{display:block}#col-left .col-wrap{max-width:760px;margin:12px 0 20px;padding:4px 20px 12px;background:#fff;border:1px solid #c3c4c7}</style>';
+	echo '<style>#col-container{display:block}#col-left,#col-right{float:none;width:100%}#col-left{display:none}#col-left:target{display:block}#col-left .col-wrap{max-width:760px;margin:12px 0 20px;padding:4px 20px 12px;background:#fff;border:1px solid #c3c4c7}</style>';
 } );
 add_action( 'admin_footer-edit-tags.php', function () {
 	$s = wugweb_term_list_is_ours();
 	if ( ! $s ) { return; }
 	$tax   = get_taxonomy( $s->taxonomy );
-	$label = $tax && ! empty( $tax->labels->add_new_item ) ? $tax->labels->add_new_item : __( 'Add new' );
-	?>
-	<script>
-	(function () {
-		var h = document.querySelector('.wrap h1.wp-heading-inline') || document.querySelector('.wrap h1');
-		var left = document.getElementById('col-left');
-		if (!h || !left) { return; }
-		var a = document.createElement('a');
-		a.href = '#col-left'; a.className = 'page-title-action'; a.textContent = <?php echo wp_json_encode( $label ); ?>;
-		a.addEventListener('click', function (e) {
-			e.preventDefault();
-			left.classList.toggle('is-open');
-			if (left.classList.contains('is-open')) { var n = document.getElementById('tag-name'); if (n) { n.focus(); } }
-		});
-		h.insertAdjacentElement('afterend', a);
-		var right = document.getElementById('col-right');
-		if (right && left.parentNode) { left.parentNode.insertBefore(left, right); }
-	})();
-	</script>
-	<?php
+	$label = $tax && ! empty( $tax->labels->add_new_item ) ? $tax->labels->add_new_item : __( 'Add New' );
+	printf(
+		'<script>(function(){var h=document.querySelector(".wrap h1.wp-heading-inline")||document.querySelector(".wrap h1");if(h){h.insertAdjacentHTML("afterend",%s);}})();</script>',
+		wp_json_encode( '<a href="#col-left" class="page-title-action">' . esc_html( $label ) . '</a>' )
+	);
 } );
