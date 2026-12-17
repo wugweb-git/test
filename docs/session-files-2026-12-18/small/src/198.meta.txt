@@ -1,0 +1,6 @@
+ID: 198
+Title: UI/UX Case Study: E-commerce App
+Status: publish
+Excerpt: Landmark Group is the leading fashion retailer in the middle east and gulf region. A case study for a fashion e-commerce app built around trying products at home before buying.
+SEO title: Fashion Ecommerce UX Case Study: Try Before You Buy | Wugweb
+SEO description: A fashion ecommerce UX case study for an app offering same-day home trials: research, assumption testing, pain points, user flows, Arabic RTL and UI screens.

@@ -1,0 +1,6 @@
+ID: 149
+Title: Designing Chatbot Personalities and Flows 101: Creating Engaging Conversational Experiences
+Status: publish
+Excerpt: The fundamentals of designing chatbot personalities and conversational flows that create engaging, meaningful conversations with users.
+SEO title: Chatbot Design 101: Engaging Personalities and Flows
+SEO description: Learn the basics of chatbot design: defining a personality, mapping conversational flows, writing responses, handling errors and testing with real users.

@@ -1,0 +1,69 @@
+<!-- wp:paragraph --><p>I clicked a RAG starter on Netlify, ignored the credit warnings and got my whole account suspended. Twice. This is what happened, what Netlify support explained about how credits are used, and what the episode taught me about assumptions on modern AI platforms.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"the-starter-that-looked-too-easy"} --><h2 class="wp-block-heading" id="the-starter-that-looked-too-easy">The starter that looked too easy</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>There are two kinds of engineers. The ones who read the documentation like it’s a sacred text, and the ones who see a shiny “Get Started” button, mutter “how bad could it be?” and click it. I am firmly the second kind.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>I wasn’t building a production <a href="https://wugweb.com/services/engineering">AI</a> product or migrating a client. I was curious. I wanted to understand how modern RAG stacks fit together: LangChain, vector search, embeddings, the whole circus. Other platforms had left me mildly disappointed with the developer experience, and then I landed on Netlify’s marketplace and found this:</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p><strong>RAG based chatbot using LangChain and MongoDB Atlas</strong></p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p><a href="https://www.netlify.com/integrations/mongodb/rag-based-chatbot-using-langchain-and--atlas-setup-guide/">https://www.netlify.com/integrations/mongodb/rag-based-chatbot-using-langchain-and&#45;&#45;atlas-setup-guide/</a></p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>It looked perfect. LangChain, MongoDB Atlas and RAG, exactly what I wanted, and I already had my own Atlas cluster. My brain filled in the blanks: I’ll plug in my own database, Netlify will host the frontend, and I’ll be done before lunch.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Reader, that is not what happened.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"what-i-had-actually-deployed"} --><h2 class="wp-block-heading" id="what-i-had-actually-deployed">What I had actually deployed</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>I thought I was deploying a sample app connected to my own Atlas instance. What I had actually stepped into was Netlify’s AI ecosystem: AI Gateway, Agent Runners, compute, background jobs, deployments, billing and credits. All of it was documented somewhere I had not read carefully enough.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>While I was debugging why my MongoDB integration wasn’t behaving as expected, credits were quietly being used in the background. There were warnings, and I ignored them. Every engineer eventually develops a dangerous little voice that translates free tier warnings into “that’s probably for people doing real work.”</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Lesson one: credits don’t wait for you to finish reading.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"every-website-on-the-account-went-offline"} --><h2 class="wp-block-heading" id="every-website-on-the-account-went-offline">Every website on the account went offline</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>The next thing I knew, every project under my Netlify account was offline. Not just the experimental chatbot. Old client demos, archived personal sites and portfolio links, things that had nothing to do with RAG or MongoDB, were all suspended.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>That was when I learned an important distinction. Netlify doesn’t suspend your experiment. It suspends your <em>account</em>.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>I emailed support, apologised and asked for help. To Netlify’s credit, and this genuinely deserves recognition, the support team replied within hours. Instead of pointing me at the pricing page, they added a one-time batch of courtesy credits and calmly explained where my credits had actually gone. Each of these carried a cost:</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li>AI inference and Agent Runners</li><!-- /wp:list-item --><!-- wp:list-item --><li>Compute and functions</li><!-- /wp:list-item --><!-- wp:list-item --><li>Bandwidth and web requests</li><!-- /wp:list-item --><!-- wp:list-item --><li>Production deployments</li><!-- /wp:list-item --><!-- wp:list-item --><li>Even verified form submissions</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>Everything had a measurable cost. Not necessarily a large one, but a real one. I thanked them, disabled everything I could find and moved on.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"fifteen-minutes-later-it-froze-again"} --><h2 class="wp-block-heading" id="fifteen-minutes-later-it-froze-again">Fifteen minutes later, it froze again</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>In hindsight this is the funniest part. You finally convince support that everything is fixed, and the account immediately suspends itself again like a disappointed parent. My next email basically said: “Hi, me again.”</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Support replied with the missing piece. Disabling AI had not instantly stopped the processes that were already running. Background Agent Runs were still finishing, and they used up the courtesy credits that had just been added. By the time I checked the dashboard, those credits were gone.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The team restored more credits, explained the idea of “ghost” processes still in flight, and did it without making me feel foolish. I had already handled that part myself.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>By the next morning I was in full damage control mode:</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li>AI features disabled</li><!-- /wp:list-item --><!-- wp:list-item --><li>Netlify Labs disabled</li><!-- /wp:list-item --><!-- wp:list-item --><li>The AI usage guardrail set to a deliberately tiny limit</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>I even asked whether every GitHub deployment was now secretly costing me money, and whether I should turn off Continuous Deployment entirely. Support clarified that only production deployments use deployment credits, while branch deploys and Deploy Previews remain free. Continuous Deployment wasn’t the problem. Continuous Assumption was.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>A final reply confirmed the account was stable again, and repeated the point that processes already in flight can keep using credits after you flip the switch.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"it-was-never-about-mongodb"} --><h2 class="wp-block-heading" id="it-was-never-about-mongodb">It was never about MongoDB</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Looking back, this story isn’t really about MongoDB, LangChain or even Netlify. It’s about assumptions. I made three, and none of them was entirely true:</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li>I assumed a free tier meant I could experiment in isolation.</li><!-- /wp:list-item --><!-- wp:list-item --><li>I assumed disabling AI would immediately stop everything related to AI.</li><!-- /wp:list-item --><!-- wp:list-item --><li>I assumed the starter template was little more than a frontend wired to MongoDB Atlas.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>Modern AI platforms aren’t just hosting providers any more. They’re orchestration layers. Inference, compute, background jobs, deployments, functions, bandwidth and billing are all connected, sometimes more tightly than you realise until you’ve tripped the circuit breaker for the entire account.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"what-i-would-do-differently"} --><h2 class="wp-block-heading" id="what-i-would-do-differently">What I would do differently</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>If you are exploring an AI starter on any platform, these are the lessons I paid for:</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li>Read what a “Get Started” button actually switches on before you click it.</li><!-- /wp:list-item --><!-- wp:list-item --><li>Treat credit warnings as meant for you, even on a side project.</li><!-- /wp:list-item --><!-- wp:list-item --><li>Remember that a suspension can apply to the whole account, not just the experiment.</li><!-- /wp:list-item --><!-- wp:list-item --><li>Expect work already in flight to keep running after you disable a feature.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>One of the fastest ways to understand a platform, it turns out, is to break it just enough that the support team has to explain how it works. They could have quoted the documentation and closed the ticket. Instead they restored the account twice, answered increasingly embarrassing questions with patience, and left me understanding the platform far better than when I started. That’s good support, and a much better story than “I built a chatbot.”</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The MongoDB and LangChain starter wasn’t the villain, and neither was RAG. The problem was the quiet confidence of a “Get Started” button and the person who clicked it without reading the fine print. I’ll probably only make that mistake once.</p><!-- /wp:paragraph -->

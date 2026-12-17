@@ -1,0 +1,6 @@
+ID: 201
+Title: User-Centric Design: Why User Research Should Drive Your Product Strategy
+Status: publish
+Excerpt: Why user research should drive your product strategy, from understanding user needs and validating assumptions to finding market opportunities.
+SEO title: B2B User Research for Product Strategy | Wugweb
+SEO description: How B2B teams use user research to find real user needs, test assumptions and choose market opportunities, with the habits and pitfalls to avoid.

@@ -1,0 +1,26 @@
+post|135|69|Beyond the Rows: Why My Next Project is Moving from Supabase to NoSQL|https://test.wugweb.com/blog/beyond-the-rows-why-my-next-project-is-moving-from-supabase-to-nosql/
+post|166|80|I Accidentally Took Down Every Website on My Netlify Account While Exploring RAG|https://test.wugweb.com/blog/i-accidentally-took-down-every-website-on-my-netlify-account-while-exploring-rag/
+post|141|66|Color Symbolism in UX Design: Communicating Messages through Color|https://test.wugweb.com/blog/color-symbolism-in-ux-design-communicating-messages-through-color/
+post|149|91|Designing Chatbot Personalities and Flows 101: Creating Engaging Conversational Experiences|https://test.wugweb.com/blog/designing-chatbot-personalities-and-flows-101-creating-engaging-conversational-experiences/
+post|172|80|Navigating through branding fantasies: upcoming trends and tools to up your game|https://test.wugweb.com/blog/navigating-through-branding-fantasies-upcoming-trends-and-tools-to-up-your-game/
+post|197|72|UI Design Trends to Watch Out for in 2023 and Resurfacing Comeback Trend|https://test.wugweb.com/blog/ui-design-trends-to-watch-out-for-in-2023-and-resurfacing-comeback-trend/
+post|201|73|User-Centric Design: Why User Research Should Drive Your Product Strategy|https://test.wugweb.com/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/
+post|189|77|The AI-Native Marketing Team: Four New Roles That Will Define the Next Decade|https://test.wugweb.com/blog/the-ai-native-marketing-team-four-new-roles-that-will-define-the-next-decade/
+post|190|62|The AI Paradox: Why Productivity Isn’t the Future of Marketing|https://test.wugweb.com/blog/the-ai-paradox-why-productivity-isnt-the-future-of-marketing/
+case_study|472|61|Demystifying Finance: Crafting the UX for a Credit Score Tool|https://test.wugweb.com/work/demystifying-finance-crafting-the-ux-for-aditya-birla-capital-s-credit-score-tool/
+case_study|474|61|Revolutionising Financial Engagement with a Banking Super App|https://test.wugweb.com/work/bankco-revolutionizing-financial-engagement-with-a-super-app/
+case_study|477|63|Designing an Intuitive Loyalty Dashboard for Customer Analytics|https://test.wugweb.com/work/accelerating-loyalty-designing-kias-intuitive-customer-dashboard/
+case_study|478|63|Redesigning the Careers Website: Where Passion Meets Excellence|https://test.wugweb.com/work/cartier-redesigning-the-career-website-where-passion-meets-excellence/
+case_study|479|71|An Internship Website Cultivating Global Talent for a Smoke-Free Future|https://test.wugweb.com/work/inkompass-cultivating-global-talent-for-a-smoke-free-future/
+case_study|481|70|A Workforce Development Platform Built on Competency-Based Assessments|https://test.wugweb.com/work/visione-empowering-workforce-development-with-competency-based-assessments/
+case_study|486|65|Crafting an Immersive EdTech Learning Platform for Young Learners|https://test.wugweb.com/work/plufo-crafting-an-immersive-edtech-ecosystem-for-young-learners/
+case_study|487|61|An Omnichannel EV Platform for India's Phygital EV Revolution|https://test.wugweb.com/work/rideev-powering-the-phygital-ev-revolution-in-india/
+post|127|80|Adobe XD: Pioneering Design, Evolving Trends, and the Future Amidst Figma's Rise|https://test.wugweb.com/blog/adobe-xd-pioneering-design-evolving-trends-and-the-future-amidst-figmas-rise/
+post|128|74|Agile Working in UX: Unleashing Creativity, Collaboration, and Flexibility|https://test.wugweb.com/blog/agile-working-in-ux-unleashing-creativity-collaboration-and-flexibility/
+post|143|64|Decoding UX Jargon: A Simplified Guide to Understanding UX Terms|https://test.wugweb.com/blog/decoding-ux-jargon-a-simplified-guide-to-understanding-ux-terms/
+post|153|82|Embracing the Design Journey: The Challenges and Perks of a Remote Working Culture|https://test.wugweb.com/blog/embracing-the-design-journey-remote-working-culture-the-challenges-and-perks/
+post|163|66|How to strike a balance between User Needs and your Business Goals|https://test.wugweb.com/blog/how-to-strike-a-balance-between-user-needs-and-your-business-goals/
+post|199|83|Unlocking the Design Puzzle: Decoding the Concentration of Work in the Design Field|https://test.wugweb.com/blog/unlocking-the-design-puzzle-decoding-the-concentration-of-work-in-the-design-field/
+post|210|91|When and How to Use HTML Sitemaps for SEO and UX: Unleashing the Power of Navigational Maps|https://test.wugweb.com/blog/when-and-how-to-use-html-sitemaps-for-seo-and-ux-unleashing-the-power-of-navigational-maps/
+post|159|83|Future-Proofing Your Designs: The Top 10 Design Systems for UX/UI Designers in 2023|https://test.wugweb.com/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/
+post|185|66|Stop using Dribbble & Behance to find practical design inspiration|https://test.wugweb.com/blog/stop-using-dribbble-behance-to-find-practical-design-inspiration/

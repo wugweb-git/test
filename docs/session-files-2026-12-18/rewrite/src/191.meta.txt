@@ -1,0 +1,7 @@
+ID: 191
+URL: https://test.wugweb.com/blog/the-ai-powered-cx-singularity/
+Title: The AI-Powered CX Singularity
+Date: 2025-07-17 09:00:00
+Excerpt: Are You Architecting the Future, or Just Watching It Unfold?
+SEO title: AI-Powered Customer Experience: The CX Singularity | Wugweb
+SEO description: How AI-powered customer experience is changing what customers expect, from preemptive service to hyper-personalization, and the steps CX leaders should take.

@@ -1,0 +1,6 @@
+ID: 118
+Title: 10 Key Takeaways from Google's Material Design Guidelines
+Status: publish
+Excerpt: UI & UX best practices from Google's design system documentation.
+SEO title: 10 Key Takeaways from Google's Material Design Guidelines
+SEO description: Key principles from Google's Material Design guidelines, from material as metaphor and meaningful motion to adaptive layouts, depth and elevation.

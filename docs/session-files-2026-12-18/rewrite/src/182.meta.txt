@@ -1,0 +1,7 @@
+ID: 182
+URL: https://test.wugweb.com/blog/restaurant-insights-ux-approach/
+Title: Restaurant Insights: UX Approach
+Date: 2019-01-21 09:00:00
+Excerpt: Having a data-driven foundation is profoundly important when making informed business decisions. How I designed a restaurant insights dashboard to answer: how is my business doing?
+SEO title: Restaurant Sales Dashboard Design: A UX Approach | Wugweb
+SEO description: A restaurant sales dashboard design case study: tracking sales across outlets and delivery channels, two personas, outlet and admin views, and key metrics.

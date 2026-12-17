@@ -1,0 +1,6 @@
+ID: 203
+Title: UX Case Study: Online Shopping
+Status: publish
+Excerpt: I was asked to study an e-commerce company: Desi Atta Company. They sell a wide range of flours and flour-based ready-mixes and want to deliver a better user experience to their customers.
+SEO title: Grocery Ecommerce UX Case Study: Desi Atta Company | Wugweb
+SEO description: A grocery ecommerce UX case study redesigning Desi Atta Company's mobile shopping site, covering users, persona, assumption testing, journey map and UI.

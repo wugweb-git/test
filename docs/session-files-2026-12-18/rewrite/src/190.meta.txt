@@ -1,0 +1,7 @@
+ID: 190
+URL: https://test.wugweb.com/blog/the-ai-paradox-why-productivity-isnt-the-future-of-marketing/
+Title: The AI Paradox: Why Productivity Isn’t the Future of Marketing
+Date: 2026-06-25 09:00:00
+Excerpt: AI adoption is accelerating, yet sustained improvements in business performance remain elusive. The problem isn’t a lack of AI. It’s a misunderstanding of where AI creates value.
+SEO title: AI in Marketing Strategy: Why Productivity Isn't the Future
+SEO description: Why AI in marketing strategy must go beyond productivity, and the five AI capabilities, from continuous insights to always-on orchestration, that define it.

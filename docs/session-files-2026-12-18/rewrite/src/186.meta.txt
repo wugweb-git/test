@@ -1,0 +1,7 @@
+ID: 186
+URL: https://test.wugweb.com/blog/supercharge-your-designs-15-must-know-figma-updates-from-config-2023/
+Title: Supercharge Your Designs: 15 Must-Know Figma Updates from Config 2023
+Date: 2023-07-10 09:00:00
+Excerpt: Figma announced a range of updates at Config 2023. We walk through 15 of them, with key takeaways, pros and cons, and tips for your design workflow.
+SEO title: Figma Config 2023 Updates: 15 Must-Know Features | Wugweb
+SEO description: The Figma Config 2023 updates explained: component variants, Auto Layout, interactive components, FigJam templates and more, with takeaways and workflow tips.

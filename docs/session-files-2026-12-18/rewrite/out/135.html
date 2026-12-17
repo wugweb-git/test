@@ -1,0 +1,125 @@
+<!-- wp:paragraph -->
+<p><strong>Supabase</strong> has become one of the most popular backend-as-a-service platforms, and for good reason. For most projects it is arguably the best choice, but some problems are not meant to be solved with rows and columns. This post sets out when the Supabase vs NoSQL question really matters: evolving schemas, deep relationships, cheap early scaling, real-time sync and specialised workloads.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"when-the-schema-becomes-a-straitjacket"} -->
+<h2 class="wp-block-heading" id="when-the-schema-becomes-a-straitjacket">When the schema becomes a straitjacket</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Supabase is built on Postgres. Postgres is very powerful, but it demands a schema. Every time your data requirements change, which can happen daily at the MVP stage, you are writing migrations.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"what-a-document-store-changes"} -->
+<h3 class="wp-block-heading" id="what-a-document-store-changes">What a document store changes</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>With document stores such as <strong>MongoDB Atlas</strong> or <strong>Firebase Firestore</strong>, your data is just JSON.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Need to add a social_media_handles object to a user profile? Save it.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>No ALTER TABLE commands.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>No migration scripts that might fail in production.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>When the data model is evolving faster than the code, NoSQL lets you keep pace with it rather than stopping to restructure tables.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Whichever model you choose, the database is one decision within a wider <a href="https://wugweb.com/services/engineering">product engineering approach</a>, and it is worth revisiting as the product and its data mature.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"when-joins-become-a-burden"} -->
+<h2 class="wp-block-heading" id="when-joins-become-a-burden">When joins become a burden</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Supabase handles relationships well, until they get deep. If you are building a social graph, a complex recommendation engine or a deeply nested hierarchy, your SQL queries start to look like a web of JOIN statements.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"the-nosql-alternatives"} -->
+<h3 class="wp-block-heading" id="the-nosql-alternatives">The NoSQL alternatives</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>Neo4j (graph):</strong> if the value of your data lies in its <em>connections</em>, such as “friends of friends who like the same music”, a graph database treats those relationships as first-class citizens. It is more intuitive for this kind of question than a recursive SQL query.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>DynamoDB:</strong> if you need consistently fast performance at very large scale, AWS’s DynamoDB lets you model your data around your access patterns and avoid relational overhead.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"anchor":"cost-effective-scaling-for-mvps"} -->
+<h2 class="wp-block-heading" id="cost-effective-scaling-for-mvps">Cost-effective scaling for MVPs</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Supabase’s free tier is good, but its pricing can climb sharply as your database size or compute needs grow. Across the wider NoSQL ecosystem, free tiers are generous for low-traffic MVPs.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Check each provider’s current pricing page for exact allowances before you commit. As a starting point, these are the options worth comparing:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"is-style-comparison"} -->
+<figure class="wp-block-table is-style-comparison"><table><thead><tr><th>Database</th><th>What it is</th><th>Best for</th></tr></thead><tbody><tr><td>MongoDB Atlas</td><td>Managed document store</td><td>General purpose JSON storage</td></tr><tr><td>DynamoDB</td><td>AWS database modelled around access patterns</td><td>High scale, predictable performance</td></tr><tr><td>IBM Cloudant</td><td>Managed CouchDB</td><td>A fully managed JSON store</td></tr><tr><td>Redis Enterprise</td><td>Managed Redis</td><td>Caching and fast state</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading {"anchor":"real-time-without-the-overhead"} -->
+<h2 class="wp-block-heading" id="real-time-without-the-overhead">Real-time without the overhead</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Supabase offers real-time listeners, but they are an addition to a relational engine. <strong>Firebase Firestore</strong> was built from the ground up for mobile-first, real-time apps.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If your app needs heavy offline synchronisation or instant collaborative features, Firestore’s SDK often feels more robust and closer to plug and play than the Postgres equivalent.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"specialised-tools-for-specialised-problems"} -->
+<h2 class="wp-block-heading" id="specialised-tools-for-specialised-problems">Specialised tools for specialised problems</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Sometimes general purpose is not enough. Moving away from an all-in-one backend such as Supabase lets you pick the best tool for each job:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Use <strong>Redis</strong> for fast session management.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Use <strong>Neo4j</strong> for your recommendation engine.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Use <strong>MongoDB</strong> for a flexible product catalogue.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"anchor":"the-verdict-supabase-still-earns-its-place"} -->
+<h2 class="wp-block-heading" id="the-verdict-supabase-still-earns-its-place">The verdict: Supabase still earns its place</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Supabase is not going anywhere. It remains a strong choice for structured data, complex reporting and teams who want an all-in-one platform.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If your data is <strong>unstructured</strong>, your <strong>relationships are deeply nested</strong> or you are building for <strong>large, unpredictable scale</strong>, do not be afraid to break the relational habit. Sometimes the best way to scale an application is to stop worrying about the tables and focus on the data.</p>
+<!-- /wp:paragraph -->

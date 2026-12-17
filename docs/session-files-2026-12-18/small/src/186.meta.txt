@@ -1,0 +1,6 @@
+ID: 186
+Title: Supercharge Your Designs: 15 Must-Know Figma Updates from Config 2023
+Status: publish
+Excerpt: A 2023 round-up of 15 Figma features worth knowing, from component variants to developer handoff, with what each one does and how to use it.
+SEO title: Figma Config 2023 Updates: 15 Must-Know Features | Wugweb
+SEO description: The Figma Config 2023 updates explained: component variants, Auto Layout, interactive components, FigJam templates and more, with takeaways and workflow tips.

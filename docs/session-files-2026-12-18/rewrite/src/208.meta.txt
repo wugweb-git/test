@@ -1,0 +1,7 @@
+ID: 208
+URL: https://test.wugweb.com/blog/ux-review-milkbasket/
+Title: UX Review: Milkbasket
+Date: 2020-08-24 09:00:00
+Excerpt: The convenience of grocery delivery is undeniable. A UX review of Milkbasket, a hyperlocal grocery delivery service.
+SEO title: Milkbasket UX Review: A Grocery Delivery App | Wugweb
+SEO description: A Milkbasket UX review of the grocery delivery app: visual hierarchy, icon language, fonts, grids, address change, navigation, banners, the cart and scrolling.

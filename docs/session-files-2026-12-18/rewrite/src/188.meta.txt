@@ -1,0 +1,7 @@
+ID: 188
+URL: https://test.wugweb.com/blog/the-80-20-path-to-innovation-lessons-from-gandhi/
+Title: The 80/20 Path to Innovation: Lessons from Gandhi
+Date: 2024-10-28 09:00:00
+Excerpt: David Epstein draws on Gandhi's strategic thinking to show how the 80/20 rule and choice mapping can lead to more innovative solutions.
+SEO title: The 80/20 Rule and Innovation: Lessons from Gandhi | Wugweb
+SEO description: How the 80/20 rule and innovation connect: David Epstein's lessons from Gandhi on prioritizing what matters and using choice mapping to solve problems.

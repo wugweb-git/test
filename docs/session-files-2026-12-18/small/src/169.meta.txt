@@ -1,0 +1,6 @@
+ID: 169
+Title: Leveraging Data and Google Analytics for UX Design Success
+Status: publish
+Excerpt: How data and Google Analytics can inform UX design, from setting goals and KPIs to analysing user behaviour, funnels and A/B test results.
+SEO title: Leveraging Data and Google Analytics for UX Design Success
+SEO description: How to use Google Analytics for UX design: setting goals and KPIs, tracking events, analyzing user behavior and funnels, and acting on A/B test results.

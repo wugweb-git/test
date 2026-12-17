@@ -1,0 +1,7 @@
+ID: 166
+URL: https://test.wugweb.com/blog/i-accidentally-took-down-every-website-on-my-netlify-account-while-exploring-rag/
+Title: I Accidentally Took Down Every Website on My Netlify Account While Exploring RAG
+Date: 2026-10-12 09:00:00
+Excerpt: I clicked a RAG starter on Netlify, ignored the credit warnings, and got my whole account suspended. Twice. What it taught me about assumptions and AI platforms.
+SEO title: Netlify Account Suspension While Exploring RAG | Wugweb
+SEO description: A first-hand Netlify account suspension story: a RAG starter, ignored credit warnings, two account-wide suspensions, and what support explained about credits.

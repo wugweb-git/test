@@ -1,0 +1,7 @@
+ID: 168
+URL: https://test.wugweb.com/blog/is-the-ability-to-code-essential-to-succeed-as-a-designer/
+Title: Is the ability to code essential to succeed as a designer?
+Date: 2023-03-17 09:00:00
+Excerpt: Six of the top ten most sought-after skills online are all related to code, and if they want to succeed in today's design industry, designers need a deep familiarity with the technology and coding skills necessary to build and manage successful digital products.
+SEO title: Coding Skills for Designers: Are They Essential to Succeed?
+SEO description: Are coding skills for designers essential? Why writing code is optional, but knowing how products are built, from HTML and CSS to servers, really matters.

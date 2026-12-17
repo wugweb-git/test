@@ -1,0 +1,6 @@
+ID: 111
+Title: 10 Confessions of a Product Designer
+Status: publish
+Excerpt: The dirty little secrets designers will never tell you… Unless you follow them on Twitter, that is.
+SEO title: Product Designer Confessions: 10 Things We Rarely Admit
+SEO description: Ten honest product designer confessions, from borrowing Dribbble ideas to messy layers, plus practical habits and a checklist to keep them in check.

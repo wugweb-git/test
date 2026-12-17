@@ -1,0 +1,6 @@
+ID: 163
+Title: How to strike a balance between User Needs and your Business Goals
+Status: publish
+Excerpt: Designing products that serve users without sabotaging the business
+SEO title: User Needs vs Business Goals: How to Strike a Balance
+SEO description: User needs vs business goals: how research, clear objectives, collaboration, prioritization and testing help you design products that succeed on both.

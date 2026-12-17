@@ -1,0 +1,7 @@
+ID: 160
+URL: https://test.wugweb.com/blog/guarding-against-disposable-design/
+Title: Guarding Against Disposable Design
+Date: 2024-06-20 09:00:00
+Excerpt: Longevity takes a different form online, but its value is immeasurable. There is a balance to find. Quick, constant change is given to the web. It is often one of its greatest strengths. Disposability is a tricky term to handle in the digital world. So many things are changing so quickly, programmi
+SEO title: Disposable Web Design: How to Build Sites That Last | Wugweb
+SEO description: Disposable web design leaves sites needing a rebuild far sooner than they should. How poor planning, fads and weak documentation cause it, and how to avoid it.

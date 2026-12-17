@@ -1,0 +1,6 @@
+ID: 174
+Title: ParcelShop: UX Case Study
+Status: publish
+Excerpt: How a human-centered approach helped us transform ParcelShop’s app, making sending and receiving packages feel incredibly easy and intuitive for everyone.
+SEO title: ParcelShop UX Case Study: Rethinking Local Delivery | Wugweb
+SEO description: A ParcelShop UX case study on letting local shops take courier bookings, covering research, wireframes, instant quotes, shipment creation and tracking.

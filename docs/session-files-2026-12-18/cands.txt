@@ -1,0 +1,97 @@
+docs/blog-audit-2026-11-29.md
+docs/briefs/buyer-posts-2026-12-07.md
+docs/briefs/drafts/b1-ui-ux-design-cost-draft.md
+docs/cohorts-2026-12-07.md
+docs/cohorts/cohort-1-log.md
+docs/cohorts/cohort-2-log.md
+docs/cohorts/cohort-2/01-home-title-description.md
+docs/cohorts/cohort-2/02-zero-click-titles.md
+docs/cohorts/cohort-2/03-refresh-plans.md
+docs/cohorts/cohort-2/04-blog-audit-verdicts.md
+docs/cohorts/cohort-2/05-philips-3375-fixes.md
+docs/cohorts/cohort-2/06-case-study-rewrites.md
+docs/cohorts/cohort-2/07-service-keyword-options.md
+docs/cohorts/cohort-2/08-buyer-post-keyword-notes.md
+docs/cohorts/cohort-2/09-buyer-post-B1-partial-draft.md
+docs/cohorts/cohort-2/10-buyer-post-B2-draft.md
+docs/cohorts/cohort-2/11-buyer-post-B3-draft.md
+docs/cohorts/cohort-2/12-proposals-not-drafted.md
+docs/cohorts/cohort-2/13-refresh-drafts-for-approval.md
+docs/cohorts/cohort-3-log.md
+docs/cohorts/cohort-3/alt-text/README.md
+docs/cohorts/cohort-3/alt-text/case-study-3367.md
+docs/cohorts/cohort-3/alt-text/case-study-463.md
+docs/cohorts/cohort-3/alt-text/case-study-467.md
+docs/cohorts/cohort-3/alt-text/case-study-470.md
+docs/cohorts/cohort-3/alt-text/case-study-471.md
+docs/cohorts/cohort-3/alt-text/case-study-472.md
+docs/cohorts/cohort-3/alt-text/case-study-474.md
+docs/cohorts/cohort-3/alt-text/case-study-476.md
+docs/cohorts/cohort-3/alt-text/case-study-477.md
+docs/cohorts/cohort-3/alt-text/case-study-478.md
+docs/cohorts/cohort-3/alt-text/case-study-479.md
+docs/cohorts/cohort-3/alt-text/case-study-480.md
+docs/cohorts/cohort-3/alt-text/case-study-481.md
+docs/cohorts/cohort-3/alt-text/case-study-482.md
+docs/cohorts/cohort-3/alt-text/case-study-483.md
+docs/cohorts/cohort-3/alt-text/case-study-484.md
+docs/cohorts/cohort-3/alt-text/case-study-485.md
+docs/cohorts/cohort-3/alt-text/case-study-486.md
+docs/cohorts/cohort-3/alt-text/case-study-487.md
+docs/cohorts/cohort-3/alt-text/case-study-488.md
+docs/cohorts/cohort-3/alt-text/case-study-489.md
+docs/cohorts/cohort-3/alt-text/case-study-490.md
+docs/cohorts/cohort-3/alt-text/empty-src.md
+docs/cohorts/cohort-3/cleanup/03-case-study-fields.md
+docs/cohorts/cohort-3/cleanup/04-unsourced-numbers.md
+docs/cohorts/cohort-3/cleanup/05-us-spelling.md
+docs/cohorts/cohort-3/cleanup/06-taxonomy-counts.md
+docs/cohorts/cohort-3/cleanup/08-animal-writes-leftovers.md
+docs/cohorts/cohort-3/cleanup/09-10-disavow-and-keyword-tools.md
+docs/cohorts/cohort-3/cleanup/11-12-fluent-forms-and-scf.md
+docs/cohorts/cohort-3/cleanup/13-wugweb-site-backup.md
+docs/cohorts/cohort-3/cleanup/14-r2-files.md
+docs/cohorts/cohort-3/cleanup/15-notion-tool-stack.md
+docs/cohorts/cohort-3/cleanup/16-voice-samples.md
+docs/cohorts/cohort-3/cleanup/17-cookie-policy.md
+docs/cohorts/cohort-3/cleanup/18-blocks-regroup.md
+docs/cohorts/cohort-3/cleanup/README.md
+docs/cohorts/cohort-3/dash-change-list-2026-12-07.md
+docs/cohorts/cohort-3/insightweb/README.md
+docs/cohorts/cohort-3/insightweb/agency-terms-owned-by-home-candidates.md
+docs/cohorts/cohort-3/insightweb/keyword-intent-page-type-2026-12-07.csv
+docs/cohorts/cohort-3/insightweb/rising-dismiss-candidates.md
+docs/content-structure-master.md
+docs/insightweb-research-2026-12-07.md
+docs/kits-audit-2026-12-09.md
+docs/kits-audit-2026-12-11-full.md
+docs/pattern-moves-20261207.tsv
+docs/pending.md
+docs/r2-unreferenced-2026-12-07.txt
+docs/seo-audit-2026-12-07.md
+docs/taxonomy-recommendations-2026-12-17.csv
+docs/tracking-events.md
+docs/wugweb_site/docs/research/case-study-system-2026-10-19/code-map.md
+docs/wugweb_site/docs/research/case-study-system-2026-10-19/content-inventory.md
+docs/wugweb_site/docs/research/case-study-system-2026-10-19/skills-and-research.md
+docs/wugweb_site/docs/research/media-manifest-2026-11-17.md
+docs/wugweb_site/docs/research/reports/Case study layout craft.md
+docs/wugweb_site/docs/research/reports/Visual QA tools for agents.md
+docs/wugweb_site/docs/research/research_notes/Case study layout craft/brand_colour_icons_visuals.md
+docs/wugweb_site/docs/research/research_notes/Case study layout craft/editorial_layout_principles.md
+docs/wugweb_site/docs/research/research_notes/Case study layout craft/studio_layout_patterns.md
+docs/wugweb_site/docs/research/research_notes/Visual QA tools for agents/accessibility_and_ai_design_review.md
+docs/wugweb_site/docs/research/research_notes/Visual QA tools for agents/layout_defect_detection.md
+docs/wugweb_site/docs/research/research_notes/Visual QA tools for agents/screenshots_and_visual_diff.md
+docs/wugweb_site/docs/seo/blog-briefs-2026-10-13.csv
+docs/wugweb_site/docs/seo/blog-link-proposals-2026-10-13.csv
+ga4-pages-wugweb-2026-11-29.csv
+search-console-wugweb-2026-11-29-2.csv
+search-console-wugweb-2026-11-29.csv
+search-console-wugweb-2026-11-30.csv
+taxonomy-move-list-1_tags.csv
+taxonomy-move-list-2_platform.csv
+taxonomy-move-list-3_posts.csv
+taxonomy-move-list-4_case_studies.csv
+test-wugweb-content-structure-master.md
+wugweb-seo-report-2026-11-29.md

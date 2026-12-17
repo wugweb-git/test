@@ -1,0 +1,7 @@
+ID: 164
+URL: https://test.wugweb.com/blog/how-visual-design-makes-for-great-ux/
+Title: How Visual Design Makes for Great UX
+Date: 2020-02-18 09:00:00
+Excerpt: In other words, visual design affects the overall experience as much as actual usability.
+SEO title: Visual Design and UX: How Aesthetics Shape Usability
+SEO description: How visual design and UX connect: why aesthetics shape the way users judge usability, what visual hierarchy does and practical tips for UX designers.

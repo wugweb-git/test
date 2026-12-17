@@ -1,0 +1,7 @@
+ID: 193
+URL: https://test.wugweb.com/blog/the-end-of-screen-based-interfaces/
+Title: The End of Screen-Based Interfaces
+Date: 2024-03-15 09:00:00
+Excerpt: For better or worse, much design work is still visual these days. Zero-UI, and why it is crucial to the future of design.
+SEO title: Zero UI and the End of Screen-Based Interfaces | Wugweb
+SEO description: Zero-UI moves interaction away from screens toward voice, haptics, gestures and context awareness. What it is, why it matters and what may come after it.

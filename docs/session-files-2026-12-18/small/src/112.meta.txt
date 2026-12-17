@@ -1,0 +1,6 @@
+ID: 112
+Title: 10 Essential Skills for the Modern UI & UX Designer
+Status: publish
+Excerpt: A how-to for fundamental skills every designer should hone.
+SEO title: 10 Essential UI/UX Designer Skills to Master | Wugweb
+SEO description: A practical guide to 10 essential UI/UX designer skills, from spacing, colour and type scales to case studies, UX copy, critique and usability testing.

@@ -1,0 +1,157 @@
+<!-- wp:paragraph --><p>Data helps restaurants make better decisions, but most restaurant managers are too busy running staff, supplies and customer service to spend time on analysis. Without technical or financial training, the simple question “how is my business doing?” is hard to answer. This case study walks through how I designed a restaurant insights dashboard to answer it, from the problem and personas through to each component.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"the-example-biryani-blues"} --><h2 class="wp-block-heading" id="the-example-biryani-blues">The example: Biryani Blues</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>To show how the dashboard works, I used Biryani Blues as an example. The chain serves biryani and traditional Nizami dishes, from Andhra Chicken Fry and Mutton Shikhampur as starters to Dalcha, Salan and Kormas as mains.</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li>It runs many outlets across Delhi NCR.</li><!-- /wp:list-item --><!-- wp:list-item --><li>Its selling point is good portions of quality biryani at a mid to high price range.</li><!-- /wp:list-item --><!-- wp:list-item --><li>When this case study was written in 2019, it sold through several online channels: UberEats, Swiggy and Zomato.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/01-image-biryani-blues-facebook-page.jpg" alt="Image: Biryani Blues Facebook Page"/><figcaption class="wp-element-caption">Image: Biryani Blues Facebook Page</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"anchor":"the-problem-restaurants-face"} --><h2 class="wp-block-heading" id="the-problem-restaurants-face">The problem restaurants face</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Three challenges come up again and again in running a restaurant:</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li>Managing daily, weekly and monthly sales targets to reach profitability goals</li><!-- /wp:list-item --><!-- wp:list-item --><li>Seeing the business both day to day and from a bird’s eye view</li><!-- /wp:list-item --><!-- wp:list-item --><li>Getting insights from the data that is already available</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:paragraph --><p>Restaurants draw data from many sources, and those sources interact in complex ways. Most restaurants run numerical analyses to track key metrics, such as overall sales trends and cost of goods sold margins. That works for standard calculations, but it has limits.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"numbers-alone-are-narrow"} --><h3 class="wp-block-heading" id="numbers-alone-are-narrow">Numbers alone are narrow</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Raw numbers tell only part of the story. Once business questions get more complex, finding answers in a spreadsheet becomes slow and difficult:</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li>What concrete benefits are we seeing from our specials and promotions?</li><!-- /wp:list-item --><!-- wp:list-item --><li>At what times of day should we adjust staffing based on traffic?</li><!-- /wp:list-item --><!-- wp:list-item --><li>How do we compare results across many outlets and across campaigns on different channels, such as cashback, discounts and points?</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:heading {"level":3,"anchor":"delivery-and-dispatch"} --><h3 class="wp-block-heading" id="delivery-and-dispatch">Delivery and dispatch</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>As someone who orders food delivery several times a week, I have seen another blocker to sales: keeping in-house delivery staff working efficiently. A rider heads out, new orders arrive moments later, and customers wait longer. Dispatch planning is often ad hoc, and that creates inefficiency.</p><!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/02-image-biryani-blues-website.png" alt="Image: Biryani Blues website"/><figcaption class="wp-element-caption">Image: Biryani Blues website</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:paragraph --><p>Restaurants usually want their own delivery fleet, separate from app-based delivery companies, to handle orders that come to them directly by phone, website, social media and messaging apps. App-based delivery services charge restaurants a commission, which takes a large share of their profit margin.</p><!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/03-image-the-financial-express.jpg" alt="Image: The Financial Express"/><figcaption class="wp-element-caption">Image: The Financial Express</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"anchor":"who-the-dashboard-is-for"} --><h2 class="wp-block-heading" id="who-the-dashboard-is-for">Who the dashboard is for</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>To sell more, restaurants need insight into what customers want. Traditionally they made educated guesses about offers, such as lunch discounts on certain weekdays to attract office workers, and a good guess could lift sales noticeably. A dashboard replaces some of that guesswork by bringing scattered customer data into one place.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>At the time of writing, many restaurants were hiring people specifically to manage several food delivery apps at once. A unified dashboard would make their job easier and support the restaurant’s growth.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>I created two personas to represent the typical users: James, a restaurant manager, and Kevin, the owner and marketing head of the whole chain.</p><!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/04-user-persona-of-james-template-from-xten.png" alt="User Persona of James, Template from Xtensio"/><figcaption class="wp-element-caption">User Persona of James, Template from Xtensio</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/05-user-persona-of-kevin-template-from-xten.png" alt="User Persona of Kevin, Template from Xtensio"/><figcaption class="wp-element-caption">User Persona of Kevin, Template from Xtensio</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"anchor":"research-and-ideation"} --><h2 class="wp-block-heading" id="research-and-ideation">Research and ideation</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>With the goals defined, I started sketching with pencil and paper. Most restaurants already use a point of sale system, but it focuses on billing and inventory rather than detailed, actionable insight. So I designed the dashboard as an improvement to, or an extra feature of, the existing system.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"two-views-for-two-users"} --><h3 class="wp-block-heading" id="two-views-for-two-users">Two views for two users</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Because there are two users, the dashboard has two views: an outlet view for the manager and an admin view covering every outlet for the owner. Filters for outlet, channel and date let both users drill into the detail.</p><!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/06-view-type.jpg" alt="View Type"/><figcaption class="wp-element-caption">View Type</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:paragraph --><p>Existing tools all show order and sales trends, but they rarely make clear what problem the data is meant to solve. Knowing which orders are popular doesn’t tell a manager what needs to improve, which makes this a <a href="https://wugweb.com/services/experience">usability</a> problem as much as a data problem. The dashboard therefore gives users more control to filter the data, down to the time of each order and the charges for each menu item.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"components-of-the-dashboard"} --><h2 class="wp-block-heading" id="components-of-the-dashboard">Components of the dashboard</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Each component can be viewed by channel or outlet, and against any running campaign, loyalty scheme or voucher. All figures are for the selected period.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"new-users"} --><h3 class="wp-block-heading" id="new-users">New users</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Shows the total number of new users and the channels they came from. Selecting a segment of the pie chart updates the value.</p><!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/07-new-user.jpg" alt="New User"/><figcaption class="wp-element-caption">New User</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"active-customers"} --><h3 class="wp-block-heading" id="active-customers">Active customers</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Shows active customers overall, the channel with the most active customers and the most active outlet.</p><!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/08-active-customer-types.jpg" alt="Active Customer types"/><figcaption class="wp-element-caption">Active Customer types</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"customer-overview"} --><h3 class="wp-block-heading" id="customer-overview">Customer overview</h3><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li><strong>Customers served:</strong> the number of unique customers who ordered.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>One-time customers:</strong> customers with exactly one order.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Repeat customers:</strong> customers who ordered more than once.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/09-customer-overview.jpg" alt="Customer Overview"/><figcaption class="wp-element-caption">Customer Overview</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"sales"} --><h3 class="wp-block-heading" id="sales">Sales</h3><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li><strong>Overall:</strong> the sum of all sales for the store.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Campaign:</strong> the sum of bills with a mobile number mapped to them.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Percentage:</strong> campaign sales as a percentage of overall sales.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/10-sales.jpg" alt="Sales"/><figcaption class="wp-element-caption">Sales</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"bills"} --><h3 class="wp-block-heading" id="bills">Bills</h3><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li><strong>Overall:</strong> the count of all bills.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Campaign:</strong> the count of bills with a mobile number mapped to them.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Percentage:</strong> campaign bills as a percentage of all bills.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/11-bills.jpg" alt="Bills"/><figcaption class="wp-element-caption">Bills</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"average-bill-value"} --><h3 class="wp-block-heading" id="average-bill-value">Average bill value (ABV)</h3><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li><strong>Overall:</strong> the average value of all bills.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Campaign:</strong> the sum of sales with a mobile number mapped to them, divided by the count of unique bills.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/12-average-billing-value.jpg" alt="Average Billing Value"/><figcaption class="wp-element-caption">Average Billing Value</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"units-per-transaction"} --><h3 class="wp-block-heading" id="units-per-transaction">Units per transaction (UPT)</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>The quantity of items sold per unique bill.</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li><strong>Overall:</strong> items sold across all bills, divided by the total number of bills.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Campaign:</strong> the same measure for bills with a mobile number mapped to them.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/13-unit-per-transaction.jpg" alt="Unit Per Transaction"/><figcaption class="wp-element-caption">Unit Per Transaction</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"discount"} --><h3 class="wp-block-heading" id="discount">Discount</h3><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li><strong>Overall:</strong> the total value of all discounts.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Campaigns:</strong> the total of campaign discounts, with customer details for gift vouchers, coupons and points.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/14-discounts.jpg" alt="Discounts"/><figcaption class="wp-element-caption">Discounts</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"campaign-contribution"} --><h3 class="wp-block-heading" id="campaign-contribution">Campaign contribution</h3><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li><strong>Number of bills:</strong> all bills with a loyalty discount greater than zero.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Sales, absolute:</strong> the sum of bills with a loyalty discount greater than zero.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Sales, percentage:</strong> that sum as a percentage of all bills.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/15-campaign-contribution.jpg" alt="Campaign Contribution"/><figcaption class="wp-element-caption">Campaign Contribution</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"net-promoter-score"} --><h3 class="wp-block-heading" id="net-promoter-score">Net Promoter Score (NPS)</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>The Net Promoter Score, calculated from the data the restaurant shares.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"anchor":"active-and-lapsed-customers"} --><h3 class="wp-block-heading" id="active-and-lapsed-customers">Active and lapsed customers</h3><!-- /wp:heading -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li><strong>Active:</strong> the total number of customers and the percentage who are active.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Lapsed:</strong> the total number of customers and the percentage who have lapsed.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/16-active-lapsed-customer.jpg" alt="Active/Lapsed Customer"/><figcaption class="wp-element-caption">Active/Lapsed Customer</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"product-performance-overview"} --><h3 class="wp-block-heading" id="product-performance-overview">Product performance overview</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>A chart of product sales for the selected period:</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li>The x axis shows the top or bottom ten products, and the y axis shows sales.</li><!-- /wp:list-item --><!-- wp:list-item --><li>A secondary axis shows the units sold.</li><!-- /wp:list-item --><!-- wp:list-item --><li>A pie chart shows the top categories overall.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/17-product-performance-overview.jpg" alt="Product Performance Overview"/><figcaption class="wp-element-caption">Product Performance Overview</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"campaign-overview"} --><h3 class="wp-block-heading" id="campaign-overview">Campaign overview</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Hovering over a channel shows its count of bills, sales amount, ABV, UPT, number of items and discount. The cards in this section show:</p><!-- /wp:paragraph -->
+
+<!-- wp:list --><ul class="wp-block-list"><!-- wp:list-item --><li><strong>Campaign discount:</strong> the total discount given on coupon redemptions for the store, taken from the coupon offer report.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Campaign sales:</strong> the sum of bills where coupons were redeemed.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Coupons redeemed:</strong> the total number of points redeemed.</li><!-- /wp:list-item --><!-- wp:list-item --><li><strong>Coupon redemption sales:</strong> the sum of bills where points were redeemed.</li><!-- /wp:list-item --></ul><!-- /wp:list -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/18-campaign-overview.jpg" alt="Campaign Overview"/><figcaption class="wp-element-caption">Campaign Overview</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:heading {"level":3,"anchor":"product-ui"} --><h3 class="wp-block-heading" id="product-ui">Product UI</h3><!-- /wp:heading -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/19-for-references-only-not-related-to-the-b.jpg" alt="For references only, not related to the brand"/><figcaption class="wp-element-caption">For references only, not related to the brand</figcaption></figure><!-- /wp:image -->
+
+<!-- wp:paragraph --><p><em>For reference only, not related to the brand. Icons: </em><a href="https://flaticon.com/"><em>Flaticon.com</em></a><em>. Imagery: Biryani Blues.</em></p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"what-comes-next"} --><h2 class="wp-block-heading" id="what-comes-next">What comes next</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>There is plenty of room to extend the dashboard: detailed business reviews, deeper product performance, monthly retention cohorts and lists of active campaigns. Clicking a data trend could also group customers by age, gender and location, so a restaurant can segment its customers and tailor the service to their preferences.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The takeaway is that the data a restaurant needs usually exists already. Bringing it together in one visual dashboard, with views for both the outlet manager and the owner, turns “how is my business doing?” from a guess into a question with a clear answer.</p><!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large"} --><figure class="wp-block-image size-large"><img src="https://cdn.wugweb.com/blog/restaurant-insights-ux-approach/20-image.jpg" alt="Biryani platter beside a tablet showing a restaurant sales dashboard"/></figure><!-- /wp:image -->

@@ -1,0 +1,6 @@
+ID: 128
+Title: Agile Working in UX: Unleashing Creativity, Collaboration, and Flexibility
+Status: publish
+Excerpt: Balancing speed, creativity, and collaboration in modern teams
+SEO title: Agile UX: Creativity, Collaboration & Flexibility | Wugweb
+SEO description: How agile UX works: the origins of Agile, cross-functional teams, iterative design and Scrum in UX, plus how companies use it and current trends.

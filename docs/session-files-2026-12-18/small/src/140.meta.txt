@@ -1,0 +1,6 @@
+ID: 140
+Title: Case Study: Designing Dashboards
+Status: publish
+Excerpt: When designing user dashboards, stopping and taking a few minutes to plan what you want to provide will go a long way in creating a valuable end product.
+SEO title: Dashboard Design Case Study: From Excel to Prototype
+SEO description: A dashboard design case study: turning a client's Excel sales data into a clear dashboard, avoiding data vomit and designing within developers' chart libraries.

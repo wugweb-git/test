@@ -1,0 +1,6 @@
+ID: 127
+Title: Adobe XD: Pioneering Design, Evolving Trends, and the Future Amidst Figma's Rise
+Status: publish
+Excerpt: Adobe XD has come a long way since 2016. We look at its origins, its value to designers, the rise of Figma and what the future may hold for the tool.
+SEO title: Adobe XD vs Figma: XD Evolution, Trends and Future | Wugweb
+SEO description: Adobe XD vs Figma: how Adobe XD evolved since 2016, its value inside Creative Cloud, the rise of Figma and what the future may hold for both tools.

@@ -1,0 +1,7 @@
+ID: 200
+URL: https://test.wugweb.com/blog/use-this-easy-checklist-to-ensure-a-smooth-design-handoff/
+Title: Use this easy checklist to ensure a smooth design handoff
+Date: 2021-03-07 09:00:00
+Excerpt: The design handoff is the process of communicating the implementation details of a design cycle to the development team, which includes the exchange of links to digital assets, user actions, specifications for the display, tasks and moving pictures, and prototypes. 
+SEO title: An Easy Design Handoff Checklist for Smooth Handoffs
+SEO description: A simple design handoff checklist covering user flows, display specs, assets, prototypes and design docs, plus tips for clearer handoffs to developers.

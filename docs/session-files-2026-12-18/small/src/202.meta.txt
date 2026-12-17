@@ -1,0 +1,6 @@
+ID: 202
+Title: UX Case Study: IndiaMart
+Status: publish
+Excerpt: Recently I was tasked to study the Buyer's Dashboard, identify the pain points and the experience, and suggest changes.
+SEO title: IndiaMart UX Case Study: Buyer Dashboard Redesign | Wugweb
+SEO description: An IndiaMart UX case study on the Buyer Dashboard: a provisional persona, job stories, four prioritised pain points, wireframes and a proposed redesign.

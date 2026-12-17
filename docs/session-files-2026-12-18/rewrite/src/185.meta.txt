@@ -1,0 +1,7 @@
+ID: 185
+URL: https://test.wugweb.com/blog/stop-using-dribbble-behance-to-find-practical-design-inspiration/
+Title: Stop using Dribbble & Behance to find practical design inspiration
+Date: 2020-02-08 09:00:00
+Excerpt: Dribbble designs can be a great way to make practical design, but they can be problematic regarding UX concerns, as they must be practical and address actual issues.
+SEO title: Design Inspiration Sites Better Than Dribbble & Behance
+SEO description: Why Dribbble and Behance fall short for practical UX work, what to look for in real-world ideas, and design inspiration sites to use instead.

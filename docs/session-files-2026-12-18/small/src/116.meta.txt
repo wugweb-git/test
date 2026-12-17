@@ -1,0 +1,6 @@
+ID: 116
+Title: 10 Figma Tricks I Wish I Knew Earlier
+Status: publish
+Excerpt: Figma hacks you might not have heard of.
+SEO title: Figma Tips and Tricks: 10 I Wish I Knew Earlier | Wugweb
+SEO description: Practical Figma tips and tricks, from quick actions and paste to replace to bulk renaming and component properties, to speed up everyday design work.

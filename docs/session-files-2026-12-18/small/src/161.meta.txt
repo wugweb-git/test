@@ -1,0 +1,6 @@
+ID: 161
+Title: How exactly do product manager and UX designer collaborate?
+Status: publish
+Excerpt: A product Manager with no UX Design creates functional products that don't make users excited, while UX Design with no Product Manager produces delightful products that don't become businesses.
+SEO title: Product Manager and UX Designer Collaboration: How It Works
+SEO description: How product manager and UX designer collaboration works: where the roles overlap in defining problems, user research and solutions, and why skills matter.

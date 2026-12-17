@@ -1,0 +1,27 @@
+T=~/domains/test.wugweb.com/public_html; L=~/domains/wugweb.com/public_html
+cd $T
+q(){ wp db query "$1" --skip-column-names 2>/dev/null | tr '\n' ' '; echo; }
+echo "1 sitekit live modules: $(q "SELECT option_value FROM wwl_options WHERE option_name='googlesitekit_active_modules'")"
+echo "1b sitekit live owner/connected: $(q "SELECT option_name FROM wwl_options WHERE option_name IN ('googlesitekit_owner_id','googlesitekit_analytics-4_settings','googlesitekit_search-console_settings','googlesitekit_tagmanager_settings')")"
+echo "2 clients test: $(q "SELECT CONCAT(ID,':',post_status) FROM wp_posts WHERE ID IN (326,328,329,330,331,333,334,337,338,339,370)")"
+echo "2 clients live: $(q "SELECT CONCAT(ID,':',post_status) FROM wwl_posts WHERE ID IN (326,328,329,330,331,333,334,337,338,339,370)")"
+echo "3 aw tables: $(q "SHOW TABLES LIKE 'wp_aw_%'")"
+echo "4 post 2857: $(q "SELECT CONCAT(ID,':',post_type,':',post_status) FROM wp_posts WHERE ID=2857")"
+echo "5 theme stray: $(cd $T/wp-content/themes/wugweb-kits && find . -name '._*' -o -name '*.bak' -o -name 'admin-columns.php' -o -name 'admin-icons.php' | wc -l)"
+echo "6 presync test: $(q "SELECT COUNT(*) FROM wp_posts WHERE ID BETWEEN 3724 AND 3742 AND post_status<>'trash'") live: $(q "SELECT COUNT(*) FROM wwl_posts WHERE ID BETWEEN 3724 AND 3742 AND post_status<>'trash'")"
+echo "7 cs generic alt (published, test): $(q "SELECT COUNT(*) FROM wp_posts WHERE post_type='case_study' AND post_status='publish' AND post_content REGEXP 'alt=\"[^\"]*(case study image|Image [0-9])'")"
+echo "8 published cs without client term: $(q "SELECT COUNT(*) FROM wp_posts p WHERE p.post_type='case_study' AND p.post_status='publish' AND NOT EXISTS (SELECT 1 FROM wp_term_relationships r JOIN wp_term_taxonomy x ON x.term_taxonomy_id=r.term_taxonomy_id WHERE r.object_id=p.ID AND x.taxonomy LIKE '%client%')")"
+echo "9 copyright 2020-2025 test: $(q "SELECT COUNT(*) FROM wp_posts WHERE post_status='publish' AND post_content LIKE '%2020-2025%'") theme files: $(grep -rl '2020-2025' $T/wp-content/themes/wugweb-kits --include=*.html --include=*.php 2>/dev/null | wc -l)"
+echo "10 www.test dns: $(getent hosts www.test.wugweb.com | head -1)"
+echo "11 hsts live: $(curl -sI https://wugweb.com/ | grep -i strict-transport | tr -d '\r')"
+echo "12 live 3375 thumb: $(q "SELECT meta_value FROM wwl_postmeta WHERE post_id=3375 AND meta_key='_thumbnail_id'") test: $(q "SELECT meta_value FROM wp_postmeta WHERE post_id=3375 AND meta_key='_thumbnail_id'")"
+echo "12b live ff entries: $(q "SELECT CONCAT(id,':',form_id) FROM wwl_fluentform_submissions")"
+echo "13 r2 options test: $(q "SELECT option_name FROM wp_options WHERE option_name LIKE '%r2%' AND option_name NOT LIKE '%transient%'") live: $(q "SELECT option_name FROM wwl_options WHERE option_name LIKE '%r2%' AND option_name NOT LIKE '%transient%'")"
+for f in inc/core/blocks/case-study-post/layout-v2-resolver.php inc/core/blocks/case-study-post/render.php parts/header.html parts/footer.html; do a=$(md5sum < $T/wp-content/themes/wugweb-kits/$f); b=$(md5sum < $L/wp-content/themes/wugweb-kits/$f); echo "14 $f same=$([ "$a" = "$b" ] && echo yes || echo no)"; done
+echo "15 theme files differing test vs live: $(diff -rq $T/wp-content/themes/wugweb-kits $L/wp-content/themes/wugweb-kits 2>/dev/null | wc -l)"
+echo "16 rankweb never drop live: $(q "SELECT option_value LIKE '%field-error%' FROM wwl_options WHERE option_name='rankweb_seo_settings'") test: $(q "SELECT option_value LIKE '%field-error%' FROM wp_options WHERE option_name='rankweb_seo_settings'")"
+echo "17 brand faq: $(q "SELECT (post_content LIKE '%We spearhead brand activation.%') FROM wp_posts WHERE ID=21")"
+echo "18 trailing slash links: $(q "SELECT COUNT(*) FROM wp_posts WHERE post_status='publish' AND post_content REGEXP 'href=\"https://wugweb.com/[a-z0-9/-]*[a-z0-9]\"'")"
+echo "19 live blog body diff count: $(q "SELECT COUNT(*) FROM wp_posts t JOIN wwl_posts l ON l.ID=t.ID WHERE t.post_type='post' AND t.post_status='publish' AND t.post_content<>l.post_content")"
+echo "20 platform term icon meta: $(q "SELECT COUNT(DISTINCT tm.term_id) FROM wp_termmeta tm JOIN wp_term_taxonomy x ON x.term_id=tm.term_id WHERE x.taxonomy LIKE '%platform%' AND tm.meta_key LIKE '%icon%'")"
+echo "21 impact/subscription old drafts: $(q "SELECT CONCAT(ID,':',post_name,':',post_status) FROM wp_posts WHERE post_name IN ('impact-old','subscription-old')")"

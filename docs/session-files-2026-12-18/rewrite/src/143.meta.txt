@@ -1,0 +1,7 @@
+ID: 143
+URL: https://test.wugweb.com/blog/decoding-ux-jargon-a-simplified-guide-to-understanding-ux-terms/
+Title: Decoding UX Jargon: A Simplified Guide to Understanding UX Terms
+Date: 2023-07-10 09:00:00
+Excerpt: UX has its own language of terms and jargon that can confuse newcomers and seasoned professionals alike. A simplified guide to the key terms you will meet.
+SEO title: Decoding UX Jargon: A Simple UX Terms Glossary | Wugweb
+SEO description: A UX terms glossary in plain language, covering wireframes, prototypes, usability testing, affinity maps, design debt and more for newcomers and pros alike.

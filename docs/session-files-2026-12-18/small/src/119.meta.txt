@@ -1,0 +1,6 @@
+ID: 119
+Title: 10 Principles for Typography in UI Design
+Status: publish
+Excerpt: Best practices, tips, and terminology for using typography in UI
+SEO title: 10 Principles for Typography in UI Design | Wugweb
+SEO description: Learn ten principles of typography in UI design, from type scales and line-height to hierarchy, contrast, spacing and testing on real devices.
