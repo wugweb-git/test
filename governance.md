@@ -101,6 +101,71 @@ Every page, post, case study and archive on both sites.
 
 All four follow the copy rules below. Two pages never target the same phrase; the owner decides which keeps it.
 
+## Character limits (owner, 17 Dec 2026)
+
+| Field | Limit | Source |
+|---|---|---|
+| SEO title | 60 characters or fewer as rendered, suffix included | SEO fields table above |
+| SEO description | 140 to 160 characters, whole words | SEO fields table above |
+| Term archive title | The term's own Rank Math title is used only when it is 60 or fewer | `docs/seo-audit-2026-12-07.md` |
+| Text line length | 35 to 60 characters (typography) | `docs/kits_design_system/tokens/sizing.md` |
+| Tracking label | 80 characters or fewer | `docs/tracking-events.md` |
+| Excerpt, alt text, headings, share (OG) title | Not set by the owner yet. Do not invent one | |
+
+## Accessibility (owner, 17 Dec 2026)
+
+Every page on both sites. Details in `docs/layout-shell.md` and `docs/kits_design_system/tokens/accessibility.md`.
+
+- `lang` set; landmarks: `header`, `nav` with `aria-label`, one `main` (`id="main"`, `tabindex="-1"`, `aria-label`), `footer` with `aria-label`.
+- Exactly one h1, inside main; heading levels never skip. A section with no visible heading gets an `.sr-only` h2.
+- Every section has a kebab-case id and an accessible name. `aria-labelledby` points only at a heading that always renders, never at a heading inside a loop. Filters are a `role="toolbar"` with `aria-label`.
+- Every image has `alt` (empty only when decorative), written after looking at the image. Muted decorative loops are `aria-hidden`; videos with controls get `aria-label`. Links and buttons have visible text or `aria-label`; fields have a label. Card lists are `ul` or `ol`.
+- Visible `:focus-visible` ring on every interactive element.
+- `prefers-reduced-motion` respected everywhere.
+- Contrast measured against the real background stack, never claimed. Body text #F4F4F4 on #050505; muted text only for secondary use; text on large yellow surfaces uses `--neutral-10`.
+- Touch targets at least 44px on mobile.
+- `scroll-margin-top` under the sticky header.
+- No skip link (see Never). Some older docs still ask for one (`docs/kits_design_system/tokens/layout-shell.md`, `z-index.md`, `docs/kits-audit-2026-12-09.md`): governance wins.
+
+## Design system sync (owner, 17 Dec 2026)
+
+One chain, top to bottom: **tokens, then theme.json, then Styles (Appearance > Editor > Styles), then blocks, then patterns, then templates and parts, then saved page content.** Each level reads the one above it and never restyles it from outside. Order recorded in `wugweb-kits/docs/block-map.md`.
+
+- **theme.json and Styles are the source.** Theme CSS follows them. theme.json is locked (444) on the server; changing it or Styles needs the owner's yes. The saved Styles record must stay equal to theme.json: a value saved in the Site Editor overrides the file, so any Styles edit is copied back into theme.json the same day.
+- **The Site Editor shows everything** (`/wp-admin/site-editor.php`): every block, variation, state, pattern, template and part in the code is visible and editable there, with the same values. Nothing lives only in code.
+- **States and viewports.** Styles states follow the layout shell: Mobile up to 767px, Tablet 768 to 1199px, Default 1200px and up (theme.json `settings.viewport`). Looks (colour, type, spacing, border, radius, shadow) are set in Styles per state; behaviour states (hover, focus, open, dismissed, reduced motion) stay in the block's own CSS and script. States are named `<Block>_<Variation> / <State>`; interactive core blocks carry their states in theme.json.
+- **Core first.** A core block styled in theme.json comes before a custom block. One block per job, never one block per state. Variations are block styles or patterns, not copies of a block.
+- **Templates and parts live in the theme files.** A copy saved in the database overrides the file, so any Site Editor edit to a template or part is exported back to the file the same day and the database copy cleared on the owner's yes. Check for a database copy before editing a file.
+- **Settled blocks, patterns and templates are locked** (`lock: move, remove`).
+- **After a sync:** every pattern, template and part opens in the editor without a block recovery warning, and the front end matches the Site Editor at 375, 768 and 1200.
+
+## Hardcoded blocks still in use (checked 17 Dec 2026)
+
+Rule: a section shows what its Content panel or its data says, never a hidden list (`section-query.php`). These blocks still carry typed copy, lists or links in code. "Why" is the reason recorded in `wugweb-kits/docs/block-map.md`; where none is recorded it says so. None is changed without the owner's go.
+
+| Block | Typed in code | Where used | Editable in the editor | Why still hardcoded |
+|---|---|---|---|---|
+| about-section | Stat labels and values, review links, culture list | 4 patterns | No | Marked "turn into pattern"; not done |
+| impact-page | Whole page | Impact (unpublished) | No | Marked "retire"; page kept for now (owner) |
+| reviews-page | Platforms, links, copy | Reviews (unpublished) | No | Page kept for now (owner) |
+| subscription-page | Whole page, prices | Subscription (unpublished) | No | Marked "retire"; page kept for now (owner) |
+| sitemap-index | Main and legal page lists (rest is queried) | Sitemap pattern | No | Not recorded |
+| legal-hub | Legal nav and crumb | 2 patterns | Title and date only | Not recorded |
+| pillar-scope | Six pillars, summaries, colours | Saved pattern | No | Marked "retire" |
+| service-stack | Six panels and tiers | Services pattern | Yes (`panels`) | Defaults until the panels are set |
+| service-impact-bento | Tools, tile copy, values | Service pages | Only the "why" reasons | Owner-sourced copy, noted in the code |
+| service-tags | Six home tags (`service-tags-data.json`) | Home | Heading, lede, button | Data file, not a CMS field yet |
+| capability-showcase, framework-loop, process-timeline, toolkit-grid | Service copy (`service-data.json`) | Service pages | No | Data file, not a CMS field yet |
+| cta-band, industries-served, clients-served | Service copy (`service-data.json`) | Footer part, service pages | Yes (attributes override) | Defaults per service |
+| service-mid-cta, service-hero-metrics | Logo link, copy | Not placed | No | Marked "retire" (hero metrics) |
+| form-status | Success and error messages | Contact form | No | Not recorded |
+| marquee | Brand names (text source) | 2 saved patterns | No (logo source is data) | Not recorded |
+| work-index | Pillar filter chips | Work archive, 2 patterns | No | Not recorded |
+| page-hero | Logo link, 404 links | 8 templates, 16 patterns | Most text yes; these two no | Not recorded |
+| industries-directory | Intro paragraph | Industries pattern | No | Not recorded |
+| cookie-consent | Banner copy (block defaults) | Printed by code, not placed | No in practice | Not recorded |
+| article-share-newsletter | Share links | Post template | n/a | Functional links, not copy |
+
 ## Copy rules for anything visitors read
 
 British English, sentence case, no dashes in visible text, real data only, never overclaim.
