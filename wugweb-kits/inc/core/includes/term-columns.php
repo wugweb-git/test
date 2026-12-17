@@ -1,10 +1,28 @@
 <?php
 /**
- * Admin list columns for Client, Tool Stack, Platform and Industry terms.
- * One column per field in the taxonomy's field group (SCF), read from term meta.
+ * Admin list columns for the content taxonomies (categories, tags and the Notion taxonomies).
+ * One column per field in the taxonomy's field group (SCF), read from term meta, then the
+ * Rank Math SEO fields (SEO title, SEO description, focus keyword) and RankWeb's SEO score bar.
  * Each column can be shown or hidden in Screen Options. Display only; writes nothing.
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
+
+function wugweb_term_columns_taxonomies() {
+	$out = array();
+	foreach ( array( 'category', 'post_tag', 'services', 'atomic_service', 'discipline', 'tool', 'platform', 'client', 'industry', 'sector', 'country', 'project_type' ) as $t ) {
+		if ( taxonomy_exists( $t ) ) { $out[] = $t; }
+	}
+	return $out;
+}
+
+// RankWeb's SEO score bar on every one of these lists, not only categories and tags.
+add_filter( 'rankweb_bulk_taxonomies', function ( $tax ) {
+	return array_values( array_unique( array_merge( (array) $tax, wugweb_term_columns_taxonomies() ) ) );
+} );
+
+function wugweb_term_columns_seo() {
+	return array( 'rank_math_title' => 'SEO title', 'rank_math_description' => 'SEO description', 'rank_math_focus_keyword' => 'Focus keyword' );
+}
 
 function wugweb_term_columns_fields( $tax ) {
 	static $cache = array();
@@ -49,17 +67,23 @@ function wugweb_term_columns_value( $f, $term_id ) {
 }
 
 add_action( 'admin_init', function () {
-	foreach ( array( 'client', 'tool', 'platform', 'industry' ) as $tax ) {
+	foreach ( wugweb_term_columns_taxonomies() as $tax ) {
 		add_filter( "manage_edit-{$tax}_columns", function ( $cols ) use ( $tax ) {
 			$count = isset( $cols['posts'] ) ? $cols['posts'] : null;
 			unset( $cols['posts'] );
 			foreach ( wugweb_term_columns_fields( $tax ) as $name => $f ) {
 				$cols[ 'wtc_' . $name ] = $f['label'] ? $f['label'] : ucwords( str_replace( '_', ' ', $name ) );
 			}
+			foreach ( wugweb_term_columns_seo() as $key => $label ) { $cols[ 'wtcseo_' . $key ] = $label; }
 			if ( $count !== null ) { $cols['posts'] = $count; }
 			return $cols;
 		} );
 		add_filter( "manage_{$tax}_custom_column", function ( $out, $col, $term_id ) use ( $tax ) {
+			if ( strpos( $col, 'wtcseo_' ) === 0 ) {
+				$v = trim( (string) get_term_meta( $term_id, substr( $col, 7 ), true ) );
+				if ( $v === '' ) { return '—'; }
+				return mb_strlen( $v ) > 90 ? '<span title="' . esc_attr( $v ) . '">' . esc_html( mb_substr( $v, 0, 90 ) ) . '…</span>' : esc_html( $v );
+			}
 			if ( strpos( $col, 'wtc_' ) !== 0 ) { return $out; }
 			$fields = wugweb_term_columns_fields( $tax );
 			$name   = substr( $col, 4 );

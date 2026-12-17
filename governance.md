@@ -220,6 +220,7 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 1 page (24), post meta | Growth: Rank Math SEO title, written by `wp wugweb seo-sync` from `service-data.json` | `seo-service-titles-test-20261218.json` |
 | 18 Dec | 16 pages | FAQ List block: the saved copy of questions (`items`) removed; the page and its FAQ schema show the page's RankWeb rows, unchanged | `faq-list-copies-test-20261218.json` |
 | 18 Dec | 11 saved patterns, post meta | Saved heroes 642 to 650, 652, 653 marked synced (the "not synced" flag removed), since pages use them as synced references with overrides; pages render the same | `hero-sync-status-test-20261218.tsv` |
+| 18 Dec | 3 users, user meta | Saved hidden-column settings for the post, page, case study and client lists removed (owner asked Screen Options to match the table columns) | `screen-options-hidden-test-20261218.tsv` |
 
 48 writes in all, to 34 records: 19 pages, 14 saved patterns and 1 FAQ field. Plus 19 Rank Math SEO title writes to 18 pages' post meta (18 Dec; Reviews twice). Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
