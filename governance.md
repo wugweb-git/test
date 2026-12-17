@@ -79,6 +79,7 @@ Hostinger's own must-use plugins (`hostinger-auto-updates`, `hostinger-preview-d
 - A number or quota from the owner is not permission to change the UI or theme code. Meet it with content first; change code or layout only when the owner says so (17 Dec: the shared blog went to 4 posts and the fill rule was added unasked, then undone).
 - Clip files are named after their service item (17 Dec). Old files stay in R2 until the owner says they can go.
 - Case study titles stay in Title Case as written, for example "Crafting Digital Authority for an AI Loyalty Platform" (17 Dec); the sentence case rule does not apply to them.
+- Docs live in `docs/`; SEO and related docs (SEO, martech, tracking) live in `docs/martech/` (18 Dec).
 
 ## Never
 

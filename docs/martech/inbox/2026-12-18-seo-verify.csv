@@ -1,0 +1,23 @@
+path,url,http,rendered_title,title_len,title_le_60,title_50_60 (governance),title_matches_final,description_len,desc_140_160,og_type,og_locale,changed_this_run
+/,https://test.wugweb.com/,200,"UI/UX design agency in Noida, Delhi and India | Wugweb",54,yes,yes,yes,152,yes,website,en_IN,yes
+/services,https://test.wugweb.com/services/,200,"Strategy, design and technology services | Wugweb",49,yes,no,yes,151,yes,website,en_IN,no
+/services/strategy,https://test.wugweb.com/services/strategy/,200,Business and product strategy services | Wugweb,47,yes,no,yes,152,yes,website,en_IN,no
+/services/experience,https://test.wugweb.com/services/experience/,200,"UI/UX design services: research, UX and UI design | Wugweb",58,yes,yes,yes,154,yes,website,en_IN,no
+/services/brand,https://test.wugweb.com/services/brand/,200,Brand strategy and identity services | Wugweb,45,yes,no,yes,150,yes,website,en_IN,no
+/services/engineering,https://test.wugweb.com/services/engineering/,200,"Web development, apps and software engineering | Wugweb",55,yes,yes,yes,154,yes,website,en_IN,no
+/services/growth,https://test.wugweb.com/services/growth/,200,"Growth, MarTech and marketing automation | Wugweb",49,yes,no,yes,149,yes,website,en_IN,no
+/services/operations,https://test.wugweb.com/services/operations/,200,"Application support, operations and QA services | Wugweb",56,yes,yes,yes,151,yes,website,en_IN,no
+/about,https://test.wugweb.com/about/,200,About: the team behind a digital experience agency | Wugweb,59,yes,yes,yes,143,yes,website,en_IN,yes
+/contact-us,https://test.wugweb.com/contact-us/,200,Contact: start a project or book a strategy call | Wugweb,57,yes,yes,yes,151,yes,website,en_IN,yes
+/faq,https://test.wugweb.com/faq/,200,"FAQs: services, timelines and pricing | Wugweb",46,yes,no,yes,151,yes,website,en_IN,no
+/work,https://test.wugweb.com/work/,200,"Case studies: UI/UX, brand and product work | Wugweb",52,yes,yes,yes,153,yes,website,en_IN,yes
+/blog,https://test.wugweb.com/blog/,200,Blog: UI/UX design and digital strategy insights | Wugweb,57,yes,yes,yes,155,yes,website,en_IN,yes
+/subscription,https://test.wugweb.com/subscription/,200,Design subscription with a senior team | Wugweb,47,yes,no,yes,157,yes,website,en_IN,no
+/industries,https://test.wugweb.com/industries/,200,Industries we serve | Wugweb,28,yes,no,no,150,yes,website,en_IN,no
+/impact,https://test.wugweb.com/impact/,200,Our work for society | Wugweb,29,yes,no,yes,146,yes,website,en_IN,no
+/reviews,https://test.wugweb.com/reviews/,200,Client reviews on verified platforms | Wugweb,45,yes,no,yes,158,yes,website,en_IN,yes
+/terms-of-use,https://test.wugweb.com/terms-of-use/,200,Terms of use | Wugweb,21,yes,no,yes,159,yes,website,en_IN,no
+/privacy-policy,https://test.wugweb.com/privacy-policy/,200,Privacy policy | Wugweb,23,yes,no,yes,155,yes,website,en_IN,no
+/cookie-policy,https://test.wugweb.com/cookie-policy/,200,Cookie policy | Wugweb,22,yes,no,yes,155,yes,website,en_IN,no
+/refund-policy,https://test.wugweb.com/refund-policy/,200,Refund and cancellation policy | Wugweb,39,yes,no,yes,148,yes,website,en_IN,no
+/sitemap,https://test.wugweb.com/sitemap/,200,Sitemap | Wugweb,16,yes,no,yes,150,yes,website,en_IN,no

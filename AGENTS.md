@@ -13,7 +13,7 @@ This repo holds the Wugweb WordPress theme (`wugweb-kits/`), the must-use plugin
 ## Working in the repo
 
 - Branch: `main`. A push that touches `wugweb-kits/**` deploys the theme to test automatically.
-- Stage files by path. `docs/martech/` belongs to someone else: leave it alone.
+- Stage files by path. Docs go in `docs/`; SEO and related work (SEO, martech, tracking) goes in `docs/martech/` (owner, 18 Dec 2026).
 - Commit your own work and push to `main` without asking. Do not touch other branches.
 - After a merge, delete the merged branch locally and remove its worktree. Never delete an unmerged branch, a worktree with uncommitted changes, or a remote branch without asking.
 - This repo is public: no passwords, keys, tokens, server addresses, user names or account IDs in any file or commit.
