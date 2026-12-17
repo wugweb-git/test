@@ -499,6 +499,28 @@ add_filter('language_attributes', function ($out) { return preg_replace('/lang="
 /** Alt text for the site's own share images, keyed by URL path. */
 function wugweb_og_image_alts() {
     return array(
+        // Blog post covers (owner approved, 18 Dec 2026; written after looking at each image).
+        '/blog/leveraging-data-and-google-analytics-for-ux-design-success/cover.png' => 'A woman in profile between charts and an AI box linked to customer, cart, heart and growth icons',
+        '/blog/the-future-of-ai-search-what-openais-research-tells-us/og.webp' => 'A person with an old television for a head, showing a loading circle, reads a book on a blue background',
+        '/blog/designing-products-that-scale/cover.png' => 'Cards with people, chart, megaphone and pie icons come together into one board around a target',
+        '/blog/designing-ai-workflows/cover.png' => 'A man adds a compass card to a flow from awareness to consideration, conversion, retention and advocacy',
+        '/blog/designing-with-data/cover.png' => 'A woman in profile between charts, a crowd and an AI hub linked to people, cart and growth icons',
+        '/blog/research-never-ends/cover.png' => 'A woman in profile beside a path of icons leading to brain, growth and people cards, with a finger on a button',
+        '/blog/psychology-great-products/cover.png' => 'Six people in a queue look at phones and papers in front of a yellow and pink pie chart with a question mark',
+        '/blog/design-thinking-vs-product-thinking/cover.png' => 'A hand moves a plan card along a path of define, align, execute, optimise and deliver steps',
+        '/blog/ai-will-not-replace-designers/cover.png' => 'A woman pins a note saying AI is changing how people discover, evaluate and buy, among cards about growth',
+        '/blog/product-discovery-done-right/cover.png' => 'A browser window with three numbered steps linked to a blue gear, on black',
+        '/blog/designing-for-trust/cover.png' => 'A hand writes a word cloud led by reputation, trust and management, with credibility and brand',
+        '/blog/building-products-people-love/cover.png' => 'A woman with a backpack and a coffee beside a heart note and a sketch of three people talking',
+        '/blog/evolution-of-ux-strategy/cover.png' => 'A browser window with overlapping yellow UI and blue UX circles, on black',
+        '/blog/future-product-design-careers/cover.png' => 'A woman walks a yellow path from a box of files and notes towards cards with a phone and headphones',
+        '/blog/building-better-design-portfolios/cover.png' => 'A woman walks between a sketchbook, a note saying I\'m pretty good at design, a phone and a megaphone',
+        '/blog/measuring-ux-success/cover.png' => 'A woman in a blazer faces a performance bar chart up 38 per cent, beside insight, create, engage and optimise steps',
+        '/blog/from-wireframes-to-product-strategy/cover.png' => 'A hand holds the idea card in a row of discover, idea, design and launch cards',
+        '/blog/product-thinking-vs-feature-thinking/cover.jpg' => 'A hand raising its middle finger in front of colourful stickers with doodled faces, a light bulb and the word Think',
+        '/blog/ux-vs-cx-best-products/cover.png' => 'A phone outline between a blue UX label and a yellow CX label, with a play button and a toggle',
+        '/blog/how-is-video-commerce-a-powerful-tool-for-shopping/cover.png' => 'Three phones playing short videos of young people showing their outfits',
+        '/blog/10-principles-for-typography-in-ui-design/og.webp' => 'Two letter A marshmallows toast on sticks over a campfire, on dark blue',
         '/assets/site/default/og.jpg'             => 'The Wugweb logo on a frosted glass square, splitting a beam of white light into a rainbow on a black background',
         '/assets/site/about/og.jpg'               => 'Hands reach in from every side towards a white jigsaw piece held up against a yellow circle on black',
         '/assets/site/blog/og.jpg'                => 'A finger points at overlapping colourful stickers with doodled faces, a light bulb and the word Think, on black',
