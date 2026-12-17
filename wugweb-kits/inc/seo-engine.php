@@ -430,6 +430,14 @@ add_filter('rank_math/json_ld', function ($data) {
     if ($list && $list[0] && $page_key !== null) {
         $types = array_values(array_diff((array) $data[$page_key]['@type'], array('WebPage')));
         array_unshift($types, 'CollectionPage');
+        // A list page that also shows an FAQ (Services hub): its questions move to their own FAQPage node, part of this page,
+        // so the list stays the page's main entity and the questions are kept.
+        $me = $data[$page_key]['mainEntity'] ?? null;
+        if (is_array($me) && isset($me[0]['@type']) && $me[0]['@type'] === 'Question') {
+            $types = array_values(array_diff($types, array('FAQPage')));
+            $data['wugweb_faq'] = array('@type' => 'FAQPage', '@id' => $url . '#faq', 'isPartOf' => array('@id' => $url . '#webpage'), 'mainEntity' => $me);
+            $data[$page_key]['hasPart'] = array('@id' => $url . '#faq');
+        }
         $data[$page_key]['@type'] = count($types) === 1 ? $types[0] : array_values(array_unique($types));
         $data[$page_key]['mainEntity'] = array('@id' => $url . '#list');
         $items = array(); foreach ($list[0] as $i => $it) { $items[] = array('@type' => 'ListItem', 'position' => $i + 1, 'url' => $it[0], 'name' => $it[1]); }
