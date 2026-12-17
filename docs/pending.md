@@ -262,6 +262,8 @@ Voice samples (2 Dec, `wugweb_site/.claude/skills/wugweb-voice/`, uncommitted; f
 - For each sample: unedited, edited by others, or AI-assisted? Until you say, none can support a voice rule.
 - Commit these four files to wugweb_site? That repo is the live Astro site, so nothing is committed there without your yes.
 
+Case studies, 17 Dec (owner, test only): 12 case studies that are draft on wugweb.com set to draft on test so test matches production: 442, 444, 446, 456, 457, 458, 459, 460, 463, 467, 473, 475 (now 404 on test). 19 published on both. 446 title now "Citadel: Personalising the Spy Experience" (British spelling; slug unchanged). Backup `case-studies-unpublish-test-20261217.sql.gz`. 476: the pasted Cartier sentence was removed on 7 Dec (case study audit small fixes, see below); wugweb.com has no Cartier text in 476 either.
+
 Blog posts (audit 29 Nov, all 103 read in full; full report `docs/blog-audit-2026-11-29.md`; 17 Dec: worked through on test, see the top of this file)
 - 54 complete, 27 minor fixes (for example 110 title backslashes, 123 literal `$0`, 192 missing agency name), 22 major: 15 to rewrite or remove (124, 200, 185, 168, 160, 162, 143, 159, 186, 164, 135, 166, 191, 182, 196; 166 is a reputational risk), 7 off-topic or stale to keep or cut (188, 189, 190, 194, 193, 197, 208). Topic overlaps: 198, 202 and 203 share template text.
 - ~~Your call: keep, merge, rewrite or delete for each; Claude can propose one per post on request.~~ Done 17 Dec on test (owner): 22 major rewritten or restructured, 211 merged into 209, partial overlaps kept, excerpts filled. Left: the unstruck minor items and the owner points in the report. Metadata scores in the report table (source `GitHub/blog_audit.csv`).
