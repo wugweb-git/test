@@ -87,8 +87,8 @@ Clean-up and repos
 - Test form entries on wugweb.com (not checked).
 - RankWeb Speed setting "Class and id name starts never to drop" with field-error and form-alert: set on test only (status not confirmed).
 - Other 17 Dec test work (Kits design system sync, footer from core blocks, editor canvas colours, Reviews, Sitemap and About bands from core blocks, service numbering and mapping, service page minimums, clip renames) (status not confirmed).
-
 - wugweb.com needs the same R2 plugin settings as test (status not confirmed).
+
 ## Owner rulings in force
 
 - 17 Dec: leave as is: Impact page closing block (20px corners, yellow, set in page content), process map, saved-pattern 20px corner, icon sprite in the theme.
