@@ -226,6 +226,7 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 71 post meta rows | `sourceweb_*` fields removed from posts (owner) | `sourceweb-meta-test-20261218.json` |
 | 18 Dec | 60 post meta rows | `wugweb_cs_presync_of` (19 case studies), page `ai_summary`, `no_index`, `media_paths` removed (owner) | `page-cs-meta-removed-test-20261218.json` |
 | 18 Dec | 70 term meta rows, 2 SCF taxonomy settings | Tool and platform category yes flags removed; "Parent" labelled "Category" (owner) | `tool-platform-category-flags-test-20261218.json` |
+| 18 Dec | 16 term meta rows | Empty `wugweb_term_parent` removed from blog categories (owner) | `term-parent-slug-test-20261218.tsv` |
 | 18 Dec | 2 client terms | Gratify and NTUC U Care Fund given the Notion data of their twins Gratifi and NTUC (owner: same client), empty fields only | `client-twins-test-20261218.json` |
 | 18 Dec | 1 client term | ABCD (unused duplicate) merged into Aditya Birla Capital and removed (owner) | `client-abcd-merged-test-20261218.json` |
 

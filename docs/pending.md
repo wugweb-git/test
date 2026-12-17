@@ -100,6 +100,7 @@ Clean-up and repos
 - Notion, optional: link Capability Area to Table 20 Service Sub-Group.
 
 ## Done (17 and 18 Dec)
+- Category field `wugweb_term_parent` (parent slug) removed on test (owner, 18 Dec): 16 empty rows deleted and the field taken out of `blog-schema.php`; the real parent is WordPress's Parent field. Backups `term-parent-slug-test-20261218.tsv`, `theme-blog-schema-test-20261218.php`.
 - Tools and platforms (owner, 18 Dec, test): the parent term is the category. The yes flags `wugweb_tool_category_term` (49) and `wugweb_platform_category` (21) removed, since they only marked the parent terms; SCF taxonomy settings label "Parent" as "Category"; a Category column added to both lists (`term-columns.php`). Backups `tool-platform-category-flags-test-20261218.json`, `theme-term-columns-acfjson-test-20261218.tgz`. 14 tools have no category: Appsheet, Bitbucket, C#, Cloudwatch, DigitalOcean, ES6, Heroku, Jitter, Keep, Redux, Serverless, SQL, UIPath, Wix (owner to place).
 - Post meta removed on test (owner, 18 Dec): `sourceweb_entities`, `sourceweb_cc0_status`, `sourceweb_cc0_tried`, `sourceweb_cc0_attempts` (71 rows, nothing read them; backup `sourceweb-meta-test-20261218.json`); `wugweb_cs_presync_of` on 19 case studies, and page fields `wugweb_page_ai_summary`, `wugweb_page_no_index`, `wugweb_page_media_paths` (60 rows; backup `page-cs-meta-removed-test-20261218.json`). `page-schema.php`, which registers the page fields, is not loaded by the theme (dead code); left as is.
 

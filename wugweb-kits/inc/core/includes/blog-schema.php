@@ -47,7 +47,7 @@ add_action('init', function () {
     }
     // Notion ids and descriptions for taxonomy terms (categories, tags).
     foreach (array('category', 'post_tag', 'industry', 'discipline') as $tax) {
-        foreach (array('wugweb_term_id' => 'Notion id, e.g. CAT-001', 'wugweb_term_level' => 'CMS level (Standard or Filter)', 'wugweb_term_type' => 'Category type', 'wugweb_term_parent' => 'Parent term slug') as $k => $d) {
+        foreach (array('wugweb_term_id' => 'Notion id, e.g. CAT-001', 'wugweb_term_level' => 'CMS level (Standard or Filter)', 'wugweb_term_type' => 'Category type') as $k => $d) {
             register_term_meta($tax, $k, array('type' => 'string', 'single' => true, 'show_in_rest' => true, 'description' => $d, 'sanitize_callback' => 'sanitize_text_field', 'auth_callback' => function () { return current_user_can('manage_categories'); }));
         }
     }
