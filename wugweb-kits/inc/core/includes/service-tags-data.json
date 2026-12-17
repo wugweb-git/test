@@ -16,7 +16,7 @@
  {
   "slug": "brand",
   "title": "Brand",
-  "n": "03",
+  "n": "02",
   "q": "How should we be perceived?",
   "pos": [
    52,
@@ -30,7 +30,7 @@
  {
   "slug": "experience",
   "title": "Experience",
-  "n": "06",
+  "n": "03",
   "q": "How should people interact with us?",
   "pos": [
    30,
@@ -44,7 +44,7 @@
  {
   "slug": "engineering",
   "title": "Engineering",
-  "n": "02",
+  "n": "04",
   "q": "How do we build and scale it?",
   "pos": [
    2,
@@ -58,7 +58,7 @@
  {
   "slug": "growth",
   "title": "Growth",
-  "n": "04",
+  "n": "05",
   "q": "How do we acquire and retain customers?",
   "pos": [
    55,
@@ -72,7 +72,7 @@
  {
   "slug": "operations",
   "title": "Operations",
-  "n": "05",
+  "n": "06",
   "q": "How do we run, secure and improve it?",
   "pos": [
    26,

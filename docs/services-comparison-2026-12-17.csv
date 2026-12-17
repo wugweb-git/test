@@ -1,0 +1,77 @@
+Pillar,WordPress admin (services taxonomy),"Notion Sub Service database (61 records; the Services page summary table says 85)",Test service page (live list),"Test SEO (title, description, focus keyword)",UAT service page
+Brand,Brand Strategy,Brand Strategy,Brand positioning and strategy,yes,Brand Strategy
+Brand,Brand Positioning,Brand Positioning,Brand positioning and strategy,yes,Brand Positioning
+Brand,Brand Identity Systems,Brand Identity Systems,Brand identity systems,yes,Brand Identity Systems
+Brand,Brand Narrative,Brand Narrative,Brand narrative architecture,no,Brand Narrative
+Brand,Naming & Nomenclature,Naming & Nomenclature,Naming and nomenclature,no,Naming & Nomenclature
+Brand,Messaging Framework,Messaging Framework,,yes,Messaging Framework
+Brand,Voice & Tone,Voice & Tone,Voice and tone development,no,Voice & Tone
+Brand,Employer Branding,Employer Branding,,no,Employer Branding
+Brand,Brand Guidelines,Brand Guidelines,,yes,Brand Guidelines
+Brand,Brand Activation,Brand Activation,Brand activation and launch,no,Brand Activation
+Brand,,,Brand experience design,,
+Brand,,,Brand audits and analysis,,
+Brand,,,Brand evolution and management,,
+Engineering,Website & CMS Development,Website & CMS Development,Web platforms (loose),yes,Website & CMS Development
+Engineering,Web Application Development,Web Application Development,Web platforms (loose),yes,Web Application Development
+Engineering,Mobile Application Development,Mobile Application Development,Mobile applications,yes,Mobile Application Development
+Engineering,SaaS Development,SaaS Development,,no,SaaS Development
+Engineering,Ecommerce Development,Ecommerce Development,E-commerce solutions,no,Ecommerce Development
+Engineering,API & System Integrations,API & System Integrations,APIs and systems integration,yes,API & System Integrations
+Engineering,Database Engineering,Database Engineering,,no,Database Engineering
+Engineering,Cloud & DevOps,Cloud & DevOps,"Cloud, DevOps and infrastructure",yes,Cloud & DevOps
+Engineering,Security Engineering,Security Engineering,,yes,Security Engineering
+Engineering,Performance Engineering,Performance Engineering,,yes,Performance Engineering
+Engineering,AI Applications & Agents,AI Applications & Agents,AI applications,yes,AI Applications & Agents
+Engineering,No-Code & Low-Code Development,No-Code & Low-Code Development,No-code and low-code solutions,no,No-Code & Low-Code Development
+Engineering,,,Product engineering,,
+Engineering,,,Custom software,,
+Engineering,,,Quality engineering,,
+Engineering,,,Platform modernisation,,
+Experience,UX Research,UX Research,User research,yes,UX Research
+Experience,Service Design,Service Design,,no,Service Design
+Experience,Information Architecture,Information Architecture,Information architecture,no,Information Architecture
+Experience,UX Design,UX Design,UX design,yes,UX Design
+Experience,UI Design,UI Design,UI design,yes,UI Design
+Experience,Design Systems,Design Systems,Design systems,yes,Design Systems
+Experience,Accessibility Design,Accessibility Design,Accessibility,yes,Accessibility Design
+Experience,Interactive Prototyping,Interactive Prototyping,Prototyping,yes,Interactive Prototyping
+Experience,User Testing,User Testing,,no,User Testing
+Experience,Journey Mapping,Journey Mapping,Journey mapping,yes,Journey Mapping
+Experience,,,Experience optimisation,,
+Growth,SEO,SEO,,yes,SEO
+Growth,Performance Marketing & Campaigns,Performance Marketing & Campaigns,Customer acquisition (loose),no,Performance Marketing & Campaigns
+Growth,Content Strategy,Content Strategy,,no,Content Strategy
+Growth,Social Media Marketing,Social Media Marketing,,no,Social Media Marketing
+Growth,CRM Implementation,CRM Implementation,Customer lifecycle and CRM,yes,CRM Implementation
+Growth,Marketing Automation,Marketing Automation,Marketing automation and AI,yes,Marketing Automation
+Growth,Personalization & AI Marketing,Personalization & AI Marketing,AI-powered growth (loose),no,Personalization & AI Marketing
+Growth,Analytics & Attribution,Analytics & Attribution,Analytics and growth intelligence,yes,Analytics & Attribution
+Growth,Customer Insights,Customer Insights,,no,Customer Insights
+Growth,CRO & Experimentation,CRO & Experimentation,Conversion optimisation,yes,CRO & Experimentation
+Growth,,,Growth strategy,,
+Growth,,,Growth operations,,
+Operations,QA & Test Automation,QA & Test Automation,Quality assurance and validation,yes,QA & Test Automation
+Operations,Performance & Security Testing,Performance & Security Testing,Performance and reliability (partial),yes,Performance & Security Testing
+Operations,Accessibility Audits,Accessibility Audits,,no,Accessibility Audits
+Operations,Maintenance & SLA Support,Maintenance & SLA Support,Managed application support,yes,Maintenance & SLA Support
+Operations,Monitoring & Observability,Monitoring & Observability,Monitoring and incident response,yes,Monitoring & Observability
+Operations,Incident Response,Incident Response,Monitoring and incident response,no,Incident Response
+Operations,Release Management,Release Management,Release and environment management,yes,Release Management
+Operations,Technical & UX Audits,Technical & UX Audits,,no,Technical & UX Audits
+Operations,Product Optimization,Product Optimization,Continuous improvement (loose),yes,Product Optimization
+Operations,Feature Evolution,Feature Evolution,Continuous improvement (loose),no,Feature Evolution
+Operations,,,Platform operations,,
+Operations,,,Cloud and infrastructure operations,,
+Operations,,,Security and compliance,,
+Operations,,,Business continuity and disaster recovery,,
+Strategy,Business Strategy,Business Strategy,Business strategy,yes,Business Strategy
+Strategy,Business Model Design,Business Model Design,,no,Business Model Design
+Strategy,Digital Transformation & Innovation,Digital Transformation & Innovation,Digital transformation + Innovation strategy,yes,Digital Transformation & Innovation
+Strategy,Market & Competitive Research,Market & Competitive Research,Market research,yes,Market & Competitive Research
+Strategy,Product Strategy & Roadmapping,Product Strategy & Roadmapping,Product strategy + Roadmapping,yes,Product Strategy & Roadmapping
+Strategy,Product Discovery & MVP Planning,Product Discovery & MVP Planning,Product discovery,yes,Product Discovery & MVP Planning
+Strategy,AI Strategy,AI Strategy,AI strategy and readiness,yes,AI Strategy
+Strategy,AI Readiness Assessment,AI Readiness Assessment,AI strategy and readiness,no,AI Readiness Assessment
+Strategy,Transformation Workshops,Transformation Workshops,,no,Transformation Workshops
+Strategy,,,Customer and user research,,

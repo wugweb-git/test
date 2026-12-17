@@ -1,0 +1,169 @@
+post_id,title,pillar,sub_service,evidence
+110,10 A**hole Design Patterns,experience,UX Design,ten unethical UX patterns that put the business first and the person on the other side of the screen last
+112,10 Essential Skills for the Modern UI & UX Designer,experience,UI Design,"Use a consistent spacing scale, such as multiples of 8, and apply it everywhere"
+112,10 Essential Skills for the Modern UI & UX Designer,experience,User Testing,How to create an unmoderated remote usability testing plan
+113,10 Features I'm Loving in Framer Right Now,engineering,Website & CMS Development,"Going from a design to a live, responsive website used to mean a long handoff."
+116,10 Figma Tricks I Wish I Knew Earlier,experience,UI Design,"These are the Figma tips and tricks that save me the most time, day in and day out."
+117,10 Hacks for Illustrating and Drawing in Figma,experience,UI Design,Here are ten hacks that make illustrating in Figma faster and a lot more fun.
+118,10 Key Takeaways from Google's Material Design Guidelines,experience,UI Design,"Use typography, color, and imagery to create hierarchy and meaning."
+118,10 Key Takeaways from Google's Material Design Guidelines,experience,Design Systems,Defining roles instead of hard-coding hex values makes theming and dark mode far easier.
+119,10 Principles for Typography in UI Design,experience,UI Design,Get typography right and the whole product feels clearer and more trustworthy
+120,10 Rules of Thumb in UI Design,experience,UI Design,here's a list of standard practices to follow in UI design.
+121,10 Ways to Design More Inclusive Products,experience,Accessibility Design,"Follow WCAG 2.0 AA guidelines: keyboard-only access, alt text, resizable text, and logical focus order."
+122,5 Burning Questions You Need to Ask to Get Your Brand on Top,brand,Brand Strategy,These brand strategy questions work for a new business and an established one alike
+122,5 Burning Questions You Need to Ask to Get Your Brand on Top,brand,Brand Positioning,carve out a distinctive position in the market
+123,"6 Strategies That Got My Side Project Its First 1,000 Users",growth,Social Media,Posting natively in relevant subreddits where we understood the culture worked far better than generic promotion.
+124,A Guide to Evaluating Design Projects,experience,UX Design,Usability heuristics provide a framework for UX designers to analyse their work and make improvements.
+124,A Guide to Evaluating Design Projects,experience,UI Design,"While evaluating the aesthetic quality of a design, I keep an eye out for the following details: Typography."
+125,Designing for Accessibility First,experience,Accessibility Design,Accessibility first design flips that.
+125,Designing for Accessibility First,operations,Accessibility Audits,Running regular audits against the Web Content Accessibility Guidelines (WCAG)
+126,Accessibility is Good Product Design,experience,Accessibility Design,Accessibility in product design is really a measure of product quality.
+127,"Adobe XD: Pioneering Design, Evolving Trends, and the Future Amidst Figma's Rise",experience,Interactive Prototyping,offering designers a powerful and feature-rich tool for design and prototyping
+127,"Adobe XD: Pioneering Design, Evolving Trends, and the Future Amidst Figma's Rise",experience,UI Design,"Adobe XD, a leading design and prototyping tool, has made significant strides since its inception."
+128,"Agile Working in UX: Unleashing Creativity, Collaboration, and Flexibility",experience,UX Design,"Agile working in UX is all about breaking down projects into smaller, iterative cycles, known as sprints."
+128,"Agile Working in UX: Unleashing Creativity, Collaboration, and Flexibility",strategy,Strategy Workshops,"These focused workshops enable cross-functional teams to ideate, prototype, and validate ideas quickly"
+129,AI-Assisted Wireframing,experience,UX Design,"Wireframes are the classic tool for that, and AI is making them faster to produce than ever."
+129,AI-Assisted Wireframing,experience,Interactive Prototyping,"Link wireframes into a clickable flow so you can test navigation, not just individual layouts."
+130,AI is Changing Product Design,strategy,Product Discovery,"AI tools now help you summarize, cluster and search that material in hours instead of weeks."
+130,AI is Changing Product Design,experience,Interactive Prototyping,Some tools turn a written description or a rough sketch into a working prototype that runs in a browser.
+131,AI Meets Design Systems,experience,Design Systems,An AI design system workflow doesn't replace the people who own the system.
+132,AI-Powered UX Research,experience,UX Research,Synthesis is where AI UX research tools save the most time.
+134,Building Better Onboarding Experiences,experience,UX Design,Product onboarding is how you design those first minutes
+135,Beyond the Rows: Why My Next Project is Moving from Supabase to NoSQL,engineering,Database Engineering,some problems aren’t meant to be solved with rows and columns.
+138,Building Products People Love,strategy,Product Strategy,Be clear about who the product is for and what it helps them do.
+138,Building Products People Love,experience,UX Design,"Craft is the care visible in the details: consistent spacing, clear typography, sensible defaults, thoughtful empty states, good copy."
+139,The Business Value of Good UX,strategy,Business Strategy,how to build a credible case for UX business value in your own organization
+139,The Business Value of Good UX,growth,Conversion Optimisation,"Clearer navigation, simpler forms, better product information and fewer checkout steps help more people complete the actions you care about"
+140,Case Study: Designing Dashboards,experience,UX Design,I followed IDEO’s Human-centered Design Thinking approach
+140,Case Study: Designing Dashboards,experience,UI Design,"I picked up the UI of the Dashboard, keeping it while choosing the best possible graphs"
+141,Color Symbolism in UX Design: Communicating Messages through Color,experience,UI Design,Colors can be used to create visual hierarchy and guide users' attention.
+141,Color Symbolism in UX Design: Communicating Messages through Color,brand,Brand Identity Systems,Colors play a crucial role in establishing and reinforcing brand identity.
+142,Customer Journey Mapping Explained,experience,Journey Mapping,A customer journey map is a visual story of how a specific person moves through an experience
+143,Decoding UX Jargon: A Simplified Guide to Understanding UX Terms,experience,UX Design,"In this article, we aim to demystify UX terminology and provide a simplified guide to understanding key UX terms."
+144,Design Systems Beyond UI Kits,experience,Design Systems,"Design systems that actually scale an organization are closer to a product with its own users, roadmap and support model."
+145,Design Thinking vs Product Thinking,strategy,Product Strategy,Product thinking is a way to decide which solutions are worth building and whether they paid off.
+145,Design Thinking vs Product Thinking,strategy,Product Discovery,Design thinking is a way to understand people and generate good solutions.
+146,Collaboration Between Designers and Developers,experience,Design Systems,A shared design system does most of this work for you.
+147,Designing AI Workflows,experience,UX Design,You're designing an AI workflow: a sequence of steps where work passes between a person and a system
+147,Designing AI Workflows,engineering,AI Applications & Agents,running an agent that completes a job on someone's behalf
+148,Designing Better SaaS Products,experience,UX Design,Good SaaS UX design isn't just about attractive screens.
+148,Designing Better SaaS Products,engineering,SaaS Development,SaaS products live or die by a simple fact: customers can leave at any time.
+149,Designing Chatbot Personalities and Flows 101: Creating Engaging Conversational Experiences,engineering,AI Applications & Agents,utilize Natural Language Understanding (NLU) and Natural Language Processing (NLP) technologies
+149,Designing Chatbot Personalities and Flows 101: Creating Engaging Conversational Experiences,brand,Voice & Tone,The personality of a chatbot sets the tone and style of its interactions.
+149,Designing Chatbot Personalities and Flows 101: Creating Engaging Conversational Experiences,experience,UX Design,Designing a well-structured conversational flow is essential to provide a seamless user experience.
+150,Designing for Trust in Digital Products,experience,UX Design,Trust in digital products is built from many small signals that add up to that feeling.
+150,Designing for Trust in Digital Products,growth,Conversion Optimisation,"It turns a visitor into a customer, a free user into a paying one"
+151,Designing Products That Scale,experience,Design Systems,A design system is the foundation of scalable product design.
+151,Designing Products That Scale,experience,Information Architecture,Navigation and structure are often the first things to break as a product grows.
+152,Designing with Data,experience,UX Research,"Interviews, usability tests, support conversations and open-ended feedback show motivations, frustrations and context"
+152,Designing with Data,growth,Analytics & Attribution,"Analytics, conversion funnels, A/B tests and survey scores reveal patterns across many users."
+154,Emotional Design in Digital Products,experience,UX Design,Emotional design is the practice of shaping those feelings on purpose.
+154,Emotional Design in Digital Products,experience,UI Design,"It's driven by color, typography, imagery, layout, and polish."
+155,The Evolution of UX Strategy,strategy,Business Strategy,"Today, in mature organizations, experience strategy is part of business strategy."
+155,The Evolution of UX Strategy,strategy,Product Strategy,"a strong one shapes which products get built, how services connect and how a business competes"
+156,From Wireframes to Product Strategy,strategy,Product Strategy,That is where product strategy for designers begins
+159,Top 10 Design Systems for UX/UI in 2026,experience,Design Systems,Boost Your Design Workflow with These Top 10 Design Systems for Improved User Experience
+160,Guarding Against Disposable Design,engineering,Website & CMS Development,these issues stem from the approach that leaves sites needing replacing or redesigning far sooner than they should
+160,Guarding Against Disposable Design,operations,Maintenance & SLA Support,Usage and handover documentation keep projects alive and growing.
+162,How is video commerce a powerful tool for shopping?,growth,Conversion Optimisation,Video affects 64% of purchases made online.
+162,How is video commerce a powerful tool for shopping?,experience,UX Research,4 in 5 millennial shoppers find online product videos helpful when researching future purchases.
+163,How to strike a balance between User Needs and your Business Goals,strategy,Product Strategy,it's equally important to align your product design with your business goals
+163,How to strike a balance between User Needs and your Business Goals,experience,UX Research,"Conduct thorough user research, engage in empathy-building exercises, and create personas"
+164,How Visual Design Makes for Great UX,experience,UI Design,visual design affects the overall experience as much as actual usability
+165,Human-Centered AI Products,experience,UX Design,"designing intelligent features around the person using them, not around the model powering them"
+165,Human-Centered AI Products,engineering,AI Applications & Agents,Adding an AI feature to a product is easy.
+166,I Accidentally Took Down Every Website on My Netlify Account While Exploring RAG,engineering,AI Applications & Agents,I wanted to understand how modern RAG stacks actually fit together
+166,I Accidentally Took Down Every Website on My Netlify Account While Exploring RAG,engineering,Cloud & DevOps,only production deployments consume deployment credits. Branch deploys and Deploy Previews remain free.
+167,Is Augmented Reality the future of UX?,experience,UX Design,"Designing for AR means designing for space, not screens."
+169,Leveraging Data and Google Analytics for UX Design Success,growth,Analytics & Attribution,how Google Analytics can be leveraged to achieve UX design success
+170,Measuring UX Success,experience,UX Research,UX metrics close that gap.
+170,Measuring UX Success,experience,User Testing,Completion rate tells you how many people finish. Time on task shows which step slows them down.
+171,From MVP to Product-Market Fit,strategy,Product Strategy,That's the journey from MVP to product market fit.
+171,From MVP to Product-Market Fit,strategy,Product Discovery,"An MVP is an experiment, not a cheaper version of the final product."
+172,Navigating through branding fantasies: upcoming trends and tools to up your game,brand,Brand Strategy,focus on building an authentic brand story that resonates with your target audience
+172,Navigating through branding fantasies: upcoming trends and tools to up your game,brand,Brand Guidelines,anchor every new idea in a clear set of brand guidelines
+172,Navigating through branding fantasies: upcoming trends and tools to up your game,growth,Social Media,Social media platforms have become powerful tools for brand promotion and customer engagement.
+174,ParcelShop: UX Case Study,experience,UX Research,Shopkeepers told us: They needed a simple dashboard for pickups and earnings.
+174,ParcelShop: UX Case Study,experience,UX Design,"This ParcelShop UX case study walks through the problem, the research and the key screens we designed."
+175,Product Discovery Done Right,strategy,Product Discovery,Product discovery is the work you do before committing to build
+176,Product Metrics Every Designer Should Track,growth,Analytics & Attribution,Activation measures how many new users reach a meaningful first outcome.
+176,Product Metrics Every Designer Should Track,operations,Product Optimisation,Metrics like activation and retention tell you whether the product is working as a business
+177,Product Roadmaps Designers Should Understand,strategy,Product Strategy,A product roadmap is a plan that communicates where a product is heading and roughly when.
+178,Product Thinking vs Feature Thinking,strategy,Product Strategy,Product thinking starts with a problem and an outcome.
+179,The Psychology Behind Great Products,experience,UX Design,Product psychology is the practice of applying what we know about how people think and decide
+179,The Psychology Behind Great Products,experience,UI Design,"Make primary buttons large enough to tap comfortably, especially on mobile"
+180,Why Research Never Ends,experience,UX Research,That's why continuous user research matters more than any single study.
+180,Why Research Never Ends,strategy,Product Discovery,Continuous discovery is the practice of staying in regular contact with the people you design for
+181,Responsible AI Design Principles,engineering,AI Applications & Agents,Responsible AI design is the practice of building these systems so they're fair
+181,Responsible AI Design Principles,strategy,AI Strategy,"Is AI actually the right tool here, or would a simpler, more predictable approach work better?"
+182,Restaurant Insights: UX Approach,experience,UX Research,"I utilise my experiences, observations and research to empathise and synthesise action points"
+182,Restaurant Insights: UX Approach,experience,UX Design,"This is my approach to restaurant sales dashboard design, from the problem through to the components."
+183,Scaling UX in Enterprise Organizations,experience,Design Systems,"A shared design system. Common components, tokens and guidelines give teams a default way to build."
+184,Why Every Startup Needs a Design System,experience,Design Systems,"The trick with design systems for startups is to treat them as lean tools, not showcases."
+185,Stop using Dribbble & Behance to find practical design inspiration,experience,UI Design,You may receive fresh ideas for user interface design from sites like Dribbble and Behance.
+186,Supercharge Your Designs: 15 Must-Know Figma Updates from Config 2023,experience,Design Systems,"Figma now offers component variants, allowing you to create multiple variations of a component within a single file."
+186,Supercharge Your Designs: 15 Must-Know Figma Updates from Config 2023,experience,Interactive Prototyping,"you can build engaging and interactive prototypes right within Figma, eliminating the need for external tools."
+187,The Technology Stack Every Product Designer Should Know,engineering,Web Application Development,"This guide walks through the technology stack behind most modern digital products, layer by layer"
+188,The 80/20 Path to Innovation: Lessons from Gandhi,strategy,Business Strategy,"By focusing on the 20% of tasks that yield 80% of the results, we can maximize our impact"
+189,The AI-Native Marketing Team: Four New Roles That Will Define the Next Decade,strategy,AI Strategy,The future of marketing will not be built around managing campaigns. It will be built around orchestrating intelligent agents.
+189,The AI-Native Marketing Team: Four New Roles That Will Define the Next Decade,growth,Personalisation & AI,five foundational AI capabilities: Continuous Insights Scaled Creativity Hyperpersonalization
+190,The AI Paradox: Why Productivity Isn’t the Future of Marketing,strategy,AI Strategy,Nowhere is this more visible than with AI in marketing strategy.
+190,The AI Paradox: Why Productivity Isn’t the Future of Marketing,strategy,Business Strategy,Productivity Is Not a Competitive Strategy
+191,The AI-Powered CX Singularity,growth,Personalisation & AI,"They expect experiences tailored to their unique digital fingerprint, a symphony of personalized interactions."
+191,The AI-Powered CX Singularity,strategy,AI Strategy,AI-powered customer experience is no longer a roadmap item; it’s the new baseline.
+192,The Death of Discovery: Is AI Skipping the ‘Why’ in UX?,experience,UX Research,are we sacrificing the depth of understanding that comes from qualitative research and human empathy?
+193,The End of Screen-Based Interfaces,experience,UX Design,"what does that mean for the future of design, especially as those screens go away?"
+194,The Future of AI Search: What OpenAI’s Research Tells Us,growth,SEO,The era of keyword-chasing SEO is fading. AI search demands new approaches
+194,The Future of AI Search: What OpenAI’s Research Tells Us,growth,Content Strategy,Content should answer decision-driven queries
+195,The Future of UX Design: Enhancing User Experiences with AI,experience,UX Design,Here are the areas where AI in UX design is already starting to make a difference.
+195,The Future of UX Design: Enhancing User Experiences with AI,growth,Personalisation & AI,AI would enable UX designers to create highly personalized experiences tailored to individual users.
+196,Top 10 Design Tools That Will Simplify Your Design Process,experience,Design Systems,"This is a collection of popular design systems from all over the world, each backed by code for easy implementation."
+196,Top 10 Design Tools That Will Simplify Your Design Process,experience,User Testing,it also lets you automate your user testing schedule and even conduct periodic tests
+197,UI Design Trends to Watch Out for in 2023 and Resurfacing Comeback Trend,experience,UI Design,we'll dive into the UI design trends to look out for in 2023
+198,UI/UX Case Study: E-commerce App,experience,UX Research,"I conducted interviews based on topic maps. Next, I coded users’ responses by looking for commonalities"
+198,UI/UX Case Study: E-commerce App,experience,UX Design,This fashion ecommerce UX case study walks through how I approached that problem
+200,Use this easy checklist to ensure a smooth design handoff,experience,UI Design,The design handoff is the process of communicating the implementation details of a design cycle to the development team
+200,Use this easy checklist to ensure a smooth design handoff,experience,Interactive Prototyping,They show a developer how you want the final product to behave
+201,User-Centric Design: Why User Research Should Drive Your Product Strategy,experience,UX Research,User research shows what people need before you decide what to build.
+201,User-Centric Design: Why User Research Should Drive Your Product Strategy,strategy,Product Strategy,"This post explains why research should shape product strategy, how to build a research-led strategy, and where teams go wrong."
+202,UX Case Study: IndiaMart,experience,UX Design,Objective Design of Buyer Dashboard to manage purchase requirements and improve supplier communication.
+202,UX Case Study: IndiaMart,experience,UX Research,my design decisions were supported by user research and feedback.
+203,UX Case Study: Online Shopping,experience,UX Design,The company wanted me to look into the existing Product and enhance the mobile experience.
+203,UX Case Study: Online Shopping,operations,Technical & UX Audits,Do a complete analysis of the website and list down the points of improvement.
+204,UX Debt is Real,operations,Product Optimisation,It is the gap between the experience your product delivers today and the experience it should deliver
+204,UX Debt is Real,operations,Technical & UX Audits,Heuristic review. A structured walkthrough against known usability principles surfaces inconsistencies.
+205,The UX Maturity Model Explained,strategy,Digital Transformation,UX is part of how products are planned and delivered.
+206,UX Research Repository Essentials,experience,UX Research,A UX research repository fixes that.
+207,UX Research Without Large Budgets,experience,UX Research,Most of the value in research comes from talking to the right people and watching them use your product
+207,UX Research Without Large Budgets,experience,User Testing,Guerrilla testing means grabbing people quickly and informally to try your product or prototype.
+208,UX Review: Milkbasket,operations,Technical & UX Audits,This Milkbasket UX review looks at the app purely from a design and usability perspective.
+209,UX vs CX: Why the Best Products Win at Both,experience,Service Design,Customer experience (CX) is the whole relationship someone has with a company.
+209,UX vs CX: Why the Best Products Win at Both,experience,Journey Mapping,Map the full journey together.
+210,When and How to Use HTML Sitemaps for SEO and UX: Unleashing the Power of Navigational Maps,growth,SEO,They provide an additional navigational pathway for search engine crawlers to discover and index your content
+210,When and How to Use HTML Sitemaps for SEO and UX: Unleashing the Power of Navigational Maps,experience,Information Architecture,"A sitemap is essentially a map or directory of your website's pages, providing a hierarchical overview of its structure."
+211,When UX Meets CX: Designing Seamless Experiences,experience,Service Design,CX encompasses the overall journey and interactions a customer has with a brand.
+211,When UX Meets CX: Designing Seamless Experiences,experience,Journey Mapping,A practical starting point for aligning UX and CX is a shared journey map.
+212,Why Every Designer Should Understand APIs,engineering,API & System Integrations,An API (application programming interface) is a set of rules that lets one piece of software ask another for something.
+213,Why Simplicity Wins,experience,UX Design,"Simplicity in UX design is about removing friction, not removing value."
+214,Writing Better UX Copy,experience,UX Design,Here are practical UX writing tips you can apply to the words in your product today.
+214,Writing Better UX Copy,brand,Voice & Tone,"Every product has a voice, whether you planned one or not."
+3375,Philips Tablet Assisted Selling App,engineering,Mobile Application Development,This tablet application will not only enhance the customer journey but also provide crucial insights for store optimization.
+3375,Philips Tablet Assisted Selling App,experience,Service Design,Redefining In-Store Customer Journeys
+3587,"What UI/UX design costs, and what a quote should include",strategy,Business Strategy,"This post explains what drives the cost of UI/UX design, when a fixed project fits, when a subscription fits better"
+3588,How to choose a UX agency: What to ask and what to check,strategy,Business Strategy,judge an agency by the work it can show from start to finish
+3589,Redesign or rebuild: How to choose for your product,strategy,Product Strategy,"The question is whether the problem is the surface, or the structure underneath it."
+3589,Redesign or rebuild: How to choose for your product,experience,User Testing,Watch five or six users try the main task on the current product
+111,10 Confessions of a Product Designer,experience,Design Systems,The design system is never finished
+111,10 Confessions of a Product Designer,experience,User Testing,"Usability testing is sacred, until the deadline moves up."
+133,AI Will Not Replace Designers,experience,UX Design,"It's about understanding people, framing the right problem"
+136,Building Better Design Portfolios,experience,UX Design,A strong UX portfolio isn't a gallery. It's evidence.
+137,Building Better Product Teams,strategy,Product Strategy,Product management to own priorities and connect the work to business goals.
+153,Embracing the Design Journey: The Challenges and Perks of a Remote Working Culture,experience,UX Design,Design thrives on collaboration and the free-flowing exchange of ideas.
+157,The Future of Product Design Careers,strategy,Product Discovery,Early product discovery and problem framing are now common design responsibilities.
+157,The Future of Product Design Careers,experience,Design Systems,Design systems designers who build and maintain the components
+158,Future-Proofing Design Careers,experience,UX Design,"The ability to define the right problem, scope it, and explain why it matters."
+161,How exactly do product manager and UX designer collaborate?,strategy,Product Strategy,prioritizing feature requests has typically been led by a Product Manager.
+161,How exactly do product manager and UX designer collaborate?,experience,UX Research,Who owns User Research?
+168,Is the ability to code essential to succeed as a designer?,experience,UI Design,designers should understand how code shapes what they design.
+173,The Next Generation of Product Designers,experience,Design Systems,Many learned design through component libraries and tokens
+199,Unlocking the Design Puzzle: Decoding the Concentration of Work in the Design Field,experience,UI Design,Expertise and Specialization: UI and UX specialists
