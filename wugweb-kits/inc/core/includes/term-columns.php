@@ -32,6 +32,8 @@ function wugweb_term_columns_fields( $tax ) {
 		foreach ( acf_get_field_groups( array( 'taxonomy' => $tax ) ) as $group ) {
 			foreach ( (array) acf_get_fields( $group ) as $f ) {
 				if ( empty( $f['name'] ) || in_array( $f['type'], array( 'tab', 'message', 'accordion' ), true ) ) { continue; }
+				// Alt text belongs to the image in the Media Library, not the term (owner, 18 Dec).
+				if ( in_array( $f['name'], array( 'wugweb_wall_logo_alt' ), true ) ) { continue; }
 				$out[ $f['name'] ] = $f;
 			}
 		}
