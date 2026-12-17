@@ -54,6 +54,11 @@ function wugweb_hero_value($args, $id) {
         else { $t = get_the_title(get_queried_object_id()); }
         return esc_html($key === 'archive_title' ? (string) $t : $l);
     }
+    if ($key === 'nf_path') {
+        // 404: the address that was asked for.
+        $path = is_404() && isset($_SERVER['REQUEST_URI']) ? (string) wp_parse_url(esc_url_raw(wp_unslash($_SERVER['REQUEST_URI'])), PHP_URL_PATH) : '';
+        return $path !== '' ? 'Nothing lives at <code>' . esc_html($path) . '</code>.' : '';
+    }
     if ($key === 'excerpt') { return esc_html(wp_strip_all_tags(get_the_excerpt($id))); }
     if ($key === 'ai_links') {
         if (!function_exists('wugweb_ai_summary_html')) { return ''; }
@@ -157,6 +162,21 @@ add_filter('render_block', function ($html, $block) {
         }
         if ($has('is-decorative')) { $p->set_attribute('aria-hidden', 'true'); }
         return $p->get_updated_html();
+    }
+    if ($has('is-aria-hidden')) {
+        $p = new WP_HTML_Tag_Processor($html);
+        if ($p->next_tag()) { $p->set_attribute('aria-hidden', 'true'); $html = $p->get_updated_html(); }
+    }
+    if ($has('is-nf-game') && $name === 'core/group') {
+        // 404 game: the board needs real buttons with data hooks for view.js of the page hero block; the theme prints them.
+        $cells = '';
+        for ($i = 0; $i < 9; $i++) { $cells .= '<button type="button" class="cell" data-cell="' . $i . '" aria-label="' . esc_attr(sprintf('Row %d, column %d, empty', intdiv($i, 3) + 1, $i % 3 + 1)) . '"></button>'; }
+        $game = '<p class="nf-status" role="status" aria-live="polite" data-nf-status>Your move. You are X.</p><div class="game" id="game" role="group" aria-label="Noughts and crosses, you are X">' . $cells . '</div><div class="nf-score" aria-label="Score"><span>You <b data-nf-score="x">0</b></span><span>Wugweb <b data-nf-score="o">0</b></span><span>Draws <b data-nf-score="d">0</b></span></div><button type="button" class="btn btn-ghost nf-again" data-nf-again>New game</button>';
+        return '<div class="nf-game" data-nf-game>' . $game . '</div>';
+    }
+    if ($has('nf-search') && $name === 'core/search') {
+        $p = new WP_HTML_Tag_Processor($html);
+        if ($p->next_tag(array('tag_name' => 'button'))) { $p->add_class('btn'); $p->add_class('btn-ghost'); $html = $p->get_updated_html(); }
     }
     if ($has('is-appear-words')) {
         $p = new WP_HTML_Tag_Processor($html);

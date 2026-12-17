@@ -161,7 +161,7 @@ Rule: a section shows what its Content panel or its data says, never a hidden li
 | form-status | Success and error messages | Contact form | No | Not recorded |
 | marquee | Brand names (text source) | 2 saved patterns | No (logo source is data) | Not recorded |
 | work-index | Pillar filter chips | Work archive, 2 patterns | No | Not recorded |
-| page-hero | 404 links and game | 404 template, 6 saved patterns | Title and text yes | Other heroes are core blocks since 17 Dec; 404 game awaits the owner |
+| page-hero | Split and service layouts | Saved patterns 648, 649, 653 and their 3 theme files, not on any published page | Title and text yes | Other heroes are core blocks and hidden patterns since 18 Dec |
 | industries-directory | Intro paragraph | Industries pattern | No | Not recorded |
 | cookie-consent | Banner copy (block defaults) | Printed by code, not placed | No in practice | Not recorded |
 | article-share-newsletter | Share links | Post template | n/a | Functional links, not copy |

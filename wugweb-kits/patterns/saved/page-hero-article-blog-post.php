@@ -6,4 +6,4 @@
  * Description: Moved from the saved patterns in the database (ID 654).
  */
 ?>
-<!-- wp:wugweb/page-hero {"variant":"article"} /-->
+<!-- wp:pattern {"slug":"wugweb-kits/hero-post"} /-->

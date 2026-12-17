@@ -6,4 +6,4 @@
  * Description: Moved from the saved patterns in the database (ID 655).
  */
 ?>
-<!-- wp:wugweb/page-hero {"variant":"case"} /-->
+<!-- wp:pattern {"slug":"wugweb-kits/hero-case-study"} /-->

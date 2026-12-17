@@ -6,4 +6,4 @@
  * Description: Moved from the saved patterns in the database (ID 651).
  */
 ?>
-<!-- wp:wugweb/page-hero {"variant":"notfound","title":"Seems this page is not available.","lede":"Would you like to play a game with us till then?","primaryLabel":"Back to Home","primaryUrl":"/"} /-->
+<!-- wp:pattern {"slug":"wugweb-kits/hero-404"} /-->
