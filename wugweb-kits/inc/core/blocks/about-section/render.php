@@ -29,7 +29,9 @@ if ($section === 'stats') :
       <?php foreach ($platforms as $pl) : ?><li data-reveal><a href="<?php echo esc_url($pl[1]); ?>" target="_blank" rel="noopener noreferrer"><span class="reviews-platform"><?php echo esc_html($pl[0]); ?></span><span class="reviews-platform-cta">Read our reviews<span class="sr-only"> on <?php echo esc_html($pl[0]); ?> (opens in a new tab)</span></span></a></li><?php endforeach; ?>
     </ul>
   </div>
+  <?php if (wugweb_page_path_is_live('/reviews/')) : // Reviews unpublished (owner, 11 Dec 2026). ?>
   <p class="reviews-more" data-reveal><a href="<?php echo esc_url(home_url('/reviews/')); ?>">All reviews and recognition</a></p>
+  <?php endif; ?>
 </section>
 <?php else :
 $culture = array('We create trust', 'We listen closely', 'We define your value', 'We pivot', 'We hustle', 'We form connections', 'We get cosy', 'We get our hands dirty'); ?>

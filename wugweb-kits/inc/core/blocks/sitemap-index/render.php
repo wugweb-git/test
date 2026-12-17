@@ -2,6 +2,8 @@
 /** Sitemap Index — .sitemap-grid from footer/sitemap.astro, fed by WordPress content. */
 defined('ABSPATH') || exit;
 $pages = array('/' => 'Home', '/about/' => 'About', '/services/' => 'Services', '/work/' => 'Work', '/blog/' => 'Blog', '/faq/' => 'FAQ', '/contact-us/' => 'Contact', '/impact/' => 'Impact', '/subscription/' => 'Subscription');
+// Unpublished pages (Impact, Subscription: owner, 11 Dec 2026) drop out; they come back when published again.
+$pages = array_filter($pages, 'wugweb_page_path_is_live', ARRAY_FILTER_USE_KEY);
 $services = get_pages(array('parent' => (int) (get_page_by_path('services')->ID ?? 0), 'sort_column' => 'menu_order,post_title'));
 $cs = get_posts(array('post_type' => 'case_study', 'post_status' => 'publish', 'numberposts' => -1, 'fields' => 'ids', 'orderby' => 'date', 'order' => 'DESC'));
 $posts = get_posts(array('post_type' => 'post', 'post_status' => 'publish', 'numberposts' => -1, 'fields' => 'ids', 'orderby' => 'date', 'order' => 'DESC', 'ignore_sticky_posts' => true));
