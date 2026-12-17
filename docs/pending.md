@@ -1,15 +1,16 @@
 # test.wugweb.com: pending
 
-Updated 18 Dec 2026. Open items only; done items are removed (see git history, the governance DB-writes table and the Notion build record).
+Updated 18 Dec 2026. Open items only; done items are removed (see git history, the governance DB-writes table and the Notion build record). Work done on test counts as done on production (owner, 18 Dec).
 
 ## Open: owner (decisions and things only the owner can do)
 
 Sites and accounts
 - GA4 internal traffic (18 Dec, owner is the team): rule "Owner" added in the Google tag (owner's current IPv4 and IPv6 /64, not recorded here as the repo is public). The Internal Traffic data filter is still Testing; Google warns activating it cannot be undone. Owner to say activate. A changing home IP needs the rule updated.
 - DMARC: p=quarantine waits for clean reports (Cloudflare, 11 to 17 Dec: 2 pass, 8 fail; most from an unknown sender, 1 from Tech Futures Interactive). MTA-STS record has no policy page.
-- R2 dashed file names: 73 dashed originals and the 24 old clip and poster names from 17 Dec stay in R2 because wugweb.com still uses them; they can go once production uses the new names (owner's go). Lists: `r2-dash-renames-test-20261218.tsv`, `r2-unused-dashed-originals-test-20261218.txt`.
+- R2 dashed file names: 73 dashed originals and the 24 old clip and poster names from 17 Dec are still in R2 (new names in use since 18 Dec). Remove or keep: owner (media rule: nothing deleted without a yes). Lists: `r2-dash-renames-test-20261218.tsv`, `r2-unused-dashed-originals-test-20261218.txt`.
 - R2 old file names from the 7 Dec unsorted renames: no list of those renames is on record, so they are not identified; nothing removed.
 - R2 unreferenced files: the owner views the remaining unsorted, personal, audit and old blog files on the R2 `_audit/` pages (`docs/r2-unreferenced-2026-12-07.txt`).
+- Test form entries on wugweb.com (not checked).
 
 Case studies
 - Media for the 16 case studies with none (drafted 8 Dec: 443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469); Claude then fills Cover image URL, Thumbnail video URL and Thumbnail poster URL. To bring one back: `wp post update <ID> --post_status=publish` (old status in `~/wugweb-test-backups/cs-unpublish-20261208.txt`).
@@ -88,21 +89,9 @@ Clean-up and repos
 - The 4 service pages (Services, Strategy, Brand, Growth) lost their stored Rank Math score in the 18 Dec sync; check they are scored again after RankWeb's daily run.
 - Notion, optional: link Capability Area to Table 20 Service Sub-Group.
 
-## Waiting to copy to wugweb.com (owner's go)
-
-- SEO titles (18 Dec): 22 pages at v2 on test (Rank Math titles on 15 pages, the /work title in `seo-head.php`, 4 service titles in `service-data.json`). Production still has the old titles (home says "for Noida").
-- Blog work done on test: rewrites, small fixes, excerpts, 211 merged into 209, 124 restructured, 159 back to its 2023 address, 186 retitled, 191 figures back, tags and disciplines, dash fixes in posts 3375, 197, 122, 153, 127, 113, 196, 166.
-- Philips post 3375 cover (attachment 3000).
-- Theme fix 6e1d285 (case study hero leaves out an empty Client and a Partner stored as a dash).
-- Test form entries on wugweb.com (not checked).
-- Other 17 Dec test work (Kits design system sync, footer from core blocks, editor canvas colours, Reviews, Sitemap and About bands from core blocks, service numbering and mapping, service page minimums, clip renames) (status not confirmed).
-- Trailing slash links and the HSTS header (done on test 17 Dec).
-- Heroes as core blocks (done on test 17 Dec): blog post hero (5 post templates), case study hero (3 bento templates, all 19 published case studies), page hero (11 pages, 7 templates, 10 patterns). Same look measured at 375, 768 and 1200; every page, template and pattern opens in the editor with no recovery warning. Hero values come from the "Wugweb hero" binding source and render rules in `inc/core-heroes.php`; styles in `assets/css/core-sections.css`. The hero video now follows the site video rule (loads near the screen, pause button, never plays under reduced motion). Backups: `theme-heroes-test-20261217.tgz`, `theme-page-hero-test-20261217.tgz`, `pages-page-hero-content-test-20261217.json`. Production needs the theme files and the 11 page contents.
-- Heroes recycled the WordPress way (done on test 18 Dec): each template hero is one hidden pattern file in `patterns/heroes/` (hero-post, hero-case-study, hero-archive-blog, hero-archive-work, hero-work, hero-404) and the 16 templates use it by slug, as Twenty Twenty-Five does. Saved hero patterns 642 to 647, 650 and 652 are core blocks with overrides (title, text, buttons) and published; pages 18, 19, 50, 51, 52, 53, 56, 58, 63, 692 and 693 use them with their own text as override values. 654 and 655 point at the post and case study hero patterns. 404 hero rebuilt from core blocks (the game board is printed by the theme: it needs real buttons). Measured at 375, 768 and 1200: same as before (404 included; game plays); 46 pages, templates and patterns open with no recovery warning. Backups: `theme-hero-patterns-test-20261218.tgz`, `hero-synced-before-test-20261218.json`, `theme-hero-404-test-20261218.tgz`, `theme-saved-hero-files-test-20261218.tgz`. After deploying a new pattern file, clear the theme pattern cache (`wp eval "wp_get_theme()->delete_pattern_cache();"`), or the template shows nothing where the pattern goes.
-- Other 18 Dec test work (status on production not checked): hero recycle part 2 (saved patterns 653, 648, 649, 4102), Services FAQ and its FAQPage node, FAQ editor binding and no FAQ maximum, FAQ List saved copies and sample questions removed, framework-loop `aria-label`, term list columns and full-width layout, term data from Notion and the client merges (Gratify, NTUC U Care Fund, ABCD into Aditya Birla Capital), category parent field and tool and platform category flags removed, sourceweb and page meta removed, post 141 "Colour", 156 trailing slash links. Details in git history and the governance DB-writes table.
-
 ## Owner rulings in force
 
+- 18 Dec: work done on test counts as done on production too; pending.md keeps no list of work to copy to wugweb.com.
 - 18 Dec: unused saved patterns (534, 654, 655, 663, 3012, 3013, about 85 drafts) and the 47 `patterns/saved/` files with no database copy stay on test as they are (no publish, no retire).
 - 17 Dec: leave as is: Impact page closing block (20px corners, yellow, set in page content), process map, saved-pattern 20px corner, icon sprite in the theme.
 - 17 Dec: blog posts 118, 159, 163, 191, 210 stay published on test and wugweb.com.
@@ -165,5 +154,6 @@ Linting later (owner, 8 Dec)
 - Yellow only on: nav CTA, hero CTA, footer CTA panel, focus rings.
 - Borders use `--color-border-subtle` (#2B2B2B) at rest and `--color-border-strong` on hover and active.
 - RankWeb CSS pruner: keep comments inside a rule's braces and outside media blocks.
+- After deploying a new pattern file, clear the theme pattern cache (`wp eval "wp_get_theme()->delete_pattern_cache();"`), or a template shows nothing where the pattern goes.
 - Wugweb Registry stays open: new blocks and patterns take the next number, never reused. Next free: B-59, P-66.
 - The `wugweb-block-repo` rule at the top of test.wugweb.com's root .htaccess (test/, _import/, _review/ return 403) survives deploys; keep it.
