@@ -222,6 +222,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 11 saved patterns, post meta | Saved heroes 642 to 650, 652, 653 marked synced (the "not synced" flag removed), since pages use them as synced references with overrides; pages render the same | `hero-sync-status-test-20261218.tsv` |
 | 18 Dec | 3 users, user meta | Saved hidden-column settings for the post, page, case study and client lists removed (owner asked Screen Options to match the table columns) | `screen-options-hidden-test-20261218.tsv` |
 | 18 Dec | 75 term meta values | Empty term fields filled from Notion (year, country, order, notes, Notion links); none overwritten | `term-fill-notion-test-20261218.json` |
+| 18 Dec | 300 values in posts, post meta, term meta and options | R2 file links switched from en dash names to hyphen names (96 files) | `r2-dash-links-before-test-20261218.sql.gz` |
+| 18 Dec | 71 post meta rows | `sourceweb_*` fields removed from posts (owner) | `sourceweb-meta-test-20261218.json` |
+| 18 Dec | 60 post meta rows | `wugweb_cs_presync_of` (19 case studies), page `ai_summary`, `no_index`, `media_paths` removed (owner) | `page-cs-meta-removed-test-20261218.json` |
 | 18 Dec | 2 client terms | Gratify and NTUC U Care Fund given the Notion data of their twins Gratifi and NTUC (owner: same client), empty fields only | `client-twins-test-20261218.json` |
 | 18 Dec | 1 client term | ABCD (unused duplicate) merged into Aditya Birla Capital and removed (owner) | `client-abcd-merged-test-20261218.json` |
 

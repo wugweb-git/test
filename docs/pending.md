@@ -7,8 +7,8 @@ Updated 18 Dec 2026; older done items removed (see git history and the Notion bu
 Sites and accounts
 - GA4 internal traffic (18 Dec, owner is the team): rule "Owner" added in the Google tag (owner's current IPv4 and IPv6 /64, not recorded here as the repo is public). The Internal Traffic data filter is still Testing; Google warns activating it cannot be undone. Owner to say activate. A changing home IP needs the rule updated.
 - DMARC: p=quarantine waits for clean reports (Cloudflare, 11 to 17 Dec: 2 pass, 8 fail; most from an unknown sender, 1 from Tech Futures Interactive). MTA-STS record has no policy page.
-- R2 dashed file renames: owner said yes (18 Dec). Blocked: no R2 write access here (wrangler is signed in without R2), and no list of the 17 files is on record; owner to sign wrangler in with R2 or give an R2 token.
-- R2 old file names (7 Dec unsorted renames, 17 Dec clip renames): owner said they can go (18 Dec). Not done: needs R2 write access, and each old name checked as unused on wugweb.com before removal (production may still link them).
+- R2 dashed file names (18 Dec, done on test through the R2 plugin): 96 files had an en dash in the name, not 17. All 96 copied to a hyphen name (`ar – 1.png` to `ar-1.png`); 300 links on test switched to the new names; 23 dashed originals that no site used were deleted from R2. 73 dashed originals and the 24 old clip and poster names from 17 Dec stay: wugweb.com still uses them. They can go once production is moved to the new names (owner's go). Lists: `r2-dash-renames-test-20261218.tsv`, `r2-unused-dashed-originals-test-20261218.txt`; database backup `r2-dash-links-before-test-20261218.sql.gz`.
+- R2 old file names from the 7 Dec unsorted renames: no list of those renames is on record, so they are not identified; nothing removed.
 - R2 unreferenced files: the owner views the remaining unsorted, personal, audit and old blog files on the R2 `_audit/` pages (`docs/r2-unreferenced-2026-12-07.txt`).
 
 Case studies
@@ -100,6 +100,7 @@ Clean-up and repos
 - Notion, optional: link Capability Area to Table 20 Service Sub-Group.
 
 ## Done (17 and 18 Dec)
+- Post meta removed on test (owner, 18 Dec): `sourceweb_entities`, `sourceweb_cc0_status`, `sourceweb_cc0_tried`, `sourceweb_cc0_attempts` (71 rows, nothing read them; backup `sourceweb-meta-test-20261218.json`); `wugweb_cs_presync_of` on 19 case studies, and page fields `wugweb_page_ai_summary`, `wugweb_page_no_index`, `wugweb_page_media_paths` (60 rows; backup `page-cs-meta-removed-test-20261218.json`). `page-schema.php`, which registers the page fields, is not loaded by the theme (dead code); left as is.
 
 Checked again on test, 18 Dec late (read only): 22 of 22 core pages return 200 and render their v2 SEO title; post 141 title and SEO title say "Colour"; 0 internal links in published posts lack the trailing slash; HSTS header present; Home carries its 5 RankWeb questions in a FAQPage (rows hidden), Services its 8; the 16 FAQ List pages keep no saved copy and the block has no sample questions; service pages 20 to 25 use saved hero 653, Impact 648, Subscription 649, About and Services video band 4102; 6 hero pattern files; FAQ editor script present; the 6 service pages show 0 SVG titles. Every done item below holds.
 
