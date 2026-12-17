@@ -5,10 +5,10 @@ Updated 18 Dec 2026; older done items removed (see git history and the Notion bu
 ## Open: owner (decisions and things only the owner can do)
 
 Sites and accounts
-- GA4 internal traffic filter: needs the team's IP addresses (owner to give).
+- GA4 internal traffic (18 Dec, owner is the team): rule "Owner" added in the Google tag (owner's current IPv4 and IPv6 /64, not recorded here as the repo is public). The Internal Traffic data filter is still Testing; Google warns activating it cannot be undone. Owner to say activate. A changing home IP needs the rule updated.
 - DMARC: p=quarantine waits for clean reports (Cloudflare, 11 to 17 Dec: 2 pass, 8 fail; most from an unknown sender, 1 from Tech Futures Interactive). MTA-STS record has no policy page.
-- R2 write access, only if the 17 image files with dashes in their names should be renamed (status not confirmed).
-- R2: say when the old file names can go (7 Dec unsorted renames, 17 Dec clip renames); old files stay until then (production may link them).
+- R2 dashed file renames: owner said yes (18 Dec). Blocked: no R2 write access here (wrangler is signed in without R2), and no list of the 17 files is on record; owner to sign wrangler in with R2 or give an R2 token.
+- R2 old file names (7 Dec unsorted renames, 17 Dec clip renames): owner said they can go (18 Dec). Not done: needs R2 write access, and each old name checked as unused on wugweb.com before removal (production may still link them).
 - R2 unreferenced files: the owner views the remaining unsorted, personal, audit and old blog files on the R2 `_audit/` pages (`docs/r2-unreferenced-2026-12-07.txt`).
 
 Case studies
