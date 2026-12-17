@@ -9,10 +9,15 @@ if (!defined('ABSPATH')) { exit; }
 add_filter('render_block', function ($html, $block) {
     if (($block['blockName'] ?? '') !== 'core/template-part' || ($block['attrs']['slug'] ?? '') !== 'footer') { return $html; }
     if (strpos($html, 'footer-links') === false) { return $html; }
-    return preg_replace_callback('#<a href="(/[a-z0-9-]+/)">[^<]*</a>#', function ($m) {
+    $hide = function ($m) {
         $page = get_page_by_path(trim($m[1], '/'), OBJECT, 'page');
         return ($page && $page->post_status !== 'publish') ? '' : $m[0];
-    }, $html);
+    };
+    // Footer links are a core Navigation block (17 Dec 2026): drop the whole list item of an unpublished page.
+    $html = preg_replace_callback('#<li[^>]*>\s*<a[^>]*href="(/[a-z0-9-]+/)"[^>]*>.*?</a>\s*</li>#s', $hide, $html);
+    $html = preg_replace_callback('#<a href="(/[a-z0-9-]+/)">[^<]*</a>#', $hide, $html);
+    // Copyright year in the footer paragraph follows the current year (was an inline script before the footer moved to core blocks).
+    return preg_replace('#(<p class="[^"]*footer-copy[^"]*">.*?to )\d{4}#s', '${1}' . gmdate('Y'), $html);
 }, 10, 2);
 
 /** True when $path is a published page, or not a page at all (home, archives). Used by the sitemap and about blocks. */

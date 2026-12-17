@@ -1051,3 +1051,19 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 .t-muted { color: var(--fg-muted); }
 :is(.is-style-two-tone, .t-two-tone) { color: var(--fg); font-weight:var(--font-weight-bold); }
 :is(.is-style-two-tone, .t-two-tone) :is(.t-muted, a .t-muted) { color: var(--fg-muted); font-weight:inherit; }
+
+/* Footer as core blocks (owner, 17 Dec 2026): Group, Paragraph and Navigation blocks keep the look of the old Custom HTML footer. */
+.site-footer .wp-block-group > *, .site-footer .wp-block-navigation > *{margin-block:0}
+.site-footer p{margin:0}
+.footer-contact-link a{display:inline-flex;align-items:center;gap:var(--gap-2);font-size:var(--fluid-body-md);color:var(--fg);text-decoration:none}
+.footer-contact-link a::before,.footer-contact-link a::after{content:"";flex:none;background-color:currentColor;-webkit-mask:var(--footer-icon) center/contain no-repeat;mask:var(--footer-icon) center/contain no-repeat}
+.footer-contact-link a::before{width:18px;height:18px;color:var(--accent);opacity:var(--opacity-80)}
+.footer-contact-link a::after{width:12px;height:12px;opacity:var(--opacity-60);--footer-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 7h10v10'/%3E%3Cpath d='M7 17 17 7'/%3E%3C/svg%3E")}
+.footer-contact-mail a::before{--footer-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7'/%3E%3Crect x='2' y='4' width='20' height='16' rx='2'/%3E%3C/svg%3E")}
+.footer-contact-wa a::before{--footer-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7.9 20A9 9 0 1 0 4 16.1L2 22z'/%3E%3Cpath d='M9.2 8.6c0 3 2.2 5.2 5.2 5.2l1-1.4-1.9-1-.9.7a3.6 3.6 0 0 1-1.6-1.6l.7-.9-1-1.9z'/%3E%3C/svg%3E")}
+.footer-links.wp-block-navigation .wp-block-navigation__container{flex-wrap:wrap;gap:var(--gap-2) var(--gap-6)}
+.footer-links.wp-block-navigation .wp-block-navigation-item__content{font-size:var(--fluid-body-sm);color:var(--fg-muted)}
+.footer-links.wp-block-navigation:hover .wp-block-navigation-item__content{color:var(--fg-subtle)}
+.footer-links.wp-block-navigation .wp-block-navigation-item__content:hover,.footer-links.wp-block-navigation .wp-block-navigation-item__content:focus-visible{color:var(--fg)}
+.footer-links .wp-block-navigation__container.footer-links{padding-top:0}
+.footer-contact-link{display:flex}

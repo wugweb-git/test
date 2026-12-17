@@ -165,7 +165,6 @@ Rule: a section shows what its Content panel or its data says, never a hidden li
 | industries-directory | Intro paragraph | Industries pattern | No | Not recorded |
 | cookie-consent | Banner copy (block defaults) | Printed by code, not placed | No in practice | Not recorded |
 | article-share-newsletter | Share links | Post template | n/a | Functional links, not copy |
-| Footer (`parts/footer.html`, below the yellow CTA) | Tagline, email, WhatsApp number, footer links, copyright, typed as one Custom HTML block | Every page | Only as raw HTML in the Site Editor | Not recorded. The theme hides links to unpublished pages (Reviews, Impact, Subscription) |
 
 ## Copy rules for anything visitors read
 
