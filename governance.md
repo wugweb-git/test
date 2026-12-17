@@ -78,10 +78,10 @@ Hostinger's own must-use plugins (`hostinger-auto-updates`, `hostinger-preview-d
 - Service page minimums (17 Dec): at least 4 posts, 3 case studies, 12 clients and 12 sectors. When a page's own mapped clients or sectors fall short, the home page set fills the rest (client wall in wall order, showcase sectors in Order).
 - A number or quota from the owner is not permission to change the UI or theme code. Meet it with content first; change code or layout only when the owner says so (17 Dec: the shared blog went to 4 posts and the fill rule was added unasked, then undone).
 - Clip files are named after their service item (17 Dec). Old files stay in R2 until the owner says they can go.
-- FAQs have no maximum number of questions (18 Dec): the theme shows every approved RankWeb row and RankWeb's "Most questions shown" is 999. RankWeb's minimum (3) only changes the count in its own box; the theme shows any number of approved rows, and Home shows none (its rows stay hidden; no FAQPage, 18 Dec).
+- FAQs have no maximum number of questions (18 Dec): the theme shows every approved RankWeb row and RankWeb's "Most questions shown" is 999. RankWeb's minimum (3) only changes the count in its own box; the theme shows any number of approved rows, and Home shows none (schema only, 6 Dec, confirmed 18 Dec).
 - Case study titles stay in Title Case as written, for example "Crafting Digital Authority for an AI Loyalty Platform" (17 Dec); the sentence case rule does not apply to them.
 - Docs live in `docs/`; SEO and related docs (SEO, martech, tracking) live in `docs/martech/` (18 Dec).
-- Home FAQ (owner, 18 Dec 2026; replaces the 6 Dec "schema only" ruling): Home keeps its 5 RankWeb FAQ rows, hidden on the page, and its schema carries no FAQPage. No page is schema only now; the theme filter `wugweb_faq_schema_only` stays, empty.
+- Home FAQ (owner, 18 Dec 2026, confirming 6 Dec): the 5 RankWeb questions stay in the Home FAQPage schema and stay hidden on the page. A same-day change that removed them from the schema was reverted on the owner's word.
 - `wugweb-kits/inc/core/includes/service-data.json` may be committed for the 18 Dec service SEO titles (Services, Strategy, Brand, Growth), as an exception to the rule that it is never staged, so the next theme deploy keeps those titles (18 Dec).
 
 ### Skills for martech and SEO work (owner, 18 Dec 2026)
