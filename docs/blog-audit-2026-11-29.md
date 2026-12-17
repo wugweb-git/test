@@ -4,7 +4,7 @@ Date: 29 November 2026. Site: test.wugweb.com, 103 published posts (IDs 110 to 2
 Method: every post read in full by Claude, plus a wording-overlap scan and a metadata scan.
 Status (17 Dec 2026): work done on test only; wugweb.com not changed. On test: the 22 major posts are rewritten or restructured, 211 is merged into 209 and set to draft, 6 minor text faults are fixed, missing excerpts are written. 106 posts are published on test (102 of this audit, plus 3375, 3587, 3588, 3589). Open: the minor list in section 1 (not struck) and the owner points in section 3.
 Original status (29 Nov): findings only. Nothing on the site was changed, and on 7 December all 103 posts were still published as audited.
-Since then (7 December, evening): 104 posts are published; the extra one is 3375, the Philips tablet assisted selling app research post, which is not part of this audit. 27 posts in this audit also show en or em dashes in their text (list in `docs/pending.md`).
+Since then (7 December, evening): 104 posts are published; the extra one is 3375, the Philips tablet assisted selling app research post, which is not part of this audit. ~~27 posts in this audit also show en or em dashes in their text (list in `docs/pending.md`).~~ Done on test 17 Dec: 0 dashes in published items.
 Source: recovered on 7 December from the 29 November session reply; the report was never saved to a file at the time.
 Metadata scores per post: the table at the end, from `GitHub/blog_audit.csv`.
 
@@ -63,7 +63,7 @@ Still for the owner:
 - ~~159: title says 2026, content is a 2023 list (images folder "in-2023"); SEO title and description promise an AI section the post does not have.~~ Owner, 17 Dec: a 2023 post. Notion Blogs POST-0071: title "Future-Proofing Your Designs: The Top 10 Design Systems for UX/UI Designers in 2023", slug future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023, published 13 Mar 2023. On test (and wugweb.com) the title, slug and SEO fields were changed to 2026; date is still 13 Mar 2023. Open: restore the 2023 title and SEO fields on test, and whether the slug goes back.
 - 160: reads as another author's first-person piece (mentions Vitaly Friedman); check rights or add attribution.
 - 186: title says "from Config 2023" but many items shipped earlier; consider a new title.
-- 188: owner's own post, kept (17 Dec). The text on test, UAT and wugweb.com credits "David Epstein" in three sentences; owner says Epstein was not in what he wrote. Remove the Epstein attribution? (open)
+- 188: owner's own post, kept (17 Dec). The text on test, UAT and wugweb.com credits "David Epstein" in three sentences; owner says Epstein was not in the original. Remove the Epstein attribution? (open)
 - 194: the post puts Rogers' tipping point at 20% (most summaries say about 16%); the OpenAI 2025 report is named but not linked.
 - 197: title says "in 2023"; its publish date is 20 Jul 2026 on test, on UAT and in the Notion Blogs entry (POST-0099 Publish Date). No earlier date is recorded in any of them; the first publish date needs the owner.
 - 208: meme image 13 may count as a lifted joke.
@@ -81,13 +81,13 @@ Still for the owner:
 - ~~186: mislabelled "Config 2023" updates. It contains a correction note that says most of the items shipped earlier.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
 - ~~164: garbled grammar and 2015-era references.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
 - ~~135: a database post with a collapsed table and leftover hashtags. (17 Dec: hashtag line removed on test.)~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
-- ~~166: a personal Netlify rant that names support staff and admits lying and blaming a junior. It's a reputational risk for an agency blog.~~ Owner, 17 Dec: his own post, keep it (Netlify named as written). Rewritten on test 17 Dec.
+- ~~166: a personal Netlify rant that names support staff and admits lying and blaming a junior. It's a reputational risk for an agency blog.~~ Owner, 17 Dec: the owner's own post, keep it as written, Netlify named. Rewritten on test 17 Dec.
 - ~~191: hype with no data. Its "Data Speaks" section has no numbers.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
 - ~~182: lifted jokes, a repeated sentence and an unrelated NN/g quote.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
 - ~~196: ASOB entry cut off mid-sentence, and vendor blurbs reading "our absurd illustrations". (17 Dec: now "these absurd illustrations" on test; the cut-off ASOB entry is unchanged.)~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
 
 **Off-topic or stale, decide keep or cut (7):** owner, 17 Dec: keep and fix all.
-- ~~188: a Gandhi and Epstein summary.~~ Owner, 17 Dec: his own post, keep it. Rewritten on test 17 Dec. Epstein attribution still open (above).
+- ~~188: a Gandhi and Epstein summary.~~ Owner, 17 Dec: the owner's own post, keep it. Rewritten on test 17 Dec. Epstein attribution still open (above).
 - ~~189, 190, 194: marketing and AI-search pieces. 194 uses July 2025 stats, has no intro, and says "our research shows" with nothing behind it.~~ Owner, 17 Dec: fix it; 189 and 190 are different posts. All three rewritten on test 17 Dec.
 - ~~193: stale Zero-UI stats and a missing video.~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
 - ~~197: "trends for 2023".~~ Owner, 17 Dec: fix it. Rewritten on test 17 Dec.
@@ -100,7 +100,7 @@ Still for the owner:
 - ~~**Taxonomies:** 34 posts have none of the 9 custom ones (client, industry and so on).~~ (17 Dec: 0; every published post has at least one, discipline on all.)
 - ~~**Tags:** 11 posts have none.~~ (17 Dec: all 103 audited posts have tags. The 3 without tags, 3587, 3588 and 3589, were added on 7 Dec, after this audit; they have a category and services.)
 - ~~**Excerpts:** 9 are under 40 characters.~~ Done 17 Dec on test: 110, 3375, 3587, 3588, 3589 written; 0 published posts now under 40 characters. (17 Dec: 1 of the audited posts, 110 at 31 characters. Outside this audit, 3375, 3587, 3588 and 3589 have no excerpt.)
-- **SEO titles:** 38 lack the "Wugweb" suffix. (17 Dec: 41 of 107 published posts. Not a fault: the site adds " | Wugweb" only when the title fits in 60 characters with it.)
+- ~~**SEO titles:** 38 lack the "Wugweb" suffix.~~ Owner rule, 17 Dec: not a fault. (17 Dec: 41 of 107 published posts. Not a fault: the site adds " | Wugweb" only when the title fits in 60 characters with it.)
 - ~~**Schema:** 2 posts (159, 163) have no BlogPosting schema.~~ Both show BlogPosting on test (checked 17 Dec).
 - **Indexing:** all 103 are `noindex`, which is expected on a test site.
 
