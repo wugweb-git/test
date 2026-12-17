@@ -9,7 +9,7 @@ Replaces `recommendations-2026-12-11.md`. That file assumed the site was still o
 - Framer was due off on 12 Dec and the repo says it is done. Retired addresses return 404 or 410. No redirects (governance). The 11 Dec idea of 301s for Framer addresses, and task T6 in `cc-tasks.md`, are withdrawn.
 - Impact, Reviews and Subscription are unpublished on production (owner, 17 Dec); published on test. Production has 22 published pages, test 25.
 - Sitemaps on production: 107 posts, 19 case studies, 19 pages. Test has 19 published case studies, so the 19 matches. The "about 42" in the 7 Dec audit counted drafts (69 case study records on test: 19 published, 50 drafts).
-- Test's own sitemaps list 5 posts and 0 case studies. Cause not yet found.
+- Test's own sitemaps list 5 posts and have no case study sitemap (404). Clearing the cache on 18 Dec changed nothing. Cause (CC, 18 Dec): Rank Math skips items whose stored canonical differs from their address, and 101 posts and all 19 case studies on test carry production canonicals copied with the content. Left as it is (owner, 18 Dec). Test only; production is correct.
 - Product is mobile web and a PWA, no iOS app. Mobile UX is the priority.
 - Data below that is older than 11 Dec comes from Notion's 7 Dec reads and is dated. Notion is not edited unless you ask.
 
@@ -27,13 +27,13 @@ Replaces `recommendations-2026-12-11.md`. That file assumed the site was still o
 
 ## Page titles on test (18 Dec)
 
-Live on test, 18 Dec: 8 of 22 meet the v2 titles. Five were changed and verified (Home, About, Contact, Blog, /work); Experience, Engineering and Operations already met the rule. Reviews was changed but renders at 45 characters, so it needs a second change. 14 pages are still outside 50 to 60. Final proposals and the page-level fields are in `inbox/2026-12-18-wugweb-page-seo-v2.csv`. Wording needs owner approval. Services, Strategy, Brand and Growth live in the service map (`service-seo-sync.php`), not the page editor.
+Live on test, 18 Dec (re-fetched twice, no cache-buster needed): 22 of 22 render the v2 title, 50 to 60 characters, all 200. Ten went through Rank Math, four through the service map (`service-data.json`, committed under an owner exception recorded in governance). Cloudflare was purged by hostname for test only (owner). Final titles and page-level fields are in `inbox/2026-12-18-wugweb-page-seo-v2.csv`. Next is wugweb.com, which is your go; production's home title still says "for Noida".
 
-Report-only, not applied: the home FAQPage lists 5 questions the page does not show (a 6 Dec owner decision in `seo-engine.php`, against the standing rule); the SVG `<title>` elements come from the framework-loop block.
+Also done on test (18 Dec): the service diagrams use `aria-label` instead of SVG `<title>` elements (0 left, owner yes); the 16 FAQ List pages no longer keep a saved copy of their questions, so RankWeb is the only source and the editor matches the page. Home keeps its 5 questions in the FAQPage schema, hidden on the page (owner, confirming 6 Dec). That breaks the `wugweb-seo` rule that FAQPage questions must be visible, by choice.
 
 ## The result first
 
-1. **Measurement is still the first question.** The numbers I have (413 sessions, 0 key events, 9 Nov to 6 Dec) predate go-live and Site Kit on production. They have not been re-pulled. First step: read GA4 and Search Console for wugweb.com and confirm `generate_lead` is a key event.
+1. **Measurement: read it before changing it.** The numbers I have (413 sessions, 0 key events, 9 Nov to 6 Dec) predate go-live. CC checked on 18 Dec that `generate_lead` is now a GA4 key event, and InsightWeb on wugweb.com has GA4, Search Console and PageSpeed connected with data to 16 Dec. So the first step is to pull that data and re-run the traffic and channel quality reads, not to set tracking up.
 2. **Traffic quality.** On the 7 Dec read, Direct was 207 sessions at 17% engaged, Singapore 200 users at 1%, US 183 at 9%. Organic was 63 sessions at 71% engaged. Re-check on the live host.
 3. **Spam links.** About 2,000 domains with "premium seo links" and "pbn" anchors (Semrush, 3 Dec). No disavow filed.
 4. **Snippets, not rankings.** Local phrases rank 1 to 2 but earn about 1 click per 190 impressions.
@@ -52,7 +52,7 @@ One lead record joins them: every Fluent Forms enquiry carries source, medium, c
 
 ## Priority 1: measurement and attribution
 
-1. Mark `generate_lead`, `contact_whatsapp` and `contact_email` as GA4 key events on the production property; add an internal-traffic filter.
+1. `generate_lead` is already a GA4 key event (checked 18 Dec). Mark `contact_whatsapp` and `contact_email` too if they are not. The internal-traffic rule is still on the pending list.
 2. Verify GTM and every tag fires once on production (not checked by me). Keep RankWeb's tracker-wait setting off, as it broke the Meta pixel.
 3. Amplitude belongs in InsightWeb, not the theme (owner, 17 Dec; not done).
 4. Segment bot traffic in GA4 reporting. Cloudflare bot rules already exist.
@@ -80,13 +80,13 @@ Mobile engaged 59% against desktop 24% (7 Dec).
 
 ## Priority 4: SEO and technical
 
-1. Apply the 14 remaining titles from the v2 CSV after approval, on test first.
-2. Resolve the home FAQPage conflict (owner).
+1. Titles: done on test (22 of 22). Applying them to wugweb.com is your go.
+2. Home FAQPage: decided (owner, 18 Dec): 5 questions in the schema, hidden on the page.
 3. Snippet work on page-one impressions, using the cheapest clicks first.
 4. Disavow file: needs a referring-domain export.
 5. Directory profiles (Clutch, DesignRush, GoodFirms): AI answers cite clutch.co most; referrals engage poorly, so treat them as citation assets.
 6. robots.txt on test has no AI-bot rules, consistent with allowing search, citation and training bots. Check Cloudflare or Hostinger do not return 403 to them.
-7. Sitemap: find why test lists 5 posts and 0 case studies; check production's counts against the database.
+7. Sitemap: production matches its database. Test's gap is copied production canonicals; fix only if you want test's sitemap to work (owner, left as it is).
 
 ## Priority 5: content
 
@@ -112,11 +112,12 @@ The site is positioned as a UI/UX design agency, with Growth and Operations as t
 
 ## Open decisions for you
 
-1. Approve the 14 remaining titles (Industries is optional) and say whether Impact, Reviews and Subscription stay in scope.
-2. Home FAQPage: show the 5 questions, or drop the schema.
-3. SVG `<title>` change in the framework-loop block: apply or leave.
-4. Record a governance ruling on the title suffix.
-5. Positioning: martech and adtech as the headline, or UI/UX stays.
-6. Credits for OpenSEO or OpenRush, or one paid suite.
-7. Notion: update now that production is live, and approve the restructure from the 11 Dec file.
-8. Whether to remove the old 11 Dec martech files and the Framer archive from the repo.
+1. Copy the 22 titles to wugweb.com (your go). Production's home title still says "for Noida".
+2. Notion: update the Digital Marketing page to point at the 18 Dec files, and say whether the martech Notion restructure from 11 Dec goes ahead.
+3. Remove the 11 Dec martech files, or replace the two Meta IDs in them with a placeholder, after the Notion update. Git history keeps them either way.
+4. Record a governance ruling on the title suffix: Rank Math always adds " | Wugweb" to pages with no title of their own; custom titles render exactly as stored.
+5. Brand FAQ: price and the four other dropped topics stay off for now (owner, 18 Dec).
+6. Positioning: martech and adtech as the headline, or UI/UX stays.
+7. Credits for OpenSEO or OpenRush, or one paid suite. Needed for ranking, SERP and AI visibility reads.
+8. og:type on case studies (renders `website`, left as it is) and the page-field mapping in the theme (CC is reporting first).
+9. `docs/session-files-2026-12-18/` holds copies of full page HTML in a public repo: keep or remove.
