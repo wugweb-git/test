@@ -5,7 +5,6 @@ Updated 17 Dec 2026; done items removed (see git history and the Notion build re
 ## Open: owner (decisions and things only the owner can do)
 
 Sites and accounts
-- Reconnect Site Kit on wugweb.com.
 - Sign in the Cloudflare connector with cache purge (/mcp) before an agent can purge wugweb.com.
 - Search Console: old sitemaps (www, test, demo) still listed under sc-domain:wugweb.com; remove when wanted.
 - Google service account for InsightWeb (about 15 minutes: Google Cloud, add its email to Search Console and GA4, paste the key in InsightWeb Settings) (status not confirmed).
@@ -54,10 +53,10 @@ Clean-up and repos
 
 - Service pages: body links to /services/ and sibling services.
 - Service pages: use the agreed discipline to sub service map as keywords (read the service page build first; shown to the owner before deploying) (status not confirmed).
-- Alt text for 316 case study images.
+- Alt text: 9 published case studies still have generic image alt ("case study image", "Image N"); the rest are written.
 - Post and blog share image alt is still the post title.
 - Rank Math: focus keyword against title on 10 pages, minify CSS and JS, `www.test` DNS record, links ratio.
-- Taxonomy: client terms on 14 case studies, tool source field, post tags from the posts CSV.
+- Taxonomy: tool source field (client terms and post tags done: every published case study has a client, every post has tags).
 - Case study Services, Atomic services and Discipline ticks from reading each case study (left to the other session, 7 Dec) (status not confirmed).
 - Case study Template 2: More from the project holds the tags, plus testimonial and Also published on where needed; reassign the published case studies to Template 2 and hide the rest (on the owner's word) (status not confirmed).
 - Block map (`wugweb-kits/docs/block-map.md`, written by a subagent): not yet checked by Claude; 63 blocks, 26 keep, 8 merge, 19 to patterns, 10 retire (proposal).
@@ -66,7 +65,6 @@ Clean-up and repos
 - Spacing: 139 other uses of section spacing in 23 block stylesheets each need a value decision (status not confirmed).
 - svw/svh: owner prefers them for viewport sizes (11 Dec); converting the 29 `vw` and 8 `vh` size values is not done yet.
 - Drift: 12 CSS files on test differed from git on 8 Dec (blog-card-blocks, card-states, content-blocks, site-shell, wugweb-blocks, article-post, blog-index, cta-band, faq-list, framework-loop, legal-hub, service-mid-cta). Reconcile (status not confirmed).
-- Header menu copyright reads "Copyright 2020-2025" as on UAT: dash and old year; update both sites together if wanted (status not confirmed).
 - Contact form (PWA): answers are not saved if the app is closed mid-form (no draft storage).
 - `wugweb_lead` reaching GA4 as generate_lead is not confirmed (status not confirmed).
 - LiteSpeed loads 21 separate script files and about 144 KB of inline CSS per page: combining them could speed pages but needs a careful check.
@@ -85,9 +83,7 @@ Clean-up and repos
 - Philips post 3375 cover (attachment 3000).
 - Theme fix 6e1d285 (case study hero leaves out an empty Client and a Partner stored as a dash).
 - Test form entries on wugweb.com (not checked).
-- RankWeb Speed setting "Class and id name starts never to drop" with field-error and form-alert: set on test only (status not confirmed).
 - Other 17 Dec test work (Kits design system sync, footer from core blocks, editor canvas colours, Reviews, Sitemap and About bands from core blocks, service numbering and mapping, service page minimums, clip renames) (status not confirmed).
-- wugweb.com needs the same R2 plugin settings as test (status not confirmed).
 
 ## Owner rulings in force
 
