@@ -1,6 +1,8 @@
 # Item 2d: blog audit, one proposed verdict per major post (22)
 
-Status: proposals. The owner decides each post. Nothing is deleted, unpublished or redirected.
+Status (17 Dec 2026): superseded. The owner ruled "fix it": all 22 posts were rewritten or restructured on test, none retired. 211 (UX meets CX) was merged into 209 and set to draft. Record: `docs/blog-audit-2026-11-29.md` section 3.
+
+~~Status: proposals. The owner decides each post. Nothing is deleted, unpublished or redirected.~~
 
 Basis: the 29 Nov audit (`docs/blog-audit-2026-11-29.md`, section 3, "Content is bad") and the store data where a post has a query row (17 Nov to 6 Dec 2026). **Limit:** the verdicts take the audit's reasons. On 7 Dec this session re-read the opening and headings on test for posts 135, 154, 159 and 201 (and 125, 126 and 3375, outside this table). Posts 124, 166, 186, 170 and the rest of the list were not re-read here. Read each one on test before approving its verdict.
 

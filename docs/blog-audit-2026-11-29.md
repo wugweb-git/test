@@ -2,7 +2,8 @@
 
 Date: 29 November 2026. Site: test.wugweb.com, 103 published posts (IDs 110 to 214).
 Method: every post read in full by Claude, plus a wording-overlap scan and a metadata scan.
-Status: findings only. Nothing on the site was changed, and on 7 December all 103 posts were still published as audited.
+Status (17 Dec 2026): work done on test only; wugweb.com not changed. On test: the 22 major posts are rewritten or restructured, 211 is merged into 209 and set to draft, 6 minor text faults are fixed, missing excerpts are written. 106 posts are published on test (102 of this audit, plus 3375, 3587, 3588, 3589). Open: the minor list in section 1 (not struck) and the owner points in section 3.
+Original status (29 Nov): findings only. Nothing on the site was changed, and on 7 December all 103 posts were still published as audited.
 Since then (7 December, evening): 104 posts are published; the extra one is 3375, the Philips tablet assisted selling app research post, which is not part of this audit. 27 posts in this audit also show en or em dashes in their text (list in `docs/pending.md`).
 Source: recovered on 7 December from the 29 November session reply; the report was never saved to a file at the time.
 Metadata scores per post: the table at the end, from `GitHub/blog_audit.csv`.
@@ -15,7 +16,7 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 |---|---|---|
 | Complete | 54 | Finished, on-topic, readable. |
 | Pending, minor | 27 | Fixable with a short edit. |
-| Pending, major | 22 | Rewrite, remove or decide. |
+| Pending, major | 22 | Rewrite, remove or decide. ~~All 22~~ done on test 17 Dec (section 3). |
 
 **Complete (54):** 113, 117, 119, 120, 121, 125, 126, 129, 130, 131, 132, 133, 134, 136, 137, 138, 139, 142, 144, 145, 146, 147, 148, 150, 151, 152, 154, 155, 156, 157, 158, 165, 167, 170, 171, 173, 175 to 181, 183, 184, 187, 204 to 207, 209, 212 to 214
 
@@ -33,7 +34,7 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 - 161: looks lifted, with a "Pendo" caption.
 - 174, 198, 199, 202, 203: case studies and notes with garbled or repeated sentences. 199 repeats its networking point twice.
 
-**Pending, major (22):** see section 3.
+**Pending, major (22):** ~~see section 3~~ all done on test 17 Dec, see section 3.
 
 ## 2. Duplicates
 
@@ -52,7 +53,7 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 - 122 and 172: generic branding.
 - 198, 202 and 203: they share template text. 198 and 203 share two verbatim sentences, and 198 and 202 share the persona paragraph.
 
-**Text repeated inside the same post:** 124, 200 and 185 paste their whole body twice, once as a wall of text and once as bullets. 168 repeats its opening paragraph, 182 repeats a sentence, and 185's Refero blurb appears four times.
+~~**Text repeated inside the same post:** 124, 200 and 185 paste their whole body twice, once as a wall of text and once as bullets. 168 repeats its opening paragraph, 182 repeats a sentence, and 185's Refero blurb appears four times.~~ All removed on test 17 Dec (rewrites, section 3).
 
 ## 3. Content is bad (22)
 
@@ -216,4 +217,9 @@ From `GitHub/blog_audit.csv` (103 rows). Completion is the share of expected fie
 
 ## Next step
 
-Your call per post: keep, merge, rewrite or delete. Claude can propose one for each of the 49 posts that are not complete, or only for the 22 major ones.
+~~Your call per post: keep, merge, rewrite or delete. Claude can propose one for each of the 49 posts that are not complete, or only for the 22 major ones.~~
+
+Left (17 Dec), all on test:
+- The minor list in section 1 that is not struck: 111, 112, 116, 119 (leaked excerpt sentence, not re-checked), 118, 127, 140, the generic filler group, 122, 161, and 174, 198, 199, 202, 203.
+- The owner points under section 3.
+- Moving the finished posts to wugweb.com: the owner's decision (governance: agents change test only).
