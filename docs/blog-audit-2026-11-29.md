@@ -23,16 +23,16 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 **Pending, minor (27):**
 - ~~110: the title has literal `A\*\*hole` backslashes.~~ Fixed on test (checked 17 Dec).
 - ~~123: the excerpt shows a literal `\$0`.~~ Fixed on test (checked 17 Dec).
-- 111, 112, 116, 119: a leaked excerpt sentence is pasted into the body.
+- ~~111, 112, 116, 119: a leaked excerpt sentence is pasted into the body.~~ Fixed on test 17 Dec (owner: "do it"). Leaked line removed in 112 and 116; none found in 111 and 119, left unchanged.
 - ~~116: a shortcut key is missing ("Cmd + " with nothing after it).~~ Fixed on test (checked 17 Dec).
-- 118: it has 15 items for a "10" title, ~~an empty heading~~ and no intro. (17 Dec: no empty heading left; item count and intro not checked.)
-- 127: it says XD is in maintenance mode, then predicts XD will thrive. ~~It also has a dangling "And to address the burning question".~~ (17 Dec: the dangling line is gone; the XD point not checked.)
-- 140: it has no outcome, ~~and an image caption reads "SHÖRÜÜMMĖ (unverified)"~~. (17 Dec: caption gone; outcome not checked.)
+- ~~118: it has 15 items for a "10" title, an empty heading and no intro. (17 Dec: no empty heading left; item count and intro not checked.)~~ Fixed on test 17 Dec (owner: "do it"). Intro added; list stays at 15 (only one pair overlaps), title unchanged.
+- ~~127: it says XD is in maintenance mode, then predicts XD will thrive. It also has a dangling "And to address the burning question". (17 Dec: the dangling line is gone; the XD point not checked.)~~ Fixed on test 17 Dec (owner: "do it"). Closing now matches the maintenance-mode point.
+- ~~140: it has no outcome, and an image caption reads "SHÖRÜÜMMĖ (unverified)". (17 Dec: caption gone; outcome not checked.)~~ Fixed on test 17 Dec (owner: "do it"). Closing summary of the work added, no results invented.
 - ~~192: the intro says "an agency like can help", with the name missing.~~ Fixed on test (checked 17 Dec).
-- 128, 141, 149, 153, 163, 169, 172, 195, 201, 210, 211: these are generic filler. 210 is also wrong that HTML sitemaps tell search engines about a new site.
-- 122: generic.
-- 161: looks lifted, with a "Pendo" caption.
-- 174, 198, 199, 202, 203: case studies and notes with garbled or repeated sentences. 199 repeats its networking point twice.
+- ~~128, 141, 149, 153, 163, 169, 172, 195, 201, 210, 211: these are generic filler. 210 is also wrong that HTML sitemaps tell search engines about a new site.~~ Fixed on test 17 Dec (owner: "do it"). Filler cut, every point kept; 210 now says XML sitemaps tell search engines about a new site.
+- ~~122: generic.~~ Fixed on test 17 Dec (owner: "do it"). Filler cut.
+- ~~161: looks lifted, with a "Pendo" caption.~~ Fixed on test 17 Dec (owner: "do it"). Image alt is now plain and keeps the Pendo credit; passages that look lifted are listed in the notes, not rewritten.
+- ~~174, 198, 199, 202, 203: case studies and notes with garbled or repeated sentences. 199 repeats its networking point twice.~~ Fixed on test 17 Dec (owner: "do it"). Garbled sentences mended; 199 keeps one networking section (no page linked to the removed anchor).
 
 **Pending, major (22):** ~~see section 3~~ all done on test 17 Dec, see section 3.
 
@@ -60,15 +60,15 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 ~~All 22 below~~ rewritten on test, 17 Dec (owner: "fix it"): 124 restructured earlier; the other 21 rewritten from their own material only. 166 and 188 are the owner's own posts (owner, 17 Dec): kept. Duplicates and garbled text removed, unsourced numbers cut (kept only where the post names the source, with its year), dated posts framed as of their year, British English, sentence case headings, no dashes, every image and link kept except 162 (two Android chart images and a StatCounter link, with the unrelated section), 182 (NN/g link, with the quote), 193 (Statista link, with the stale Alexa figures) and 208 (fmi.org link, with the dated forecast). New excerpts on all 21. All return 200. Backup `blog-rewrite-before-test-20261217.sql.gz`.
 
 Still for the owner:
-- ~~159: title says 2026, content is a 2023 list (images folder "in-2023"); SEO title and description promise an AI section the post does not have.~~ Owner, 17 Dec: a 2023 post. Notion Blogs POST-0071: title "Future-Proofing Your Designs: The Top 10 Design Systems for UX/UI Designers in 2023", slug future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023, published 13 Mar 2023. On test (and wugweb.com) the title, slug and SEO fields were changed to 2026; date is still 13 Mar 2023. Open: restore the 2023 title and SEO fields on test, and whether the slug goes back.
-- 160: reads as another author's first-person piece (mentions Vitaly Friedman); check rights or add attribution.
-- 186: title says "from Config 2023" but many items shipped earlier; consider a new title.
-- 188: owner's own post, kept (17 Dec). The text on test, UAT and wugweb.com credits "David Epstein" in three sentences; owner says Epstein was not in the original. Remove the Epstein attribution? (open)
-- 194: the post puts Rogers' tipping point at 20% (most summaries say about 16%); the OpenAI 2025 report is named but not linked.
-- 197: title says "in 2023"; its publish date is 20 Jul 2026 on test, on UAT and in the Notion Blogs entry (POST-0099 Publish Date). No earlier date is recorded in any of them; the first publish date needs the owner.
-- 208: meme image 13 may count as a lifted joke.
-- 164: Don Norman book link is an amzn.to short link (possibly affiliate).
-- 191: short (467 words; was 631) once the unsourced 49%, 51% and 36% were cut. No source on test, UAT or wugweb.com. Owner to give the source to put them back.
+- ~~159: title says 2026, content is a 2023 list (images folder "in-2023"); SEO title and description promise an AI section the post does not have.~~ Owner, 17 Dec: a 2023 post. Notion Blogs POST-0071: title "Future-Proofing Your Designs: The Top 10 Design Systems for UX/UI Designers in 2023", slug future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023, published 13 Mar 2023. On test (and wugweb.com) the title, slug and SEO fields were changed to 2026; date is still 13 Mar 2023. Done on test 17 Dec (owner: yes): title, slug and SEO fields back to the 2023 version; the 10 posts linking to it and its canonical now use the 2023 address; the 2026 address returns 404.
+- ~~160: reads as another author's first-person piece (mentions Vitaly Friedman); check rights or add attribution.~~ Owner, 17 Dec: ignore.
+- ~~186: title says "from Config 2023" but many items shipped earlier; consider a new title.~~ Done on test 17 Dec (owner): title now "15 Must-Know Figma Features in 2023", SEO title and description to match; slug unchanged.
+- ~~188: owner's own post, kept (17 Dec). The text on test, UAT and wugweb.com credits "David Epstein" in three sentences; owner says Epstein was not in the original. Remove the Epstein attribution? (open)~~ Owner, 17 Dec: no, the Epstein sentences stay.
+- ~~194: the post puts Rogers' tipping point at 20% (most summaries say about 16%); the OpenAI 2025 report is named but not linked.~~ Owner, 17 Dec: ignore.
+- ~~197: title says "in 2023"; its publish date is 20 Jul 2026 on test, on UAT and in the Notion Blogs entry (POST-0099 Publish Date). No earlier date is recorded in any of them; the first publish date needs the owner.~~ Owner, 17 Dec: so be it; date stays 20 Jul 2026.
+- ~~208: meme image 13 may count as a lifted joke.~~ Owner, 17 Dec: keep.
+- ~~164: Don Norman book link is an amzn.to short link (possibly affiliate).~~ Owner, 17 Dec: keep.
+- ~~191: short (467 words; was 631) once the unsourced 49%, 51% and 36% were cut. No source on test, UAT or wugweb.com. Owner to give the source to put them back.~~ Done on test 17 Dec (owner): the 49%, 51% and 36% figures are back in "AI is the new baseline for CX", without a source.
 - ~~Changed heading anchors in 191 and 193; inbound links to old anchors not checked.~~ Fixed 17 Dec: the old anchors are back on the new headings (5 in 191, 11 in 193); no published page on test links to any of them. Three 193 anchors have no heading now (intro, Wii video, Project Soli) and land at the top of the post.
 
 **Rewrite or remove (15):** owner, 17 Dec: fix all.
@@ -219,6 +219,6 @@ From `GitHub/blog_audit.csv` (103 rows). Completion is the share of expected fie
 ~~Your call per post: keep, merge, rewrite or delete. Claude can propose one for each of the 49 posts that are not complete, or only for the 22 major ones.~~
 
 Left (17 Dec), all on test:
-- The minor list in section 1 that is not struck: 111, 112, 116, 119 (leaked excerpt sentence, not re-checked), 118, 127, 140, the generic filler group, 122, 161, and 174, 198, 199, 202, 203.
-- The owner points under section 3.
+- ~~The minor list in section 1~~ done on test 17 Dec.
+- ~~The owner points under section 3~~ all answered 17 Dec.
 - Moving the finished posts to wugweb.com: the owner's decision (governance: agents change test only).
