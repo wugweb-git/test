@@ -83,6 +83,10 @@ Hostinger's own must-use plugins (`hostinger-auto-updates`, `hostinger-preview-d
 - Docs live in `docs/`; SEO and related docs (SEO, martech, tracking) live in `docs/martech/` (18 Dec).
 - `wugweb-kits/inc/core/includes/service-data.json` may be committed for the 18 Dec service SEO titles (Services, Strategy, Brand, Growth), as an exception to the rule that it is never staged, so the next theme deploy keeps those titles (18 Dec).
 
+### Skills for martech and SEO work (owner, 18 Dec 2026)
+
+Martech and SEO sessions load the skills listed in `docs/martech/skills-to-load.md` that match the task, and say which they used. Where a skill conflicts with this file, this file wins.
+
 ## Never
 
 - Change production (agents work on test only), or leave test behind production.
@@ -213,6 +217,7 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 1 page (20), post meta | Strategy: Rank Math SEO title, written by `wp wugweb seo-sync` from `service-data.json` | `seo-service-titles-test-20261218.json` |
 | 18 Dec | 1 page (21), post meta | Brand: Rank Math SEO title, written by `wp wugweb seo-sync` from `service-data.json` | `seo-service-titles-test-20261218.json` |
 | 18 Dec | 1 page (24), post meta | Growth: Rank Math SEO title, written by `wp wugweb seo-sync` from `service-data.json` | `seo-service-titles-test-20261218.json` |
+| 18 Dec | 16 pages | FAQ List block: the saved copy of questions (`items`) removed; the page and its FAQ schema show the page's RankWeb rows, unchanged | `faq-list-copies-test-20261218.json` |
 
 48 writes in all, to 34 records: 19 pages, 14 saved patterns and 1 FAQ field. Plus 19 Rank Math SEO title writes to 18 pages' post meta (18 Dec; Reviews twice). Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
