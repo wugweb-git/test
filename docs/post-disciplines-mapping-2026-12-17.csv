@@ -1,0 +1,102 @@
+post_id,title,discipline,evidence
+3588,How to choose a UX agency: What to ask and what to check,UX Design,How do you test an idea before you build it?
+3588,How to choose a UX agency: What to ask and what to check,Consulting,An agency makes sense when the work is larger than your team can take on
+3587,"What UI/UX design costs, and what a quote should include",UI/UX Design,This post explains what drives the cost of UI/UX design
+3587,"What UI/UX design costs, and what a quote should include",Consulting,A subscription fits work that arrives in pieces
+3589,Redesign or rebuild: How to choose for your product,Product Strategy,"The question is whether the problem is the surface, or the structure underneath it."
+3589,Redesign or rebuild: How to choose for your product,UX Design,Watch five or six users try the main task on the current product
+3375,Philips Tablet Assisted Selling App,Interaction Design,Using speech commands to browse through categories will save tap time.
+3375,Philips Tablet Assisted Selling App,Content Strategy,Content Strategy: Engaging and Dynamic Experiences
+3375,Philips Tablet Assisted Selling App,Visual Design,"Pictures will be the primary focal point of the interaction process, with minimal text."
+192,The Death of Discovery: Is AI Skipping the ‘Why’ in UX?,UX Design,the continued importance of human empathy and qualitative research in the design process
+166,I Accidentally Took Down Every Website on My Netlify Account While Exploring RAG,Systems Architecture,"Inference, compute, background jobs, deployments, functions, bandwidth, billing."
+166,I Accidentally Took Down Every Website on My Netlify Account While Exploring RAG,Development,I wanted to understand how modern RAG stacks actually fit together
+135,Beyond the Rows: Why My Next Project is Moving from Supabase to NoSQL,Backend Development,"Supabase is built on Postgres. While Postgres is incredibly powerful, it demands a schema."
+135,Beyond the Rows: Why My Next Project is Moving from Supabase to NoSQL,Systems Architecture,the database is one decision within a wider product engineering approach
+169,Leveraging Data and Google Analytics for UX Design Success,UX Design,Data plays a critical role in UX design
+149,Designing Chatbot Personalities and Flows 101: Creating Engaging Conversational Experiences,Interaction Design,Designing a well-structured conversational flow is essential to provide a seamless user experience.
+149,Designing Chatbot Personalities and Flows 101: Creating Engaging Conversational Experiences,UX Design,Good chatbot design starts with these fundamentals.
+190,The AI Paradox: Why Productivity Isn’t the Future of Marketing,Strategy,This shift in perspective moves AI from being an operational initiative to becoming a strategic capability.
+189,The AI-Native Marketing Team: Four New Roles That Will Define the Next Decade,Leadership,Marketing is undergoing one of the most significant organizational shifts since the rise of digital.
+189,The AI-Native Marketing Team: Four New Roles That Will Define the Next Decade,Strategy,"human expertise shifts toward strategy, governance, creativity, ethics, and systems thinking"
+194,The Future of AI Search: What OpenAI’s Research Tells Us,Strategy,"For digital strategists, the timeline is compressed."
+194,The Future of AI Search: What OpenAI’s Research Tells Us,Content Strategy,"Create answer objects. Modular, authoritative content blocks that AI can cite in responses."
+174,ParcelShop: UX Case Study,UX/UI Design,My Hat as UX/UI Designer
+174,ParcelShop: UX Case Study,Product Design,We needed to design a mobile app that lets small businesses
+206,UX Research Repository Essentials,UX Design,A UX research repository fixes that.
+137,Building Better Product Teams,Leadership,High-performing product teams aren't built by accident.
+137,Building Better Product Teams,Product Strategy,Product management to own priorities and connect the work to business goals.
+131,AI Meets Design Systems,Systems Design,Design systems are already structured data.
+131,AI Meets Design Systems,UI Design,Generate a full state matrix for a new component from a base design and your token set.
+158,Future-Proofing Design Careers,Product Design,"Designers who think in systems can work on larger, more complex products."
+158,Future-Proofing Design Careers,Leadership,"Facilitation. Running workshops, guiding critiques and helping groups make decisions."
+152,Designing with Data,UX Design,Data driven design works best when it's really data-informed design.
+205,The UX Maturity Model Explained,UX Design,A UX maturity model gives you a way to describe those differences
+205,The UX Maturity Model Explained,Strategy,User understanding shapes strategy across the organization.
+184,Why Every Startup Needs a Design System,Systems Design,Every startup design system should start smaller than feels comfortable.
+184,Why Every Startup Needs a Design System,UI Design,Color tokens. A small palette with semantic names
+125,Designing for Accessibility First,UX Design,Accessibility first design flips that.
+125,Designing for Accessibility First,Frontend Development,"In development, it all starts with semantic HTML."
+133,AI Will Not Replace Designers,UX Design,"It's about understanding people, framing the right problem"
+133,AI Will Not Replace Designers,Creative Direction,"Taste: a developed sense of what feels considered, coherent and distinctive rather than generic."
+204,UX Debt is Real,UX Design,It is the gap between the experience your product delivers today and the experience it should deliver
+204,UX Debt is Real,Product Strategy,Set aside a regular share of each sprint or cycle for debt work
+155,The Evolution of UX Strategy,Strategy,"Today, in mature organizations, experience strategy is part of business strategy."
+155,The Evolution of UX Strategy,UX Design,But the role of UX strategy has grown well beyond it.
+155,The Evolution of UX Strategy,CX,"It now covers services, not just software, and spans channels including apps, websites, support, physical locations and partners."
+139,The Business Value of Good UX,UX Design,Good UX reduces that friction.
+139,The Business Value of Good UX,Strategy,"Showing how experience improvements affect revenue, costs and risk usually does."
+132,AI-Powered UX Research,UX Design,AI UX research isn't about letting a model run your studies.
+136,Building Better Design Portfolios,UX Design,A strong UX portfolio isn't a gallery. It's evidence.
+183,Scaling UX in Enterprise Organizations,Leadership,Growing a design team inside a large organization is a different job from doing great design work.
+183,Scaling UX in Enterprise Organizations,UX Design,Enterprise UX succeeds or fails on structure
+207,UX Research Without Large Budgets,UX Design,Most of the value in research comes from talking to the right people and watching them use your product
+170,Measuring UX Success,UX Design,UX metrics close that gap.
+146,Collaboration Between Designers and Developers,Product Design,Strong collaboration between designers and developers isn't a single fix.
+146,Collaboration Between Designers and Developers,Frontend Development,Short pairing sessions where a designer and developer tweak spacing or motion together in the browser
+160,Guarding Against Disposable Design,Web Development,This piece is about disposable web design and longevity
+160,Guarding Against Disposable Design,UX Design,"dreadful for UX, and a real pain to tidy up"
+144,Design Systems Beyond UI Kits,Systems Design,"Design systems that actually scale an organization are closer to a product with its own users, roadmap and support model."
+144,Design Systems Beyond UI Kits,UI Design,"Design tokens are named values for your core decisions: color, spacing, type scale, radius, elevation, motion."
+193,The End of Screen-Based Interfaces,Interaction Design,"Instead of relying on clicking, typing and tapping, users will now input information utilising voice, gestures, and touch."
+193,The End of Screen-Based Interfaces,Creative Technology,"This includes different fields such as haptics, computer vision, voice control, and even artificial intelligence."
+210,When and How to Use HTML Sitemaps for SEO and UX: Unleashing the Power of Navigational Maps,Content Architecture,"A sitemap is essentially a map or directory of your website's pages, providing a hierarchical overview of its structure."
+210,When and How to Use HTML Sitemaps for SEO and UX: Unleashing the Power of Navigational Maps,UX Design,HTML sitemaps enhance user experience by offering an alternative way to browse
+199,Unlocking the Design Puzzle: Decoding the Concentration of Work in the Design Field,Strategy,"The key for designers is to differentiate themselves, develop their skills, build relationships"
+199,Unlocking the Design Puzzle: Decoding the Concentration of Work in the Design Field,Branding,"By proactively promoting their services and establishing a strong personal brand, they increase their visibility"
+195,The Future of UX Design: Enhancing User Experiences with AI,UX Design,AI is transforming the way we approach UX design.
+153,Embracing the Design Journey: The Challenges and Perks of a Remote Working Culture,Leadership,A remote design team works best when the basics are agreed early.
+143,Decoding UX Jargon: A Simplified Guide to Understanding UX Terms,UX Design,UX encompasses the overall experience that users have when interacting with a product or service.
+143,Decoding UX Jargon: A Simplified Guide to Understanding UX Terms,UI Design,UI refers to the visual and interactive elements of a product or service.
+128,"Agile Working in UX: Unleashing Creativity, Collaboration, and Flexibility",UX Design,"Agile working in UX is all about breaking down projects into smaller, iterative cycles, known as sprints."
+113,10 Features I'm Loving in Framer Right Now,Website Development,"Going from a design to a live, responsive website used to mean a long handoff."
+113,10 Features I'm Loving in Framer Right Now,UI Design,Define your text styles and colors before you build out pages
+196,Top 10 Design Tools That Will Simplify Your Design Process,UX Design,Built for Mars are a renowned UX consultancy and a wealth of knowledge.
+196,Top 10 Design Tools That Will Simplify Your Design Process,Visual Identity,ASOB is a collection of unique visual identities.
+161,How exactly do product manager and UX designer collaborate?,Product Design,"The cooperation of product designers and product managers, constant interaction, and mutual understanding are the keys"
+161,How exactly do product manager and UX designer collaborate?,Product Strategy,Product managers are charged with meeting specific business goals through product development.
+161,How exactly do product manager and UX designer collaborate?,UX Design,Both product managers and user experience designers should conduct and participate in user research.
+116,10 Figma Tricks I Wish I Knew Earlier,UI Design,"use component properties to toggle text, swap icons and show or hide elements"
+117,10 Hacks for Illustrating and Drawing in Figma,Visual Design,Figma becomes a surprisingly capable illustration tool
+162,How is video commerce a powerful tool for shopping?,UX Design,User research revealed that situational and ability-based impairments produced overlapping pain points and user needs.
+162,How is video commerce a powerful tool for shopping?,Interaction Design,This small button move would allow users to hold the phone comfortably with one hand while pressing the record.
+200,Use this easy checklist to ensure a smooth design handoff,Product Design,The design handoff is the process of communicating the implementation details of a design cycle to the development team
+200,Use this easy checklist to ensure a smooth design handoff,UI Design,Specifications for the display. Everything that has to do with screen pixel art.
+118,10 Key Takeaways from Google's Material Design Guidelines,UI Design,"Material separates colour into roles: primary, secondary, surface, background and error"
+118,10 Key Takeaways from Google's Material Design Guidelines,Interaction Design,"Motion should be responsive, natural, and help users understand spatial relationships."
+118,10 Key Takeaways from Google's Material Design Guidelines,Visual Design,"Use typography, color, and imagery to create hierarchy and meaning."
+121,10 Ways to Design More Inclusive Products,Product Design,"Designing for inclusivity means creating experiences that are adaptable, flexible, scalable, and usable by as many people as possible."
+121,10 Ways to Design More Inclusive Products,UI Design,Maintain a 4.5:1 contrast ratio and never rely on color alone to convey information.
+110,10 A**hole Design Patterns,UX Design,Here are ten unethical UX patterns that put the business first
+123,"6 Strategies That Got My Side Project Its First 1,000 Users",Product Strategy,Those conversations told us which features mattered and which ones we could drop.
+123,"6 Strategies That Got My Side Project Its First 1,000 Users",Strategy,Then pick two or three channels you can show up in consistently
+124,A Guide to Evaluating Design Projects,UX Design,Usability heuristics provide a framework for UX designers to analyse their work and make improvements.
+124,A Guide to Evaluating Design Projects,Visual Design,developing an appreciation for aesthetics is a matter of practice
+198,UI/UX Case Study: E-commerce App,UX Design,This fashion ecommerce UX case study walks through how I approached that problem
+198,UI/UX Case Study: E-commerce App,UI Design,"To create Basic Design Guidelines including Typography, Color Palette"
+167,Is Augmented Reality the future of UX?,UX Design,"Designing for AR means designing for space, not screens."
+167,Is Augmented Reality the future of UX?,Creative Technology,Lens Studio and ARKit are two accessible starting points for building AR experiences.
+202,UX Case Study: IndiaMart,UX Design,I followed IDEO's Human-Centered Design and Lean UX Design Thinking process
+202,UX Case Study: IndiaMart,Dashboard Design,Design of Buyer Dashboard to manage purchase requirements and improve supplier communication.
+203,UX Case Study: Online Shopping,UX Design,"This grocery ecommerce UX case study walks through that redesign, with a focus on the mobile experience."
+203,UX Case Study: Online Shopping,UI Design,Enhanced the product images to utilise the white space

@@ -9,12 +9,16 @@ $sq = wugweb_sq_section_terms($attributes, 'sector');
 if ($sq) { $pillar = 'query'; $used_sec = $sq; $sqq = wugweb_sq_get($attributes); $used_ind = $sqq['taxonomy'] === 'sector' ? ($sqq['source'] === 'page' ? (wugweb_core_page_terms('industry') ?: null) : null) : (wugweb_sq_section_terms($attributes, 'industry') ?: null); }
 $one_row = $pillar && count($used_sec) < 2; // owner, 11 Dec 2026: fewer than 2 mapped sectors shows one row of the showcase
 if ($pillar && (!$used_sec || $one_row)) { $pillar = ''; } // no mapped case studies yet: show the full showcase
-$sectors = array();
+$sectors = array(); $fill = array();
 foreach ((array) get_terms(array('taxonomy' => 'sector', 'hide_empty' => false)) as $t) {
-    if ($pillar ? !isset($used_sec[$t->term_id]) : !get_term_meta($t->term_id, 'wugweb_sector_show', true)) continue;
-    $sectors[] = array('t' => $t, 'order' => (int) (get_term_meta($t->term_id, 'wugweb_sector_order', true) ?: 99), 'icon' => (string) get_term_meta($t->term_id, 'wugweb_sector_icon', true));
+    $s = array('t' => $t, 'order' => (int) (get_term_meta($t->term_id, 'wugweb_sector_order', true) ?: 99), 'icon' => (string) get_term_meta($t->term_id, 'wugweb_sector_icon', true), 'fill' => false);
+    $shown = (bool) get_term_meta($t->term_id, 'wugweb_sector_show', true);
+    if ($pillar ? !isset($used_sec[$t->term_id]) : !$shown) { if ($pillar && $shown) { $s['fill'] = true; $fill[] = $s; } continue; }
+    $sectors[] = $s;
 }
 usort($sectors, function ($a, $b) { return $a['order'] <=> $b['order']; });
+/* Owner, 17 Dec 2026: a service page shows at least 12 sectors; when its own fall short, the home page showcase (in Order) fills the rest. */
+if ($pillar && count($sectors) < 12) { usort($fill, function ($a, $b) { return $a['order'] <=> $b['order']; }); $sectors = array_merge($sectors, array_slice($fill, 0, 12 - count($sectors))); }
 /* Owner decision, 11 Dec 2026 (sector-showcase.md): the showcase is the 12 shown sectors in Order; a service page never shows more
    than that and always an even number (the last cards in Order drop); fewer than 2 mapped shows one row of 6. */
 $sectors = $pillar ? array_slice($sectors, 0, min(12, count($sectors) - count($sectors) % 2)) : array_slice($sectors, 0, !empty($one_row) ? 6 : 12);
@@ -24,7 +28,7 @@ usort($inds, function ($a, $b) { $oa = get_term_meta($a->term_id, 'wugweb_indust
 foreach ($sectors as $s) {
     $names = array();
     foreach ($inds as $in) {
-        if (($pillar && $used_ind !== null ? isset($used_ind[$in->term_id]) : get_term_meta($in->term_id, 'wugweb_on_sector_card', true)) && (int) get_term_meta($in->term_id, 'wugweb_sector', true) === (int) $s['t']->term_id) $names[] = html_entity_decode($in->name, ENT_QUOTES);
+        if (($pillar && $used_ind !== null && !$s['fill'] ? isset($used_ind[$in->term_id]) : get_term_meta($in->term_id, 'wugweb_on_sector_card', true)) && (int) get_term_meta($in->term_id, 'wugweb_sector', true) === (int) $s['t']->term_id) $names[] = html_entity_decode($in->name, ENT_QUOTES);
     }
     $items[] = array(html_entity_decode($s['t']->name, ENT_QUOTES), $s['t']->slug, implode(' · ', array_slice($names, 0, 2)), wugweb_sector_icon($s['icon']));
 };

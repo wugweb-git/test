@@ -1,5 +1,5 @@
 <?php
-$logos = array();
+$logos = array(); $fill = array();
 // On a service page (pillar set): the clients ticked on the page (Clients box in the page editor);
 // none ticked, the clients of the case studies that map to the service. Wall order either way; only clients with a Trusted by logo.
 $pillar = sanitize_key($attributes['pillar'] ?? '');
@@ -8,11 +8,14 @@ $sq = wugweb_sq_section_terms($attributes, 'client'); // Content panel (section-
 if ($sq) { $keep = $sq; }
 foreach ((array) get_terms(array('taxonomy' => 'client', 'hide_empty' => false, 'meta_key' => 'wugweb_wall_order', 'orderby' => 'meta_value_num', 'order' => 'ASC')) as $t) {
   if (is_wp_error($t)) { continue; }
-  if ($keep !== null && !isset($keep[$t->term_id])) { continue; }
   $u = (string) get_term_meta($t->term_id, 'wugweb_wall_logo', true); if ($u === '') { continue; }
   $alt = trim(sanitize_text_field((string) get_term_meta($t->term_id, 'wugweb_wall_logo_alt', true))); // Client details > Logo alt text; empty: "Name logo"
-  $logos[] = array('url' => $u, 'name' => html_entity_decode($t->name, ENT_QUOTES), 'alt' => $alt);
+  $l = array('url' => $u, 'name' => html_entity_decode($t->name, ENT_QUOTES), 'alt' => $alt);
+  if ($keep !== null && !isset($keep[$t->term_id])) { $fill[] = $l; continue; }
+  $logos[] = $l;
 }
+/* Owner, 17 Dec 2026: a service page shows at least 12 logos; when its own clients fall short, the home page wall (wall order) fills the rest. */
+if ($keep !== null && count($logos) < 12) { $logos = array_merge($logos, array_slice($fill, 0, 12 - count($logos))); }
 if (!$logos) { return; }
 $split = 14; $sd = $pillar ? (wugweb_core_service_data($pillar)['clients'] ?? array()) : array();
 $heading = wugweb_core_attr_or_pillar('wugweb/clients-served', $attributes, 'heading', $sd['heading'] ?? null);
