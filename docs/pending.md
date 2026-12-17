@@ -8,7 +8,6 @@ Sites and accounts
 - Sign in the Cloudflare connector with cache purge (/mcp) before an agent can purge wugweb.com.
 - Cloudflare: purge Everything (or wait an hour) after the 18 Dec SEO title changes on test.
 - Search Console: old sitemaps (www, test, demo) still listed under sc-domain:wugweb.com; remove when wanted.
-- Google service account for InsightWeb (about 15 minutes: Google Cloud, add its email to Search Console and GA4, paste the key in InsightWeb Settings) (status not confirmed).
 - GA4, on a yes: mark `generate_lead` (contact form submit) as a key event, and add an internal traffic filter (Delhi includes the team's own visits) (status not confirmed).
 - DMARC Management on, then p=quarantine after clean reports; MTA-STS record has no policy page (status not confirmed).
 - R2 write access, only if the 17 image files with dashes in their names should be renamed (status not confirmed).
