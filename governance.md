@@ -177,7 +177,7 @@ What has been changed without going through wp-admin, and how WordPress and its 
 |---|---|---|
 | Rank Math output (title, description, canonical, robots, share URL, sitemap entry, search data) | 12 filters | `inc/seo-engine.php`, `inc/seo-head.php` |
 | RankWeb (its own FAQ accordion off; import prefixes) | 2 filters | `inc/seo-engine.php` |
-| Core block output (`render_block` and per block: video, group, accordion, featured image, excerpt, time to read, HTML, template part) | 30 filters | `inc/core-heroes.php`, `inc/faq-accordion.php` and others |
+| Core block output (`render_block` and per block: video, group, accordion, featured image, excerpt, time to read, HTML, template part) | 29 filters | `inc/core-heroes.php`, `inc/faq-accordion.php` and others |
 | Core block settings and bindable attributes | 6 filters | `block_bindings_supported_attributes` (accordion title, video file and poster), `register_block_type_args` |
 | Block binding sources (text a block reads from a field) | 5 | `wugweb/hero`, `wugweb/faq`, `wugweb/post-meta`, `wugweb/record-field`, `wugweb/term-field` |
 | Block styles | 22 | registered by the theme |
