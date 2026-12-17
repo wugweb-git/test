@@ -52,6 +52,8 @@ Owner question: approve items 1 to 6 as a plan, and confirm that "B2B" describes
 
 ## C. Design systems: post 159, "Top 10 Design Systems for UX/UI in 2026" (2026 refresh, AI tools angle)
 
+~~Plan below.~~ Superseded 17 Dec (owner): 159 is a 2023 post. On test it is back to its 2023 title, SEO fields and address `/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/`; the 2026 address returns 404. No 2026 refresh.
+
 Current on test: `https://test.wugweb.com/blog/top-10-design-systems-ux-ui-2026/`, 1,346 words. Rank math title "The 10 Best Design Systems for UX/UI Designers | Wugweb" (55 characters). Body is a list of ten design systems (Material, Atlassian, Fluent, Polaris, Ant, Carbon, AWS Amplify, Mailchimp, Lightning, Audi) with a conclusion.
 
 **Address conflict (owner decision first).** Search data points to a different address:
@@ -79,4 +81,4 @@ Owner questions: which address (A or B); approve the refresh plan; confirm the A
 
 ## D. Not in this file
 
-The video commerce post (162) is in the blog audit verdicts (file 04). The cohort says keep it as it is; the audit says rewrite. See the conflict there.
+~~The video commerce post (162) is in the blog audit verdicts (file 04). The cohort says keep it as it is; the audit says rewrite. See the conflict there.~~ Settled 17 Dec: owner said fix it; 162 rewritten on test.

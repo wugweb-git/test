@@ -2,7 +2,7 @@
 
 Date: 29 November 2026. Site: test.wugweb.com, 103 published posts (IDs 110 to 214).
 Method: every post read in full by Claude, plus a wording-overlap scan and a metadata scan.
-Status (17 Dec 2026): work done on test only; wugweb.com not changed. On test: the 22 major posts are rewritten or restructured, 211 is merged into 209 and set to draft, 6 minor text faults are fixed, missing excerpts are written. 106 posts are published on test (102 of this audit, plus 3375, 3587, 3588, 3589). Open: the minor list in section 1 (not struck) and the owner points in section 3.
+Status (17 Dec 2026): **complete on test.** Every finding is fixed or answered by the owner; all items below are struck. wugweb.com not changed. On test: the 22 major posts rewritten or restructured, 22 minor posts fixed, 211 merged into 209 (draft), 159 back to its 2023 title and address, 186 retitled, excerpts written. 106 posts published on test (102 of this audit, plus 3375, 3587, 3588, 3589). Only open item: moving the work to wugweb.com, the owner's decision.
 Original status (29 Nov): findings only. Nothing on the site was changed, and on 7 December all 103 posts were still published as audited.
 Since then (7 December, evening): 104 posts are published; the extra one is 3375, the Philips tablet assisted selling app research post, which is not part of this audit. ~~27 posts in this audit also show en or em dashes in their text (list in `docs/pending.md`).~~ Done on test 17 Dec: 0 dashes in published items.
 Source: recovered on 7 December from the 29 November session reply; the report was never saved to a file at the time.
@@ -15,12 +15,12 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 | Status | Count | Meaning |
 |---|---|---|
 | Complete | 54 | Finished, on-topic, readable. |
-| Pending, minor | 27 | Fixable with a short edit. |
+| Pending, minor | 27 | Fixable with a short edit. ~~All 27~~ done or answered on test 17 Dec. |
 | Pending, major | 22 | Rewrite, remove or decide. ~~All 22~~ done on test 17 Dec (section 3). |
 
 **Complete (54):** 113, 117, 119, 120, 121, 125, 126, 129, 130, 131, 132, 133, 134, 136, 137, 138, 139, 142, 144, 145, 146, 147, 148, 150, 151, 152, 154, 155, 156, 157, 158, 165, 167, 170, 171, 173, 175 to 181, 183, 184, 187, 204 to 207, 209, 212 to 214
 
-**Pending, minor (27):**
+**Pending, minor (27):** all done on test 17 Dec.
 - ~~110: the title has literal `A\*\*hole` backslashes.~~ Fixed on test (checked 17 Dec).
 - ~~123: the excerpt shows a literal `\$0`.~~ Fixed on test (checked 17 Dec).
 - ~~111, 112, 116, 119: a leaked excerpt sentence is pasted into the body.~~ Fixed on test 17 Dec (owner: "do it"). Leaked line removed in 112 and 116; none found in 111 and 119, left unchanged.
@@ -221,4 +221,4 @@ From `GitHub/blog_audit.csv` (103 rows). Completion is the share of expected fie
 Left (17 Dec), all on test:
 - ~~The minor list in section 1~~ done on test 17 Dec.
 - ~~The owner points under section 3~~ all answered 17 Dec.
-- Moving the finished posts to wugweb.com: the owner's decision (governance: agents change test only).
+- Moving the finished posts to wugweb.com: the owner's decision (governance: agents change test only). Nothing else is open in this file.
