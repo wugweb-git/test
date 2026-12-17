@@ -83,8 +83,8 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 - **Average completion:** 94%. 33 posts are at 100%.
 - **Body and title:** none are missing.
 - **Taxonomies:** 34 posts have none of the 9 custom ones (client, industry and so on).
-- **Tags:** 11 posts have none. (17 Dec: 3.)
-- **Excerpts:** 9 are under 40 characters. (17 Dec: 5.)
+- ~~**Tags:** 11 posts have none.~~ (17 Dec: all 103 audited posts have tags. The 3 without tags, 3587, 3588 and 3589, were added on 7 Dec, after this audit; they have a category and services.)
+- **Excerpts:** 9 are under 40 characters. (17 Dec: 1 of the audited posts, 110 at 31 characters. Outside this audit, 3375, 3587, 3588 and 3589 have no excerpt.)
 - **SEO titles:** 38 lack the "Wugweb" suffix. (17 Dec: 41 of 107 published posts. Not a fault: the site adds " | Wugweb" only when the title fits in 60 characters with it.)
 - ~~**Schema:** 2 posts (159, 163) have no BlogPosting schema.~~ Both show BlogPosting on test (checked 17 Dec).
 - **Indexing:** all 103 are `noindex`, which is expected on a test site.

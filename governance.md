@@ -85,6 +85,19 @@ Hostinger's own must-use plugins (`hostinger-auto-updates`, `hostinger-preview-d
 - Touch the Animal Writes production site.
 - Re-add the skip link, or edit `assets/js/wugweb-motion.js`.
 
+## SEO fields, slugs and excerpts (owner, 17 Dec 2026)
+
+Every page, post, case study and archive on both sites.
+
+| Field | Rule |
+|---|---|
+| SEO title (Rank Math title) | 60 characters or fewer **as rendered** in `<title>`, counting the suffix. The site adds " \| Wugweb" only when the title does not already name Wugweb and the total still fits in 60; a title without the suffix is not a fault. Count characters, not HTML entities. |
+| SEO description (Rank Math description) | 140 to 160 characters. Ends on a whole word, never cut mid-word. |
+| Slug | One address per page. Slugs are fixed: never change a published slug, add no redirects for old or Framer addresses, never reuse a retired slug. A retired page returns 410 or 404 and leaves the sitemap. Lower case, words joined by hyphens. Posts live at `/blog/<slug>/`, case studies at `/work/<slug>/`. |
+| Excerpt | Written, never left empty or cut from the body. Blog cards do not show it (owner, 11 Dec). Share text falls back to it when a page has no SEO description. Length: not yet set by the owner. |
+
+All four follow the copy rules below. Two pages never target the same phrase; the owner decides which keeps it.
+
 ## Copy rules for anything visitors read
 
 British English, sentence case, no dashes in visible text, real data only, never overclaim.

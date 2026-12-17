@@ -37,6 +37,10 @@ This repo holds the Wugweb WordPress theme (`wugweb-kits/`), the must-use plugin
 
 British English, sentence case, no dashes, real data only, never overclaim.
 
+## SEO fields
+
+SEO title 60 characters or fewer as rendered; SEO description 140 to 160 characters; slugs fixed, no redirects, never reused; excerpts written, never empty. Full rules: "SEO fields, slugs and excerpts" in `governance.md`.
+
 ## Talking to the owner
 
 Be brief. Act on clear instructions without asking again. Ask only when a choice is genuinely the owner's, and say plainly what is done, what is not and why.
