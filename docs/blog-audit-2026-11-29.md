@@ -56,6 +56,21 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 
 ## 3. Content is bad (22)
 
+~~All 22 below~~ rewritten on test, 17 Dec (owner: "fix it"): 124 restructured earlier; the other 21 rewritten from their own material only. Duplicates and garbled text removed, unsourced numbers cut (kept only where the post names the source, with its year), dated posts framed as of their year, British English, sentence case headings, no dashes, every image and link kept except 162 (two Android chart images and a StatCounter link, with the unrelated section), 182 (NN/g link, with the quote), 193 (Statista link, with the stale Alexa figures) and 208 (fmi.org link, with the dated forecast). New excerpts on all 21. All return 200. Backup `blog-rewrite-before-test-20261217.sql.gz`.
+
+Still for the owner:
+- 159: title says 2026, content is a 2023 list (images folder "in-2023"); SEO title and description promise an AI section the post does not have.
+- 160: reads as another author's first-person piece (mentions Vitaly Friedman); check rights or add attribution.
+- 166: still names Netlify and its billing rules as support explained them.
+- 186: title says "from Config 2023" but many items shipped earlier; consider a new title.
+- 188: off-topic (Epstein on Gandhi) and never names the Epstein work; keep, name the source, or retire.
+- 194: the post puts Rogers' tipping point at 20% (most summaries say about 16%); the OpenAI 2025 report is named but not linked.
+- 197: title and SEO fields say "in 2023"; post date is July 2026.
+- 208: meme image 13 may count as a lifted joke.
+- 164: Don Norman book link is an amzn.to short link (possibly affiliate).
+- 191: short (467 words) once the unsourced 49%, 51% and 36% were cut.
+- Changed heading anchors in 191 and 193; inbound links to old anchors not checked.
+
 **Rewrite or remove (15):**
 - 124, 200, 185: body pasted twice, empty headings and nonsense wording. ~~200 says "hangovers" for handovers~~ (fixed on test 17 Dec), and 124 has two empty sections. 124 done on test 17 Dec: the body pasted twice is now one copy; intro, five H2 sections (Functionality, Feasibility, Familiarity, Flexibility, Finesse) each with its own paragraphs, a "What I look for" H3 and its checklist, an "Example: links" H3, and "Closing thoughts". Wording kept, except: the title repeated at the start removed; the sentence about an unlinked coding essay removed; broken sentences mended ("This is a vast arena…", "I’m neither an accessibility…", "Design patterns are mostly constant…", "stick close to existing conventions").
 - 168: garbled, machine-reworded text with outdated tools.
@@ -82,9 +97,9 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 
 - **Average completion:** 94%. 33 posts are at 100%.
 - **Body and title:** none are missing.
-- **Taxonomies:** 34 posts have none of the 9 custom ones (client, industry and so on).
+- ~~**Taxonomies:** 34 posts have none of the 9 custom ones (client, industry and so on).~~ (17 Dec: 0; every published post has at least one, discipline on all.)
 - ~~**Tags:** 11 posts have none.~~ (17 Dec: all 103 audited posts have tags. The 3 without tags, 3587, 3588 and 3589, were added on 7 Dec, after this audit; they have a category and services.)
-- **Excerpts:** 9 are under 40 characters. (17 Dec: 1 of the audited posts, 110 at 31 characters. Outside this audit, 3375, 3587, 3588 and 3589 have no excerpt.)
+- ~~**Excerpts:** 9 are under 40 characters.~~ Done 17 Dec on test: 110, 3375, 3587, 3588, 3589 written; 0 published posts now under 40 characters. (17 Dec: 1 of the audited posts, 110 at 31 characters. Outside this audit, 3375, 3587, 3588 and 3589 have no excerpt.)
 - **SEO titles:** 38 lack the "Wugweb" suffix. (17 Dec: 41 of 107 published posts. Not a fault: the site adds " | Wugweb" only when the title fits in 60 characters with it.)
 - ~~**Schema:** 2 posts (159, 163) have no BlogPosting schema.~~ Both show BlogPosting on test (checked 17 Dec).
 - **Indexing:** all 103 are `noindex`, which is expected on a test site.
