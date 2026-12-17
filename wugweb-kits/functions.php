@@ -144,6 +144,7 @@ require_once __DIR__ . '/inc/landing-ui.php';
 require_once __DIR__ . '/inc/admin-comments-hidden.php';
 require_once __DIR__ . '/inc/footer-links.php'; // hide footer links to unpublished pages (owner, 11 Dec 2026)
 require_once __DIR__ . '/inc/core-blocks-bridge.php'; // core-block sections keep reveal motion and unpublished-link hiding (owner, 17 Dec 2026)
+require_once __DIR__ . '/inc/core-heroes.php'; // blog post, case study and page heroes as core blocks (owner, 17 Dec 2026)
 
 /* Motion: GSAP (self-hosted) + the site's scroll-animations / draggable-tags / lazy-video, bundled from wugweb_site. */
 add_action('wp_head', function () {

@@ -27,6 +27,7 @@ Case studies
 
 Pages and copy
 - Services hub Approach section: steps from the owner, if wanted.
+- 404 page hero: still the page hero block (its noughts and crosses game needs real buttons). Say if the game stays as it is or should be rebuilt. Unused page hero variants (article, case, service, split) stay in 6 saved patterns only; the draft synced patterns 642 to 655 still hold the old block.
 - impact-page and subscription-page blocks are used only by the drafts `impact-old` and `subscription-old` and one pattern; the published Impact and Subscription pages do not use them: convert or retire.
 - Impact page (55) images: campaign banner, poster, social post; Animal Writes cover (the draft animal testing one); Nawabi Tails; Robin Hood Army.
 - Brand page: wugweb.com's last FAQ answer is cut off ("We spearhead brand activation,"); ours reads "We spearhead brand activation." until the owner gives the full line.
@@ -85,6 +86,7 @@ Clean-up and repos
 - Test form entries on wugweb.com (not checked).
 - Other 17 Dec test work (Kits design system sync, footer from core blocks, editor canvas colours, Reviews, Sitemap and About bands from core blocks, service numbering and mapping, service page minimums, clip renames) (status not confirmed).
 - Trailing slash links and the HSTS header (done on test 17 Dec).
+- Heroes as core blocks (done on test 17 Dec): blog post hero (5 post templates), case study hero (3 bento templates, all 19 published case studies), page hero (11 pages, 7 templates, 10 patterns). Same look measured at 375, 768 and 1200; every page, template and pattern opens in the editor with no recovery warning. Hero values come from the "Wugweb hero" binding source and render rules in `inc/core-heroes.php`; styles in `assets/css/core-sections.css`. The hero video now follows the site video rule (loads near the screen, pause button, never plays under reduced motion). Backups: `theme-heroes-test-20261217.tgz`, `theme-page-hero-test-20261217.tgz`, `pages-page-hero-content-test-20261217.json`. Production needs the theme files and the 11 page contents.
 
 ## Owner rulings in force
 
