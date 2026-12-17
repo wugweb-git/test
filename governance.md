@@ -81,6 +81,7 @@ Hostinger's own must-use plugins (`hostinger-auto-updates`, `hostinger-preview-d
 - FAQs have no maximum number of questions (18 Dec): the theme shows every approved RankWeb row and RankWeb's "Most questions shown" is 999. RankWeb's minimum (3) only changes the count in its own box; the theme shows any number of approved rows, and Home shows none (schema only, 6 Dec).
 - Case study titles stay in Title Case as written, for example "Crafting Digital Authority for an AI Loyalty Platform" (17 Dec); the sentence case rule does not apply to them.
 - Docs live in `docs/`; SEO and related docs (SEO, martech, tracking) live in `docs/martech/` (18 Dec).
+- `wugweb-kits/inc/core/includes/service-data.json` may be committed for the 18 Dec service SEO titles (Services, Strategy, Brand, Growth), as an exception to the rule that it is never staged, so the next theme deploy keeps those titles (18 Dec).
 
 ## Never
 
@@ -208,8 +209,12 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 1 page (59), post meta | Cookie policy: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
 | 18 Dec | 1 page (62), post meta | Refund policy: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
 | 18 Dec | 1 page (58), post meta | Sitemap: Rank Math SEO title | `seo-titles-test-20261218.tsv` |
+| 18 Dec | 1 page (19), post meta | Services: Rank Math SEO title, written by `wp wugweb seo-sync` from `service-data.json` | `seo-service-titles-test-20261218.json` |
+| 18 Dec | 1 page (20), post meta | Strategy: Rank Math SEO title, written by `wp wugweb seo-sync` from `service-data.json` | `seo-service-titles-test-20261218.json` |
+| 18 Dec | 1 page (21), post meta | Brand: Rank Math SEO title, written by `wp wugweb seo-sync` from `service-data.json` | `seo-service-titles-test-20261218.json` |
+| 18 Dec | 1 page (24), post meta | Growth: Rank Math SEO title, written by `wp wugweb seo-sync` from `service-data.json` | `seo-service-titles-test-20261218.json` |
 
-48 writes in all, to 34 records: 19 pages, 14 saved patterns and 1 FAQ field. Plus 15 Rank Math SEO title writes to 14 pages' post meta (18 Dec; Reviews twice). Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+48 writes in all, to 34 records: 19 pages, 14 saved patterns and 1 FAQ field. Plus 19 Rank Math SEO title writes to 18 pages' post meta (18 Dec; Reviews twice). Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above.
 
