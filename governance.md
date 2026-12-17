@@ -24,6 +24,7 @@ Test may be ahead of production (work not yet released).
 - **Do only what was asked.** No extra fixes, clean-ups, checks or improvements beyond the request. Something else noticed is reported in one line, never acted on.
 - **Never decide for the owner.** Deleting, unpublishing, merging or "deduplicating" content is done only when the owner names it.
 - **No guesses presented as findings.** Say what is known; say plainly what is not.
+- **Compare first.** Before writing a file or a value, check what is already there and compare. Never overwrite or duplicate without looking.
 
 ## Before any change
 
