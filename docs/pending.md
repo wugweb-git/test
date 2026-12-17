@@ -8,6 +8,37 @@ Struck out lines (~~like this~~) were done or closed on 7 Dec by the cohort sess
 Everything open is grouped into three cohorts in `docs/cohorts-2026-12-07.md` (1 pending and enhancements, 2 content, 3 hygiene); one session per cohort, logs in `docs/cohorts/`.
 Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 
+## 17 Dec 2026: Kits sync, owner rulings, test fixes, production case studies
+
+Working order (owner, 17 Dec): fix and check on test first, then update production. Do only what is asked, only where it is asked.
+
+Done:
+- Kits design system sync on test (11 to 17 Dec): theme CSS, theme.json, Styles, 245 patterns, 30 templates and parts, and saved content use tokens for spacing, font size, weight, line height, letter spacing, corners and borders; new letter-spacing scale `--wp--custom--tracking--*`; 21 raw pattern colours mapped to the palette (53523a3, 6ac863c, 904c974). Unused nav CTA WhatsApp icon rule removed (4c616b5); old per-row rules in industry-card CSS removed (2128cfc). All patterns, templates and changed database items valid in the editor; Industries counts, Picked items panel, Two-tone style and Grey text button checked.
+- Framer site and plan cancelled (owner, 17 Dec).
+- Kia (477): partner is Adneto (owner); test already shows Adneto on 477 and draft 3740. Sanity source not changed.
+- Test form entries deleted on test: 4 (IP test) and 5 (Test Person); 3 was already gone. Newsletter signup IP test passed on test (real IP recorded), entry then deleted. Backups `ff-before-entry*-delete-*.sql`.
+- Philips post 3375 on test: cover is attachment 3000 (tablet grip image), alt from the post's own description; also the share image. Spelling and image credits: owner said ignore.
+- Dashes on test: 0 left in all 158 published items. Fixed in posts 3375, 197, 122, 153, 127, 113, 196, 166; header logo label now "wugweb, home"; case study hero leaves out an empty Client and a Partner stored as a dash (6e1d285). Backup `db-posts-before-dash-fix-*.sql`.
+- Production only (owner, 17 Dec): the 12 case studies not part of the 8 Dec Framer sync set to draft on wugweb.com: 442, 444, 446, 456, 457, 458, 459, 460, 463, 467, 473, 475. Live now has 19 published case studies; test still has 31. Old status in `cs-unpublish-nonsync-live-*.txt`.
+- Share images: posts and case studies already use their cover; exact 1200 x 630 would need crops, which the media rules forbid, so they stay.
+
+Owner, 17 Dec: leave as is: Impact page closing block, process map, saved-pattern 20px corner, icon sprite in the theme. Blog posts 118, 159, 163, 191, 210 stay published on test and wugweb.com (other session restored them).
+
+Open, waiting on the owner's go to copy test to production:
+- Dash fixes in the 8 posts above; Philips cover; theme fix 6e1d285 (deploy to wugweb.com); test form entries on wugweb.com (not checked).
+
+Open, owner:
+- Reconnect Site Kit on wugweb.com; repoint InsightWeb to wugweb.com.
+- Media for case studies with none; context for 473; rulings on 464, 466, 468.
+- Services hub Approach section: steps from the owner, if wanted.
+- The 19 `-presync` draft copies (3724 to 3742) on both sites: keep or remove.
+
+Open, work:
+- Service pages: body links to /services/ and sibling services.
+- Alt text for 316 case study images.
+- Rank Math: focus keyword against title on 10 pages, minify CSS and JS, `www.test` DNS record, links ratio.
+- Taxonomy: client terms on 14 case studies, tool source field, post tags from the posts CSV.
+
 ## 11 Dec 2026: wugweb.com is live (DNS switched)
 
 - DNS (Cloudflare): `wugweb.com` A 46.28.45.135 and `www` CNAME wugweb.com, both proxied; the Framer records are gone. SSL stays Full (strict). Hostinger issued a new certificate (valid to 11 Mar 2027). Checked through Cloudflare: home and core pages 200, canonical https://wugweb.com/, www and http 301 to https://wugweb.com with the path kept.
@@ -40,9 +71,9 @@ Claude purges the LiteSpeed cache after each deploy (`wp litespeed-purge all`).
 - Test brought level with production (owner, 17 Dec: what is done on prod is fine, test must match): deleted the 6 unused plugins and the Ipsum theme, Site Kit 1.194.0 and LiteSpeed 7.9.5, Hostinger mu-plugins removed again (Hostinger had re-added them), Site Kit admin-bar and setup-nocache mu-plugins added, 22 hostinger_* options removed, Site Kit admin bar off, 10 orphan cron jobs and expired transients removed, auto-draft 4064 deleted, root junk files removed. Backups test-db-before-sync-20261217.sql.gz, test-sync-files-before-20261217.tgz. Core pages 200, no trackers on test. Site Kit sign-in-with-google kept on test (owner).
 - New: governance.md (test first, then prod; test never behind), AGENTS.md and CLAUDE.md for agents. All six mu-plugins now in dropins/mu-plugins/.
 - 17 Dec: 5 blog posts restored on test and wugweb.com (owner: keep them on both): 118, 159, 163, 191, 210. They had been removed from wugweb.com earlier and from test after 12:28 today (not by this session; the Blog deduplication audit session was working on posts and has been told to leave them). Restored from test-db-before-sync-20261217.sql.gz with their 178 meta rows and 38 term links; all 10 addresses return 200. The 16 posts that link to them work again.
-- Open, owner's call: 370 revisions and the trash (5 posts, 2 pages, 12 reusable blocks) on live; LiteSpeed loads 21 separate script files and about 144 KB of inline CSS per page (combining them could speed pages but needs a careful check). The must-use plugin stays for any future reconnect.
+- Done 17 Dec (owner: clear, prod only): wugweb.com revisions (365) and Trash (5 posts, 2 pages, 12 reusable blocks, none used) deleted; backup revisions-trash-wugweb.com-20261217.sql.gz; key pages 200. Test untouched. Still open: LiteSpeed loads 21 separate script files and about 144 KB of inline CSS per page (combining them could speed pages but needs a careful check). The must-use plugin stays for any future reconnect.
 - Site Kit reinstalled fresh on live (owner, 11 Dec): 1.193.0 from wordpress.org, old settings reset, compatibility check passes; not connected to Google yet. Before that it was uninstalled, plugin folder backed up as `~/wugweb-test-backups/live-google-site-kit-plugin-20261211.tgz`. GA4 still loads through GTM; Rank Math holds the Search Console link. InsightWeb's Google reports on live stay empty without it. Caches purged (RankWeb, LiteSpeed, object cache, Cloudflare everything).
-- Open, owner: cancel the Framer site and plan.
+- ~~Open, owner: cancel the Framer site and plan.~~ Done (owner, 17 Dec).
 - InsightWeb on live reads wugweb.com everywhere: site address https://wugweb.com/, its domain setting `insightweb_drv_domain` wugweb.com, Search Console property sc-domain:wugweb.com (from Site Kit); 452 stored link rows moved from test addresses. Bing works again (314 rows, was NotAuthorized since about 1 Dec). Search Console and GA4 data come through Site Kit, so they return once the owner reconnects Site Kit. Test keeps its own InsightWeb on test.wugweb.com.
 
 ## 11 Dec 2026: wugweb.com copy built (DNS since switched, see above)
