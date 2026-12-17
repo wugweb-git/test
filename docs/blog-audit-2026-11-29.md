@@ -38,17 +38,17 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 ## 2. Duplicates
 
 **Strong overlap (merge or redirect):**
-- 209 and 211 (UX vs CX): same thesis, silos, shared journey map and shared metrics. 209 is the better one, so keep it and redirect 211.
-- 189 and 190: 190 repeats 189's "five AI capabilities" list, and both are the same marketing series.
-- 157 and 158 (design careers): the AI impact and skills material overlaps heavily.
+- ~~209 and 211 (UX vs CX): same thesis, silos, shared journey map and shared metrics. 209 is the better one, so keep it and redirect 211.~~ Merged on test 17 Dec (owner): 211's two points not in 209 (inconsistent tone and messaging; optimising one touchpoint at the expense of the journey) added to 209; 211 set to draft (no redirect, per the slug rule); the link in 142 now points to 209. 211's Netflix, Nike and Apple examples left out: no source.
+- ~~189 and 190: 190 repeats 189's "five AI capabilities" list, and both are the same marketing series.~~ Owner, 17 Dec: different posts, both kept.
+- ~~157 and 158 (design careers): the AI impact and skills material overlaps heavily.~~ Owner, 17 Dec: different posts, both kept.
 
-**Partial overlap (consider consolidating):**
+**Partial overlap (consider consolidating):** Owner, 17 Dec: all kept as they are.
 - 133, 195 and 130: "AI augments designers", with the same conclusion in 133 and 195.
 - 121, 125 and 126: the accessibility trio, with 126 and 121 both using curb-cut and situational-disability points.
 - 145 and 178: product thinking definitions.
 - 168, 187 and 212: tech stack and APIs for designers.
 - 119, 120 and 112: the same two-typefaces, 8px-spacing and type-scale advice.
-- 124, 200 and 146: design handoff.
+- 124, 200 and 146: design handoff. (124 restructured on test 17 Dec, see below.)
 - 122 and 172: generic branding.
 - 198, 202 and 203: they share template text. 198 and 203 share two verbatim sentences, and 198 and 202 share the persona paragraph.
 
@@ -57,7 +57,7 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 ## 3. Content is bad (22)
 
 **Rewrite or remove (15):**
-- 124, 200, 185: body pasted twice, empty headings and nonsense wording. ~~200 says "hangovers" for handovers~~ (fixed on test 17 Dec), and 124 has two empty sections.
+- 124, 200, 185: body pasted twice, empty headings and nonsense wording. ~~200 says "hangovers" for handovers~~ (fixed on test 17 Dec), and 124 has two empty sections. 124 done on test 17 Dec: the body pasted twice is now one copy; intro, five H2 sections (Functionality, Feasibility, Familiarity, Flexibility, Finesse) each with its own paragraphs, a "What I look for" H3 and its checklist, an "Example: links" H3, and "Closing thoughts". Wording kept, except: the title repeated at the start removed; the sentence about an unlinked coding essay removed; broken sentences mended ("This is a vast arena…", "I’m neither an accessibility…", "Design patterns are mostly constant…", "stick close to existing conventions").
 - 168: garbled, machine-reworded text with outdated tools.
 - 160: reads like a Smashing Magazine piece, with ~~leftover "(Large preview)" captions~~ and broken sentences. (17 Dec: the 4 "(Large preview)" links removed on test.)
 - 162: stats from 2014 to 2018, "Published initially on Goodvidio Blog", and unrelated paragraphs pasted in.
