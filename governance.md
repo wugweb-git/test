@@ -19,6 +19,12 @@ Both run the same theme (`wugweb-kits`) and the same plugins, on the same host a
 
 Test may be ahead of production (work not yet released).
 
+## Scope (owner, 17 Dec 2026)
+
+- **Do only what was asked.** No extra fixes, clean-ups, checks or improvements beyond the request. Something else noticed is reported in one line, never acted on.
+- **Never decide for the owner.** Deleting, unpublishing, merging or "deduplicating" content is done only when the owner names it.
+- **No guesses presented as findings.** Say what is known; say plainly what is not.
+
 ## Before any change
 
 - **Back up first.** Database rows or tables before a database write, files before a file write. Backups go in the backup folder on the server, named `<what>-<site>-<yyyymmdd>`.

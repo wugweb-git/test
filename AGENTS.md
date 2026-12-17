@@ -7,7 +7,8 @@ This repo holds the Wugweb WordPress theme (`wugweb-kits/`), the must-use plugin
 1. Fix test only. Agents do not change wugweb.com; production is updated separately, when the owner decides.
 2. Test is never behind production.
 3. Back up before every write. Least destructive option. Never delete media.
-4. Record every change in `docs/pending.md`, then commit and push.
+4. Do only what was asked. Nothing beyond scope; report anything else in one line, do not act on it.
+5. Record every change in `docs/pending.md`, then commit and push.
 
 ## Working in the repo
 
