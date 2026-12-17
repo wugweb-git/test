@@ -52,8 +52,7 @@ Clean-up and repos
 - 22 files exist only on the test theme folder (macOS `._` files, `.bak` copies, `admin-columns.php`, `admin-icons.php`); the stray `parts/._header.html` shows in the editor as a template part. Delete after a backup on the owner's yes (status not confirmed).
 - Public repo: the hosting account user name is in backup paths on 10 lines in 8 files (`docs/cohorts/` logs and their `docs/martech/inbox/` copies), and two Meta account IDs are in `docs/martech/recommendations-2026-12-11.md` (lines 40, 46). Also in git history. Remove or keep: owner.
 - Theme auto-deploy is off: the deploy workflow skips itself because the repository secrets (SSH key, host, port, user, theme path) are not set, so a push does not reach test; AGENTS.md says it does. Theme files reach test only when copied by hand. Add the secrets or correct AGENTS.md: owner.
-- Platform icons: 5 in R2 `assets/platforms/` with no icon field on the 112 platform terms (SCF term field, needs a yes) (status not confirmed).
-- `page-schema.php` registers page fields but the theme does not load it (dead code); remove or keep.
+- Platform icons: 18 platforms have none. No source found for AmbitionBox, Instahyre, Skill India, Sur.ly, Tinhte, Tofler, UpCity and Wugweb Website (Brandfetch has none; no Wugweb logo in R2); no website on record for Agency Vista, Best Digital Agency, CrowdReviews, DesignerListings, Digital Uncovered, EasyLeadz, GoodTroopers, ReputedFirms, Vedanshu Srivastava Website and Website. The 21 category parents have no icon by design. Owner to supply files, or leave.
 
 ## Open: work (Claude can do on the owner's go)
 
