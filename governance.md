@@ -145,11 +145,9 @@ Rule: a section shows what its Content panel or its data says, never a hidden li
 
 | Block | Typed in code | Where used | Editable in the editor | Why still hardcoded |
 |---|---|---|---|---|
-| about-section | Stat labels and values, review links, culture list | 4 patterns | No | Marked "turn into pattern"; not done |
+| about-section (stats band) | Stat labels; numbers counted live | About, Services, Brand | No | Numbers come from live counts |
 | impact-page | Whole page | Impact (unpublished) | No | Marked "retire"; page kept for now (owner) |
-| reviews-page | Platforms, links, copy | Reviews (unpublished) | No | Page kept for now (owner) |
 | subscription-page | Whole page, prices | Subscription (unpublished) | No | Marked "retire"; page kept for now (owner) |
-| sitemap-index | Main and legal page lists (rest is queried) | Sitemap pattern | No | Not recorded |
 | legal-hub | Legal nav and crumb | 2 patterns | Title and date only | Not recorded |
 | pillar-scope | Six pillars, summaries, colours | Saved pattern | No | Marked "retire" |
 | service-stack | Six panels and tiers | Services pattern | Yes (`panels`) | Defaults until the panels are set |

@@ -1,0 +1,172 @@
+/* Core-block sections (owner, 17 Dec 2026). Reviews page, Sitemap and About culture and reviews bands are core blocks now, so the styles of the custom blocks they replaced load here, on the front end and in the editor canvas. Copied unchanged from the block style.css files, then the core-block rules at the end. */
+  
+  .reviews-section{ /* Full-width section with a 48rem content column carved by padding (was a
+     48rem cap on the section itself, so the section was not full width). */  padding-block:var(--space-section-md); }
+  .section-header { max-width: 48rem; }
+  .section-header h2 { margin-top:var(--gap-3); }
+  .section-lead { margin-top:var(--gap-4); color: var(--fg-muted); }
+
+  .platform-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap:var(--gap-4);
+    margin-top:var(--gap-8);
+  }
+  @media (min-width: 640px) {
+    .platform-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  .glass-panel {
+    background: var(--color-surface-elevated);
+    box-shadow: var(--shadow-sm);
+    border-radius:var(--radius-lg);
+  }
+
+  .platform-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap:var(--gap-3);
+    padding:var(--gap-6);
+    text-decoration: none;
+    transition: box-shadow var(--duration-normal) var(--easing-out), transform var(--duration-normal) var(--easing-out);
+  }
+  .platform-card:hover { transform: var(--hover-card-transform); box-shadow: var(--hover-card-shadow); }
+  .platform-logo-ph { width: 120px; border-radius:var(--r-2); }
+  .platform-name { font-weight:var(--font-weight-semibold); color: var(--fg); font-size:var(--fluid-body-md); }
+  .platform-sub { color: var(--fg-muted); font-size:var(--fluid-body-sm); }
+  .platform-cta {
+    margin-top:auto;
+    color: var(--fg-muted);
+    font-family: var(--font-body);
+    font-size:var(--fluid-label);
+  }
+  .platform-card:hover .platform-cta { color: var(--fg); }
+
+  figure.platform-card{ /* Client testimonials. Reuses .platform-card so the cards match the platform
+     grid above; only the inner typography differs. Tokens only.
+     figure carries a default UA margin (~40px each side) that .platform-card
+     never reset, because every other card on this page is an <a> — without this
+     the testimonial card rendered 291px inside a 370px grid column. */  margin:0; }
+  .testimonial-quote {
+    margin:0;
+    color: var(--fg);
+    font-size:var(--fluid-body-md);
+    line-height:var(--lh-body);
+  }
+  .testimonial-attrib {
+    margin-top:auto;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:var(--gap-2);
+  }
+  .testimonial-photo { border-radius:var(--radius-full); object-fit: cover; }
+  .testimonial-name { font-weight:var(--font-weight-semibold); color: var(--fg); font-size:var(--fluid-body-sm); }
+  .testimonial-role { color: var(--fg-muted); font-family: var(--font-body); font-size:var(--fluid-label); }
+  .sitemap {  }
+  .static-head h1 { font-size:var(--t-h1); margin-top:var(--gap-4); max-width: 18ch; }
+  .static-lede { margin-top:var(--gap-5); max-width: 55ch; color: var(--fg-muted); font-size:var(--t-l); line-height:var(--lh-l); }
+  .sitemap-grid { display: grid; gap:var(--gap-8); margin-top:var(--space-section-lg); padding-top:var(--space-section-md); }
+  @media (min-width: 640px) { .sitemap-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .sitemap-grid { grid-template-columns: repeat(3, 1fr); } }
+  .sitemap-col-head { display: flex; align-items: baseline; gap:var(--gap-3); border-bottom:0; padding-bottom:var(--gap-3); margin-bottom:var(--gap-4); }
+  .sitemap-n { font-family: var(--font-body); font-size:var(--t-micro); color: var(--color-accent-primary); letter-spacing:var(--wp--custom--tracking--wider); }
+  .sitemap-col h2 { font-size:var(--t-h5); font-weight:var(--font-weight-semibold); }
+  .sitemap-col ul { list-style: none; margin:0; padding:0; }
+  .sitemap-col li { margin-bottom:var(--gap-2); position: relative; padding-left:var(--gap-4); }
+  .sitemap-col li::before { content: '→'; position: absolute; left: 0; color: var(--color-accent-primary); opacity: var(--opacity-50); font-size:var(--t-sm); }
+  .sitemap-col a { color: var(--fg-muted); text-decoration: none; font-size:var(--fluid-body-sm); transition: color var(--duration-fast) var(--easing-out); }
+  .sitemap-col a:hover { color: var(--accent); }
+  .sitemap-more { font-family: var(--font-body); font-size:var(--t-micro); color: var(--color-accent-primary); }
+  .culture{ /* Culture */    }
+  .culture-head { display: flex; gap:var(--gap-8); align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
+  .culture-head h2 { font-size:var(--t-h2); }
+  .culture-head p { margin-top:var(--gap-5); max-width: 60ch; color: var(--fg-muted); }
+  .culture-visual { width: min(var(--culture-visual), 100%); aspect-ratio: 1/1.1; object-fit: cover; border-radius:var(--radius-md); border:0; }
+  .culture-grid { list-style: none; margin:var(--gap-8) 0 0; padding:0; display: flex; flex-wrap: wrap; gap:var(--gap-3); }
+  .culture-grid li{ /* Culture values: light pills. On the light surface use --color-ash (--fg-muted measured 1.76:1 against #F4F4F4). */  background: var(--neutral-1); border:0; border-radius:var(--radius-sm); padding:var(--gap-3) var(--gap-6); font-family: var(--font-body); font-size:var(--fluid-label); color: color-mix(in srgb, var(--color-ash) 82%, transparent); transition: border-color var(--duration-normal) ease, color var(--duration-normal) ease; }
+  .culture-grid li:hover { color: var(--fg);box-shadow:var(--shadow-sm)}
+
+  .reviews {  }
+  .reviews-teaser {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap:var(--gap-6);
+    padding:var(--gap-8);
+    background: var(--color-surface-elevated);
+    box-shadow: var(--shadow-sm);
+    border-radius:var(--radius-lg);
+    text-decoration: none;
+    transition: box-shadow var(--duration-normal) var(--easing-out), transform var(--duration-normal) var(--easing-out);  }
+  .reviews-teaser:hover { transform: var(--hover-card-transform); box-shadow: var(--hover-card-shadow); }
+  .reviews-teaser h2 { font-size:var(--t-h2); max-width: 20ch; color: var(--fg); }
+  .reviews-teaser p { margin-top:var(--gap-2); color: var(--fg-muted); max-width: 45ch; }
+
+.culture-visual.wugweb-ph{aspect-ratio:1/1.1;border-radius:var(--radius-md)}
+
+.wp-block-wugweb-about-section.stats,.wp-block-wugweb-about-section.values{padding-block:var(--space-section-xl);}
+.stats ul,.values-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-6)}
+@media (min-width:1024px){.stats ul{gap:var(--gap-8)}}
+.values-list{margin-top:var(--gap-12)}
+@media (min-width:768px){.stats ul,.values-list{grid-template-columns:repeat(4,1fr)}}
+.stats li,.values-list li{list-style:none}
+.value-card{position:relative;z-index:var(--layer-base);height:100%;background:color-mix(in srgb,var(--neutral-8) 55%,transparent);border:0;border-radius:var(--radius-lg);padding:var(--gap-6);transition:border-color var(--duration-normal) var(--easing-smooth),background-color var(--duration-normal) var(--easing-smooth),box-shadow var(--duration-normal) var(--easing-smooth),filter var(--duration-normal) var(--easing-smooth)}
+.values-list:hover .value-card{filter:brightness(.7)}
+.values-list:hover .value-card:hover{filter:none}
+.value-card:hover{background:color-mix(in srgb,var(--neutral-8) 80%,transparent);box-shadow:var(--hover-card-shadow);z-index:var(--layer-card)}
+.values-lede{margin-top:var(--gap-5);max-width:60ch;font-size:var(--fluid-body-lg);line-height:var(--lh-xl,1.6);color:var(--fg-muted)}
+.value-n{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted);display:block;margin-bottom:var(--gap-4);letter-spacing:var(--wp--custom--tracking--wider)}
+.value-card h3{font-size:var(--fluid-h4);color:var(--fg)}
+.value-card p{margin-top:var(--gap-3);font-size:var(--fluid-body-sm);color:var(--fg-muted);line-height:var(--core-line-height-relaxed)}
+.value-n{ /* wugweb.com About look: stat cards with label and 01–04 on top, big light number, short line at the bottom; slow light flip on hover. */ color:var(--fg-muted);font-size:var(--fluid-label);font-variant-numeric:tabular-nums;letter-spacing:0}
+.value-card{ /* Value cards: index top right, title and line at the bottom of a tall card. */ display:flex;flex-direction:column;justify-content:flex-end;min-height:20rem;transition-duration:var(--duration-ms-700)}
+.value-n{position:absolute;top:var(--gap-6);right:var(--gap-6);margin:0}
+.value-card p{font-size:var(--fluid-body-md)}
+@media (hover:hover){
+  .values-list:hover .value-card:hover{background:var(--neutral-1);box-shadow:var(--hover-card-shadow)}
+  .value-card:hover :is(h3,p,.value-n){color:var(--neutral-9)}
+}
+@media (prefers-reduced-motion:reduce){.value-card{transition:none}}
+.reviews-band{ /* Reviews band (wugweb.com About layout): heading on the left, the review platforms on the right, on the elevated surface. */ display:grid;gap:var(--gap-8);align-items:center;padding:var(--space-page-lg);border-radius:var(--radius-lg);background:var(--color-surface-elevated)}
+.reviews-band h2{margin:0;font-size:var(--t-h2);max-width:20ch;color:var(--fg)}
+.reviews-platforms{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-6)}
+.reviews-platforms a{display:flex;flex-direction:column;gap:var(--gap-2);color:var(--fg);text-decoration:none}
+.reviews-platform{font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);line-height:var(--lh-tight)}
+.reviews-platform-cta{font-size:var(--fluid-body-sm);color:var(--fg-muted);text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--line-strong);transition:color var(--duration-fast) var(--easing-out)}
+.reviews-platforms a:hover .reviews-platform-cta{color:var(--fg)}
+.reviews-platforms a:focus-visible{outline:var(--focus-primary);outline-offset:var(--focus-offset)}
+.reviews-more{margin:var(--gap-6) 0 0}
+.reviews-more a{color:var(--fg-muted);font-size:var(--fluid-body-sm)}
+@media (min-width:768px){.reviews-platforms{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1024px){.reviews-band{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
+
+
+/* Core-block versions */
+.reviews-page :where(.wp-block-group,.wp-block-heading,p,ul){margin-block:0}
+.reviews-page .section-header h2{margin-top:var(--gap-3)}
+.reviews-page .section-lead{margin-top:var(--gap-4)}
+.reviews-page .platform-grid{margin-top:var(--gap-8)}
+.platform-card{position:relative}
+.platform-card > p{margin:0}
+.platform-logo-ph{--ph-ar:120/26}
+.platform-card .platform-cta a{color:inherit;text-decoration:none}
+.platform-card .platform-cta a::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.platform-card .platform-cta a:focus-visible{outline:0}
+.platform-card .platform-cta a:focus-visible::after{outline:var(--focus-primary);outline-offset:var(--focus-offset)}
+.sitemap :where(.wp-block-group,.wp-block-heading,p,ul){margin-block:0}
+.sitemap .sitemap-grid{margin-top:var(--space-section-lg)}
+.sitemap .sitemap-col-head{margin-bottom:var(--gap-4)}
+.sitemap .sitemap-col li{margin-bottom:var(--gap-2)}
+.sitemap-col-head .sitemap-n{margin:0}
+.culture :where(.wp-block-group,.wp-block-heading,p,ul),.reviews :where(.wp-block-group,.wp-block-heading,p,ul){margin-block:0}
+.culture .culture-head p{margin-top:var(--gap-5)}
+.culture .culture-grid{margin-top:var(--gap-8)}
+.reviews .reviews-more{margin-top:var(--gap-6)}
+.reviews-platforms a strong{display:block;font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);line-height:var(--lh-tight)}
+.reviews-platforms a em{display:block;font-style:normal;font-size:var(--fluid-body-sm);color:var(--fg-muted);text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--line-strong);transition:color var(--duration-fast) var(--easing-out)}
+.reviews-platforms a:hover em{color:var(--fg)}
+.sitemap .sitemap-grid > *{margin-block:0}
+.sitemap .sitemap-grid > .wp-block-wugweb-sitemap-index{padding:0}

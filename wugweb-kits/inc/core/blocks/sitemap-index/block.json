@@ -39,7 +39,18 @@
   },
   "render": "file:./render.php",
   "style": "file:./style.css",
-  "attributes": {},
+  "attributes": {
+    "column": {
+      "type": "string",
+      "enum": [
+        "",
+        "services",
+        "case-studies",
+        "posts"
+      ],
+      "default": ""
+    }
+  },
   "icon": "list-view",
   "description": "Sitemap columns: pages, services, case studies, posts, legal (footer/sitemap.astro).",
   "textdomain": "wugweb-kits",

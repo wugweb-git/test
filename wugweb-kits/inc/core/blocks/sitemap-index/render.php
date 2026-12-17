@@ -20,6 +20,16 @@ $col = function ($n, $title, $items, $more_url = '', $more_n = 0) { ?>
 $svc = array(); foreach ($services as $s) { $svc[wp_make_link_relative(get_permalink($s))] = get_the_title($s); }
 $csl = array(); foreach (array_slice($cs, 0, 24) as $id) { $csl[wp_make_link_relative(get_permalink($id))] = get_the_title($id); }
 $pl = array(); foreach (array_slice($posts, 0, 24) as $id) { $pl[wp_make_link_relative(get_permalink($id))] = get_the_title($id); }
+// Column mode (owner, 17 Dec 2026): the Sitemap page is core blocks; this block fills only the queried columns (services, case studies, posts).
+$column = (string) ($attributes['column'] ?? '');
+if ($column !== '') {
+    $cols = array('services' => array('02', 'Services (' . count($svc) . ')', $svc, '', 0), 'case-studies' => array('03', 'Case studies (' . count($cs) . ')', $csl, '/work/', max(0, count($cs) - 24)), 'posts' => array('04', 'Blog posts (' . count($posts) . ')', $pl, '/blog/', max(0, count($posts) - 24)));
+    if (!isset($cols[$column])) { return; }
+    ob_start(); call_user_func_array($col, $cols[$column]); $one = trim(ob_get_clean());
+    $one = preg_replace('#^<div class="sitemap-col">#', '<div ' . get_block_wrapper_attributes(array('class' => 'sitemap-col')) . '>', $one, 1);
+    echo $one; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- built from escaped parts above
+    return;
+}
 ?>
 <section <?php echo get_block_wrapper_attributes(array('class' => 'wrap static-page sitemap', 'id' => 'static-page')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
   <div class="sitemap-grid" data-reveal>
