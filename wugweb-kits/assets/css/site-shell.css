@@ -1067,3 +1067,5 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 .footer-links.wp-block-navigation .wp-block-navigation-item__content:hover,.footer-links.wp-block-navigation .wp-block-navigation-item__content:focus-visible{color:var(--fg)}
 .footer-links .wp-block-navigation__container.footer-links{padding-top:0}
 .footer-contact-link{display:flex}
+/* Editor canvas (owner, 17 Dec 2026): the Site Editor and block editor show templates, parts, patterns and pages on the theme.json page colours (neutral-9 background, neutral-1 text), as on the front end. */
+body.editor-styles-wrapper{background-color:var(--wp--preset--color--neutral-9);color:var(--wp--preset--color--neutral-1)}
