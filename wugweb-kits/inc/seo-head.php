@@ -38,8 +38,8 @@ add_action('wp_head', function () {
 }, 5);
 
 /** Work archive (/work/): its own search title and description, since the archive has no page record to hold them. */
-add_filter('pre_get_document_title', function ($t) { return is_post_type_archive('case_study') ? 'Our work: case studies | Wugweb' : $t; }, 30);
-add_filter('rank_math/frontend/title', function ($t) { return is_post_type_archive('case_study') ? 'Our work: case studies | Wugweb' : $t; }, 30);
+add_filter('pre_get_document_title', function ($t) { return is_post_type_archive('case_study') ? 'Case studies: UI/UX, brand and product work | Wugweb' : $t; }, 30);
+add_filter('rank_math/frontend/title', function ($t) { return is_post_type_archive('case_study') ? 'Case studies: UI/UX, brand and product work | Wugweb' : $t; }, 30);
 add_filter('rank_math/frontend/description', function ($d) { return is_post_type_archive('case_study') ? 'Wugweb case studies across strategy, brand, experience, engineering, growth and operations: the research, design and build behind each product and brand.' : $d; }, 30);
 
 /** Term archives: a sentence-case search title with the house separator. RankWeb's list view otherwise keeps WordPress's
