@@ -39,7 +39,7 @@ British English, sentence case, no dashes, real data only, never overclaim.
 
 ## SEO fields
 
-SEO title 60 characters or fewer as rendered; SEO description 140 to 160 characters; slugs fixed, no redirects, never reused; excerpts written, never empty. Full rules: "SEO fields, slugs and excerpts" in `governance.md`.
+SEO title 50 to 60 characters as rendered (Rank Math); page title no length limit, never empty; SEO description 140 to 160 characters; slugs fixed, no redirects, never reused; excerpts written, never empty. Full rules: "SEO fields, slugs and excerpts" in `governance.md`.
 
 ## Talking to the owner
 
