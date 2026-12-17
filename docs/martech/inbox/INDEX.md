@@ -179,3 +179,25 @@ Second pass, 11 Dec 2026: the files first left out on purpose (Kits design syste
 | `wugweb_site/**/.DS_Store` | Not copied | macOS folder files, no content |
 | `docs/martech/**` | Not copied | The martech folder itself |
 | `wugweb-kits/**` | Not copied | Theme source, excluded by the task |
+
+## Added 17 Dec 2026
+
+Copied on 17 Dec 2026; originals unchanged. Screened the same way: the GA4 and Search Console files are page and query totals only.
+
+| File | Original path | What it is | Date | Size |
+|---|---|---|---|---|
+| `2026-12-11-kits-audit-2026-12-11-full.md` | `docs/kits-audit-2026-12-11-full.md` | Kits audit, 11 Dec 2026: every doc against theme.json, Styles and theme CSS | 2026-12-11 | 10.4 KB |
+| `2026-12-17-taxonomy-recommendations-2026-12-17.csv` | `docs/taxonomy-recommendations-2026-12-17.csv` | CSV: id,type,title,taxonomy,term,action,confidence,evidence | 2026-12-17 | 54.8 KB |
+| `2026-11-29-ga4-pages-wugweb-2026-11-29.csv` | `ga4-pages-wugweb-2026-11-29.csv` | CSV: rank,page_path,views,active_users,views_per_user,avg_engagement_time,event_count | 2026-11-29 | 11.7 KB |
+| `2026-11-29-search-console-wugweb-2026-11-29-2.csv` | `search-console-wugweb-2026-11-29-2.csv` | CSV: property,kind,item,clicks,impressions,ctr,position | 2026-11-29 | 17.7 KB |
+| `2026-11-29-search-console-wugweb-2026-11-29.csv` | `search-console-wugweb-2026-11-29.csv` | CSV: property,kind,item,clicks,impressions,ctr,position | 2026-11-29 | 13.7 KB |
+| `2026-11-29-wugweb-seo-report-2026-11-29.md` | `wugweb-seo-report-2026-11-29.md` | wugweb.com SEO and analytics report, 29 Nov 2026 | 2026-11-29 | 5.5 KB |
+
+Not copied again: 87 files already here with the same content, and `pattern-moves-20261207.tsv` and `r2-unreferenced-2026-12-07.txt` (already here as `.csv` and `.md`).
+
+### Skipped on 17 Dec
+
+| Original path | Reason |
+|---|---|
+| `docs/pending.md` | Current version holds the server's IP address. The 11 Dec copy `2026-12-11-pending.md` stays as it was. |
+| `docs/wugweb_site/docs/research/case-study-system-2026-10-19/code-map.md` | Holds an email address (admin@wugweb.com); not a research export, left out to be safe. |
