@@ -7,7 +7,7 @@ Updated 18 Dec 2026. Pending items only: done items are in git history, the gove
 Sites and accounts
 - GA4 internal traffic (18 Dec, owner is the team): rule "Owner" added in the Google tag (owner's current IPv4 and IPv6 /64, not recorded here as the repo is public). The Internal Traffic data filter is still Testing; Google warns activating it cannot be undone. Owner to say activate. A changing home IP needs the rule updated.
 - DMARC: p=quarantine waits for clean reports (Cloudflare, 11 to 17 Dec: 2 pass, 8 fail; most from an unknown sender, 1 from Tech Futures Interactive). MTA-STS record has no policy page.
-- R2 dashed file names: 73 dashed originals and the 24 old clip and poster names from 17 Dec are still in R2 (new names in use since 18 Dec). Remove or keep: owner (media rule: nothing deleted without a yes). Lists: `r2-dash-renames-test-20261218.tsv`, `r2-unused-dashed-originals-test-20261218.txt`.
+- R2 dashed file names: 73 dashed originals and the 24 old clip and poster files from 17 Dec are no longer used on test (new names in use since 18 Dec). Remove them when production is updated from test (R2 is shared, so removing them earlier breaks images on the live site). Lists: `r2-dash-renames-test-20261218.tsv`, `r2-unused-dashed-originals-test-20261218.txt`.
 - R2 unreferenced files: the owner views the remaining unsorted, personal, audit and old blog files on the R2 `_audit/` pages (`docs/r2-unreferenced-2026-12-07.txt`).
 - Test form entries on wugweb.com (not checked).
 
