@@ -95,7 +95,7 @@ Every page, post, case study and archive on both sites.
 
 | Field | Rule |
 |---|---|
-| SEO title (Rank Math title) | 60 characters or fewer **as rendered** in `<title>`, counting the suffix. The site adds " \| Wugweb" only when the title does not already name Wugweb and the total still fits in 60; a title without the suffix is not a fault. Count characters, not HTML entities. |
+| SEO title (Rank Math title) | 50 to 60 characters **as rendered** (Rank Math's range; owner, 17 Dec) in `<title>`, counting the suffix. The site adds " \| Wugweb" only when the title does not already name Wugweb and the total still fits in 60; a title without the suffix is not a fault. Count characters, not HTML entities. |
 | SEO description (Rank Math description) | 140 to 160 characters. Ends on a whole word, never cut mid-word. |
 | Slug | One address per page. Slugs are fixed: never change a published slug, add no redirects for old or Framer addresses, never reuse a retired slug. A retired page returns 410 or 404 and leaves the sitemap. Lower case, words joined by hyphens. Posts live at `/blog/<slug>/`, case studies at `/work/<slug>/`. |
 | Excerpt | Written, never left empty or cut from the body. Blog cards do not show it (owner, 11 Dec). Share text falls back to it when a page has no SEO description. Length: not yet set by the owner. |
@@ -106,12 +106,12 @@ All four follow the copy rules below. Two pages never target the same phrase; th
 
 | Field | Limit | Source |
 |---|---|---|
-| SEO title | 60 characters or fewer as rendered, suffix included | SEO fields table above |
+| SEO title | 50 to 60 characters as rendered, suffix included (Rank Math's range; owner, 17 Dec: follow Rank Math) | SEO fields table above |
 | SEO description | 140 to 160 characters, whole words | SEO fields table above |
 | Term archive title | The term's own Rank Math title is used only when it is 60 or fewer | `docs/seo-audit-2026-12-07.md` |
 | Text line length | 35 to 60 characters (typography) | `docs/kits_design_system/tokens/sizing.md` |
 | Tracking label | 80 characters or fewer | `docs/tracking-events.md` |
-| Page title (the post or case study title shown as the h1) | 60 to 100 characters, the same rule for posts and case studies (owner, 17 Dec). Google sets no length for titles or headings | Owner |
+| Page title (the post or case study title shown as the h1) | No length limit; never empty (Rank Math's H1 check). Same for posts and case studies. Owner, 17 Dec: follow Rank Math. Governance wins over the 70-character heading rule in the wugweb-work skill | Rank Math |
 | Excerpt, alt text, other headings, share (OG) title | Not set by the owner yet. Do not invent one | |
 
 ## Accessibility (owner, 17 Dec 2026)
