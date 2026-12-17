@@ -81,6 +81,7 @@ Hostinger's own must-use plugins (`hostinger-auto-updates`, `hostinger-preview-d
 - FAQs have no maximum number of questions (18 Dec): the theme shows every approved RankWeb row and RankWeb's "Most questions shown" is 999. RankWeb's minimum (3) only changes the count in its own box; the theme shows any number of approved rows, and Home shows none (schema only, 6 Dec).
 - Case study titles stay in Title Case as written, for example "Crafting Digital Authority for an AI Loyalty Platform" (17 Dec); the sentence case rule does not apply to them.
 - Docs live in `docs/`; SEO and related docs (SEO, martech, tracking) live in `docs/martech/` (18 Dec).
+- Home FAQ: the 5 questions stay in the Home FAQPage schema and stay hidden on the page; do not change them (6 Dec, confirmed 18 Dec).
 - `wugweb-kits/inc/core/includes/service-data.json` may be committed for the 18 Dec service SEO titles (Services, Strategy, Brand, Growth), as an exception to the rule that it is never staged, so the next theme deploy keeps those titles (18 Dec).
 
 ### Skills for martech and SEO work (owner, 18 Dec 2026)
