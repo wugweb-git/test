@@ -69,6 +69,7 @@ Clean-up and repos
 - Contact form (PWA): answers are not saved if the app is closed mid-form (no draft storage).
 - `wugweb_lead` reaching GA4 as generate_lead is not confirmed (status not confirmed).
 - LiteSpeed loads 21 separate script files and about 144 KB of inline CSS per page: combining them could speed pages but needs a careful check.
+- Done on test 17 Dec: post 141 page title and SEO title "Color" to "Colour" (slug unchanged; backup `post-141-title-test-20261217.json`). Its body still has 43 "color" (not changed).
 - Done on test 17 Dec: 156 internal links in 99 posts given the trailing slash (backup `links-trailing-slash-test-20261217.sql.gz`); HSTS header (max-age 1 year, no subdomains, no preload) in test's root .htaccess (backup `test-htaccess-before-hsts-20261217`). Other security headers not added.
 - Repo copy on test is blocked by the root .htaccess rule; better long term: deploy the repo outside public_html.
 - RankWeb CSS pruner: comments inside media blocks or before a rule drop rules; root fix belongs in RankWeb (`rankweb/PENDING.md` item 2).
