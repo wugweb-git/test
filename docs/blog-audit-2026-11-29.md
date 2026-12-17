@@ -57,19 +57,19 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 ## 3. Content is bad (22)
 
 **Rewrite or remove (15):**
-- 124, 200, 185: body pasted twice, empty headings and nonsense wording. 200 says "hangovers" for handovers, and 124 has two empty sections.
+- 124, 200, 185: body pasted twice, empty headings and nonsense wording. ~~200 says "hangovers" for handovers~~ (fixed on test 17 Dec), and 124 has two empty sections.
 - 168: garbled, machine-reworded text with outdated tools.
-- 160: reads like a Smashing Magazine piece, with leftover "(Large preview)" captions and broken sentences.
+- 160: reads like a Smashing Magazine piece, with ~~leftover "(Large preview)" captions~~ and broken sentences. (17 Dec: the 4 "(Large preview)" links removed on test.)
 - 162: stats from 2014 to 2018, "Published initially on Goodvidio Blog", and unrelated paragraphs pasted in.
-- 143: looks copied from another glossary, with a nonsense "Game up bonuses" heading.
-- 159: leftover promo line "Try Design System Manager", a 2023 title, and an empty "Languages:" field.
+- 143: looks copied from another glossary, with ~~a nonsense "Game up bonuses" heading~~. (17 Dec: empty heading removed on test.)
+- 159: ~~leftover promo line "Try Design System Manager"~~, a 2023 title, and ~~an empty "Languages:" field~~. (17 Dec: both removed on test; the 2023 title is unchanged.)
 - 186: mislabelled "Config 2023" updates. It contains a correction note that says most of the items shipped earlier.
 - 164: garbled grammar and 2015-era references.
-- 135: a database post with a collapsed table and leftover hashtags.
+- 135: a database post with a collapsed table and ~~leftover hashtags~~. (17 Dec: hashtag line removed on test.)
 - 166: a personal Netlify rant that names support staff and admits lying and blaming a junior. It's a reputational risk for an agency blog.
 - 191: hype with no data. Its "Data Speaks" section has no numbers.
 - 182: lifted jokes, a repeated sentence and an unrelated NN/g quote.
-- 196: ASOB entry cut off mid-sentence, and vendor blurbs reading "our absurd illustrations".
+- 196: ASOB entry cut off mid-sentence, and ~~vendor blurbs reading "our absurd illustrations"~~. (17 Dec: now "these absurd illustrations" on test; the cut-off ASOB entry is unchanged.)
 
 **Off-topic or stale, decide keep or cut (7):**
 - 188: a Gandhi and Epstein summary.
@@ -85,7 +85,7 @@ Note: post 119 is listed under both Complete and Pending, minor in the original 
 - **Taxonomies:** 34 posts have none of the 9 custom ones (client, industry and so on).
 - **Tags:** 11 posts have none. (17 Dec: 3.)
 - **Excerpts:** 9 are under 40 characters. (17 Dec: 5.)
-- **SEO titles:** 38 lack the "Wugweb" suffix. (17 Dec: 41 of 107 published posts.)
+- **SEO titles:** 38 lack the "Wugweb" suffix. (17 Dec: 41 of 107 published posts. Not a fault: the site adds " | Wugweb" only when the title fits in 60 characters with it.)
 - ~~**Schema:** 2 posts (159, 163) have no BlogPosting schema.~~ Both show BlogPosting on test (checked 17 Dec).
 - **Indexing:** all 103 are `noindex`, which is expected on a test site.
 
