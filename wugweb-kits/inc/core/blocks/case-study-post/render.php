@@ -31,8 +31,8 @@ $client = wugweb_cs_client($id);
 $logo = '';
 $l = wugweb_cs_client_logo($id); if ($l !== '' && $ok($l)) $logo = $l;
 $meta = array();
-$meta[] = array('Client', $client !== '' ? $client : '—', $logo);
-if ($m('partner') !== '' && strtolower($m('partner')) !== 'none') $meta[] = array('Partner', $m('partner'), '');
+if ($client !== '') $meta[] = array('Client', $client, $logo);
+if (!in_array(strtolower(trim($m('partner'))), array('', 'none', '—', '–', '-'), true)) $meta[] = array('Partner', $m('partner'), '');
 foreach (array('Industry' => $industry, 'Disciplines' => implode(', ', $disc), 'Team' => $m('team'), 'Timeline' => $m('timeline'), 'Platform' => $m('platform'), 'Year' => $m('year'), 'Country' => $m('country')) as $k => $v) { if (trim((string) $v) !== '') $meta[] = array($k, $v, ''); }
 $cover = $m('cover_image'); $cover_ok = $ok($cover);
 

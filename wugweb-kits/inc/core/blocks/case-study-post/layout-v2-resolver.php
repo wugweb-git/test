@@ -75,7 +75,7 @@ function wugweb_cl2_collect($id) {
 
     // Hero meta, in the Astro order. Empty values are left out.
     $meta = array();
-    foreach (array('Client' => $client, 'Partner' => (strtolower($m('partner')) === 'none' ? '' : $m('partner')), 'Industry' => $industry, 'Disciplines' => implode(', ', $disc), 'Team' => $m('team'), 'Timeline' => $m('timeline'), 'Platform' => $m('platform'), 'Year' => $m('year'), 'Country' => $m('country'), 'Special Thanks' => $m('special_thanks')) as $k => $v) {
+    foreach (array('Client' => $client, 'Partner' => (in_array(strtolower(trim($m('partner'))), array('none', '—', '–', '-'), true) ? '' : $m('partner')), 'Industry' => $industry, 'Disciplines' => implode(', ', $disc), 'Team' => $m('team'), 'Timeline' => $m('timeline'), 'Platform' => $m('platform'), 'Year' => $m('year'), 'Country' => $m('country'), 'Special Thanks' => $m('special_thanks')) as $k => $v) {
         if (trim((string) $v) !== '') { $meta[] = array($k, trim((string) $v)); }
     }
     $tags = array_values(array_filter(array_map('trim', explode(',', $m('categories')))));
