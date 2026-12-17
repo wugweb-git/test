@@ -73,4 +73,5 @@ require_once __DIR__ . '/includes/author-avatar.php';
 require_once __DIR__ . '/includes/contact-submit.php';
 require_once __DIR__ . '/includes/r2-media.php';
 require_once __DIR__ . '/includes/img-dimensions.php';
+require_once __DIR__ . '/includes/term-columns.php';
 require_once __DIR__ . '/blocks/case-study-post/layout-v2-helpers.php';
