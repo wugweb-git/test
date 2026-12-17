@@ -49,6 +49,8 @@ Test may be ahead of production (work not yet released).
 | One-off scripts | `dropins/tools/` | Run with WP-CLI, dry run first. |
 | Content (posts, pages, case studies) | The WordPress database of each site | Edited on test, then moved to production. |
 | Running record | `docs/pending.md` | This repo. |
+| Plugins (InsightWeb, RankWeb, MotionKit) | Repo `wugweb-git/Kits` | Installed by hand on both sites. |
+| Sanity version of the site | Repo `wugweb-git/wugweb_site`, served at uat.wugweb.com | Separate site. Read-only for agents. |
 
 ## Must-use plugins by site
 
