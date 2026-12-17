@@ -206,10 +206,10 @@ function wugweb_seo_faq_items($post) {
     }
     // No FAQ block or service data on the page (Subscription, Refund: core Details): the questions kept in RankWeb's FAQ
     // box, which hold the same text the page shows (copied 6 Dec 2026).
-    // Questions the page itself shows. Pages listed in wugweb_faq_schema_only (Home, owner 6 Dec 2026) carry their RankWeb
-    // questions in Rank Math's FAQPage without showing them on the page.
+    // Questions the page itself shows. No page is schema only any more (owner, 18 Dec 2026: Home keeps its RankWeb rows,
+    // hidden, and carries no FAQPage); the wugweb_faq_schema_only filter stays for a future exception.
     if (!$o && function_exists('rankweb_faq_items')) {
-        $schema_only = in_array((int) $post->ID, array_map('intval', (array) apply_filters('wugweb_faq_schema_only', array((int) get_option('page_on_front')))), true);
+        $schema_only = in_array((int) $post->ID, array_map('intval', (array) apply_filters('wugweb_faq_schema_only', array())), true);
         $shown = html_entity_decode(wp_strip_all_tags((string) $post->post_content), ENT_QUOTES, 'UTF-8');
         foreach (rankweb_faq_items('post', $post->ID) as $r) {
             if (($r['auto'] ?? '') !== '' || ($r['status'] ?? '') !== 'approved') continue;
