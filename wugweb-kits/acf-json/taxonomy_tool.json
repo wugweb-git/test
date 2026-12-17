@@ -34,7 +34,9 @@
         "items_list": "Tools list",
         "back_to_items": "Back to tools",
         "item_link": "Tool link",
-        "item_link_description": "A link to a tool"
+        "item_link_description": "A link to a tool",
+        "parent_item": "Category",
+        "parent_item_colon": "Category:"
     },
     "description": "What a project used: Figma, Shopify, WordPress, Webflow and so on.",
     "capabilities": {
@@ -51,7 +53,7 @@
     "show_in_nav_menus": false,
     "show_in_rest": true,
     "rest_base": "tool",
-    "rest_namespace": "wp/v2",
+    "rest_namespace": "wp\/v2",
     "rest_controller_class": "WP_REST_Terms_Controller",
     "show_tagcloud": false,
     "show_in_quick_edit": true,
@@ -70,5 +72,5 @@
     "meta_box_sanitize_cb": "",
     "enable_acf_abilities": true,
     "ai_description": "",
-    "modified": 1796587147
+    "modified": 1797547922
 }

@@ -34,7 +34,9 @@
         "items_list": "Platforms list",
         "back_to_items": "Back to platforms",
         "item_link": "Platform link",
-        "item_link_description": "A link to a platform"
+        "item_link_description": "A link to a platform",
+        "parent_item": "Category",
+        "parent_item_colon": "Category:"
     },
     "description": "Where an article appears: Medium, LinkedIn, Substack, the Wugweb blog. Tools are never platforms.",
     "capabilities": {
@@ -51,7 +53,7 @@
     "show_in_nav_menus": false,
     "show_in_rest": true,
     "rest_base": "platform",
-    "rest_namespace": "wp/v2",
+    "rest_namespace": "wp\/v2",
     "rest_controller_class": "WP_REST_Terms_Controller",
     "show_tagcloud": false,
     "show_in_quick_edit": true,
@@ -70,5 +72,5 @@
     "meta_box_sanitize_cb": "",
     "enable_acf_abilities": true,
     "ai_description": "",
-    "modified": 1796584292
+    "modified": 1797547922
 }

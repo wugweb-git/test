@@ -73,6 +73,8 @@ add_action( 'admin_init', function () {
 		add_filter( "manage_edit-{$tax}_columns", function ( $cols ) use ( $tax ) {
 			$count = isset( $cols['posts'] ) ? $cols['posts'] : null;
 			unset( $cols['posts'] );
+			// Tools and platforms: the parent term is the category (owner, 18 Dec).
+			if ( in_array( $tax, array( 'tool', 'platform' ), true ) ) { $cols['wtc_parent_category'] = __( 'Category', 'wugweb-kits' ); }
 			foreach ( wugweb_term_columns_fields( $tax ) as $name => $f ) {
 				$cols[ 'wtc_' . $name ] = $f['label'] ? $f['label'] : ucwords( str_replace( '_', ' ', $name ) );
 			}
@@ -87,6 +89,11 @@ add_action( 'admin_init', function () {
 				return mb_strlen( $v ) > 90 ? '<span title="' . esc_attr( $v ) . '">' . esc_html( mb_substr( $v, 0, 90 ) ) . '…</span>' : esc_html( $v );
 			}
 			if ( strpos( $col, 'wtc_' ) !== 0 ) { return $out; }
+			if ( $col === 'wtc_parent_category' ) {
+				$t = get_term( $term_id, $tax );
+				$p = ( $t && ! is_wp_error( $t ) && $t->parent ) ? get_term( $t->parent, $tax ) : null;
+				return ( $p && ! is_wp_error( $p ) ) ? esc_html( $p->name ) : '—';
+			}
 			$fields = wugweb_term_columns_fields( $tax );
 			$name   = substr( $col, 4 );
 			return isset( $fields[ $name ] ) ? wugweb_term_columns_value( $fields[ $name ], $term_id ) : $out;
