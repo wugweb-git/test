@@ -165,6 +165,37 @@ Rule: a section shows what its Content panel or its data says, never a hidden li
 | cookie-consent | Banner copy (block defaults) | Printed by code, not placed | No in practice | Not recorded |
 | article-share-newsletter | Share links | Post template | n/a | Functional links, not copy |
 
+## Changes made outside the WordPress screens (checked 18 Dec 2026, test)
+
+What has been changed without going through wp-admin, and how WordPress and its plugins are altered. Keep these counts current.
+
+**WordPress core and plugin files: no edits.** Core files match WordPress's checksums; only `license.txt`, `readme.html` and `wp-config-sample.php` are removed. 9 of 11 plugins match their published checksums; RankWeb and InsightWeb are Wugweb's own and have no public checksums. Behaviour is changed only from the theme and the must-use plugins listed above.
+
+**How the theme alters WordPress and its plugins** (`wugweb-kits/`, 211 hooks in all):
+
+| What | Count | Where |
+|---|---|---|
+| Rank Math output (title, description, canonical, robots, share URL, sitemap entry, search data) | 12 filters | `inc/seo-engine.php`, `inc/seo-head.php` |
+| RankWeb (its own FAQ accordion off; import prefixes) | 2 filters | `inc/seo-engine.php` |
+| Core block output (`render_block` and per block: video, group, accordion, featured image, excerpt, time to read, HTML, template part) | 30 filters | `inc/core-heroes.php`, `inc/faq-accordion.php` and others |
+| Core block settings and bindable attributes | 6 filters | `block_bindings_supported_attributes` (accordion title, video file and poster), `register_block_type_args` |
+| Block binding sources (text a block reads from a field) | 5 | `wugweb/hero`, `wugweb/faq`, `wugweb/post-meta`, `wugweb/record-field`, `wugweb/term-field` |
+| Block styles | 22 | registered by the theme |
+| Robots, sitemaps, canonical redirect | 5 filters | `wp_robots`, `wp_sitemaps_*`, `redirect_canonical` |
+
+**Direct database writes by agents (17 and 18 Dec, heroes and Services FAQ).** Written by WP-CLI scripts straight to the posts table, not through the editor, so **WordPress keeps no revision of them**: the backup is the only way back.
+
+| Date | Rows written | What | Backup |
+|---|---|---|---|
+| 17 Dec | 11 pages | Page hero content | `pages-page-hero-content-test-20261217.json` |
+| 18 Dec | 11 pages, 10 saved patterns | Pages point at saved hero patterns; patterns 642 to 647, 650, 652, 654, 655 rewritten and published | `hero-synced-before-test-20261218.json` |
+| 18 Dec | 10 pages, 3 saved patterns, 1 new saved pattern | Service, Impact and Subscription heroes (653, 648, 649); video band (new, 4102) | `hero-recycle2-before-test-20261218.json` |
+| 18 Dec | 1 page, 1 RankWeb FAQ field | Services hub FAQ | `page-19-faq-before-test-20261218.json` |
+
+48 writes in all, to 34 records: 19 pages, 14 saved patterns and 1 FAQ field. Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+
+From now on, an agent that writes to the database outside the editor adds its row to the table above.
+
 ## Copy rules for anything visitors read
 
 British English, sentence case, no dashes in visible text, real data only, never overclaim.
