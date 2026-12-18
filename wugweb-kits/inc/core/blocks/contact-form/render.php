@@ -35,6 +35,8 @@ foreach ( $flags as $f1 ) {
 	elseif ( 0 === strpos( $f1, 'missing-' ) && isset( $ff[ substr( $f1, 8 ) ] ) ) { $errs[ substr( $f1, 8 ) ] = $m['required']; } // other fields marked required in Fluent Forms
 }
 $rate = in_array( 'rate', $flags, true );
+// After a send without JavaScript the server returns here with cf=sent or cf=failed: the panel replaces the form, as it does in place.
+$shown = in_array( 'sent', $flags, true ) ? 'success' : ( in_array( 'failed', $flags, true ) ? 'error' : '' );
 $e = function ( $k ) use ( $errs ) { return isset( $errs[ $k ] ) ? ' aria-invalid="true" aria-describedby="err-' . esc_attr( $k ) . '"' : ''; };
 $err = function ( $k ) use ( $errs ) { return isset( $errs[ $k ] ) ? '<p class="field-error" id="err-' . esc_attr( $k ) . '">' . esc_html( $errs[ $k ] ) . '</p>' : ''; };
 $map = function ( $q ) { return 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode( $q ); };
@@ -44,7 +46,7 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 <div class="form-card">
 <h2 class="sr-only" id="enquiry-heading"><?php echo esc_html( $a['formHeading'] ?? 'Send an enquiry' ); ?></h2>
 <?php if ( $errs || $rate ) : ?><div class="form-alert" role="alert" tabindex="-1" data-form-alert><p><strong><?php echo esc_html( $rate ? $m['rateTitle'] : $m['alertTitle'] ); ?></strong> <?php echo esc_html( $rate ? $rate_msg : $m['alertText'] ); ?></p></div><?php endif; ?>
-<form aria-labelledby="enquiry-heading" class="contact-form-v2" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate data-contact-form data-min="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" data-messages="<?php echo esc_attr( wp_json_encode( array_merge( array_map( function ( $m ) { return $m[1]; }, $msgs ), array( 'required' => $m['required'], 'rate' => $m['rateTitle'] . ' ' . $rate_msg, 'sending' => $m['sending'], 'offline' => $m['offline'], 'timeout' => $m['timeout'], 'online' => $m['online'] ) ) ) ); ?>">
+<form aria-labelledby="enquiry-heading" class="contact-form-v2" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate<?php echo $shown ? ' hidden' : ''; ?> data-contact-form data-min="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" data-messages="<?php echo esc_attr( wp_json_encode( array_merge( array_map( function ( $m ) { return $m[1]; }, $msgs ), array( 'required' => $m['required'], 'rate' => $m['rateTitle'] . ' ' . $rate_msg, 'sending' => $m['sending'], 'offline' => $m['offline'], 'timeout' => $m['timeout'], 'online' => $m['online'] ) ) ) ); ?>">
 <input type="hidden" name="action" value="wugweb_contact"><input type="hidden" name="wg_ts" value="" data-ts>
 <label class="hp-field" aria-hidden="true">Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
 
@@ -95,8 +97,8 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 <button type="submit" class="submit-btn"><span><?php echo esc_html( $a['submitLabel'] ?? 'Send enquiry' ); ?></span><svg stroke-linejoin="round" stroke-linecap="round" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><?php echo wugweb_icon_use('arrow-right'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg></button>
 </div>
 </form>
-<div data-cf-result="success" hidden><?php echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'success', 'inline' => true ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-<div data-cf-result="error" hidden><?php echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'error', 'inline' => true ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div></div>
+<div data-cf-result="success"<?php echo 'success' === $shown ? '' : ' hidden'; ?>><?php echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'success', 'inline' => true ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
+<div data-cf-result="error"<?php echo 'error' === $shown ? '' : ' hidden'; ?>><?php echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'error', 'inline' => true ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div></div>
 
 <?php if ( 'sentence' !== $layout ) : ?><aside class="sidebar-cards" aria-label="Offices and how we work">
 <?php if ( ! empty( $a['offices'] ) ) : ?><div class="info-card glass-panel"><h2 class="card-title"><?php echo esc_html( $a['officesHeading'] ?? '' ); ?></h2><div class="info-list"><div class="info-addresses">

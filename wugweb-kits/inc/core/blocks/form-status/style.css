@@ -34,3 +34,20 @@
 }
 .form-status.is-inline{padding:0}
 .form-status.is-inline .form-status-card{max-width:none;border:0;background:transparent;padding:var(--gap-6) 0}
+/* Inside the contact form (owner, 18 Dec 2026): the panel takes the form's place in the form card and reads like the form,
+   left aligned. Icon beside the title, the next steps as a numbered row with a rule above each step, actions at the start. */
+.form-status.is-inline .form-status-card{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:var(--gap-4);row-gap:var(--gap-4);text-align:left;padding:0}
+.form-status.is-inline .form-status-card>*{grid-column:1 / -1}
+.form-status.is-inline .form-status-icon{grid-column:1}
+.form-status.is-inline .form-status-title{grid-column:2;font-size:var(--t-h4)}
+.form-status.is-inline .form-status-lede{max-width:60ch}
+.form-status.is-inline .form-status-steps{margin-top:var(--gap-2);gap:var(--gap-6)}
+.form-status.is-inline .form-status-steps li{padding-top:var(--gap-4);border-top:var(--stroke-thin) solid var(--line-strong)}
+.form-status.is-inline .form-status-note{max-width:none}
+.form-status.is-inline .form-status-actions{justify-content:flex-start;margin-top:var(--gap-2)}
+@media (max-width:767.98px){
+  .form-status.is-inline .form-status-card{column-gap:var(--gap-3);row-gap:var(--gap-3)}
+  .form-status.is-inline .form-status-title{font-size:var(--fluid-h5,var(--t-h5))}
+  .form-status.is-inline .form-status-steps{gap:var(--gap-3)}
+  .form-status.is-inline .form-status-steps li{padding-top:var(--gap-3)}
+}

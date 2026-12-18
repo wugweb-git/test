@@ -1,7 +1,7 @@
 /* Contact form: stamps the load time (bot check), checks fields before sending with the server's own rules and wording
    (data-min, data-messages from render.php), sends in the background and shows the result in place: the Form Status
    success or failure panel replaces the form, no page change (owner, 8 Dec 2026). Without JavaScript the form posts
-   normally and the server redirects to /thank-you/ or /contact-error/. */
+   normally and the server sends the visitor back to Contact, where the same panel shows (cf=sent / cf=failed). */
 (function () {
   var f = document.querySelector('[data-contact-form]');
   if (!f) return;
@@ -10,6 +10,8 @@
   var MIN = parseInt(f.getAttribute('data-min'), 10) || 20;
   var M = {}; try { M = JSON.parse(f.getAttribute('data-messages') || '{}'); } catch (e) {}
   var card = f.closest('.form-card') || f.parentNode;
+  /* Back from a send without JavaScript (cf=sent / cf=failed): the panel is already shown; move focus to it. */
+  var shownCard = card.querySelector('[data-cf-result]:not([hidden]) [data-form-result]'); if (shownCard) shownCard.focus();
   var panels = { success: card.querySelector('[data-cf-result="success"]'), error: card.querySelector('[data-cf-result="error"]') };
   var btn = f.querySelector('.submit-btn'), btnLabel = btn ? btn.querySelector('span') : null, btnText = btnLabel ? btnLabel.textContent : '';
   var rules = [
@@ -52,7 +54,7 @@
   }
   if (panels.error) {
     var retry = panels.error.querySelector('[data-form-retry]');
-    if (retry) retry.addEventListener('click', function () { panels.error.hidden = true; f.hidden = false; busy(false); var n = document.getElementById('cf-name'); if (n) n.focus(); });
+    if (retry) retry.addEventListener('click', function (e) { e.preventDefault(); panels.error.hidden = true; f.hidden = false; busy(false); var n = document.getElementById('cf-name'); if (n) n.focus(); });
   }
   f.addEventListener('submit', function (e) {
     var first = null;

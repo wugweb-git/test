@@ -3,7 +3,7 @@
  * Contact enquiry: receives the contact-form block's POST, checks it and hands it to Fluent Forms (entries, emails),
  * then sends the visitor on.
  * Mirrors the Astro /api/contact route: name, valid email and a message of 20+ characters are required,
- * a hidden "website" field catches bots, and a failed save goes to /contact-error/ instead of a false thank-you.
+ * a hidden "website" field catches bots, and a failed save shows the failure panel on Contact instead of a false thank-you.
  */
 defined( 'ABSPATH' ) || exit;
 
@@ -149,11 +149,13 @@ function wugweb_contact_handle() {
 	$done = function ( $state, $redirect, $extra = array() ) use ( $inline ) { if ( $inline ) { wp_send_json( array_merge( array( 'state' => $state ), $extra ), 200 ); } wp_safe_redirect( $redirect ); exit; };
 	$home = home_url( '/' );
 	$back = home_url( '/contact-us/' );
+	// Success and failure are states of the form, not pages (owner, 18 Dec 2026): without JavaScript the visitor comes back to Contact and the form shows its panel.
+	$sent = add_query_arg( 'cf', 'sent', $back ) . '#enquiry';
 	// Bots fill the hidden field; answer as if it worked so they learn nothing.
-	if ( ! empty( $_POST['website'] ) ) { $done( 'success', home_url( '/thank-you/' ) ); }
+	if ( ! empty( $_POST['website'] ) ) { $done( 'success', $sent ); }
 	// Fast scripted posts (the page stamps the load time; no stamp = no JS, allowed).
 	$ts = isset( $_POST['wg_ts'] ) ? (int) $_POST['wg_ts'] : 0;
-	if ( $ts && ( time() * 1000 - $ts ) < 2500 ) { $done( 'success', home_url( '/thank-you/' ) ); }
+	if ( $ts && ( time() * 1000 - $ts ) < 2500 ) { $done( 'success', $sent ); }
 	// Five a day per address is plenty for a real person.
 	$ip  = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
 	$key = 'wg_cf_' . md5( $ip );
@@ -174,9 +176,9 @@ function wugweb_contact_handle() {
 		'name' => $f['name'], 'company' => $f['company'], 'email' => $f['email'], 'phone' => $f['phone'], 'topic' => $f['topic'],
 		'budget' => $f['budget'], 'timeline' => $f['timeline'], 'interests' => $f['interests'], 'newsletter' => $f['newsletter'] ? array( 'yes' ) : array(),
 	) );
-	if ( ! $ok ) { $done( 'error', home_url( '/contact-error/' ) ); }
+	if ( ! $ok ) { $done( 'error', add_query_arg( 'cf', 'failed', $back ) . '#enquiry' ); }
 	do_action( 'wugweb_contact_submitted', $f, 0 );
-	$done( 'success', home_url( '/thank-you/' ) );
+	$done( 'success', $sent );
 }
 add_action( 'admin_post_nopriv_wugweb_contact', 'wugweb_contact_handle' );
 add_action( 'admin_post_wugweb_contact', 'wugweb_contact_handle' );
