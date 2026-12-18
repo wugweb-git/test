@@ -83,6 +83,7 @@ Hostinger's own must-use plugins (`hostinger-auto-updates`, `hostinger-preview-d
 - Clip files are named after their service item (17 Dec). Old files stay in R2 until the owner says they can go.
 - FAQs have no maximum number of questions (18 Dec): the theme shows every approved RankWeb row and RankWeb's "Most questions shown" is 999. RankWeb's minimum (3) only changes the count in its own box; the theme shows any number of approved rows, and Home shows none (schema only, 6 Dec, confirmed 18 Dec).
 - Case study titles stay in Title Case as written, for example "Crafting Digital Authority for an AI Loyalty Platform" (17 Dec); the sentence case rule does not apply to them.
+- Push to production (owner, 18 Dec 2026): the owner told the agent to push test's theme and content to wugweb.com ("content theme and almost all, make sure to avoid conflict"). Done once, on that instruction; the working order above still holds for everything else.
 - Docs live in `docs/`; SEO and related docs (SEO, martech, tracking) live in `docs/martech/` (18 Dec).
 - Home FAQ (owner, 18 Dec 2026, confirming 6 Dec): the 5 RankWeb questions stay in the Home FAQPage schema and stay hidden on the page. A same-day change that removed them from the schema was reverted on the owner's word.
 - The Home FAQ is a deliberate exception (owner decision): 5 questions kept hidden on the page and in the FAQPage schema, although the `wugweb-seo` skill allows FAQPage only where the page shows the questions. Governance wins.
@@ -255,8 +256,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 1 case study (474), post content | Bankco: long copy (the "Framer site copy" section the page shows) replaced with the owner approved rewrite; short version, media, hero, title and SEO fields unchanged | `case-studies-474-488-before-rewrite-test-20261218.tsv` |
 | 18 Dec | 1 case study (488), post content | Gratify: long copy replaced with the owner approved rewrite (About merged into one paragraph, five unsourced figures and the PCI DSS and GDPR wording removed); short version, media, hero, title and SEO fields unchanged | `case-studies-474-488-before-rewrite-test-20261218.tsv` |
 | 18 Dec | 4 case studies (481, 482, 484, 486), post meta | Year (`wugweb_cs_year`) set to the last Timeline year: 2022, 2024, 2021, 2021 (owner) | `cs-year-test-20261218.tsv` |
+| 18 Dec | wugweb.com: posts, post meta, terms, term taxonomy, term relationships, term meta (all rows) | Production content replaced with test's (owner): test addresses switched to wugweb.com (48); production kept its own Impact, Reviews, Subscription as drafts, footer menu (80) and favicon image (4079); users, comments, options, form entries untouched; old tables kept as `wwl_*_old` | `~/wugweb-prod-backups/db-before-push-wugweb-20261218.sql.gz` |
 
-51 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+52 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
