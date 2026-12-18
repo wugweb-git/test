@@ -23,12 +23,13 @@ Verified 19 Dec: results in `data/task-results-2026-12-19.md` (both sites).
 
 Verified 19 Dec: counts in `data/task-results-2026-12-19.md`.
 
-## T3. InsightWeb data (ad and search data via the plugin)
-Partly done 19 Dec: table row counts for both sites are in `data/task-results-2026-12-19.md`. Date ranges, the plugin command list and failing sources were sent to the InsightWeb session on 19 Dec; waiting for its answer.
-- `wp db query "SHOW TABLES LIKE '%insightweb%'"`, then row counts and date range per table.
-- Export aggregates for: Search Console days and queries, GA4 pages, Meta, Pinterest and OpenAI ads insights, Clarity, keywords and recommendations tables. Date range and source on every file.
-- `wp insightweb --help` (if it exists): list the commands and settings keys by name only, never values.
-- Report which sources are empty or failing (Bing 400, GA4 0 rows, OpenRush 401).
+## ~~T3. InsightWeb data (ad and search data via the plugin)~~
+~~- `wp db query "SHOW TABLES LIKE '%insightweb%'"`, then row counts and date range per table.~~
+~~- Export aggregates for: Search Console days and queries, GA4 pages, Meta, Pinterest and OpenAI ads insights, Clarity, keywords and recommendations tables. Date range and source on every file.~~
+~~- `wp insightweb --help` (if it exists): list the commands and settings keys by name only, never values.~~
+~~- Report which sources are empty or failing (Bing 400, GA4 0 rows, OpenRush 401).~~
+
+Verified 19 Dec: exact row counts and the 14 `wp insightweb` commands re-checked on both sites; date ranges, setting names and source status are the InsightWeb session's read (18 Dec), recorded in `data/task-results-2026-12-19.md`. Open: why Clarity returns 403, why three sources never ran, GA4 row count.
 
 ## T4. Cloudflare analytics (API token, read scopes)
 For zones wugweb.com and test.wugweb.com, last 30 days, to `docs/martech/data/cloudflare-30d.md`:

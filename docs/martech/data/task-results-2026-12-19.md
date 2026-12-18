@@ -20,28 +20,36 @@ Both sites are the same on every line below except the must-use plugin `wugweb-t
 - Spam and real are not separated by a status column (all rows read).
 - Entry IP: not read here.
 
-## T3. InsightWeb tables (row counts only, approximate)
+## T3. InsightWeb (both sites run 1.7.0, data schema 10)
 
-The rest of T3 (date ranges, plugin commands, failing sources) was sent to the InsightWeb session on 19 Dec; its answer is recorded here when it arrives.
+Row counts re-read exactly on 19 Dec (the first read used estimates and was off for obs, rec_issues, rec_observations and visits). Date ranges, settings and source status come from the InsightWeb session's read-only report (18 Dec about 21:00 UTC); only the counts and the command list were re-checked here.
 
-| Table | test | wugweb.com |
-|---|---|---|
-| keywords | 835 | 876 |
-| kw_map | 0 | 0 |
-| kw_pages | 262 | 255 |
-| links | 452 | 452 |
-| obs | 5249 | 7844 |
-| psi_backup | 0 | 0 |
-| rec_attempts | 15 | 15 |
-| rec_history | 209 | 209 |
-| rec_issues | 242 | 220 |
-| rec_links | 0 | 0 |
-| rec_observations | 1589 | 1457 |
-| rising | 192 | 192 |
-| scores | 835 | 876 |
-| visits | 2790 | 3087 |
+| Table | test rows | wugweb.com rows | Dates (first to last) |
+|---|---|---|---|
+| keywords | 835 | 876 | created 27 Nov to 18 Dec |
+| kw_pages | 262 | 255 | updated 7 to 18 Dec |
+| links | 452 | 452 | 1 Feb 2024 to 29 Nov 2026 (an import, nothing newer) |
+| obs | 5,221 | 7,677 | fetched 29 Nov to 18 Dec; some rows carry the placeholder day 2000-01-01 |
+| rec_attempts | 15 | 15 | 7 to 18 Dec |
+| rec_history | 209 | 209 | 3 to 18 Dec |
+| rec_issues | 299 | 299 | created 3 to 18 Dec; none has a follow-up check date yet |
+| rec_observations | 2,400 | 2,400 | 7 to 18 Dec |
+| rising | 192 | 192 | 29 Nov to 18 Dec |
+| scores | 835 | 876 | all re-scored 18 Dec; input window 20 Nov to 17 Dec |
+| visits | 2,794 | 3,087 | 29 Nov to 18 Dec |
+| kw_map, psi_backup, rec_links | 0 | 0 | empty on both |
 
-Empty on both: `kw_map`, `psi_backup`, `rec_links`. Not done: date range per table, the `wp insightweb` command list, and which sources fail.
+`wp insightweb` commands (14, re-checked): crawl, delete-data, dry-run, fetch, keyphrase-guard, keys, links, psi-repair, rec-run, rising, rollup, run, snapshot, status.
+
+Settings (option names only, all start `insightweb_`; values not read): 404_last_write, 404_log, 404_log_on, backfill, brand_logos, brandfetch_on (test only), brandfetch_removed, cache_request_10, caps, checklist, checks, clarity_calls, clarity_retried, clarity_slot, clarity_window (test only), conn_adsense, conn_ga4, conn_gsc, conn_psi, conn_serpapi, conn_trends_rss, content_roles, crawl_inside, crawl_mailed, custom_backup_n, custom_integrations, db, driver_state, drv_country, drv_domain, ga4_rekey_after, ga4_rekey_done, geo_updated, gsc_coverage, held_logs_removed, icon_status, inspect_queue, installed, internal_searches, keys, keys_copied, kw_db, links_imports, live_seed_run, live_token, meta_state, migrated, openai_state, pinterest_state, psi_queue, psi_repair_current, psi_repair_cursor, psi_repair_cutoff, psi_repair_done, psi_repair_totals, readers, rec_attempt_rules, rec_history_fill, rec_log, rec_store, ref_icons, rising_since, runs, si_path_merge, srv_checks, srv_n, trends_state, vis_db, visitor_tracking, worker_compat. wugweb.com only: bing_kw_next, bing_kw_pass, report_brand, report_freq, report_on, report_sent.
+
+Sources today (last successful fetch, UTC, per the plugin's run log):
+- Failing on both: Clarity, never succeeded, answers 403 (the token may not export data).
+- Never run on both: Wikipedia pageviews, Google autocomplete, Live Google check.
+- OK, 18 Dec: Search Console, keyword roles, daily recommendations job, 90-day rollup, Trends trending now and rising related, Discover and News, GA4, URL Inspection. Bing Webmaster and Bing keyword volumes: wugweb.com 18 Dec, test 11 Dec. PageSpeed: wugweb.com 18 Dec, test 13 Dec.
+- OK but stale on both: Trends interest 3 Dec; OpenSEO import 29 Nov; crawler access check 14 Dec; Bing crawl 14 Dec.
+- Against the 11 Dec read: the Bing 400 no longer holds on wugweb.com. GA4 is marked ok on 18 Dec; its row count was not read, so "0 rows" is neither confirmed nor refuted. InsightWeb has no source called OpenRush; the nearest is the OpenSEO import (last 29 Nov, no error).
+- Not known: row counts per source, and why three sources never ran (they may be switched off).
 
 ## T5. GitHub
 
