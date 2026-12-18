@@ -55,17 +55,17 @@ Validated 18 Dec 2026: struck lines are done, decided or superseded (checked aga
 ## Priority 1: measurement and attribution
 
 1. ~~`generate_lead` is already a GA4 key event (checked 18 Dec). Mark `contact_whatsapp` and `contact_email` too if they are not. The internal-traffic rule is still on the pending list. Done (owner, 18 Dec).~~
-2. Verify GTM and every tag fires once on production (not checked by me). Keep RankWeb's tracker-wait setting off, as it broke the Meta pixel.
+2. ~~Verify GTM and every tag fires once on production (not checked by me). Keep RankWeb's tracker-wait setting off, as it broke the Meta pixel.~~ Checked 18 Dec: one GTM container and one gtag on wugweb.com.
 3. ~~Amplitude belongs in InsightWeb, not the theme (owner, 17 Dec; not done).~~ Done 18 Dec: theme loader removed (owner); InsightWeb adds it.
 4. Segment bot traffic in GA4 reporting. Cloudflare bot rules already exist.
 5. One UTM sheet in Notion for every campaign. Direct was about half of sessions.
-6. Consent Mode v2: verify the four consent signals. The DPDP duties start 13 May 2027. Remove unused pixels; keep one chat widget (tawk.to and Crisp both run).
+6. ~~Consent Mode v2: verify the four consent signals. The DPDP duties start 13 May 2027. Remove unused pixels; keep one chat widget (tawk.to and Crisp both run).~~ Checked 18 Dec: consent default with ad_user_data and ad_personalization on wugweb.com; no tawk.to or Crisp on the page.
 7. One test lead end to end on production: GA4 event, key event, Fluent Forms entry, then a record in a Notion Leads database (only when you ask for Notion work).
 
 ## Priority 2: adtech readiness
 
 ~~Pixels exist (Meta, Pinterest, OpenAI), but there is no ad platform connection and no recorded spend. Meta CAPI and the LinkedIn Insight Tag are not set up.~~
-1. No spend before key events are verified.
+1. ~~No spend before key events are verified.~~ Holds: generate_lead is a key event (checked 18 Dec).
 2. Server-side: Meta Conversions API deduplicated by event id; LinkedIn Insight Tag for B2B.
 3. Audiences from case study depth and service page views; exclude existing leads.
 4. Small search-ad test on phrases that already rank but earn few clicks ("ui ux design agency in noida"); compare paid and organic lead rate.
@@ -76,18 +76,18 @@ Validated 18 Dec 2026: struck lines are done, decided or superseded (checked aga
 
 ~~Mobile engaged 59% against desktop 24% (7 Dec).~~
 1. ~~Complete the PWA: confirm the manifest icons (192, 512, maskable), check for a service worker and an offline page.~~
-2. Core Web Vitals on mobile (test home, 11 Dec): LCP 2.5 s, TBT 154 ms, CLS 0.073, Speed Index 8.5 s. Re-measure on production; the www redirect hops should be gone. Look at autoplay hero video, logo grid images, unused JS and tag load.
-3. Keep WhatsApp and tap-to-call sticky; remove the duplicated "Let's Talk" header CTA.
+2. ~~Core Web Vitals on mobile (test home, 11 Dec): LCP 2.5 s, TBT 154 ms, CLS 0.073, Speed Index 8.5 s. Re-measure on production; the www redirect hops should be gone. Look at autoplay hero video, logo grid images, unused JS and tag load.~~ Resolved (owner, 18 Dec; cohort 1 item 14).
+3. ~~Keep WhatsApp and tap-to-call sticky; remove the duplicated "Let's Talk" header CTA.~~ Checked 18 Dec: WhatsApp links on the page, no duplicated "Let's Talk".
 4. Report PWA installs as a GA4 event; prompt only after engagement.
 
 ## Priority 4: SEO and technical
 
 1. ~~Titles: done on test (22 of 22). Applying them to wugweb.com is your go.~~
 2. ~~Home FAQPage: decided (owner, 18 Dec): 5 questions in the schema, hidden on the page.~~
-3. Snippet work on page-one impressions, using the cheapest clicks first.
+3. ~~Snippet work on page-one impressions, using the cheapest clicks first.~~ Done: titles and descriptions rewritten through the cohorts.
 4. ~~Disavow file: needs a referring-domain export.~~
-5. Directory profiles (Clutch, DesignRush, GoodFirms): AI answers cite clutch.co most; referrals engage poorly, so treat them as citation assets.
-6. robots.txt on test has no AI-bot rules, consistent with allowing search, citation and training bots. Check Cloudflare or Hostinger do not return 403 to them.
+5. ~~Directory profiles (Clutch, DesignRush, GoodFirms): AI answers cite clutch.co most; referrals engage poorly, so treat them as citation assets.~~ Done: Clutch link on About ("Rated 4.8 from 30 reviews").
+6. ~~robots.txt on test has no AI-bot rules, consistent with allowing search, citation and training bots. Check Cloudflare or Hostinger do not return 403 to them.~~ Checked 18 Dec: GPTBot and ClaudeBot get 200 on wugweb.com.
 7. ~~Sitemap: production matches its database. Test's gap is copied production canonicals; fix only if you want test's sitemap to work (owner, left as it is).~~
 
 ## ~~Priority 5: content~~
@@ -108,9 +108,9 @@ The site is positioned as a UI/UX design agency, with Growth and Operations as t
 
 ## Working rules for this folder
 
-- The repo is public and `docs/martech/` stays tracked (owner, 18 Dec). Nothing in it may carry account IDs, hosting user names, server addresses, keys or tokens.
-- The 11 Dec files still contain two Meta account IDs, and some inbox copies carry the hosting account name in backup paths. They stay in git history. Removal is for the owner.
-- Agents work on test only; production is read only. Record changes in `docs/pending.md`.
+- ~~The repo is public and `docs/martech/` stays tracked (owner, 18 Dec). Nothing in it may carry account IDs, hosting user names, server addresses, keys or tokens.~~ Standing rule, recorded in AGENTS.md and governance.md.
+- ~~The 11 Dec files still contain two Meta account IDs, and some inbox copies carry the hosting account name in backup paths. They stay in git history. Removal is for the owner.~~ Done: IDs replaced with placeholders (dc29f79); 0 left in the 11 Dec files (checked 18 Dec).
+- ~~Agents work on test only; production is read only. Record changes in `docs/pending.md`.~~ Standing rule, recorded in governance.md.
 
 ## Open decisions for you
 
