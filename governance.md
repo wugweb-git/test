@@ -258,9 +258,11 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 4 case studies (481, 482, 484, 486), post meta | Year (`wugweb_cs_year`) set to the last Timeline year: 2022, 2024, 2021, 2021 (owner) | `cs-year-test-20261218.tsv` |
 | 18 Dec | wugweb.com: posts, post meta, terms, term taxonomy, term relationships, term meta (all rows) | Production content replaced with test's (owner): test addresses switched to wugweb.com (48); production kept its own Impact, Reviews, Subscription as drafts, footer menu (80) and favicon image (4079); users, comments, options, form entries untouched; old tables kept as `wwl_*_old` | `~/wugweb-prod-backups/db-before-push-wugweb-20261218.sql.gz` |
 | 18 Dec | wugweb.com: 1 option (`rankweb_seo_settings`) | RankWeb "Most questions shown" set to 999, as on test (owner) | `~/wugweb-prod-backups/rankweb-seo-settings-wugweb-20261218.json` |
+| 18 Dec | 8 posts (3587, 141, 173, 131, 184, 187, 144, 186), post meta, test and wugweb.com | Rank Math focus keyword now a phrase from each post's own title, so Rank Math's title check passes (owner approved the list) | `focus-kw-posts-test-20261218b.json`, `focus-kw-posts-wugweb-20261218b.json` |
+| 18 Dec | 1 LiteSpeed option (`optm-js_comb`), test and wugweb.com | JS combine on: about 20 script files per page become 1 (owner); checked as a guest on 7 pages, no script errors, menu, form and cookie banner work as before | `litespeed-options-test-20261218.tsv`, `litespeed-options-wugweb-20261218.tsv` |
 | 18 Dec | 14 InsightWeb tables, InsightWeb options | InsightWeb data copied from wugweb.com (owner): all 14 tables replaced with production rows (scores: the 12 shared columns; test's newer keyword-rank columns empty until the next scoring run), production option values written over test's; 3 test-only options kept. Test keeps its newer InsightWeb files | `insightweb-tables-test-20261218.sql.gz`, `insightweb-options-test-20261218.sql.gz` |
 
-54 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+56 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
