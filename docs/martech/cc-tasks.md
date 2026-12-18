@@ -47,7 +47,3 @@ Verified 19 Dec: sign-in, pull requests, the last 20 commits, runs and labelled 
 ~~Archive of the Framer pages and metadata is in `docs/martech/framer/`. Owner decision needed on redirects (see framer-404-redirect-candidates CSV). If approved: WRITE task to add 301s for the confident matches only, on test first.~~
 
 Superseded 19 Dec: governance.md rules no redirects for old or Framer addresses (owner, 17 Dec); the archive in `docs/martech/framer/` is kept as a record. No redirect task is run.
-
-## T7. Tracking verification (browser, signed out)
-Run 19 Dec in a signed-out browser at 1200 and 375 (results in `data/task-results-2026-12-19.md`): Consent Mode defaults to denied, but Clarity loads and sets its cookies before any choice, and Accept all loads Google Analytics, Pinterest, Hotjar and the OpenAI pixel. Left open: dataLayer events on an enquiry and a newsletter sign-up (would create real records), Reject all, DebugView.
-~~At 375 px and 1200 px on test: which of Amplitude, GTM, Clarity, Hotjar, Meta, Pinterest, OpenAI fire before and after consent;~~ Verified 19 Dec on wugweb.com (test has no tracking): before consent GTM and Clarity fire; after Accept all, Google Analytics, Pinterest, Hotjar and the OpenAI pixel also fire; no Amplitude or Meta request was seen in either state. Still open: dataLayer events on one enquiry and one newsletter signup; GA4 DebugView if the owner allows.
