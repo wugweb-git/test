@@ -2,7 +2,7 @@
 
 Validated on test 18 Dec 2026: names fixed (Personalisation & AI, Product Optimisation); slugs stay as they are (governance: slugs are fixed); No-Code & Low-Code Development is no longer a service and the tag "Low-Code" exists. Everything below is struck.
 
-Open: the no-code atomic service is not on test (only the tag "Low-Code" exists).
+Open (checked again 19 Dec on test): the no-code atomic service is still not on test. The tag "Low-Code" (post tag 516) exists with 0 posts, and "No-Code" exists only as a tool category (term 912, 0 posts). The owner decides whether to create the service.
 
 ~~Review artefact only. Nothing in Notion, UAT, WordPress admin, the test site or production has changed. No existing file or taxonomy record was modified.~~
 

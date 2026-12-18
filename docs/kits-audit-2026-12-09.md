@@ -2,6 +2,8 @@
 
 Read-only audit; nothing was changed. Each value in the owner's docs (`docs/kits_design_system/`, imported 9 Dec from wugweb_site) was compared with theme.json, the theme CSS and the live site. Owner decisions honoured: whole-pixel type, header layer 40, timeleft blog post layout, radius maximum 24px, chips 4 to 8px, yellow input focus, industries 2/4/6, portfolio max 2 tags, services as full pills.
 
+**Status, checked 19 Dec 2026 on test (rendered Home, computed styles; nothing changed).** This is a 9 Dec snapshot, so only what was measured today is marked. R1 is done (struck). Still as the audit says: `.btn-ghost` has no border (#14), the hero has no eyebrow (#11; the subcopy is back), the primary buttons read the grey accent `#DFDFDF` (#1), the Home h1 is weight 700 (#19). Not re-measured: the other 20 findings. #27 (skip link): the theme prints one on every page of both sites (`global-sections.php`, restored 11 Dec, commit 2d141f2), while `governance.md` says never re-add it. Owner to rule which wins; nothing changed.
+
 ## Matches (no action)
 - Shell at 375 / 768 / 1200: gutter, column gap, header padding and height (100/108/108), nav bar 68, inset 12, buttons 44 with text 16 and padding 10 12, logo 40, nav max 1280, sticky header at layer 40, spring 400ms.
 - Mobile menu: full screen in dvh, inner scroll, scroll lock restores position, toggle holds its place.
@@ -12,7 +14,7 @@ Read-only audit; nothing was changed. Each value in the owner's docs (`docs/kits
 ## Regressions caused today (fix first)
 | # | What | Cause | Fix |
 |---|---|---|---|
-| R1 | Panels, bento tiles, CTA band, hero panels and service stack show 20px corners instead of 24px | `--r-6` / `--radius-2xl` in site-shell.css read theme.json `radius.xl`; I set xl to 20 this morning | Point `--r-6` at `radius.2xl` (24px) |
+| ~~R1~~ | ~~Panels, bento tiles, CTA band, hero panels and service stack show 20px corners instead of 24px~~ | ~~`--r-6` / `--radius-2xl` in site-shell.css read theme.json `radius.xl`; I set xl to 20 this morning~~ | ~~Point `--r-6` at `radius.2xl` (24px)~~ Verified 19 Dec on test: `--r-6` and `--radius-2xl` both compute to 24px. |
 
 ## Top findings by visible impact
 | # | Where | Doc says | Site does | Source |
