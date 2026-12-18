@@ -11,9 +11,14 @@ $a = $attributes;
 $layout = 'sentence' === ( $a['layout'] ?? '' ) ? 'sentence' : 'sections';
 $titles = array_values( (array) ( $a['sectionTitles'] ?? array() ) ) + array( '', '', '', '' );
 $pillar_text = (array) ( $a['pillarText'] ?? array() );
+$pillar_icons = (array) ( $a['pillarIcons'] ?? array() ); // slug => Lucide icon name, set in this block's settings
+$picon = array(); // pillar name => icon name
+// Decorative Lucide icon from the shared sprite; hidden from screen readers.
+$ico = function ( $n ) { return '' === (string) $n ? '' : '<svg class="cf-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . wugweb_icon_use( $n ) . '</svg>'; };
 $pillars = array(); // value (the Services pillar name) => description
 foreach ( wugweb_contact_pillars() as $slug => $name ) {
 	$t = get_term_by( 'slug', $slug, 'services' );
+	$picon[ $name ] = (string) ( $pillar_icons[ $slug ] ?? '' );
 	$pillars[ $name ] = ! empty( $pillar_text[ $slug ] ) ? $pillar_text[ $slug ] : ( $t ? wp_strip_all_tags( $t->description ) : '' );
 }
 // A failed server check sends the visitor back with their answers (kept 15 minutes) and what to fix.
@@ -38,7 +43,7 @@ $rate = in_array( 'rate', $flags, true );
 // After a send without JavaScript the server returns here with cf=sent or cf=failed: the panel replaces the form, as it does in place.
 $shown = in_array( 'sent', $flags, true ) ? 'success' : ( in_array( 'failed', $flags, true ) ? 'error' : '' );
 $e = function ( $k ) use ( $errs ) { return isset( $errs[ $k ] ) ? ' aria-invalid="true" aria-describedby="err-' . esc_attr( $k ) . '"' : ''; };
-$err = function ( $k ) use ( $errs ) { return isset( $errs[ $k ] ) ? '<p class="field-error" id="err-' . esc_attr( $k ) . '">' . esc_html( $errs[ $k ] ) . '</p>' : ''; };
+$err = function ( $k ) use ( $errs ) { return isset( $errs[ $k ] ) ? '<p class="field-error wb-icon-before wb-i-circle-alert" id="err-' . esc_attr( $k ) . '">' . esc_html( $errs[ $k ] ) . '</p>' : ''; };
 $map = function ( $q ) { return 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode( $q ); };
 $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="item-icon" aria-hidden="true">' . wugweb_icon_use('map-pin') . '</svg>';
 // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core
@@ -66,7 +71,7 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 
 <fieldset class="form-section"><legend class="section-title"><?php echo esc_html( $titles[0] ); ?></legend>
 <div class="pillar-grid">
-<?php foreach ( $pillars as $n => $d ) : ?><label class="pillar-selector"><input type="checkbox" name="interests[]" value="<?php echo esc_attr( $n ); ?>"<?php checked( in_array( $n, $v['interests'], true ) ); ?>><span class="selector-content"><span class="pillar-name"><?php echo esc_html( $n ); ?></span><span class="pillar-desc"><?php echo esc_html( $d ); ?></span></span></label>
+<?php foreach ( $pillars as $n => $d ) : ?><label class="pillar-selector"><input type="checkbox" name="interests[]" value="<?php echo esc_attr( $n ); ?>"<?php checked( in_array( $n, $v['interests'], true ) ); ?>><span class="selector-content"><span class="pillar-name"><?php echo $ico( $picon[ $n ] ?? '' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed SVG markup, icon name escaped in wugweb_icon_use() ?><?php echo esc_html( $n ); ?></span><span class="pillar-desc"><?php echo esc_html( $d ); ?></span></span></label>
 <?php endforeach; ?>
 </div></fieldset>
 
@@ -105,6 +110,6 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 <?php foreach ( (array) $a['offices'] as $o ) : $addr = (string) ( $o['address'] ?? '' ); if ( '' === $addr ) { continue; } ?><div class="info-item"><span class="item-label"><?php echo esc_html( $o['label'] ?? '' ); ?></span><a href="<?php echo esc_url( $map( $addr ) ); ?>" target="_blank" rel="noopener noreferrer" class="item-value item-value-linked"><?php echo $pin; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><?php echo esc_html( $addr ); ?></a></div>
 <?php endforeach; ?></div></div></div><?php endif; ?>
 <?php if ( ! empty( $a['steps'] ) ) : ?><div class="info-card glass-panel"><h2 class="card-title"><?php echo esc_html( $a['stepsHeading'] ?? '' ); ?></h2><ol class="collab-steps">
-<?php foreach ( array_values( (array) $a['steps'] ) as $i => $st ) : ?><li><span class="step-num"><?php echo esc_html( sprintf( '%02d', $i + 1 ) ); ?></span><div><strong><?php echo esc_html( $st['title'] ?? '' ); ?></strong><p><?php echo esc_html( $st['text'] ?? '' ); ?></p></div></li>
+<?php foreach ( array_values( (array) $a['steps'] ) as $i => $st ) : ?><li><span class="step-num"><?php echo esc_html( sprintf( '%02d', $i + 1 ) ); ?></span><div><strong class="collab-step-title"><?php echo $ico( $st['icon'] ?? '' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><?php echo esc_html( $st['title'] ?? '' ); ?></strong><p><?php echo esc_html( $st['text'] ?? '' ); ?></p></div></li>
 <?php endforeach; ?></ol></div><?php endif; ?>
 </aside><?php endif; ?></div></div>

@@ -31,6 +31,7 @@
 .hero-quick-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--gap-3);margin-top:var(--gap-6)}
 .quick-chip{display:inline-flex;align-items:center;gap:var(--gap-2);padding:var(--gap-2) var(--gap-4);border-radius:var(--radius-sm);background:var(--surface-2);border:0;color:var(--fg);text-decoration:none;font-family:var(--font-body);font-size:var(--fluid-label);transition:var(--transition-fast)}
 .quick-chip:hover{color:var(--accent-warm);box-shadow:var(--shadow-sm)}
+@media (hover:none){.quick-chip{min-height:44px}} /* touch target on touch screens (owner, 18 Dec 2026) */
 .quick-sla{display:inline-flex;align-items:center;gap:var(--gap-1);font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted)}
 .not-found{ /* 404 / thank you */ position:relative;isolation:isolate;overflow:hidden;padding-block:var(--section-y);text-align:center;display:flex;flex-direction:column;align-items:center}
 .not-found h1{font-size:var(--t-h1);margin-block:var(--gap-3)}

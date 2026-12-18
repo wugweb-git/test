@@ -65,6 +65,17 @@
         "operations": "Managed Support & Maintenance"
       }
     },
+    "pillarIcons": {
+      "type": "object",
+      "default": {
+        "strategy": "briefcase",
+        "brand": "users",
+        "experience": "cpu",
+        "engineering": "zap",
+        "growth": "chart-bar",
+        "operations": "clock"
+      }
+    },
     "optinText": {
       "type": "string",
       "default": "Subscribe to Wugweb insights & editorial updates. Read our"
@@ -113,15 +124,18 @@
       "default": [
         {
           "title": "Discovery & alignment",
-          "text": "We reply within one business day and schedule a 30-minute strategy call."
+          "text": "We reply within one business day and schedule a 30-minute strategy call.",
+          "icon": "message-circle"
         },
         {
           "title": "Tailored proposal",
-          "text": "Transparent scope, deliverables, timeline and value-based pricing."
+          "text": "Transparent scope, deliverables, timeline and value-based pricing.",
+          "icon": "wallet"
         },
         {
           "title": "Agile execution",
-          "text": "Dedicated squad, bi-weekly sprints, and direct Slack communication."
+          "text": "Dedicated squad, bi-weekly sprints, and direct Slack communication.",
+          "icon": "zap"
         }
       ]
     },

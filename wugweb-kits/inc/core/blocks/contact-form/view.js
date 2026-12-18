@@ -24,7 +24,7 @@
     var id = 'err-' + el.name, old = document.getElementById(id);
     if (old) old.remove();
     if (!msg) { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); return; }
-    var p = document.createElement('p'); p.className = 'field-error'; p.id = id; p.textContent = msg;
+    var p = document.createElement('p'); p.className = 'field-error wb-icon-before wb-i-circle-alert'; p.id = id; p.textContent = msg;
     el.parentNode.appendChild(p); el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', id);
   }
   function check(r) { var el = document.getElementById(r[0]); if (!el) return null; var ok = r[2](el.value); show(el, ok ? '' : M[r[1]]); return ok ? null : el; }

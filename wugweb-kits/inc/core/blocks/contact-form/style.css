@@ -160,11 +160,13 @@
 .pillar-selector input:checked+.selector-content{background:var(--surface-hover);border-color:var(--accent-warm);box-shadow:var(--shadow-md)}
 .pillar-selector input:focus-visible+.selector-content,.radio-chip input:focus-visible+span{outline:var(--focus-input);outline-offset:2px}
 .pillar-name{font-weight:var(--wp--custom--font-weight--semibold);color:var(--fg)}
+.pillar-name,.collab-steps .collab-step-title{display:flex;align-items:center;gap:var(--gap-2)} /* Lucide icon before the pillar name and the step title (owner, 18 Dec 2026) */
+.cf-icon{flex:none}
 .pillar-desc{font-size:var(--t-sm);color:var(--fg-muted)}
 .inputs-row{display:grid;gap:var(--gap-4)}
 @media (min-width:640px){.inputs-row{grid-template-columns:1fr 1fr}}
 .field-group{display:flex;flex-direction:column;gap:var(--gap-2)}
-.field-group label,.group-label{font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);margin:0}
+.field-group label,.group-label{font-family:var(--font-body);font-size:var(--ts-body-sm-size);color:var(--fg-muted);margin:0}
 .field-group input,.field-group textarea{background:var(--surface-2);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-sm);padding:var(--gap-3) var(--gap-4);color:var(--fg);font-family:var(--font-body);font-size:var(--fluid-body-md);min-height:44px;width:100%}
 .field-group input:focus-visible,.field-group textarea:focus-visible{outline:var(--focus-input);outline-offset:2px;border-color:var(--color-yellow);background:var(--surface-hover)}
 .field-group [aria-invalid=true]{border-color:var(--color-feedback-error)}
