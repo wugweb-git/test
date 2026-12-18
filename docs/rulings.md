@@ -35,7 +35,7 @@ Standing decisions and rules moved out of `pending.md` on 18 Dec 2026 (owner: pe
 - 460, 450 and 475 stay (Behance). 3367 stays a draft with noindex beside 489. 463 and 467 indexed.
 - Post 118 keeps the test date (20 Feb 2021). The Credits Engagement field is filled on the client, not on the case study.
 - Which global section shows where stays per page (7 Dec: stick to the list).
-- One 404 only, the one with the game (6 Dec). Skip link removed (PWA, never ask again). Checked 19 Dec: the theme prints a skip link on every page of both sites (restored 11 Dec, commit 2d141f2); owner to rule, see `docs/pending.md`.
+- One 404 only, the one with the game (6 Dec). Skip link removed (PWA, never ask again). Ruled 19 Dec (owner): no skip link. The theme output was removed again (cb4b868); wugweb.com gets the change in the final sync.
 - Subscription FAQ "client portal" line stays; FAQ page timelines kept; Sanity case study `platform` field skipped (6 Dec).
 - RankWeb "Let trackers wait" stays off unless the fbq fix ships.
 
