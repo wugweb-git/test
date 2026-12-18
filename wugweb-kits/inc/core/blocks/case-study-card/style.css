@@ -80,9 +80,8 @@
     width: 100%;
     aspect-ratio: 16/10;
     object-fit: cover;
-    display: block;
-    transition: transform var(--duration-xslow) var(--easing-editorial);  }
-  .work-grid-section .work-grid a:hover video { transform: var(--hover-image); }
+    display: block;}
+  
 
   .work-placeholder {
     width: 100%;

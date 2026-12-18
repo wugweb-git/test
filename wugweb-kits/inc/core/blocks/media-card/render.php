@@ -15,7 +15,7 @@ $wrap = get_block_wrapper_attributes(array('class' => 'media-card' . ($right ? '
 $open = '<' . $tag . ' ' . $wrap . ($url !== '' ? ' href="' . esc_url($url) . '"' : '') . '>';
 echo $open; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- tag name is a fixed a/div choice; attributes escaped 
 ?>
-<span class="media-card-media"><?php if ($img !== '') : ?><img src="<?php echo esc_url($img); ?>" alt="<?php echo esc_attr($alt); ?>" loading="lazy" decoding="async"><?php else : ?><span class="wugweb-ph" aria-hidden="true"></span><?php endif; ?></span>
+<span class="media-card-media wp-block-image is-style-fill"><?php if ($img !== '') : ?><img src="<?php echo esc_url($img); ?>" alt="<?php echo esc_attr($alt); ?>" loading="lazy" decoding="async"><?php else : ?><span class="wugweb-ph" aria-hidden="true"></span><?php endif; ?></span>
 <span class="media-card-body">
   <?php if ($eyebrow !== '') : ?><span class="media-card-eyebrow"><?php echo esc_html($eyebrow); ?></span><?php endif; ?>
   <?php if ($title !== '') : ?><span class="media-card-title"><?php echo esc_html($title); ?></span><?php endif; ?>

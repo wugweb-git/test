@@ -36,7 +36,7 @@ foreach ($groups as $key => $terms) {
   $o .= '<div class="wp-block-group service-tools-cat"><p class="service-tools-label">' . esc_html($labels[$key]) . '</p><ul class="wp-block-list">';
   foreach ($terms as $t) {
     $icon = function_exists('wugweb_icon_url') ? wugweb_icon_url('term', $t->term_id) : '';
-    $o .= '<li>' . ($icon ? '<img src="' . esc_url($icon) . '" alt="" width="16" height="16" loading="lazy" decoding="async">' : '') . esc_html(html_entity_decode($t->name, ENT_QUOTES)) . '</li>';
+    $o .= '<li>' . ($icon ? '<span class="wp-block-icon"><img src="' . esc_url($icon) . '" alt="" width="16" height="16" loading="lazy" decoding="async"></span>' : '') . esc_html(html_entity_decode($t->name, ENT_QUOTES)) . '</li>';
   }
   $o .= '</ul></div>';
 }

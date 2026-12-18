@@ -70,7 +70,7 @@ main>.wp-block-group.alignwide+.wp-block-group.alignwide,.wugweb-canvas>.wp-bloc
 .wugweb-site-footer .wugweb-footer-inner>.wp-block-navigation{flex:1 1 auto;width:auto;justify-content:flex-end}
 .wugweb-kpi-strip strong{ /* Patterns */ font-weight:var(--wp--custom--font-weight--extrabold);letter-spacing:normal}
 .wugweb-form-shell .ff-btn-submit{border-radius:var(--radius-sm)!important;font-weight:var(--wp--custom--font-weight--semibold)!important}
-.wp-block-image img,.wp-block-post-featured-image img{border-radius:var(--radius-lg)}
+/* Image and featured image radius: Styles > Blocks > Image / Post Featured Image (theme.json). */
 @media(prefers-reduced-motion:reduce){.wp-block-navigation__responsive-container.is-menu-open{animation:none}.wp-block-post-template .wp-block-group.has-ash-background-color{transition:none}.wp-block-post-template .wp-block-group.has-ash-background-color:hover{transform:none}.wugweb-site-footer .wp-block-navigation-item__content,.wugweb-site-footer .wp-block-navigation-item__content::after{transition:none}}
 
 .wp-block-group.alignfull.has-neutral-0-background-color,.wp-block-group.alignfull.has-neutral-10-background-color{ /* Smallest-object rules, driven by layout-shell tokens (--section-y, --grid-gap, --shell-gutter). */  /* Surfaces: uat is dark end to end, so white/black section fills resolve to the page surface. */ background-color:transparent!important;color:var(--wp--preset--color--neutral-1)!important}

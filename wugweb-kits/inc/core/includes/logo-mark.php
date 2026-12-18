@@ -89,7 +89,7 @@ function wugweb_logo_tile_html( array $l, $tag = 'li', $href = '' ) {
 	$img = '<img src="' . esc_url( $l['url'] ) . '" alt="' . esc_attr( $alt ) . '" loading="lazy" decoding="async" />';
 	$b   = wugweb_logo_box( $l['url'] );
 	if ( ! $b ) {
-		return '<' . $tag . $attr . '><span class="logo-mark logo-mark--plain">' . $img . '</span></' . $tag . '>';
+		return '<' . $tag . $attr . '><span class="logo-mark logo-mark--plain wp-block-image is-style-logo">' . $img . '</span></' . $tag . '>';
 	}
 	list( $w, $h, $x0, $y0, $x1, $y1 ) = $b;
 	$cw = max( 1, $x1 - $x0 ); $ch = max( 1, $y1 - $y0 ); $ar = $cw / $ch;
@@ -102,5 +102,5 @@ function wugweb_logo_tile_html( array $l, $tag = 'li', $href = '' ) {
 	$mark  = 'width:' . $f( $mw * 100 ) . '%;aspect-ratio:' . $f( $ar );
 	$crop  = 'width:' . $f( $w / $cw * 100 ) . '%;height:' . $f( $h / $ch * 100 ) . '%;left:' . $f( -$x0 / $cw * 100 ) . '%;top:' . $f( -$y0 / $ch * 100 ) . '%';
 	$img   = str_replace( '<img ', '<img style="' . esc_attr( $crop ) . '" ', $img );
-	return '<' . $tag . $attr . '><span class="logo-mark" style="' . esc_attr( $mark ) . '">' . $img . '</span></' . $tag . '>';
+	return '<' . $tag . $attr . '><span class="logo-mark wp-block-image is-style-logo" style="' . esc_attr( $mark ) . '">' . $img . '</span></' . $tag . '>';
 }

@@ -746,6 +746,14 @@
         "wide": "0.04em",
         "wider": "0.06em",
         "label": "0.08em"
+      },
+      "media": {
+        "restFilter": "brightness(0.94) contrast(1.06)",
+        "hoverFilter": "brightness(1) contrast(1)",
+        "logoFilter": "grayscale(1) brightness(0) invert(1)",
+        "logoOpacity": "var(--wp--custom--opacity--70)",
+        "monoFilter": "grayscale(1)",
+        "iconOpacity": "0.9"
       }
     },
     "shadow": {
@@ -1624,7 +1632,8 @@
           "clover": {
             "css": "&{--shape-reveal:0.6s}"
           }
-        }
+        },
+        "css": "& :is(img,video){filter:var(--wp--custom--media--rest-filter);transition:transform var(--wp--custom--card--media-duration) var(--wp--custom--easing--editorial),filter var(--wp--custom--card--duration) var(--wp--custom--motion--out),opacity var(--wp--custom--card--duration) var(--wp--custom--motion--out)}\n&:is(:hover,:where(a,.post-card,.featured-card,.related-card,.more-card,.bento-tile,.team-card,.wugweb-card,.media-card,.logo-tile,.svc-gallery,[class*=\"is-style-card-\"]):is(:hover,:focus-within) *) :is(img,video){transform:scale(var(--wp--custom--card--zoom));filter:var(--wp--custom--media--hover-filter)}\n&:is(.is-style-fill,.is-style-logo,.is-style-mono) :is(img,video){border-radius:0}\n&:is(.is-style-logo,:where(.is-style-card-logo *)) :is(img,video){filter:var(--wp--custom--media--logo-filter);opacity:var(--wp--custom--media--logo-opacity)}\n&:is(.is-style-logo,:where(.is-style-card-logo *)):is(:hover,:where(a,.post-card,.featured-card,.related-card,.more-card,.bento-tile,.team-card,.wugweb-card,.media-card,.logo-tile,.svc-gallery,[class*=\"is-style-card-\"]):is(:hover,:focus-within) *) :is(img,video){filter:none;opacity:1;transform:none}\n&:is(.is-style-mono,.card-team-photo) :is(img,video){filter:var(--wp--custom--media--mono-filter)}\n&:is(.is-style-mono,.card-team-photo):is(:hover,:where(a,.post-card,.featured-card,.related-card,.more-card,.bento-tile,.team-card,.wugweb-card,.media-card,.logo-tile,.svc-gallery,[class*=\"is-style-card-\"]):is(:hover,:focus-within) *) :is(img,video){filter:none}"
       },
       "core/list": {
         "spacing": {
@@ -2160,7 +2169,7 @@
             "css": "&{--slide-gap:var(--wp--preset--spacing--g-4);--slide-radius:var(--wp--custom--radius--lg);--slide-ratio:4/3}"
           },
           "circles": {
-            "css": "&{--circle-size:7.5rem;--circle-bg:var(--wp--preset--color--neutral-8);--circle-hover:var(--wp--preset--color--neutral-7)}"
+            "css": "&{--circle-size:7.5rem;--circle-bg:var(--wp--preset--color--neutral-8);--circle-hover:var(--wp--preset--color--neutral-7)}\n& .wp-block-image img{filter:grayscale(1) contrast(1.1)}\n& .wp-block-image:hover img{filter:none;transform:none}"
           }
         }
       },
@@ -4285,7 +4294,8 @@
       "core/icon": {
         "color": {
           "text": "var(--wp--preset--color--neutral-1)"
-        }
+        },
+        "css": "& :is(svg,img){opacity:var(--wp--custom--media--icon-opacity);transition:opacity var(--wp--custom--motion--fast) var(--wp--custom--motion--out)}\n&:is(:hover,:where(a,li,[class*=\"card\"]):is(:hover,:focus-within) *) :is(svg,img){opacity:1}"
       },
       "core/navigation-overlay-close": {
         "color": {

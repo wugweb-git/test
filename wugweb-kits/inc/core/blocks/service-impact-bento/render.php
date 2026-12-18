@@ -169,7 +169,7 @@ if ($variant === 'about') {
   ?>
 <section <?php echo $v_wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped by core ?>>
   <div class="bento-values-intro">
-    <div class="bento-tile media-cover bento-values-pic" data-appear="card"><span class="bento-media is-cover"><img src="<?php echo esc_url(wugweb_r2_url('assets/site/about/about-section.jpg')); ?>" alt="" loading="lazy" decoding="async" /></span></div>
+    <div class="bento-tile media-cover bento-values-pic" data-appear="card"><span class="wp-block-image is-style-fill bento-media is-cover"><img src="<?php echo esc_url(wugweb_r2_url('assets/site/about/about-section.jpg')); ?>" alt="" loading="lazy" decoding="async" /></span></div>
     <div class="bento-tile bento-values-text" data-appear="card">
       <h2 id="values-title" data-reveal><?php echo esc_html('Bringing intuitive and beautiful innovations to life.'); ?></h2>
       <p class="bento-lede"><?php echo esc_html('Creating projects at the nexus of design and technology, bringing the future into the present. We develop comprehensive strategies, looking from a hybrid and more coherent perspective. Then we give it a life of its own by equipping it with cutting-edge systems that allow it to adapt to and live in the wild, ever-evolving environment.'); ?></p>
@@ -179,7 +179,7 @@ if ($variant === 'about') {
     <?php foreach ($v_items as $vi => $it) : $v_media = !empty($it['video']); ?>
     <li class="bento-tile<?php echo $v_media ? ' media-cover' : ''; ?>" data-appear="card">
       <span class="bento-top"><span class="bento-tag"><?php echo $v_feather; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed markup ?><?php echo esc_html($it['tag']); ?></span><span class="bento-top-n" aria-hidden="true"><?php echo esc_html(sprintf('%02d', $vi + 1)); ?></span></span>
-      <?php if ($v_media) : ?><span class="bento-media is-cover"><video data-bento-video src="<?php echo esc_url($it['video']); ?>" preload="metadata" muted loop playsinline tabindex="-1" aria-hidden="true"></video></span><?php endif; ?>
+      <?php if ($v_media) : ?><span class="wp-block-image is-style-fill bento-media is-cover"><video data-bento-video src="<?php echo esc_url($it['video']); ?>" preload="metadata" muted loop playsinline tabindex="-1" aria-hidden="true"></video></span><?php endif; ?>
       <div class="bento-body"><h3><?php echo esc_html($it['t']); ?></h3><?php if ($it['p'] !== '') : ?><p><?php echo esc_html($it['p']); ?></p><?php endif; ?></div>
     </li>
     <?php endforeach; ?>
@@ -322,10 +322,10 @@ $wrap = get_block_wrapper_attributes($wrap_args);
           </span>
         <?php endif; ?>
         <?php if (!$media && $kind === 'media') : ?>
-          <span class="bento-media is-cover"><span class="wugweb-ph" aria-hidden="true"></span></span>
+          <span class="wp-block-image is-style-fill bento-media is-cover"><span class="wugweb-ph" aria-hidden="true"></span></span>
         <?php endif; ?>
         <?php if ($media) : ?>
-          <span class="bento-media is-<?php echo esc_attr($fit); ?>">
+          <span class="wp-block-image is-style-fill bento-media is-<?php echo esc_attr($fit); ?>">
             <?php if ($ph) : ?>
               <span class="wugweb-ph" aria-hidden="true"></span>
             <?php elseif (!empty($t['video'])) : ?>

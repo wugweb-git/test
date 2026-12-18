@@ -101,9 +101,9 @@
   .related-card { text-decoration: none; display: flex; flex-direction: column; height: 100%; border-radius:var(--radius-lg); overflow: hidden; background: var(--color-surface-elevated); box-shadow: var(--shadow-sm); transition: box-shadow var(--duration-normal) ease, transform var(--duration-normal) ease; }
   .related-card:hover { transform: var(--hover-card-transform); box-shadow: var(--shadow-lg); }
   .related-visual { width: 100%; aspect-ratio: 16 / 10; overflow: hidden; position: relative; background: color-mix(in srgb, var(--neutral-10) 20%, transparent); }
-  .related-visual img, .related-visual video { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform var(--duration-reveal) var(--easing-editorial); }
+  .related-visual img, .related-visual video { width: 100%; height: 100%; object-fit: cover; display: block;}
   .related-visual-empty { position: absolute; inset: 0; background: radial-gradient(120% 80% at 100% 0%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 55%), linear-gradient(160deg, var(--color-surface-elevated) 0%, var(--color-surface-page) 100%); }
-  .related-card:hover .related-visual img, .related-card:hover .related-visual video { transform: var(--hover-image); }
+  
   .related-content { padding:var(--gap-5) var(--gap-6) var(--gap-6); display: flex; flex-direction: column; gap:var(--gap-2); }
   .related-kicker { font-family: var(--font-body); font-size:var(--t-micro); text-transform: uppercase; letter-spacing:var(--tracking-label); color: var(--accent, var(--fg-muted)); }
   .related-card h3 { font-size:var(--t-h5); font-weight:var(--font-weight-semibold); color: var(--fg); margin:0; line-height:var(--lh-h5); }

@@ -75,6 +75,8 @@ require_once __DIR__ . '/inc/motion-enqueue.php';
 add_action('wp_enqueue_scripts', function () { wp_enqueue_style('wugweb-site-shell', get_theme_file_uri('assets/css/site-shell.css'), array('wugweb-layout-shell'), wp_get_theme()->get('Version')); wp_enqueue_script('wugweb-site-header', get_theme_file_uri('assets/js/site-header.js'), array(), wp_get_theme()->get('Version'), true); wp_enqueue_style('wugweb-blocks', get_theme_file_uri('assets/css/wugweb-blocks.css'), array('wugweb-site-shell'), wp_get_theme()->get('Version')); });
 add_action('enqueue_block_editor_assets', function () { wp_enqueue_style('wugweb-site-shell-editor', get_theme_file_uri('assets/css/site-shell.css'), array(), wp_get_theme()->get('Version')); wp_enqueue_style('wugweb-blocks-editor', get_theme_file_uri('assets/css/wugweb-blocks.css'), array(), wp_get_theme()->get('Version')); });
 add_action('wp_enqueue_scripts', function () { wp_enqueue_style('wugweb-card-states'); }, 30);
+// Theme cards print images and icons outside core blocks; load the Image, Gallery and Icon block styles on every page so their Styles settings (Styles > Blocks > Image, Gallery, Icon) reach them.
+add_action('wp_enqueue_scripts', function () { foreach (array('image', 'gallery', 'icon') as $b) { wp_enqueue_style('wp-block-' . $b); } }, 5);
 add_action('enqueue_block_editor_assets', function () { wp_enqueue_script('wugweb-two-tone', get_theme_file_uri('assets/js/wugweb-two-tone.js'), array('wp-rich-text', 'wp-block-editor', 'wp-element', 'wp-i18n'), wp_get_theme()->get('Version'), true); });
 add_action('wp_enqueue_scripts', function () { wp_enqueue_style('wugweb-layout-shell', get_theme_file_uri('assets/css/layout-shell.css'), array(), wp_get_theme()->get('Version')); });
 
@@ -103,7 +105,7 @@ add_action('init', function () {
         'core/code'      => array('terminal' => 'Terminal'),
         'core/embed'     => array('framed' => 'Framed'),
         'core/gallery'   => array('slider' => 'Slider', 'circles' => 'Logo circles'),
-        'core/image'     => array('circle' => 'Circle mask', 'clover' => 'Clover mask'),
+        'core/image'     => array('circle' => 'Circle mask', 'clover' => 'Clover mask', 'logo' => 'Logo', 'mono' => 'Mono', 'fill' => 'Fill'),
         'core/list'      => array('tilted-stack' => 'Tilted stack'),
         'core/columns'   => array('rising' => 'Rising folders', 'joined' => 'Joined with plus'),
         'core/cover'     => array('tile' => 'Rounded tile'),

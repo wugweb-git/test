@@ -76,7 +76,7 @@ $wrap = get_block_wrapper_attributes(array('class' => 'svc-stack'));
         <?php $svc_items = ($from_attrs && !empty($s['gallery'])) ? array_map($resolve, (array) $s['gallery']) : $by_pillar($s['slug']);
           $svc_ids = array(); foreach ($svc_items as $item) : if (!empty($item['id'])) { $svc_ids[] = $item['id']; }
           $is_video = (bool) preg_match('/\.(mp4|webm)(\?|$)/i', $item['media']); ?>
-        <a href="<?php echo esc_url($item['url']); ?>" aria-label="<?php echo esc_attr($item['label'] . ', case study'); ?>">
+        <a class="wp-block-image is-style-fill" href="<?php echo esc_url($item['url']); ?>" aria-label="<?php echo esc_attr($item['label'] . ', case study'); ?>">
           <?php if ($is_video) : ?><video aria-hidden="true" muted loop playsinline preload="none" data-src="<?php echo esc_url($item['media']); ?>"></video>
           <?php elseif ($item['media']) : ?><img src="<?php echo esc_url($item['media']); ?>" alt="" loading="lazy" decoding="async">
           <?php else : ?><span class="wugweb-ph" aria-hidden="true"></span><?php endif; ?>

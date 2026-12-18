@@ -972,9 +972,9 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 .service-tools-cat .service-tools-label{margin-bottom:var(--gap-4);font-size:var(--t-micro);color:var(--fg-muted);text-transform:uppercase;letter-spacing:var(--tracking-label)}
 .service-tools-cat ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:var(--gap-2)}
 .service-tools-cat li{margin:0;display:inline-flex;align-items:center;gap:var(--gap-2);font-size:var(--fluid-label);padding:var(--gap-1) var(--gap-3);border:0;border-radius:var(--radius-sm);color:var(--fg-muted);background:color-mix(in srgb,var(--neutral-8) 40%,transparent);transition:border-color var(--duration-fast) var(--easing-out),color var(--duration-fast) var(--easing-out),background-color var(--duration-fast) var(--easing-out)}
-.service-tools-cat li img{width:16px;height:16px;flex-shrink:0;opacity:var(--opacity-90)}
+.service-tools-cat li img{width:16px;height:16px;flex-shrink:0;}
 .service-tools-cat li:hover{background:color-mix(in srgb,var(--neutral-8) 75%,transparent);color:var(--fg);box-shadow:var(--shadow-sm)}
-.service-tools-cat li:hover img{opacity:1}
+
 :is(.wp-site-blocks,.editor-styles-wrapper) .is-style-service-cta{ /* CTA band */  /* Same 1200px column and side gutter as the other sections. */ padding-inline:max(var(--shell-gutter),calc((100% - 1200px) / 2))}
 .is-style-service-cta > .wp-block-group{display:flex;flex-direction:column;padding:var(--gap-6);border-radius:var(--radius-lg);background:var(--wp--preset--color--neutral-2);color:var(--wp--preset--color--neutral-9);position:relative;overflow:clip;isolation:isolate}
 .is-style-service-cta > .wp-block-group > *{margin-block:0}

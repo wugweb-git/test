@@ -1,9 +1,9 @@
 :root{ /* Card states, one set for every clickable card: lift, media zoom, press, focus ring. Values live in theme.json custom.card. */ --card-lift:var(--wp--custom--card--lift,-3px);--card-zoom:var(--wp--custom--card--zoom,1.05);--card-press:var(--wp--custom--card--press,.98);--card-dur:var(--wp--custom--card--duration,.35s);--card-media-dur:var(--wp--custom--card--media-duration,.6s);--card-ease:var(--easing-editorial)}
 :is(.post-card,.featured-card,.work-grid > li > a,.related-card,.case-related-link,a.media-card,.stat-card-wrap){transition:transform var(--card-dur) var(--card-ease)}
-:is(.pc-thumb,.featured-visual img,.work-grid img,.work-grid video,.related-visual img,.related-visual video,.media-card-media img){transition:transform var(--card-media-dur) var(--card-ease)}
+
 @media (hover:hover) and (prefers-reduced-motion:no-preference){
   :is(.post-card:not(.post-card--row),.featured-card,.work-grid > li > a,.related-card,.case-related-link,a.media-card,.stat-card-wrap:not(.is-style-dark)):hover{transform:translateY(var(--card-lift))}
-  :is(.post-card,.featured-card,.work-grid > li > a,.related-card,a.media-card):hover :is(.pc-thumb,.featured-visual img,.work-grid img,.work-grid video,.related-visual img,.related-visual video,.media-card-media img){transform:scale(var(--card-zoom))}
+  
 }
 @media (hover:none) and (prefers-reduced-motion:no-preference){
   :is(.post-card,.featured-card,.work-grid > li > a,.related-card,.case-related-link,a.media-card):active{transform:scale(var(--card-press))}
@@ -26,19 +26,19 @@
 .is-style-card-logo{ /* Logo */ aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden}
 .is-style-card-logo .wp-block-image{display:grid;place-items:center;width:100%;height:100%}
 .is-style-card-logo .wp-block-image a{display:grid;place-items:center;width:100%;height:100%}
-.is-style-card-logo img{max-width:72%;max-height:54%;width:auto;height:auto;object-fit:contain;filter:grayscale(1) brightness(1.9);opacity:var(--opacity-90);transition:filter var(--duration-normal) var(--easing-smooth),opacity var(--duration-normal) var(--easing-smooth)}
-.is-style-card-logo:hover img{filter:none;opacity:1}
+.is-style-card-logo img{max-width:72%;max-height:54%;width:auto;height:auto;object-fit:contain;}
+
 
 .is-style-card-team{ /* Team member */ overflow:hidden;padding:0}
 .is-style-card-team .card-team-photo{aspect-ratio:3/4;overflow:hidden}
-.is-style-card-team .card-team-photo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1);transform:scale(1.01);transition:transform var(--duration-xslow) var(--easing-smooth),filter var(--duration-normal) var(--easing-smooth)}
+.is-style-card-team .card-team-photo img{width:100%;height:100%;object-fit:cover;display:block;}
 .is-style-card-team::after{content:"";position:absolute;inset:auto 0 0 0;height:62%;background:linear-gradient(to top,color-mix(in srgb,var(--neutral-10) 88%,transparent),transparent);pointer-events:none}
 .is-style-card-team .card-team-meta{position:absolute;inset:auto 0 0 0;z-index:var(--layer-base);padding:var(--gap-4)}
 .is-style-card-team .card-team-name{color:var(--neutral-1);font-size:var(--fluid-body-md);font-weight:var(--font-weight-semibold);line-height:var(--core-line-height-tight)}
 .is-style-card-team .card-team-role{margin-top:var(--gap-1);color:color-mix(in srgb,var(--neutral-0) 78%,transparent);font-size:var(--fluid-label);font-weight:var(--font-weight-semibold)}
 .is-style-card-team .card-team-suffix{font-size:var(--t-micro);color:color-mix(in srgb,var(--neutral-0) 52%,transparent)}
 .is-style-card-team:hover{box-shadow:var(--shadow-xl)}
-.is-style-card-team:hover .card-team-photo img{transform:var(--hover-image);filter:none}
+
 @media (hover:none){.is-style-card-team .card-team-photo img{filter:none}}
 
 .is-style-card-stat{ /* Stat */ height:100%}
@@ -59,8 +59,8 @@
 .is-style-card-testimonial .card-quote-role{font-size:var(--fluid-caption);color:var(--fg-muted)}
 
 .is-style-card-media .card-media-image{ /* Media */ flex:0 0 auto;width:clamp(88px,12svw,136px);aspect-ratio:1;border-radius:var(--radius-md);overflow:hidden}
-.is-style-card-media .card-media-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform var(--duration-xslow) var(--easing-smooth)}
-.is-style-card-media:hover .card-media-image img{transform:var(--hover-image)}
+.is-style-card-media .card-media-image img{width:100%;height:100%;object-fit:cover;display:block;}
+
 .is-style-card-media .card-media-eyebrow{font-size:var(--t-sm);opacity:var(--opacity-70)}
 .is-style-card-media h3{font-size:var(--fluid-body-lg);font-weight:var(--font-weight-medium);line-height:var(--wp--custom--line-height--snug)}
 .is-style-card-media .card-media-text{font-size:var(--fluid-body-md);line-height:var(--wp--custom--line-height--normal);opacity:var(--opacity-80)}
@@ -71,7 +71,7 @@
 
 .is-style-card-case-study{ /* Case study (Query Loop) */ height:100%;display:flex;flex-direction:column;gap:var(--gap-4)}
 .is-style-card-case-study .wp-block-image{overflow:hidden;border-radius:var(--radius-md)}
-.is-style-card-case-study .wp-block-image img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;transition:transform var(--duration-xslow) var(--easing-smooth)}
+.is-style-card-case-study .wp-block-image img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;}
 .is-style-card-case-study:hover .wp-block-image img{transform:var(--hover-image)}
 .is-style-card-case-study .wp-block-post-title{font-size:var(--t-h5);font-weight:var(--font-weight-semibold);line-height:var(--lh-h5)}
 .is-style-card-case-study .card-case-industry{font-size:var(--t-sm);color:var(--fg-muted)}
@@ -101,3 +101,6 @@
 .impact-slot--stat .impact-stat-label{max-width:var(--measure-min);margin:0;opacity:var(--opacity-90)}
 :is(.is-style-card-impact,.is-style-card-impact-expanded) p strong{font-weight:var(--font-weight-semibold,600);color:var(--color-text-primary,inherit)}
 @media (prefers-reduced-motion:reduce){:is(.is-style-card-impact,.is-style-card-impact-expanded),:is(.is-style-card-impact,.is-style-card-impact-expanded) .impact-slot .wp-block-cover__image-background{transition:none;transform:none!important}}
+/* Image hover lives in Styles > Blocks > Image (Additional CSS), which cannot hold media queries: on touch screens and under reduced motion the same tokens switch the zoom and the timing off. */
+@media (hover:none){html:root{--wp--custom--card--zoom:1}}
+@media (prefers-reduced-motion:reduce){html:root{--wp--custom--card--zoom:1;--wp--custom--card--duration:0s;--wp--custom--card--media-duration:0s}}
