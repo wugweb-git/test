@@ -14,7 +14,7 @@ h2 and h3 in the article still use `--fluid-h2` and `--fluid-h3` (the site scale
 Saved Global Styles (`wp_global_styles` post "Custom Styles") has the same root typography as `theme.json` and no `settings` override, so the editor and the front end agree.
 
 ## Fonts
-Inter Tight is self-hosted: `assets/fonts/inter-tight-normal-latin.woff2`, `-latin-ext.woff2`, `inter-tight-italic-latin.woff2` (variable, weights 100 to 900, `font-display: swap`). `functions.php` prints the `@font-face` rules and preloads the main face. No request goes to Google Fonts. Not done: a size-matched fallback face (needs font metrics).
+Inter Tight is self-hosted: `assets/fonts/inter-tight-normal-latin.woff2`, `-latin-ext.woff2`, `inter-tight-italic-latin.woff2` (variable, weights 100 to 900, `font-display: swap`). `functions.php` prints the `@font-face` rules and preloads the main face. No request goes to Google Fonts. Not done: a size-matched fallback face. Metrics measured 18 Dec (Inter Tight at weight 400 against Arial): size-adjust 96.96%, ascent-override 99.91%, descent-override 24.88%, line-gap-override 0%. Blocked: the fallback has to sit in the font stack, which is theme.json (`Inter Tight, system-ui, sans-serif`), and theme.json changes only on the owner's named change (governance).
 
 ## Post features (render.php)
 - Category chip in the breadcrumb; extra categories under the lede; tag chips at the foot (`get_the_tags()`); read time in the date card (200 words per minute).
@@ -29,4 +29,4 @@ Inter Tight is self-hosted: `assets/fonts/inter-tight-normal-latin.woff2`, `-lat
 - Patterns: Article: Inline CTA card, Callout, Comparison table.
 
 ## Content note
-Sub-point labels such as "The NoSQL Edge:" should be Heading level 3 blocks, not bold paragraphs (one h1 = the title; h2 sections; h3 sub-points). Do this in the post editor.
+~~Sub-point labels such as "The NoSQL Edge:" should be Heading level 3 blocks, not bold paragraphs (one h1 = the title; h2 sections; h3 sub-points). Do this in the post editor.~~ Done on test 18 Dec: the 23 bold-only label paragraphs in posts 203, 198, 174 and 3375 are now heading blocks, one level under the heading above them (h3, or h4 under an h3), wording unchanged, saved through WordPress (revisions kept; backup `post-label-headings-test-20261218.json`); no level skips. Post 166 left as written (owner's own post, 17 Dec). None left in 135.
