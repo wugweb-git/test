@@ -94,9 +94,9 @@ Validated 18 Dec 2026: struck lines are done, decided or superseded (checked aga
 
 ~~Update before new: home snippets, the user research and UX metrics posts, the design systems post for 2026, and the posts flagged for rewrite. Fix dashes in 43 items, case study image alts and grey case study cards, as listed in the repo's `docs/pending.md`. Do not chase "digital marketing agency" unless you decide Wugweb sells martech under that name.~~
 
-## Priority 6: positioning (your decision)
+## ~~Priority 6: positioning (your decision)~~
 
-The site is positioned as a UI/UX design agency, with Growth and Operations as two of six pillars. If martech and adtech are the core, the site does not say so. Options: a Martech and adtech service hub; keep UI/UX as the entry offer and add martech as the retained service; or proof first, with two or three case studies that show tracking, attribution or ad outcomes.
+~~The site is positioned as a UI/UX design agency, with Growth and Operations as two of six pillars. If martech and adtech are the core, the site does not say so. Options: a Martech and adtech service hub; keep UI/UX as the entry offer and add martech as the retained service; or proof first, with two or three case studies that show tracking, attribution or ad outcomes.~~ Struck on the owner's word, 18 Dec; no positioning change.
 
 ## Integrations to consider
 
@@ -119,7 +119,7 @@ The site is positioned as a UI/UX design agency, with Growth and Operations as t
 3. ~~Remove the 11 Dec martech files, or replace the two Meta IDs in them with a placeholder, after the Notion update. Git history keeps them either way.~~
 4. ~~Record a governance ruling on the title suffix: Rank Math always adds " | Wugweb" to pages with no title of their own; custom titles render exactly as stored.~~
 5. ~~Brand FAQ: price and the four other dropped topics stay off for now (owner, 18 Dec).~~
-6. Positioning: martech and adtech as the headline, or UI/UX stays.
+6. ~~Positioning: martech and adtech as the headline, or UI/UX stays.~~ Struck on the owner's word, 18 Dec; no positioning change.
 7. ~~Credits for OpenSEO or OpenRush, or one paid suite. Needed for ranking, SERP and AI visibility reads.~~
 8. ~~og:type on case studies (renders `website`, left as it is) and the page-field mapping in the theme (CC is reporting first).~~
 9. ~~`docs/session-files-2026-12-18/` holds copies of full page HTML in a public repo: keep or remove.~~
