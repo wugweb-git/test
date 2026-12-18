@@ -236,12 +236,11 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
 /* Newsletter opt-in: the whole label is the tap target, at least 44px tall (owner, 18 Dec 2026). */
 .contact-form-v2 .checkbox-optin{min-block-size:var(--control-size);cursor:pointer}
 /* Optional detail (owner, 18 Dec 2026): name, email and scope first; pillars, company, phone, budget and timeline in one native disclosure, sent whether open or closed. */
-.cf-more{border-radius:var(--radius-sm);background:var(--surface-2)}
-.cf-more-summary{display:flex;align-items:center;justify-content:space-between;gap:var(--gap-3);min-block-size:var(--control-size);padding:var(--gap-3) var(--gap-4);cursor:pointer;list-style:none;font-family:var(--font-body);font-size:var(--t-body);font-weight:var(--font-weight-semibold);color:var(--fg);border-radius:var(--radius-sm)}
+.cf-more{min-width:0}
+.cf-more-summary{display:flex;align-items:center;justify-content:space-between;gap:var(--gap-3);min-block-size:var(--control-size);padding:var(--gap-3) var(--gap-4);cursor:pointer;list-style:none;font-family:var(--font-body);font-size:var(--t-body);font-weight:var(--font-weight-semibold);color:var(--fg);background:var(--surface-2);border-radius:var(--radius-sm)}
 .cf-more-summary::-webkit-details-marker{display:none}
 .cf-more-summary:focus-visible{outline:var(--focus-input);outline-offset:var(--focus-offset)}
 .cf-more-icon{flex:none;color:var(--fg-muted);transition:transform var(--duration-fast) var(--easing-out)}
 .cf-more[open] .cf-more-icon{transform:rotate(180deg)}
-.cf-more-body{display:flex;flex-direction:column;gap:var(--gap-8);padding:var(--gap-4)}
-.cf-more .pillar-selector .selector-content,.cf-more .radio-chip span,.cf-more .field-group input{background:var(--surface-elevated)}
+.cf-more-body{display:flex;flex-direction:column;gap:var(--gap-8);padding-block-start:var(--gap-6)}
 @media (prefers-reduced-motion:reduce){.cf-more-icon{transition:none}}
