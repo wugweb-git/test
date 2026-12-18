@@ -79,7 +79,11 @@ jobs:
         if: steps.chk.outputs.have == 'true'
         run: |
           for p in / /about/ /services/ /blog/; do
-            code=$(curl -s -o /dev/null -w '%{http_code}' "https://test.wugweb.com$p")
+            # Up to 4 tries: the site's bot protection sometimes answers a runner with 403 for a few seconds.
+            for i in 1 2 3 4; do
+              code=$(curl -s -o /dev/null -w '%{http_code}' "https://test.wugweb.com$p")
+              case "$code" in 403|429|5??|000) sleep $((i*10));; *) break;; esac
+            done
             echo "$p $code"
             [ "$code" = "200" ] || exit 1
           done

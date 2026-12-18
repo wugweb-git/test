@@ -11,6 +11,11 @@ on:
 
 env:
   BASE: https://test.wugweb.com
+  # The site's bot protection sometimes answers a GitHub runner with 403 for a few seconds.
+  # code URL: the status after up to 4 tries, waiting longer each time on 403, 429 or 5xx.
+  RETRY: |
+    code() { local c i; for i in 1 2 3 4; do c=$(curl -s -o /dev/null -w '%{http_code}' "$@"); case "$c" in 403|429|5??|000) sleep $((i*10));; *) break;; esac; done; echo "$c"; }
+    page() { local i; for i in 1 2 3 4; do out=$(curl -sfL "$1") && { printf '%s' "$out"; return; }; sleep $((i*10)); done; }
 
 jobs:
   health:
@@ -18,19 +23,21 @@ jobs:
     steps:
       - name: Pages return 200
         run: |
+          eval "$RETRY"
           fail=0
           for p in / /about/ /services/ /services/strategy/ /services/brand/ /services/experience/ /services/engineering/ /services/growth/ /services/operations/ /work/ /blog/ /faq/ /contact-us/ /industries/ /impact/ /reviews/ /subscription/ /sitemap/ /privacy-policy/ /terms-of-use/ /refund-policy/ /cookie-policy/; do
-            code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE$p")
-            echo "$code $p"; [ "$code" = 200 ] || fail=1
+            c=$(code "$BASE$p")
+            echo "$c $p"; [ "$c" = 200 ] || fail=1
           done
-          code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE/zzz-not-a-page/"); echo "$code (404 expected)"; [ "$code" = 404 ] || fail=1
+          c=$(code "$BASE/zzz-not-a-page/"); echo "$c (404 expected)"; [ "$c" = 404 ] || fail=1
           exit $fail
 
       - name: One H1 per page, legal sections intact
         run: |
+          eval "$RETRY"
           fail=0
-          h1() { curl -s "$BASE$1" | grep -o '<h1[ >]' | wc -l; }
-          h2() { curl -s "$BASE$1" | grep -o '<h2[ >]' | wc -l; }
+          h1() { page "$BASE$1" | grep -o '<h1[ >]' | wc -l; }
+          h2() { page "$BASE$1" | grep -o '<h2[ >]' | wc -l; }
           for p in / /about/ /services/ /work/ /blog/ /faq/ /contact-us/ /industries/ /impact/ /reviews/ /subscription/; do
             n=$(h1 $p); echo "h1=$n $p"; [ "$n" = 1 ] || fail=1
           done
@@ -41,11 +48,12 @@ jobs:
 
       - name: Sitemap and robots
         run: |
-          curl -sf "$BASE/robots.txt" | tee /dev/stderr | grep -qi '^Sitemap:' 
-          smap=$(curl -s "$BASE/robots.txt" | grep -i '^Sitemap:' | head -1 | awk '{print $2}' | tr -d '\r')
+          eval "$RETRY"
+          page "$BASE/robots.txt" | tee /dev/stderr | grep -qi '^Sitemap:'
+          smap=$(page "$BASE/robots.txt" | grep -i '^Sitemap:' | head -1 | awk '{print $2}' | tr -d '\r')
           # robots.txt names the production address (www.wugweb.com) ahead of go-live; check the same path on this host.
           path=$(printf '%s' "$smap" | sed -E 's#^https?://[^/]+##')
-          curl -sfL "$BASE$path" | grep -q '<loc>'
+          page "$BASE$path" | grep -q '<loc>'
           echo "sitemap ok: $BASE$path (robots.txt lists $smap)"
 
       - name: Media links resolve (R2 and local)
@@ -62,10 +70,10 @@ jobs:
 
       - name: Internal links on the home page
         run: |
-          fail=0
-          curl -s "$BASE/" | grep -oE 'href="(/[^"#?]*|https://test\.wugweb\.com/[^"#?]*)"' | sed -E 's/^href="//; s/"$//' | sort -u | while read -r l; do
+          eval "$RETRY"
+          page "$BASE/" | grep -oE 'href="(/[^"#?]*|https://test\.wugweb\.com/[^"#?]*)"' | sed -E 's/^href="//; s/"$//' | sort -u | while read -r l; do
             case "$l" in /*) l="$BASE$l";; esac
-            code=$(curl -s -o /dev/null -w '%{http_code}' "$l"); [ "$code" = 200 ] || [ "$code" = 301 ] || echo "BAD $code $l"
+            c=$(code "$l"); [ "$c" = 200 ] || [ "$c" = 301 ] || echo "BAD $c $l"
           done | tee links.txt
           ! grep -q BAD links.txt
 
