@@ -1,6 +1,8 @@
 # Item 2h: buyer post B1, what UI/UX design costs (partial draft)
 
-Status: partial draft. Stops at the two points that depend on the ₹95,000 figure and the subscription exclusions, as the owner asked. Nothing published. Pronoun: "we" (Wugweb), until the owner bylines a person.
+**Closed (checked on test, 18 Dec 2026):** Published as post 3587, with the ₹95,000 price and a section on what the subscription does not cover.
+
+~~Status: partial draft. Stops at the two points that depend on the ₹95,000 figure and the subscription exclusions, as the owner asked. Nothing published. Pronoun: "we" (Wugweb), until the owner bylines a person.~~
 
 Owner answer (7 Dec 2026, chat): the ₹95,000 figure is fine. The post now states ₹95,000 a month. The owner also wrote "1,000$". No source in the brief gives a dollar price, so the draft uses ₹95,000 only. If $1,000 is meant as the price, the owner must say so.
 

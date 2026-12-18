@@ -1,6 +1,8 @@
 # Item 2h: buyer posts B1, B2, B3: keyword notes and link targets
 
-Status: keyword notes for the owner and for wugweb-work (brief field 9 and field 10). Nothing published.
+**Closed (checked on test, 18 Dec 2026):** B1, B2 and B3 are published on test as posts 3587, 3588 and 3589.
+
+~~Status: keyword notes for the owner and for wugweb-work (brief field 9 and field 10). Nothing published.~~
 
 Source for each phrase is given. Every volume is unvalidated unless its source is named. The daily Ubersuggest limit (3 lookups a day) was used for one phrase on 7 Dec.
 

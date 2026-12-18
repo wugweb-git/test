@@ -1,5 +1,7 @@
 # Item 2d: blog audit, one proposed verdict per major post (22)
 
+**Closed:** Superseded 17 Dec, as below. Nothing left in this file.
+
 Status (17 Dec 2026): superseded. The owner ruled "fix it": all 22 posts were rewritten or restructured on test, none retired. 211 (UX meets CX) was merged into 209 and set to draft. Record: `docs/blog-audit-2026-11-29.md` section 3.
 
 ~~Status: proposals. The owner decides each post. Nothing is deleted, unpublished or redirected.~~

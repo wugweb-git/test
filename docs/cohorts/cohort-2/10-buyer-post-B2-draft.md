@@ -1,6 +1,8 @@
 # Item 2h: buyer post B2, how to choose a UX agency (draft)
 
-Status: draft for wugweb-work voice check and owner review. Nothing published. Written in "we" (Wugweb). If the owner bylines a person, the pronoun switches to "I" in the whole post.
+**Closed (checked on test, 18 Dec 2026):** Published as post 3588.
+
+~~Status: draft for wugweb-work voice check and owner review. Nothing published. Written in "we" (Wugweb). If the owner bylines a person, the pronoun switches to "I" in the whole post.~~
 
 Brief: `docs/briefs/buyer-posts-2026-12-07.md`, Brief B2. Keyword note: `docs/cohorts/cohort-2/08-buyer-post-keyword-notes.md`.
 

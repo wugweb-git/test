@@ -1,6 +1,8 @@
 # Item 2g: service page keyword items (growth phrases A or B, owner page per shared phrase)
 
-Status: options for the owner to choose. No copy written. Nothing changed on test.
+**Open:** Nothing here was decided: Growth option A or B and the owner page for each shared phrase are the owner's choice.
+
+~~Status: options for the owner to choose. No copy written. Nothing changed on test.~~
 
 Sources: `docs/pending.md` (7 Dec, Growth and service pages section) for the A and B options; InsightWeb store on test, GSC rows 17 Nov to 6 Dec 2026, for search signal.
 

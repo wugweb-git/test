@@ -1,6 +1,8 @@
 # Item 2b: titles and descriptions for page one posts with no clicks
 
-Status: proposals, awaiting owner choice. Nothing written to test or production.
+**Closed (checked on test, 18 Dec 2026):** Done: 154 title and description as proposed; 201 title and description, shipped with the body refresh (file 13). 135: nothing changed, which is option A. Accessibility: closed with no change; no query sits at position 4.
+
+~~Status: proposals, awaiting owner choice. Nothing written to test or production.~~
 Source: InsightWeb store on test, GSC rows 17 Nov to 6 Dec 2026 (position and impressions as stored; unit of position is the average position in the window). Post titles and rank math meta read on test, 7 Dec 2026.
 
 Character limits: rendered title 60 or fewer, description 140 to 160. The site adds " | Wugweb" only when the title does not already name Wugweb.

@@ -1,6 +1,8 @@
 # Item 2a: home title and description (Noida, Delhi, India)
 
-Status: proposal, awaiting owner choice. Nothing written to test or production.
+**Closed (checked on test, 18 Dec 2026):** Done: the home title is "UI/UX design agency in Noida, Delhi and India | Wugweb" and the description is option 2's text. Left: the 60-day click read in "Measure" below, which is a check, not a change.
+
+~~Status: proposal, awaiting owner choice. Nothing written to test or production.~~
 Read on test, 7 Dec 2026, rank math meta of page ID 17 (Home, `https://test.wugweb.com/`).
 Search signal: InsightWeb store, GSC rows 17 Nov to 6 Dec 2026 (location cluster 190 impressions, 22% of impressions, position 2.2, 1 click). "ui ux design agency": 880 a month (Semrush, 1 Dec 2026), position 3 (OpenSEO, 29 Nov 2026).
 

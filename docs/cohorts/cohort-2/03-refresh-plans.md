@@ -1,6 +1,8 @@
 # Item 2c: refresh plans (UX metrics, user research, design systems)
 
-Status: plans for owner approval. No text written. Bodies read on test, 7 Dec 2026.
+**Mostly done (checked on test, 18 Dec 2026):** Done: A (170) and B (201) sections are in the posts, and 201 links back to the Experience page. C superseded (159 stays a 2023 post). D settled. Open: the two links from the Experience service page to 170 and 201 are not there; the page has no paragraph to hold them, so the owner says where they go.
+
+~~Status: plans for owner approval. No text written. Bodies read on test, 7 Dec 2026.~~
 
 ---
 

@@ -1,6 +1,8 @@
 # Items 2i and voice check: proposals not drafted, and the mechanical voice check
 
-Status: proposals only. Not drafted, as the owner asked.
+**Mostly closed (18 Dec 2026):** 1 is settled: 159 stays a 2023 post with no AI refresh, so neither A nor B applies. 3 was run on 7 Dec. Open: 2, the location page, waits for the 60-day click read after the home title change.
+
+~~Status: proposals only. Not drafted, as the owner asked.~~
 
 ## 1. Design systems with AI (new post)
 
