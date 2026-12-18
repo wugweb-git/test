@@ -50,13 +50,22 @@ Settings (option names only, all start `insightweb_`; values not read): 404_last
 - Repo `Kits` (not edited from here): 3 open pull requests (numbers 103 to 105); the last 8 runs on 18 Dec include 1 failure and 1 cancelled run of "Kits Suite CI/CD", both on the run titled "RankWeb SEO Score: one table check a request, a cheaper AI-log check, a translator note" (pull request 104, open); 0 open issues with those labels.
 - Last 20 commits, 18 Dec UTC. `test`: all docs and record commits (SEO title and description for Home, rulings, brief for thin pages, cc-tasks results, audit strikes, contact page records). `Kits`: all InsightWeb work (Keyword Rank G6 eligibility rule, export nonce and capability checks, fallback estimate label, Clarity retry test, PENDING status), pull requests 75 to 82 merged, and one RankWeb install commit.
 
-## T7. Tracking before consent (guest HTML, 19 Dec; not a browser run)
+## T7. Tracking before and after consent (19 Dec, real browser, wugweb.com as a guest)
 
-Read from the HTML a signed-out visitor receives, on both sites.
-- wugweb.com: one third-party script, Google's tag (`googletagmanager.com/gtag/js`), is printed as `type="text/plain"` with `data-wugweb-consent="analytics"`, so the browser does not run it until the visitor accepts analytics. A `gtag('consent','default',...)` call is in the page; its values were not read.
-- test.wugweb.com: no third-party script at all (by design, `wugweb-test-no-tracking`).
-- Clarity, Hotjar, Meta pixel, Pinterest and Amplitude: 0 mentions in the HTML of either site.
-- Not done: what fires after consent is accepted, the dataLayer events on one enquiry and one newsletter signup, and GA4 DebugView. These need a signed-out browser run; the browser available here is signed in as admin.
+Run in the app's browser on wugweb.com as a signed-out visitor (no admin bar), with the site's cookies and storage cleared first. Test.wugweb.com carries no tracking by design and was not run. This one test visit counts in live analytics (Accept all was clicked once).
+
+Before any click, at 1200 wide:
+- Consent Mode default is set to denied for analytics storage, ad storage, ad user data and ad personalisation.
+- Tag Manager loads. It injects the Clarity tag, so Clarity's script loads and a request to Clarity's collect address is sent, and Clarity's two cookies (`_clck`, `_clsk`) are set, before any choice. An earlier note here said "Clarity: 0 mentions in the HTML"; that was true of the HTML only, because Tag Manager adds it at run time.
+- Not loaded before consent: Google Analytics collect calls, Pinterest, Hotjar, the OpenAI pixel.
+
+After Accept all:
+- Consent update to granted for all four; a `wugweb_consent_update` event is pushed.
+- Then loaded: Google Analytics (collect, plus the Google ads and audiences calls), Pinterest, Hotjar and the OpenAI pixel; cookies `_ga`, GA4 stream cookie, `_pin_unauth`, `_hjSession*`, `__obref`.
+
+At 375 wide (cleared again): banner shows with More options, Accept all and Reject all (buttons 44px high, within the screen), no horizontal overflow. Clarity again loaded before any click; a GA4 stream cookie was also present (not seen in the clean 1200 run, source not established).
+
+Not done: the dataLayer events on one enquiry and one newsletter sign-up (would create a real lead or subscriber), Reject all behaviour, GA4 DebugView.
 
 ## Not run
 
