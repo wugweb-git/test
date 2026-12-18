@@ -2,6 +2,8 @@
 
 Source: the theme repo (`inc/core/blocks/<group>/*/block.json`, `templates`, `parts`, `patterns`, `functions.php`, `styles`) and the live database and block registry on test, read on 8 Dec 2026 with read-only WP-CLI (`wp db query`, `wp eval` reads). WordPress 7.1.5. Nothing was written on the server.
 
+Status, 18 Dec 2026: the 8 Dec verdicts and proposed names are struck: superseded by the owner's ruling to keep all 63 blocks (18 Dec). Names in use are the registered block titles (`governance.md`, theme inventory).
+
 **Recount, 18 Dec 2026:** the T, P, Pat, DB live and DB draft columns were counted again from the theme files and the test database (read only). DB columns: published or draft rows by post type, plus saved patterns ("synced", with their IDs). Names, verdicts, the Code column and the sections below the usage tables are still the 8 Dec reading; verdicts are the 8 Dec proposal, not decisions. The Framer case study template is gone (removed 18 Dec), and the page hero block is no longer used anywhere (heroes are core blocks since 17 and 18 Dec).
 
 How usage was counted:
@@ -57,104 +59,104 @@ Columns: **T** templates/*.html, **P** parts/*.html, **Pat** patterns/**/*.php (
 
 | Block | Title | Layer now | T | P | Pat | DB live | DB draft | Code | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| `wugweb/blog-card` | Card · Blog post | block | 0 | 0 | 1: saved/blog-card | 0 | 1 synced (519) | Blog index, Blog cards, Editorial card | keep as block (survivor for Editorial card) |
-| `wugweb/case-study-card` | Portfolio card (old, use Portfolio card) | block (hidden) | 0 | 0 | 0 | 0 | 0 | none | merge into Portfolio card (already prints it); retire after one release |
-| `wugweb/client-card` | Card · Client logo | block | 0 | 0 | 0 | 0 | 0 | none | keep as block (the item for Clients_Wall and Clients_Marquee; shares the logo helper with Client logos) |
-| `wugweb/editorial-card` | Card · Blog post (alias) | block | 0 | 0 | 1: saved/wugweb-editorial-card | 0 | 1 synced (549) | none | merge into Blog card (alias, renders through it) |
-| `wugweb/industry-card` | Card · Industry | block | 0 | 0 | 0 | 0 | 0 | none | keep as block (the item for Industries_Grid and Industries_Directory) |
-| `wugweb/media-card` | Card · Media (image + text) | block | 0 | 0 | 4 (15 uses): cards/media-card-grid ×4, cards/media-card-list ×3, cards/team-media-list ×4, +1 more | 0 | 0 | Article post, Blog cards | keep as block |
-| `wugweb/portfolio-card` | Portfolio card | block | 0 | 1: case-study-loop | 4 (6 uses): cards/work-card-variants ×3, cards/work-cards-grid, cards/work-cards-row-list, +1 more | 0 | 1 synced (520) | Work index, Portfolio grid, Service related work, Case study post, Case study card | keep as block (survivor for Case study card) |
-| `wugweb/stat-card` | Card · Stat | block | 0 | 0 | 2 (8 uses): saved/stats-counter-dark ×4, saved/values-section ×4 | 1 synced (663) | 2 synced (662, 664) | none | keep as block: Data card |
-| `wugweb/team-card` | Card · Team member | block | 0 | 0 | 0 | 1 synced (665) | 0 | none | keep as block |
-| `wugweb/testimonial-card` | Card · Testimonial | block | 0 | 0 | 0 | 0 | 0 | none | retire (unused). Revive only as the item of a Reviews pattern |
+| `wugweb/blog-card` | Card · Blog post | block | 0 | 0 | 1: saved/blog-card | 0 | 1 synced (519) | Blog index, Blog cards, Editorial card | ~~keep as block (survivor for Editorial card)~~ |
+| `wugweb/case-study-card` | Portfolio card (old, use Portfolio card) | block (hidden) | 0 | 0 | 0 | 0 | 0 | none | ~~merge into Portfolio card (already prints it); retire after one release~~ |
+| `wugweb/client-card` | Card · Client logo | block | 0 | 0 | 0 | 0 | 0 | none | ~~keep as block (the item for Clients_Wall and Clients_Marquee; shares the logo helper with Client logos)~~ |
+| `wugweb/editorial-card` | Card · Blog post (alias) | block | 0 | 0 | 1: saved/wugweb-editorial-card | 0 | 1 synced (549) | none | ~~merge into Blog card (alias, renders through it)~~ |
+| `wugweb/industry-card` | Card · Industry | block | 0 | 0 | 0 | 0 | 0 | none | ~~keep as block (the item for Industries_Grid and Industries_Directory)~~ |
+| `wugweb/media-card` | Card · Media (image + text) | block | 0 | 0 | 4 (15 uses): cards/media-card-grid ×4, cards/media-card-list ×3, cards/team-media-list ×4, +1 more | 0 | 0 | Article post, Blog cards | ~~keep as block~~ |
+| `wugweb/portfolio-card` | Portfolio card | block | 0 | 1: case-study-loop | 4 (6 uses): cards/work-card-variants ×3, cards/work-cards-grid, cards/work-cards-row-list, +1 more | 0 | 1 synced (520) | Work index, Portfolio grid, Service related work, Case study post, Case study card | ~~keep as block (survivor for Case study card)~~ |
+| `wugweb/stat-card` | Card · Stat | block | 0 | 0 | 2 (8 uses): saved/stats-counter-dark ×4, saved/values-section ×4 | 1 synced (663) | 2 synced (662, 664) | none | ~~keep as block: Data card~~ |
+| `wugweb/team-card` | Card · Team member | block | 0 | 0 | 0 | 1 synced (665) | 0 | none | ~~keep as block~~ |
+| `wugweb/testimonial-card` | Card · Testimonial | block | 0 | 0 | 0 | 0 | 0 | none | ~~retire (unused). Revive only as the item of a Reviews pattern~~ |
 
 #### Layout (`wugweb-layout`, 11)
 
 | Block | Title | Layer now | T | P | Pat | DB live | DB draft | Code | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| `wugweb/announcement-bar` | Announcement bar | block | 0 | 0 | 0 | 0 | 0 | none | retire (unused). If kept, move to Marketing |
-| `wugweb/copyright-year` | Wugweb Copyright Year | block | 0 | 0 | 1: saved/wugweb-copyright-year | 0 | 1 synced (556) | none | retire (unused: footer does not use it; saved pattern and 1 draft only) |
-| `wugweb/cta-band` | Yellow CTA Box | block | 0 | 1: footer | 1: saved/yellow-cta-box | 7 page | 1 synced (568) | global-sections filter | keep as block: Marketing, Yellow CTA |
-| `wugweb/hero-section` | Hero Section | bigger block | 0 | 0 | 1: saved/wugweb-hero | 1 page | 1 synced (528) | none | merge into Hero (`page-hero`) as Hero_Home |
-| `wugweb/intro-statement` | Team Statement | should be pattern | 0 | 0 | 1: saved/wugweb-team-statement | 1 page | 1 synced (529) | none | turn into pattern: Home_Intro (Heading, Paragraph, Tag_Chip) |
-| `wugweb/marquee` | Wugweb Logo Marquee | should be pattern | 0 | 0 | 2: saved/partners-logo-marquee, saved/wugweb-marquee | 1 page | 1 synced (558) | none | turn into pattern: Clients_Marquee (Client card_Marquee in a pauseable row) |
-| `wugweb/page-hero` | Page Hero | bigger block | 0 | 0 | 0 | 0 | 0 | none | keep as block: Hero (survivor of the Hero cluster) |
-| `wugweb/pillar-scope` | Wugweb 6-Pillar Switcher & Scope Selector | block | 0 | 0 | 1: saved/wugweb-pillar-scope | 0 | 1 synced (566) | none | retire (unused: saved pattern and 1 draft only) |
-| `wugweb/read-time` | Wugweb Read Time | block | 0 | 0 | 1: saved/wugweb-read-time | 0 | 1 synced (555) | none | merge into core Time to Read |
-| `wugweb/section-intro` | Section Intro | should be pattern | 0 | 0 | 2: sections/intro-why, sections/intro | 1 page | 0 | none | turn into pattern: Intro_Default, Intro_Why (Group, Heading, Paragraph) |
-| `wugweb/sticky-bar` | Sticky mobile bar | block | 5: single-blog-4, single-blog-5, single-research, +2 more | 0 | 0 | 0 | 0 | none | keep as block (5 templates); candidate for Marketing |
+| `wugweb/announcement-bar` | Announcement bar | block | 0 | 0 | 0 | 0 | 0 | none | ~~retire (unused). If kept, move to Marketing~~ |
+| `wugweb/copyright-year` | Wugweb Copyright Year | block | 0 | 0 | 1: saved/wugweb-copyright-year | 0 | 1 synced (556) | none | ~~retire (unused: footer does not use it; saved pattern and 1 draft only)~~ |
+| `wugweb/cta-band` | Yellow CTA Box | block | 0 | 1: footer | 1: saved/yellow-cta-box | 7 page | 1 synced (568) | global-sections filter | ~~keep as block: Marketing, Yellow CTA~~ |
+| `wugweb/hero-section` | Hero Section | bigger block | 0 | 0 | 1: saved/wugweb-hero | 1 page | 1 synced (528) | none | ~~merge into Hero (`page-hero`) as Hero_Home~~ |
+| `wugweb/intro-statement` | Team Statement | should be pattern | 0 | 0 | 1: saved/wugweb-team-statement | 1 page | 1 synced (529) | none | ~~turn into pattern: Home_Intro (Heading, Paragraph, Tag_Chip)~~ |
+| `wugweb/marquee` | Wugweb Logo Marquee | should be pattern | 0 | 0 | 2: saved/partners-logo-marquee, saved/wugweb-marquee | 1 page | 1 synced (558) | none | ~~turn into pattern: Clients_Marquee (Client card_Marquee in a pauseable row)~~ |
+| `wugweb/page-hero` | Page Hero | bigger block | 0 | 0 | 0 | 0 | 0 | none | ~~keep as block: Hero (survivor of the Hero cluster)~~ |
+| `wugweb/pillar-scope` | Wugweb 6-Pillar Switcher & Scope Selector | block | 0 | 0 | 1: saved/wugweb-pillar-scope | 0 | 1 synced (566) | none | ~~retire (unused: saved pattern and 1 draft only)~~ |
+| `wugweb/read-time` | Wugweb Read Time | block | 0 | 0 | 1: saved/wugweb-read-time | 0 | 1 synced (555) | none | ~~merge into core Time to Read~~ |
+| `wugweb/section-intro` | Section Intro | should be pattern | 0 | 0 | 2: sections/intro-why, sections/intro | 1 page | 0 | none | ~~turn into pattern: Intro_Default, Intro_Why (Group, Heading, Paragraph)~~ |
+| `wugweb/sticky-bar` | Sticky mobile bar | block | 5: single-blog-4, single-blog-5, single-research, +2 more | 0 | 0 | 0 | 0 | none | ~~keep as block (5 templates); candidate for Marketing~~ |
 
 #### Content (`wugweb-content`, 6)
 
 | Block | Title | Layer now | T | P | Pat | DB live | DB draft | Code | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| `wugweb/about-section` | About Section | should be pattern | 0 | 0 | 0 | 3 page | 0 | none | turn into pattern: About_Culture and About_Reviews teaser. Its stats band hand-copies Data card markup; use Data card |
-| `wugweb/clients-served` | Client Logos | should be pattern | 0 | 0 | 0 | 6 page, 1 synced (532) | 0 | none | turn into pattern: Clients_Wall (Terms Query + Client card) |
-| `wugweb/faq-list` | FAQ List | block | 0 | 0 | 1: saved/wugweb-faq-accordion | 16 page, 1 synced (3013) | 1 synced (535) | Service page | merge into FAQ (core/accordion, variation faq) |
-| `wugweb/industries-directory` | Industries Directory | should be section part | 0 | 0 | 1: pages/industries-directory | 1 page | 0 | none | turn into pattern: Industries_Directory (Terms Query + Industry card) |
-| `wugweb/industries-served` | Industries Served | should be pattern | 0 | 1: global-sections | 0 | 6 page, 1 synced (533) | 0 | global-sections filter | turn into pattern: Industries_Grid (Terms Query + Industry card). The per-service sector filter needs a query filter |
-| `wugweb/taxonomy-filter` | Wugweb Taxonomy Filter | block | 2 (4 uses): taxonomy-discipline ×2, taxonomy-industry ×2 | 0 | 1: saved/wugweb-taxonomy-filter | 0 | 1 synced (557) | none | keep as block: Filter bar |
+| `wugweb/about-section` | About Section | should be pattern | 0 | 0 | 0 | 3 page | 0 | none | ~~turn into pattern: About_Culture and About_Reviews teaser. Its stats band hand-copies Data card markup; use Data card~~ |
+| `wugweb/clients-served` | Client Logos | should be pattern | 0 | 0 | 0 | 6 page, 1 synced (532) | 0 | none | ~~turn into pattern: Clients_Wall (Terms Query + Client card)~~ |
+| `wugweb/faq-list` | FAQ List | block | 0 | 0 | 1: saved/wugweb-faq-accordion | 16 page, 1 synced (3013) | 1 synced (535) | Service page | ~~merge into FAQ (core/accordion, variation faq)~~ |
+| `wugweb/industries-directory` | Industries Directory | should be section part | 0 | 0 | 1: pages/industries-directory | 1 page | 0 | none | ~~turn into pattern: Industries_Directory (Terms Query + Industry card)~~ |
+| `wugweb/industries-served` | Industries Served | should be pattern | 0 | 1: global-sections | 0 | 6 page, 1 synced (533) | 0 | global-sections filter | ~~turn into pattern: Industries_Grid (Terms Query + Industry card). The per-service sector filter needs a query filter~~ |
+| `wugweb/taxonomy-filter` | Wugweb Taxonomy Filter | block | 2 (4 uses): taxonomy-discipline ×2, taxonomy-industry ×2 | 0 | 1: saved/wugweb-taxonomy-filter | 0 | 1 synced (557) | none | ~~keep as block: Filter bar~~ |
 
 #### Blog and work (`wugweb-blog-work`, 14)
 
 | Block | Title | Layer now | T | P | Pat | DB live | DB draft | Code | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| `wugweb/article-meta-toc` | Article Meta & Contents | block | 0 | 0 | 1: saved/wugweb-article-meta-toc | 0 | 1 synced (552) | none | merge into Article post (its body already has the contents rail); later core Table of Contents |
-| `wugweb/article-post` | Article Post | bigger block | 5 (10 uses): single-blog-4 ×2, single-blog-5 ×2, single-research ×2, +2 more | 0 | 1: pages/article-post | 0 | 0 | none | keep as block (5 templates). Hero part moves to Hero_Blog post |
-| `wugweb/article-share-newsletter` | Article Share & Newsletter | bigger block | 0 | 0 | 1: saved/wugweb-article-share-newsletter | 0 | 1 synced (553) | Article post (every post) | keep as block, split into Share and Newsletter (two jobs in one) |
-| `wugweb/blog-cards` | Blog Cards (slot) | should be pattern | 0 | 0 | 1: pages/blog-mosaic | 0 | 0 | none | turn into pattern: Blog_Mosaic (Query Loop + Blog card) |
-| `wugweb/blog-index` | Blog Index | should be section part | 0 | 0 | 2: pages/blog-index, pages/blog-page | 1 page | 0 | none | turn into pattern: Blog_Index (Filter bar + Query Loop + Blog card) |
-| `wugweb/case-studies-grid` | Portfolio Grid | should be pattern | 0 | 0 | 1: saved/wugweb-portfolio-grid | 7 page | 1 synced (531) | none | turn into pattern: Portfolio_Grid (Query Loop + Portfolio card) |
-| `wugweb/case-study-brief-matrix` | Case Study Brief Matrix | block | 0 | 0 | 1: saved/wugweb-case-study-brief-matrix | 0 | 1 synced (551) | none | retire (unused: saved pattern file and 1 draft only) |
-| `wugweb/case-study-post` | Case Study Post | bigger block | 6 (15 uses): case-study-centred ×3, case-study-cover-first ×2, case-study-reverse ×3, +3 more | 0 | 1: pages/case-study-post | 0 | 0 | none | keep as block (6 templates). Hero part moves to Hero_Case study |
-| `wugweb/inline-cta` | Inline CTA card | block | 0 | 0 | 1: sections/article-inline-cta | 1 page | 0 | none | keep as block: Marketing, Inline CTA |
-| `wugweb/post-cross-sell-rail` | Post Cross-Sell Rail | should be pattern | 5: single-blog-4, single-blog-5, single-research, +2 more | 0 | 1: saved/wugweb-post-cross-sell-rail | 0 | 1 synced (554) | none | turn into pattern: Blog_Related (three Blog cards, same category first) |
-| `wugweb/published-at` | Also Published On | block | 5: single-blog-4, single-blog-5, single-research, +2 more | 1: case-study-more | 0 | 0 | 0 | none | keep as block (12 templates); split into Platform card item plus the Also published on pattern |
-| `wugweb/recent-thoughts` | Recent Blog Posts | should be pattern | 0 | 1: global-sections | 0 | 8 page, 1 synced (534) | 0 | Service page, global-sections filter | turn into pattern: Blog_Latest (Query Loop + Blog card) |
-| `wugweb/source-note` | Source | block | 0 | 0 | 0 | 0 | 0 | none | retire (unused) |
-| `wugweb/work-index` | Work Index | should be section part | 1: archive-case_study | 0 | 2: pages/work-index, pages/work-page | 1 page | 0 | none | turn into pattern: Portfolio_Index (Filter bar + Query Loop + Portfolio card) |
+| `wugweb/article-meta-toc` | Article Meta & Contents | block | 0 | 0 | 1: saved/wugweb-article-meta-toc | 0 | 1 synced (552) | none | ~~merge into Article post (its body already has the contents rail); later core Table of Contents~~ |
+| `wugweb/article-post` | Article Post | bigger block | 5 (10 uses): single-blog-4 ×2, single-blog-5 ×2, single-research ×2, +2 more | 0 | 1: pages/article-post | 0 | 0 | none | ~~keep as block (5 templates). Hero part moves to Hero_Blog post~~ |
+| `wugweb/article-share-newsletter` | Article Share & Newsletter | bigger block | 0 | 0 | 1: saved/wugweb-article-share-newsletter | 0 | 1 synced (553) | Article post (every post) | ~~keep as block, split into Share and Newsletter (two jobs in one)~~ |
+| `wugweb/blog-cards` | Blog Cards (slot) | should be pattern | 0 | 0 | 1: pages/blog-mosaic | 0 | 0 | none | ~~turn into pattern: Blog_Mosaic (Query Loop + Blog card)~~ |
+| `wugweb/blog-index` | Blog Index | should be section part | 0 | 0 | 2: pages/blog-index, pages/blog-page | 1 page | 0 | none | ~~turn into pattern: Blog_Index (Filter bar + Query Loop + Blog card)~~ |
+| `wugweb/case-studies-grid` | Portfolio Grid | should be pattern | 0 | 0 | 1: saved/wugweb-portfolio-grid | 7 page | 1 synced (531) | none | ~~turn into pattern: Portfolio_Grid (Query Loop + Portfolio card)~~ |
+| `wugweb/case-study-brief-matrix` | Case Study Brief Matrix | block | 0 | 0 | 1: saved/wugweb-case-study-brief-matrix | 0 | 1 synced (551) | none | ~~retire (unused: saved pattern file and 1 draft only)~~ |
+| `wugweb/case-study-post` | Case Study Post | bigger block | 6 (15 uses): case-study-centred ×3, case-study-cover-first ×2, case-study-reverse ×3, +3 more | 0 | 1: pages/case-study-post | 0 | 0 | none | ~~keep as block (6 templates). Hero part moves to Hero_Case study~~ |
+| `wugweb/inline-cta` | Inline CTA card | block | 0 | 0 | 1: sections/article-inline-cta | 1 page | 0 | none | ~~keep as block: Marketing, Inline CTA~~ |
+| `wugweb/post-cross-sell-rail` | Post Cross-Sell Rail | should be pattern | 5: single-blog-4, single-blog-5, single-research, +2 more | 0 | 1: saved/wugweb-post-cross-sell-rail | 0 | 1 synced (554) | none | ~~turn into pattern: Blog_Related (three Blog cards, same category first)~~ |
+| `wugweb/published-at` | Also Published On | block | 5: single-blog-4, single-blog-5, single-research, +2 more | 1: case-study-more | 0 | 0 | 0 | none | ~~keep as block (12 templates); split into Platform card item plus the Also published on pattern~~ |
+| `wugweb/recent-thoughts` | Recent Blog Posts | should be pattern | 0 | 1: global-sections | 0 | 8 page, 1 synced (534) | 0 | Service page, global-sections filter | ~~turn into pattern: Blog_Latest (Query Loop + Blog card)~~ |
+| `wugweb/source-note` | Source | block | 0 | 0 | 0 | 0 | 0 | none | ~~retire (unused)~~ |
+| `wugweb/work-index` | Work Index | should be section part | 1: archive-case_study | 0 | 2: pages/work-index, pages/work-page | 1 page | 0 | none | ~~turn into pattern: Portfolio_Index (Filter bar + Query Loop + Portfolio card)~~ |
 
 #### Services (`wugweb-service`, 12)
 
 | Block | Title | Layer now | T | P | Pat | DB live | DB draft | Code | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| `wugweb/capability-showcase` | Capability Showcase | should be section part | 0 | 0 | 1: saved/wugweb-capability-showcase | 6 page | 1 synced (563) | none | keep as block (6 service pages, pillar data) |
-| `wugweb/framework-loop` | Framework Loop | should be section part | 0 | 0 | 1: saved/wugweb-framework-loop | 5 page | 1 synced (561) | none | keep as block (6 service pages, pillar data) |
-| `wugweb/process-timeline` | Process Timeline | should be section part | 0 | 0 | 1: saved/wugweb-process-timeline | 7 page | 1 synced (560) | none | keep as block (7 pages, pillar data) |
-| `wugweb/service-hero-metrics` | Service Hero Metrics | should be section part | 0 | 0 | 0 | 0 | 0 | none | retire (unused); its job is Hero_Service, its stats are Data cards |
-| `wugweb/service-impact-bento` | Service Impact Bento | should be section part | 0 | 0 | 1: saved/wugweb-service-impact-bento | 8 page | 1 synced (559) | none | keep as block (8 pages) |
-| `wugweb/service-mid-cta` | Service Mid Cta | block | 0 | 0 | 0 | 0 | 0 | none | keep as block: Marketing, Service mid CTA. Unused today: place it or retire it |
-| `wugweb/service-page` | Service Page | should be section part | 0 | 0 | 0 | 0 | 0 | none | retire (unused; service pages are built from separate blocks) |
-| `wugweb/service-related-work` | Service Related Work | should be pattern | 0 | 0 | 1: sections/service-related-work | 0 | 0 | Service page | turn into pattern: Portfolio_Related (Query Loop + Portfolio card, by pillar) |
-| `wugweb/service-stack` | Service Stack | should be section part | 0 | 0 | 1: sections/service-stack | 1 page | 0 | none | turn into pattern (one page): core Tabs + Group + Portfolio card |
-| `wugweb/service-tags` | Service Tags | should be pattern | 0 | 0 | 1: saved/wugweb-services-teaser | 1 page | 1 synced (530) | none | turn into pattern (one page): Services_Teaser with Tag_Chip |
-| `wugweb/service-tools` | Service Tool Stack | bigger block | 0 | 0 | 0 | 6 page | 0 | none | keep as block (6 pages), survivor of the Tool cluster: Tool card item plus Tool grid pattern |
-| `wugweb/toolkit-grid` | Toolkit Grid | bigger block | 0 | 0 | 0 | 1 synced (3012) | 0 | none | merge into Service tools (Tool card) |
+| `wugweb/capability-showcase` | Capability Showcase | should be section part | 0 | 0 | 1: saved/wugweb-capability-showcase | 6 page | 1 synced (563) | none | ~~keep as block (6 service pages, pillar data)~~ |
+| `wugweb/framework-loop` | Framework Loop | should be section part | 0 | 0 | 1: saved/wugweb-framework-loop | 5 page | 1 synced (561) | none | ~~keep as block (6 service pages, pillar data)~~ |
+| `wugweb/process-timeline` | Process Timeline | should be section part | 0 | 0 | 1: saved/wugweb-process-timeline | 7 page | 1 synced (560) | none | ~~keep as block (7 pages, pillar data)~~ |
+| `wugweb/service-hero-metrics` | Service Hero Metrics | should be section part | 0 | 0 | 0 | 0 | 0 | none | ~~retire (unused); its job is Hero_Service, its stats are Data cards~~ |
+| `wugweb/service-impact-bento` | Service Impact Bento | should be section part | 0 | 0 | 1: saved/wugweb-service-impact-bento | 8 page | 1 synced (559) | none | ~~keep as block (8 pages)~~ |
+| `wugweb/service-mid-cta` | Service Mid Cta | block | 0 | 0 | 0 | 0 | 0 | none | ~~keep as block: Marketing, Service mid CTA. Unused today: place it or retire it~~ |
+| `wugweb/service-page` | Service Page | should be section part | 0 | 0 | 0 | 0 | 0 | none | ~~retire (unused; service pages are built from separate blocks)~~ |
+| `wugweb/service-related-work` | Service Related Work | should be pattern | 0 | 0 | 1: sections/service-related-work | 0 | 0 | Service page | ~~turn into pattern: Portfolio_Related (Query Loop + Portfolio card, by pillar)~~ |
+| `wugweb/service-stack` | Service Stack | should be section part | 0 | 0 | 1: sections/service-stack | 1 page | 0 | none | ~~turn into pattern (one page): core Tabs + Group + Portfolio card~~ |
+| `wugweb/service-tags` | Service Tags | should be pattern | 0 | 0 | 1: saved/wugweb-services-teaser | 1 page | 1 synced (530) | none | ~~turn into pattern (one page): Services_Teaser with Tag_Chip~~ |
+| `wugweb/service-tools` | Service Tool Stack | bigger block | 0 | 0 | 0 | 6 page | 0 | none | ~~keep as block (6 pages), survivor of the Tool cluster: Tool card item plus Tool grid pattern~~ |
+| `wugweb/toolkit-grid` | Toolkit Grid | bigger block | 0 | 0 | 0 | 1 synced (3012) | 0 | none | ~~merge into Service tools (Tool card)~~ |
 
 #### Pages (`wugweb-pages`, 7)
 
 | Block | Title | Layer now | T | P | Pat | DB live | DB draft | Code | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| `wugweb/contact-form` | Contact Form | bigger block | 0 | 0 | 2: saved/wugweb-form-shell, sections/form-shell | 1 page | 1 synced (511) | none | keep as block (no core form block; survivor for Form status) |
-| `wugweb/form-status` | Form Status | block | 0 | 0 | 0 | 2 page | 0 | none | merge into Contact form (its success and error states) |
-| `wugweb/impact-page` | Impact Page | should be pattern | 0 | 0 | 0 | 0 | 1 page | none | retire (only on draft page impact-old; live /impact/ does not use it) |
-| `wugweb/legal-hub` | Legal Hub | should be section part | 0 | 0 | 1: pages/legal-hub | 4 page | 0 | none | turn into pattern (or a Legal page template): breadcrumb, title, date, legal nav |
-| `wugweb/reviews-page` | Reviews Page | should be section part | 0 | 0 | 0 | 0 | 0 | none | turn into pattern: Reviews_Platforms, Reviews_Employees, Reviews_Recognition |
-| `wugweb/sitemap-index` | Sitemap Index | should be section part | 0 | 0 | 1 (3 uses): pages/sitemap-index ×3 | 1 page | 0 | none | turn into pattern (one page): Page List and Query Loops |
-| `wugweb/subscription-page` | Subscription Page | should be pattern | 0 | 0 | 1: pages/subscription-page | 0 | 1 page | none | retire (only on draft page subscription-old; live /subscription/ does not use it) |
+| `wugweb/contact-form` | Contact Form | bigger block | 0 | 0 | 2: saved/wugweb-form-shell, sections/form-shell | 1 page | 1 synced (511) | none | ~~keep as block (no core form block; survivor for Form status)~~ |
+| `wugweb/form-status` | Form Status | block | 0 | 0 | 0 | 2 page | 0 | none | ~~merge into Contact form (its success and error states)~~ |
+| `wugweb/impact-page` | Impact Page | should be pattern | 0 | 0 | 0 | 0 | 1 page | none | ~~retire (only on draft page impact-old; live /impact/ does not use it)~~ |
+| `wugweb/legal-hub` | Legal Hub | should be section part | 0 | 0 | 1: pages/legal-hub | 4 page | 0 | none | ~~turn into pattern (or a Legal page template): breadcrumb, title, date, legal nav~~ |
+| `wugweb/reviews-page` | Reviews Page | should be section part | 0 | 0 | 0 | 0 | 0 | none | ~~turn into pattern: Reviews_Platforms, Reviews_Employees, Reviews_Recognition~~ |
+| `wugweb/sitemap-index` | Sitemap Index | should be section part | 0 | 0 | 1 (3 uses): pages/sitemap-index ×3 | 1 page | 0 | none | ~~turn into pattern (one page): Page List and Query Loops~~ |
+| `wugweb/subscription-page` | Subscription Page | should be pattern | 0 | 0 | 1: pages/subscription-page | 0 | 1 page | none | ~~retire (only on draft page subscription-old; live /subscription/ does not use it)~~ |
 
 #### Charts (`wugweb-charts`, 1)
 
 | Block | Title | Layer now | T | P | Pat | DB live | DB draft | Code | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| `wugweb/chart` | Chart / graph | block | 0 | 0 | 13: charts/area, charts/bar-h, charts/bar-v, +10 more | 0 | 0 | none | keep as block (13 pattern files, one per type) |
+| `wugweb/chart` | Chart / graph | block | 0 | 0 | 13: charts/area, charts/bar-h, charts/bar-v, +10 more | 0 | 0 | none | ~~keep as block (13 pattern files, one per type)~~ |
 
 #### Overlays (`wugweb-overlays`, 2)
 
 | Block | Title | Layer now | T | P | Pat | DB live | DB draft | Code | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| `wugweb/cookie-consent` | Cookie consent | block | 0 | 0 | 0 | 0 | 0 | wp_footer on every page | keep as block (printed on every page from wp_footer) |
-| `wugweb/overlay` | Overlay (modal / drawer) | block | 0 | 0 | 5: overlays/banner-bottom, overlays/drawer-bottom, overlays/drawer-left, +2 more | 0 | 0 | none | keep as block (5 overlay patterns) |
+| `wugweb/cookie-consent` | Cookie consent | block | 0 | 0 | 0 | 0 | 0 | wp_footer on every page | ~~keep as block (printed on every page from wp_footer)~~ |
+| `wugweb/overlay` | Overlay (modal / drawer) | block | 0 | 0 | 5: overlays/banner-bottom, overlays/drawer-bottom, overlays/drawer-left, +2 more | 0 | 0 | none | ~~keep as block (5 overlay patterns)~~ |
 
 ### Names, variations, states and tokens
 
@@ -165,104 +167,104 @@ States are the ones found as selectors in the block's own `style.css` (comments 
 
 | Block | Proposed name | Variations registered | Variant attributes | States in CSS | RM | Steps today | Hex | px |
 |---|---|---|---|---|---|---|---|---|
-| `blog-card` | Blog card_Standard, _Row, _Featured, _Landscape left, _Landscape right | Standard, Row, Featured, Landscape left, Landscape right; same four also as PHP styles (blog-card-blocks.php) and as core/group styles | none | default, hover, focus-visible | yes | 767, 768, 1024 (off-shell: 1024) | 0 | 28 |
-| `case-study-card` | (goes) | none | layout (default related) | default, hover, focus-visible | no | 768, 1024 (off-shell: 1024) | 0 | 3 |
-| `client-card` | Client card_Tile, _Marquee | Default | none | default, hover | yes | none | 0 | 1 |
-| `editorial-card` | (goes) | Card, Row (compact, every width), Featured (image top, large), Landscape (image left), Landscape (image right) | none | default, hover | no | 767 | 0 | 16 |
-| `industry-card` | Industry card_Tile, _Sector | Default | none | default, hover, focus-visible | yes | 640, 768, 1024 (off-shell: 640, 1024) | 0 | 0 |
-| `media-card` | Media card_Default, _Compact, _Stacked, _Wide | Default, Compact, Stacked, Wide (16:9 image) | none | default, hover | no | 767 | 0 | 7 |
-| `portfolio-card` | Portfolio card_Grid, _Compact, _Row | Portfolio card_Grid, Portfolio card_Compact, Portfolio card_Row; theme.json variations: compact, row | none | default | no | 640 (off-shell: 640) | 0 | 0 |
-| `stat-card` | Data card_Number, _Counter, _Dark | Light (services), Dark (about counters) | none | default, hover | no | none | 0 | 0 |
-| `team-card` | Team card_Default | Default | none | default, hover | yes | 1024 (off-shell: 1024) | 0 | 0 |
-| `testimonial-card` | Testimonial card_Default | Default | none | default | no | 768 | 0 | 3 |
+| `blog-card` | ~~Blog card_Standard, _Row, _Featured, _Landscape left, _Landscape right~~ | Standard, Row, Featured, Landscape left, Landscape right; same four also as PHP styles (blog-card-blocks.php) and as core/group styles | none | default, hover, focus-visible | yes | 767, 768, 1024 (off-shell: 1024) | 0 | 28 |
+| `case-study-card` | ~~(goes)~~ | none | layout (default related) | default, hover, focus-visible | no | 768, 1024 (off-shell: 1024) | 0 | 3 |
+| `client-card` | ~~Client card_Tile, _Marquee~~ | Default | none | default, hover | yes | none | 0 | 1 |
+| `editorial-card` | ~~(goes)~~ | Card, Row (compact, every width), Featured (image top, large), Landscape (image left), Landscape (image right) | none | default, hover | no | 767 | 0 | 16 |
+| `industry-card` | ~~Industry card_Tile, _Sector~~ | Default | none | default, hover, focus-visible | yes | 640, 768, 1024 (off-shell: 640, 1024) | 0 | 0 |
+| `media-card` | ~~Media card_Default, _Compact, _Stacked, _Wide~~ | Default, Compact, Stacked, Wide (16:9 image) | none | default, hover | no | 767 | 0 | 7 |
+| `portfolio-card` | ~~Portfolio card_Grid, _Compact, _Row~~ | Portfolio card_Grid, Portfolio card_Compact, Portfolio card_Row; theme.json variations: compact, row | none | default | no | 640 (off-shell: 640) | 0 | 0 |
+| `stat-card` | ~~Data card_Number, _Counter, _Dark~~ | Light (services), Dark (about counters) | none | default, hover | no | none | 0 | 0 |
+| `team-card` | ~~Team card_Default~~ | Default | none | default, hover | yes | 1024 (off-shell: 1024) | 0 | 0 |
+| `testimonial-card` | ~~Testimonial card_Default~~ | Default | none | default | no | 768 | 0 | 3 |
 
 #### Layout
 
 | Block | Proposed name | Variations registered | Variant attributes | States in CSS | RM | Steps today | Hex | px |
 |---|---|---|---|---|---|---|---|---|
-| `announcement-bar` | Announcement bar_Default | none | none | default, hover, focus-visible | yes | 1200 | 0 | 9 |
-| `copyright-year` | (goes) | none | none | not measured: own style.css holds 32 bytes of CSS (styles live in shared files) | n/a | n/a | 0 | 0 |
-| `cta-band` | Yellow CTA_Default | none | none | default, hover, focus-visible | yes | 767, 1024 (off-shell: 1024) | 0 | 13 |
-| `hero-section` | Hero_Home | none | none | default, hover | no | none | 0 | 2 |
-| `intro-statement` | Home_Intro (pattern) | none | none | default | yes | 1024 (off-shell: 1024) | 0 | 2 |
-| `marquee` | Clients_Marquee (pattern) | none | none | default, hover | yes | none | 0 | 3 |
-| `page-hero` | Hero_<Page type> (13, see Hero section) | none | variant: 13 (in render.php, not an enum) | default, hover, focus-visible, disabled, loading | yes | 767, 768, 1024 (off-shell: 1024) | 0 | 16 |
-| `pillar-scope` | (goes) | none | none | default, hover | yes | none | 0 | 11 |
-| `read-time` | Read time_Default (core) | none | none | no style.css | n/a | n/a | n/a | n/a |
-| `section-intro` | Intro_Default, Intro_Why (patterns) | none | variant: 2 | default | no | none | 0 | 0 |
-| `sticky-bar` | Sticky bar_Default | none | none | default, focus-visible | yes | 767 | 0 | 9 |
+| `announcement-bar` | ~~Announcement bar_Default~~ | none | none | default, hover, focus-visible | yes | 1200 | 0 | 9 |
+| `copyright-year` | ~~(goes)~~ | none | none | not measured: own style.css holds 32 bytes of CSS (styles live in shared files) | n/a | n/a | 0 | 0 |
+| `cta-band` | ~~Yellow CTA_Default~~ | none | none | default, hover, focus-visible | yes | 767, 1024 (off-shell: 1024) | 0 | 13 |
+| `hero-section` | ~~Hero_Home~~ | none | none | default, hover | no | none | 0 | 2 |
+| `intro-statement` | ~~Home_Intro (pattern)~~ | none | none | default | yes | 1024 (off-shell: 1024) | 0 | 2 |
+| `marquee` | ~~Clients_Marquee (pattern)~~ | none | none | default, hover | yes | none | 0 | 3 |
+| `page-hero` | ~~Hero_<Page type> (13, see Hero section)~~ | none | variant: 13 (in render.php, not an enum) | default, hover, focus-visible, disabled, loading | yes | 767, 768, 1024 (off-shell: 1024) | 0 | 16 |
+| `pillar-scope` | ~~(goes)~~ | none | none | default, hover | yes | none | 0 | 11 |
+| `read-time` | ~~Read time_Default (core)~~ | none | none | no style.css | n/a | n/a | n/a | n/a |
+| `section-intro` | ~~Intro_Default, Intro_Why (patterns)~~ | none | variant: 2 | default | no | none | 0 | 0 |
+| `sticky-bar` | ~~Sticky bar_Default~~ | none | none | default, focus-visible | yes | 767 | 0 | 9 |
 
 #### Content
 
 | Block | Proposed name | Variations registered | Variant attributes | States in CSS | RM | Steps today | Hex | px |
 |---|---|---|---|---|---|---|---|---|
-| `about-section` | About_Culture, About_Reviews teaser (patterns) | none | section: 4 | default, hover, focus-visible | yes | 768, 1024 (off-shell: 1024) | 0 | 1 |
-| `clients-served` | Clients_Wall (pattern) | none | none | default, hover | yes | 639, 640 (off-shell: 639, 640) | 0 | 0 |
-| `faq-list` | (goes); FAQ_Section, FAQ_Bare | none | none | default, hover, focus-visible | yes | 768 | 0 | 2 |
-| `industries-directory` | Industries_Directory (pattern) | none | none | default, hover | no | 640, 768, 1024 (off-shell: 640, 1024) | 0 | 1 |
-| `industries-served` | Industries_Grid (pattern) | none | none | default, hover, focus-visible | yes | 640, 768, 1024 (off-shell: 640, 1024) | 0 | 0 |
-| `taxonomy-filter` | Filter bar_Chips | none | taxonomy: 5 | default, hover | no | none | 0 | 0 |
+| `about-section` | ~~About_Culture, About_Reviews teaser (patterns)~~ | none | section: 4 | default, hover, focus-visible | yes | 768, 1024 (off-shell: 1024) | 0 | 1 |
+| `clients-served` | ~~Clients_Wall (pattern)~~ | none | none | default, hover | yes | 639, 640 (off-shell: 639, 640) | 0 | 0 |
+| `faq-list` | ~~(goes); FAQ_Section, FAQ_Bare~~ | none | none | default, hover, focus-visible | yes | 768 | 0 | 2 |
+| `industries-directory` | ~~Industries_Directory (pattern)~~ | none | none | default, hover | no | 640, 768, 1024 (off-shell: 640, 1024) | 0 | 1 |
+| `industries-served` | ~~Industries_Grid (pattern)~~ | none | none | default, hover, focus-visible | yes | 640, 768, 1024 (off-shell: 640, 1024) | 0 | 0 |
+| `taxonomy-filter` | ~~Filter bar_Chips~~ | none | taxonomy: 5 | default, hover | no | none | 0 | 0 |
 
 #### Blog and work
 
 | Block | Proposed name | Variations registered | Variant attributes | States in CSS | RM | Steps today | Hex | px |
 |---|---|---|---|---|---|---|---|---|
-| `article-meta-toc` | (goes) | none | none | default, hover | no | 640, 768, 1200 (off-shell: 640) | 0 | 3 |
-| `article-post` | Article_Hero, Article_Body, Article_More (parts); styles Article_Default, Article_Resources | Default, Resources | part: 4 | default, hover, focus-visible, empty | no | 640, 767, 768, 1199, 1200 (off-shell: 640) | 0 | 122 |
-| `article-share-newsletter` | Share_Row and Newsletter_Inline | none | none | default, hover | no | 640, 768, 1200 (off-shell: 640) | 0 | 3 |
-| `blog-cards` | Blog_Mosaic (pattern) | none | slot (6 kinds, per description) | not measured: own style.css holds 0 bytes of CSS (styles live in shared files) | n/a | n/a | 0 | 0 |
-| `blog-index` | Blog_Index (pattern) | none | none | default, hover, focus-visible, empty | no | 639, 767, 768, 1024 (off-shell: 639, 1024) | 0 | 13 |
-| `case-studies-grid` | Portfolio_Grid (pattern) | none | none | not measured: own style.css holds 0 bytes of CSS (styles live in shared files) | n/a | n/a | 0 | 0 |
-| `case-study-brief-matrix` | (goes) | none | none | default | no | 768 | 0 | 2 |
-| `case-study-post` | Case study_Hero, _Body, _More (parts); layouts _Bento, _Panels, _Editorial, _Showcase, _Framer | 5 JSON styles in styles/case-study: Hero: Centred, Hero: Cover first, Body: Reading width, Hero: Cover left, Hero: Stacked | part: 4, layout: 6 | default, hover, focus-visible | no | 640, 767, 768, 1024 (off-shell: 640, 1024) | 0 | 18 |
-| `inline-cta` | Inline CTA_Dark, _Light, _Yellow | none | tone: 3 | default, hover, focus-visible | no | 768 | 0 | 6 |
-| `post-cross-sell-rail` | Blog_Related (pattern) | none | none | default | no | 640, 1200 (off-shell: 640) | 0 | 0 |
-| `published-at` | Platform card_Inline; Platforms_Also published on (pattern) | none | none | default, hover, focus-visible | yes | none | 0 | 2 |
-| `recent-thoughts` | Blog_Latest (pattern) | none | none | default | no | 767, 768, 1199, 1200 | 0 | 1 |
-| `source-note` | (goes) | none | none | default, focus-visible | no | none | 0 | 2 |
-| `work-index` | Portfolio_Index (pattern) | none | none | default, hover, empty | no | none | 0 | 1 |
+| `article-meta-toc` | ~~(goes)~~ | none | none | default, hover | no | 640, 768, 1200 (off-shell: 640) | 0 | 3 |
+| `article-post` | ~~Article_Hero, Article_Body, Article_More (parts); styles Article_Default, Article_Resources~~ | Default, Resources | part: 4 | default, hover, focus-visible, empty | no | 640, 767, 768, 1199, 1200 (off-shell: 640) | 0 | 122 |
+| `article-share-newsletter` | ~~Share_Row and Newsletter_Inline~~ | none | none | default, hover | no | 640, 768, 1200 (off-shell: 640) | 0 | 3 |
+| `blog-cards` | ~~Blog_Mosaic (pattern)~~ | none | slot (6 kinds, per description) | not measured: own style.css holds 0 bytes of CSS (styles live in shared files) | n/a | n/a | 0 | 0 |
+| `blog-index` | ~~Blog_Index (pattern)~~ | none | none | default, hover, focus-visible, empty | no | 639, 767, 768, 1024 (off-shell: 639, 1024) | 0 | 13 |
+| `case-studies-grid` | ~~Portfolio_Grid (pattern)~~ | none | none | not measured: own style.css holds 0 bytes of CSS (styles live in shared files) | n/a | n/a | 0 | 0 |
+| `case-study-brief-matrix` | ~~(goes)~~ | none | none | default | no | 768 | 0 | 2 |
+| `case-study-post` | ~~Case study_Hero, _Body, _More (parts); layouts _Bento, _Panels, _Editorial, _Showcase, _Framer~~ | 5 JSON styles in styles/case-study: Hero: Centred, Hero: Cover first, Body: Reading width, Hero: Cover left, Hero: Stacked | part: 4, layout: 6 | default, hover, focus-visible | no | 640, 767, 768, 1024 (off-shell: 640, 1024) | 0 | 18 |
+| `inline-cta` | ~~Inline CTA_Dark, _Light, _Yellow~~ | none | tone: 3 | default, hover, focus-visible | no | 768 | 0 | 6 |
+| `post-cross-sell-rail` | ~~Blog_Related (pattern)~~ | none | none | default | no | 640, 1200 (off-shell: 640) | 0 | 0 |
+| `published-at` | ~~Platform card_Inline; Platforms_Also published on (pattern)~~ | none | none | default, hover, focus-visible | yes | none | 0 | 2 |
+| `recent-thoughts` | ~~Blog_Latest (pattern)~~ | none | none | default | no | 767, 768, 1199, 1200 | 0 | 1 |
+| `source-note` | ~~(goes)~~ | none | none | default, focus-visible | no | none | 0 | 2 |
+| `work-index` | ~~Portfolio_Index (pattern)~~ | none | none | default, hover, empty | no | none | 0 | 1 |
 
 #### Services
 
 | Block | Proposed name | Variations registered | Variant attributes | States in CSS | RM | Steps today | Hex | px |
 |---|---|---|---|---|---|---|---|---|
-| `capability-showcase` | Capability showcase_<Pillar> | none | pillar: 6 | default, hover, focus-visible | yes | 639, 1200 (off-shell: 639) | 0 | 3 |
-| `framework-loop` | Framework loop_<Pillar> | none | pillar: 6 | default, hover, focus-visible | yes | 1024 (off-shell: 1024) | 0 | 16 |
-| `process-timeline` | Process timeline_<Pillar> | none | pillar: 6 | default, hover | yes | 640, 767, 1024 (off-shell: 640, 1024) | 0 | 11 |
-| `service-hero-metrics` | (goes) | none | pillar: 6 | default, hover | no | 768 | 0 | 0 |
-| `service-impact-bento` | Impact bento_Pillar, _Why, _About | none | pillar: 6, variant: 3 | default, hover, focus-visible | yes | 768, 1024 (off-shell: 1024) | 0 | 7 |
-| `service-mid-cta` | Service mid CTA_<Pillar> | none | pillar: 6 | default, hover | no | 767, 1024 (off-shell: 1024) | 0 | 5 |
-| `service-page` | (goes) | none | pillar: 6 | not measured: own style.css holds 40 bytes of CSS (styles live in shared files) | n/a | n/a | 0 | 0 |
-| `service-related-work` | Portfolio_Related (pattern) | none | none | not measured: own style.css holds 0 bytes of CSS (styles live in shared files) | n/a | n/a | 0 | 0 |
-| `service-stack` | Services_Stack (pattern) | none | none | default, hover | yes | 1023 (off-shell: 1023) | 0 | 7 |
-| `service-tags` | Services_Teaser (pattern) | none | none | default, hover, focus-visible, loading | yes | 639, 640, 767, 1024 (off-shell: 639, 640, 1024) | 0 | 0 |
-| `service-tools` | Tool card_Icon, _Row; Tool grid (pattern) | none | pillar: 6 | no style.css | n/a | n/a | n/a | n/a |
-| `toolkit-grid` | (goes) | none | pillar: 6 | default, hover | no | 640 (off-shell: 640) | 0 | 1 |
+| `capability-showcase` | ~~Capability showcase_<Pillar>~~ | none | pillar: 6 | default, hover, focus-visible | yes | 639, 1200 (off-shell: 639) | 0 | 3 |
+| `framework-loop` | ~~Framework loop_<Pillar>~~ | none | pillar: 6 | default, hover, focus-visible | yes | 1024 (off-shell: 1024) | 0 | 16 |
+| `process-timeline` | ~~Process timeline_<Pillar>~~ | none | pillar: 6 | default, hover | yes | 640, 767, 1024 (off-shell: 640, 1024) | 0 | 11 |
+| `service-hero-metrics` | ~~(goes)~~ | none | pillar: 6 | default, hover | no | 768 | 0 | 0 |
+| `service-impact-bento` | ~~Impact bento_Pillar, _Why, _About~~ | none | pillar: 6, variant: 3 | default, hover, focus-visible | yes | 768, 1024 (off-shell: 1024) | 0 | 7 |
+| `service-mid-cta` | ~~Service mid CTA_<Pillar>~~ | none | pillar: 6 | default, hover | no | 767, 1024 (off-shell: 1024) | 0 | 5 |
+| `service-page` | ~~(goes)~~ | none | pillar: 6 | not measured: own style.css holds 40 bytes of CSS (styles live in shared files) | n/a | n/a | 0 | 0 |
+| `service-related-work` | ~~Portfolio_Related (pattern)~~ | none | none | not measured: own style.css holds 0 bytes of CSS (styles live in shared files) | n/a | n/a | 0 | 0 |
+| `service-stack` | ~~Services_Stack (pattern)~~ | none | none | default, hover | yes | 1023 (off-shell: 1023) | 0 | 7 |
+| `service-tags` | ~~Services_Teaser (pattern)~~ | none | none | default, hover, focus-visible, loading | yes | 639, 640, 767, 1024 (off-shell: 639, 640, 1024) | 0 | 0 |
+| `service-tools` | ~~Tool card_Icon, _Row; Tool grid (pattern)~~ | none | pillar: 6 | no style.css | n/a | n/a | n/a | n/a |
+| `toolkit-grid` | ~~(goes)~~ | none | pillar: 6 | default, hover | no | 640 (off-shell: 640) | 0 | 1 |
 
 #### Pages
 
 | Block | Proposed name | Variations registered | Variant attributes | States in CSS | RM | Steps today | Hex | px |
 |---|---|---|---|---|---|---|---|---|
-| `contact-form` | Contact form_Default; states idle, focus, invalid, submitting, success, error | none | none | default, hover, focus-visible, disabled, error | yes | 640, 1024 (off-shell: 640, 1024) | 0 | 24 |
-| `form-status` | Contact form / Success, Contact form / Error | none | none | default, focus-visible, error | no | 767, 768 | 0 | 8 |
-| `impact-page` | (goes) | none | none | default, hover | no | 640, 768, 1024 (off-shell: 640, 1024) | 0 | 6 |
-| `legal-hub` | Legal_Layout (pattern or template) | none | active: 4 | default, hover, focus-visible | no | 1023, 1024 (off-shell: 1023, 1024) | 0 | 4 |
-| `reviews-page` | Reviews_* (patterns) | none | none | default, hover | no | 640 (off-shell: 640) | 0 | 3 |
-| `sitemap-index` | Sitemap_Columns (pattern) | none | none | default, hover | no | 640, 1024 (off-shell: 640, 1024) | 0 | 0 |
-| `subscription-page` | (goes) | none | none | default, hover | no | 640, 768, 1024 (off-shell: 640, 1024) | 2 | 57 |
+| `contact-form` | ~~Contact form_Default; states idle, focus, invalid, submitting, success, error~~ | none | none | default, hover, focus-visible, disabled, error | yes | 640, 1024 (off-shell: 640, 1024) | 0 | 24 |
+| `form-status` | ~~Contact form / Success, Contact form / Error~~ | none | none | default, focus-visible, error | no | 767, 768 | 0 | 8 |
+| `impact-page` | ~~(goes)~~ | none | none | default, hover | no | 640, 768, 1024 (off-shell: 640, 1024) | 0 | 6 |
+| `legal-hub` | ~~Legal_Layout (pattern or template)~~ | none | active: 4 | default, hover, focus-visible | no | 1023, 1024 (off-shell: 1023, 1024) | 0 | 4 |
+| `reviews-page` | ~~Reviews_* (patterns)~~ | none | none | default, hover | no | 640 (off-shell: 640) | 0 | 3 |
+| `sitemap-index` | ~~Sitemap_Columns (pattern)~~ | none | none | default, hover | no | 640, 1024 (off-shell: 640, 1024) | 0 | 0 |
+| `subscription-page` | ~~(goes)~~ | none | none | default, hover | no | 640, 768, 1024 (off-shell: 640, 1024) | 2 | 57 |
 
 #### Charts
 
 | Block | Proposed name | Variations registered | Variant attributes | States in CSS | RM | Steps today | Hex | px |
 |---|---|---|---|---|---|---|---|---|
-| `chart` | Chart card_Count, _Bar h, _Bar v, _Progress, _Line, _Area, _Sparkline, _Donut, _Ring, _Compare | none | type: 10 | default | no | 639 (off-shell: 639) | 0 | 10 |
+| `chart` | ~~Chart card_Count, _Bar h, _Bar v, _Progress, _Line, _Area, _Sparkline, _Donut, _Ring, _Compare~~ | none | type: 10 | default | no | 639 (off-shell: 639) | 0 | 10 |
 
 #### Overlays
 
 | Block | Proposed name | Variations registered | Variant attributes | States in CSS | RM | Steps today | Hex | px |
 |---|---|---|---|---|---|---|---|---|
-| `cookie-consent` | Cookie consent_Banner, _Preferences | none | none | default, hover, focus-visible | yes | 767, 768 | 0 | 21 |
-| `overlay` | Overlay_Modal, _Drawer right, _Drawer left, _Drawer bottom, _Banner bottom | none | layout: 5 | default, hover, focus-visible | yes | 768, 1200 | 0 | 25 |
+| `cookie-consent` | ~~Cookie consent_Banner, _Preferences~~ | none | none | default, hover, focus-visible | yes | 767, 768 | 0 | 21 |
+| `overlay` | ~~Overlay_Modal, _Drawer right, _Drawer left, _Drawer bottom, _Banner bottom~~ | none | layout: 5 | default, hover, focus-visible | yes | 768, 1200 | 0 | 25 |
 
 ## Hero section (Hero block plus its items)
 
