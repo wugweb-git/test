@@ -98,8 +98,8 @@ add_action('wp_head', function () {
         }
         // og:locale en_IN (owner, 11 Dec 2026: Indian audience, copy stays British English).
         $h = preg_replace('#(<meta[^>]+property=["\']og:locale["\'][^>]+content=["\'])[^"\']*#i', '$1en_IN', $h);
-        // og:type: article for blog posts only, website for everything else.
-        $h = preg_replace('#(<meta[^>]+property=["\']og:type["\'][^>]+content=["\'])[^"\']*#i', '$1' . (is_singular('post') ? 'article' : 'website'), $h);
+        // og:type: article for blog posts and case studies (owner, 18 Dec 2026), website for everything else.
+        $h = preg_replace('#(<meta[^>]+property=["\']og:type["\'][^>]+content=["\'])[^"\']*#i', '$1' . (is_singular(array('post', 'case_study')) ? 'article' : 'website'), $h);
         // "Written by" and "Time to read" X labels belong to posts only.
         if (!is_singular('post')) { $h = preg_replace('#<meta[^>]+name=["\']twitter:(?:label|data)[12]["\'][^>]*>\R?#i', '', $h); }
         // X (Twitter) gets the same alt text as the share image: copy og:image:alt to twitter:image:alt where missing.
