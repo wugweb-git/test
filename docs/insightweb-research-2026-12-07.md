@@ -95,7 +95,7 @@ Recommendation: 1 now, then 3 only if a weekly report outside WordPress is wante
 | Accessibility and emotional design posts | refresh (title and description only) | Page one, 0 clicks |
 | Design systems post | refresh, owner picks slug | Dated title, ranks 61 to 78 |
 | Location page (Noida, Delhi) | owner idea, parked "later" | 1 to 2 on home, no page |
-| Hiring terms owner page | owner to set | Home or a service page |
+| ~~Hiring terms owner page~~ | ~~owner to set~~ Done (owner, 18 Dec) | Home or a service page |
 
 Rewrites go to wugweb-work as briefs; nothing written here.
 

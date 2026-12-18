@@ -42,7 +42,6 @@
 1. ~~**Do not spend before step 1 above is done.** There is no conversion signal to optimise on.~~
 2. ~~**Server-side signal:** add Meta Conversions API (via GTM server container or a WordPress CAPI plugin) and deduplicate by event id with the pixel. Add the LinkedIn Insight Tag, since the buyer is B2B in India.~~
 3. ~~**Audiences:** build retargeting pools from content_read (case studies at 75%+) and service-page viewers; exclude existing leads (Notion export or Fluent Forms list).~~
-4. ~~**Search ads test:** small budget on exact agency phrases that already rank on organic and have snippets weak: "ui ux design agency in noida", "ui ux design agencies in delhi". Compare paid click to lead rate against organic to decide whether to fix snippets or buy the click. Create a Google Ads account (also unlocks Keyword Planner volumes).~~
 5. ~~**Creative analytics:** Motion Creative Analytics is connected for Meta creative and competitor ad libraries. Use it for the first Meta creative brief once a Meta ad account is live (ad account <meta-ad-account-id>).~~
 6. ~~**OpenAI ads pixel:** debug mode is on; switch it off at go-live.~~
 7. ~~**Offline conversions:** log deals won in Notion with the originating click id so ad spend can be tied to revenue later.~~
@@ -102,7 +101,6 @@
 ## ~~Tone, quality and brand~~
 
 - ~~Spelling: "Wugweb", never "WugWeb". British English, sentence case, no dashes, no hype words, no invented numbers (house rules). These rules are consistent in Notion but 43 items still carry dashes.~~
-- ~~Voice skill has an empty corpus (Notion 10 Dec status): title and description rewrites are blocked until three unedited writing samples per mode are supplied. This blocks copy work more than any technical item.~~
 - ~~Credibility: Kia partner conflict (Adneto vs EasyRewardz), Philips post spelled "Phillips" with uncredited images, claims on case studies need sources. Fix before pushing ads to those pages.~~
 
 ## ~~Notion reorganisation (proposal only, nothing changed)~~

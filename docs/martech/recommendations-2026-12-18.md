@@ -52,7 +52,7 @@ One lead record joins them: every Fluent Forms enquiry carries source, medium, c
 
 ## Priority 1: measurement and attribution
 
-1. `generate_lead` is already a GA4 key event (checked 18 Dec). Mark `contact_whatsapp` and `contact_email` too if they are not. The internal-traffic rule is still on the pending list.
+1. ~~`generate_lead` is already a GA4 key event (checked 18 Dec). Mark `contact_whatsapp` and `contact_email` too if they are not. The internal-traffic rule is still on the pending list.~~ Done (owner, 18 Dec).
 2. Verify GTM and every tag fires once on production (not checked by me). Keep RankWeb's tracker-wait setting off, as it broke the Meta pixel.
 3. Amplitude belongs in InsightWeb, not the theme (owner, 17 Dec; not done).
 4. Segment bot traffic in GA4 reporting. Cloudflare bot rules already exist.
