@@ -68,15 +68,15 @@ Clean-up and repos
 
 ## Parked and backlog
 
-## Open: owner (decisions and things only the owner can do)
+### Open: owner (decisions and things only the owner can do)
 
 SEO
 - Keyword data: OpenSEO and OpenRush out of credits, Ahrefs plan too small, SE Ranking needs sign-in through /mcp. Any one unlocks volumes, Search Console by query and a keyword gap.
 
-## Open: work (Claude can do on the owner's go)
+### Open: work (Claude can do on the owner's go)
 
 - Block map (`wugweb-kits/docs/block-map.md`, written by a subagent): usage counts recounted in 46ca4de, the keep, merge, retire suggestions are still the 8 Dec proposal; 63 blocks, 26 keep, 8 merge, 19 to patterns, 10 retire (proposal).
-- svw/svh: owner prefers them for viewport sizes (11 Dec); converting the 29 `vw` and 8 `vh` size values is not done yet.
+- svw/svh: owner prefers them for viewport sizes (11 Dec); converting the 29 `vw` and 8 `vh` size values was done in e292fb6 (13 theme CSS and PHP files); the process map was left as it was.
 - LiteSpeed loads 21 separate script files and about 144 KB of inline CSS per page: combining them could speed pages but needs a careful check.
 - Repo copy on test is blocked by the root .htaccess rule; better long term: deploy the repo outside public_html.
 - RankWeb CSS pruner: comments inside media blocks or before a rule drop rules; root fix belongs in RankWeb (`rankweb/PENDING.md` item 2).
@@ -106,3 +106,4 @@ Linting later (owner, 8 Dec)
 - Article text: 17px at 27px comes from theme.json `settings.custom.article`, so it follows theme.json; no change.
 - Buttons synced on test (18 Dec): the service hero button now takes theme.json padding 12 by 20 and weight 600 (its padding, weight and line height overrides removed from `site-shell.css`).
 - Not possible in Styles (checked 18 Dec): no image filter control for a dark-theme contrast filter, and no muted, loop or controls setting for video (only corner radius). These stay in code.
+- 94c30ed (18 Dec): CC asked the owner "Add the 6 missing values to the locked theme.json, point the other tokens in site-shell.css at Styles (muted text becomes #BABABA), and delete the unused lime token?" and the owner replied "do i t".
