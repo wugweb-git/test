@@ -29,7 +29,7 @@ Validated 18 Dec 2026: struck lines are done, decided or superseded (checked aga
 
 ## ~~Page titles on test (18 Dec)~~
 
-~~Live on test, 18 Dec (re-fetched twice, no cache-buster needed): 22 of 22 render the v2 title, 50 to 60 characters, all 200. Ten went through Rank Math, four through the service map (`service-data.json`, committed under an owner exception recorded in governance). Cloudflare was purged by hostname for test only (owner). Final titles and page-level fields are in `inbox/2026-12-18-wugweb-page-seo-v2.csv`. wugweb.com still has the old titles on 16 pages (read only, 18 Dec); Impact, Reviews and Subscription are unpublished there, so 19 apply. The 18 Dec ruling says work done on test counts as done on production, but the titles have not reached production, so someone still has to copy them.~~
+~~Live on test, 18 Dec (re-fetched twice, no cache-buster needed): 22 of 22 rendered the v2 title on 18 Dec, 50 to 60 characters, all 200 (19 Dec: 18 still equal v2; Home, About, Contact and Reviews were changed on purpose later, by the owner). Ten went through Rank Math, four through the service map (`service-data.json`, committed under an owner exception recorded in governance). Cloudflare was purged by hostname for test only (owner). Final titles and page-level fields are in `inbox/2026-12-18-wugweb-page-seo-v2.csv`. wugweb.com still has the old titles on 16 pages (read only, 18 Dec); Impact, Reviews and Subscription are unpublished there, so 19 apply. The 18 Dec ruling says work done on test counts as done on production, but the titles have not reached production, so someone still has to copy them.~~
 
 ~~Also done on test (18 Dec): the service diagrams use `aria-label` instead of SVG `<title>` elements (0 left, owner yes); the 16 FAQ List pages no longer keep a saved copy of their questions, so RankWeb is the only source and the editor matches the page. Home keeps its 5 questions in the FAQPage schema, hidden on the page (owner, confirming 6 Dec). That breaks the `wugweb-seo` rule that FAQPage questions must be visible, by choice.~~
 
@@ -82,7 +82,7 @@ Validated 18 Dec 2026: struck lines are done, decided or superseded (checked aga
 
 ## Priority 4: SEO and technical
 
-1. ~~Titles: done on test (22 of 22). Applying them to wugweb.com is your go.~~
+1. ~~Titles: done on test (22 of 22 on 18 Dec; 4 changed later by the owner). Applying them to wugweb.com is your go.~~
 2. ~~Home FAQPage: decided (owner, 18 Dec): 5 questions in the schema, hidden on the page.~~
 3. ~~Snippet work on page-one impressions, using the cheapest clicks first.~~ Done: titles and descriptions rewritten through the cohorts.
 4. ~~Disavow file: needs a referring-domain export.~~

@@ -29,7 +29,7 @@
 
 ## ~~D. Checked and fine~~
 - ~~Test is noindex and has no tracking; production live since 11 Dec; production indexed.~~
-- ~~50 to 60 title and 140 to 160 description rules match what is live (22 of 22 titles).~~
+- ~~50 to 60 title and 140 to 160 description rules match what is live (22 of 22 titles on 18 Dec; 4 changed later by the owner).~~
 - ~~No redirects for old or Framer addresses; consistent with the 404 behaviour.~~
 - ~~Skills section sits under Owner decisions and says governance wins.~~
 - ~~Home FAQ, service-data.json exception and the docs folder rule are recorded with dates.~~
