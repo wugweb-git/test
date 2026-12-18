@@ -29,7 +29,7 @@ Verified 19 Dec: counts in `data/task-results-2026-12-19.md`.
 ~~- `wp insightweb --help` (if it exists): list the commands and settings keys by name only, never values.~~
 ~~- Report which sources are empty or failing (Bing 400, GA4 0 rows, OpenRush 401).~~
 
-Verified 19 Dec: exact row counts and the 14 `wp insightweb` commands re-checked on both sites; date ranges, setting names and source status are the InsightWeb session's read (18 Dec), recorded in `data/task-results-2026-12-19.md`. Open: why Clarity returns 403, why three sources never ran, GA4 row count.
+Verified 19 Dec: exact row counts and the 14 `wp insightweb` commands re-checked on both sites; date ranges and setting names are the InsightWeb session's read (18 Dec), recorded in `data/task-results-2026-12-19.md`. Source status (Clarity, never-run sources, Bing, GA4, OpenRush) is not recorded here: the owner gave it to another session.
 
 ## T4. Cloudflare analytics (API token, read scopes)
 For zones wugweb.com and test.wugweb.com, last 30 days, to `docs/martech/data/cloudflare-30d.md`:
