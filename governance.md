@@ -254,8 +254,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 2 pages (63, 692) | Contact error and Thank you set to draft: they are states of the contact form, shown on Contact (owner) | `form-state-pages-status-test-20261218.csv` |
 | 18 Dec | 1 case study (474), post content | Bankco: long copy (the "Framer site copy" section the page shows) replaced with the owner approved rewrite; short version, media, hero, title and SEO fields unchanged | `case-studies-474-488-before-rewrite-test-20261218.tsv` |
 | 18 Dec | 1 case study (488), post content | Gratify: long copy replaced with the owner approved rewrite (About merged into one paragraph, five unsourced figures and the PCI DSS and GDPR wording removed); short version, media, hero, title and SEO fields unchanged | `case-studies-474-488-before-rewrite-test-20261218.tsv` |
+| 18 Dec | 4 case studies (481, 482, 484, 486), post meta | Year (`wugweb_cs_year`) set to the last Timeline year: 2022, 2024, 2021, 2021 (owner) | `cs-year-test-20261218.tsv` |
 
-50 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 8 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+51 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 8 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
