@@ -50,6 +50,14 @@ Empty on both: `kw_map`, `psi_backup`, `rec_links`. Not done: date range per tab
 - Repo `Kits` (not edited from here): 3 open pull requests (numbers 103 to 105); the last 8 runs on 18 Dec include 1 failure and 1 cancelled run of "Kits Suite CI/CD", both on the run titled "RankWeb SEO Score: one table check a request, a cheaper AI-log check, a translator note" (pull request 104, open); 0 open issues with those labels.
 - Last 20 commits, 18 Dec UTC. `test`: all docs and record commits (SEO title and description for Home, rulings, brief for thin pages, cc-tasks results, audit strikes, contact page records). `Kits`: all InsightWeb work (Keyword Rank G6 eligibility rule, export nonce and capability checks, fallback estimate label, Clarity retry test, PENDING status), pull requests 75 to 82 merged, and one RankWeb install commit.
 
+## T7. Tracking before consent (guest HTML, 19 Dec; not a browser run)
+
+Read from the HTML a signed-out visitor receives, on both sites.
+- wugweb.com: one third-party script, Google's tag (`googletagmanager.com/gtag/js`), is printed as `type="text/plain"` with `data-wugweb-consent="analytics"`, so the browser does not run it until the visitor accepts analytics. A `gtag('consent','default',...)` call is in the page; its values were not read.
+- test.wugweb.com: no third-party script at all (by design, `wugweb-test-no-tracking`).
+- Clarity, Hotjar, Meta pixel, Pinterest and Amplitude: 0 mentions in the HTML of either site.
+- Not done: what fires after consent is accepted, the dataLayer events on one enquiry and one newsletter signup, and GA4 DebugView. These need a signed-out browser run; the browser available here is signed in as admin.
+
 ## Not run
 
-T4 (Cloudflare analytics, needs a read token) and T7 (tracking check in a browser at 375 and 1200).
+T4 (Cloudflare analytics, needs a read token).

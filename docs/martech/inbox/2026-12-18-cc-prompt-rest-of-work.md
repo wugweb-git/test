@@ -1,6 +1,6 @@
 # CC prompt: rest of the page SEO work, test only
 
-Status, 18 Dec 2026: done. Every title write and the five earlier writes are in the governance table; `2026-12-18-sitemap-check.md` exists; 22 of 22 titles at v2 (recommendations 18 Dec).
+Status, 18 Dec 2026: done. Every title write and the five earlier writes are in the governance table; `2026-12-18-sitemap-check.md` exists; 18 of the 22 rendered titles equal the v2 file (checked 19 Dec); the other 4 were changed later on purpose: Home (owner, 19 Dec) and About, Contact and Reviews (owner, 18 Dec: title carries the focus keyphrase). Those writes are in the governance table.
 
 ~~Read `governance.md`, `AGENTS.md` and `docs/pending.md` first. Work on test.wugweb.com only. Production is read only. Do only what is listed here. Anything else you notice, report in one line and do not act on it. Do not apply og:type, home FAQPage or SVG title changes (old steps 4, 5, 6). Do not edit Notion. Do not touch `docs/wugweb_site/` or the Framer files.~~
 

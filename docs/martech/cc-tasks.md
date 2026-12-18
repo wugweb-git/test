@@ -48,4 +48,5 @@ Verified 19 Dec: sign-in, pull requests, the last 20 commits, runs and labelled 
 Superseded 19 Dec: governance.md rules no redirects for old or Framer addresses (owner, 17 Dec); the archive in `docs/martech/framer/` is kept as a record. No redirect task is run.
 
 ## T7. Tracking verification (browser, signed out)
+Partly done 19 Dec: the guest HTML of both sites was checked (Google's tag held until consent on wugweb.com; none on test); see `data/task-results-2026-12-19.md`. Still to do: after-consent behaviour and the dataLayer events, in a signed-out browser.
 At 375 px and 1200 px on test: which of Amplitude, GTM, Clarity, Hotjar, Meta, Pinterest, OpenAI fire before and after consent; dataLayer events on one enquiry and one newsletter signup; GA4 DebugView if the owner allows.
