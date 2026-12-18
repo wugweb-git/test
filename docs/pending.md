@@ -1,7 +1,5 @@
 # test.wugweb.com: pending
 
-Parked and backlog items: docs/pending-parked.md. Done items: docs/pending-done.md.
-
 Updated 18 Dec 2026. Pending items only: done items are in git history, the governance DB-writes table and the Notion build record; standing rulings and rules are in `docs/rulings.md`. Work done on test counts as done on production (owner, 18 Dec).
 
 ## Open: owner, act first
@@ -67,5 +65,45 @@ Clean-up and repos
 - Block folders not regrouped: regroup when the other session is idle (status not confirmed).
 - Blog 3, 4 and 5 templates (`single-research`, `single-blog-4`, `single-blog-5`) render like Blog 1 until the article block gets layouts (status not confirmed).
 - Spacing: 139 other uses of section spacing in 23 block stylesheets each need a value decision (status not confirmed).
-- Blocked on credits or quota (keyword data, weekly SEO check, AI citation check, mobile speed check): see docs/pending-parked.md.
 - InsightWeb keyword data: conflicts on product designer, design systems and product strategy; 129 rising terms unreviewed (status not confirmed).
+
+## Parked and backlog
+
+## Open: owner (decisions and things only the owner can do)
+
+SEO
+- Keyword data: OpenSEO and OpenRush out of credits, Ahrefs plan too small, SE Ranking needs sign-in through /mcp. Any one unlocks volumes, Search Console by query and a keyword gap.
+
+## Open: work (Claude can do on the owner's go)
+
+- Block map (`wugweb-kits/docs/block-map.md`, written by a subagent): not yet checked by Claude; 63 blocks, 26 keep, 8 merge, 19 to patterns, 10 retire (proposal).
+- svw/svh: owner prefers them for viewport sizes (11 Dec); converting the 29 `vw` and 8 `vh` size values is not done yet.
+- LiteSpeed loads 21 separate script files and about 144 KB of inline CSS per page: combining them could speed pages but needs a careful check.
+- Repo copy on test is blocked by the root .htaccess rule; better long term: deploy the repo outside public_html.
+- RankWeb CSS pruner: comments inside media blocks or before a rule drop rules; root fix belongs in RankWeb (`rankweb/PENDING.md` item 2).
+- Data still to fetch for the collective SEO pass: OpenSEO exports (competitors, prompts, local, audit), Semrush reports (Domain Overview, backlinks, AI visibility), Google suggestions and Trends for the shared phrases.
+- Weekly SEO check and monthly AI citation check, once OpenSEO has credits (Wugweb cited in 0 of 15 prompts, 19 Nov).
+- Mobile speed check, once the PageSpeed quota is back.
+- Notion, optional: link Capability Area to Table 20 Service Sub-Group.
+
+## Deferred / parked by the owner
+
+Deferred
+- Services tree audit, offline page font (`system-ui`), admin bar font, contact form mail setup beyond Fluent Forms, work-block GSAP animation, social disc positions (code defaults), PWA offline page.
+
+Parked (content and numbers)
+- Case studies: 32 project types, tool source on most (`taxonomy-move-list-4_case_studies.csv`, `taxonomy-move-list-2_platform.csv`).
+- Posts: missing taxonomy assignments (`taxonomy-move-list-3_posts.csv`).
+- Cookie policy: lists only Google Tag Manager, Google Analytics and Razorpay; update after all integrations are in (owner, 6 Dec).
+- Skipped 3 Dec: Growth thin industries strip and work grid; unrelated related posts on Operations and Engineering; blog section B merges and 410s.
+- Location page (later): location searches ("best ui ux agency noida" and similar) rank 1 to 2 with no clicks.
+
+## Done (moved out of the open lists on 18 Dec 2026)
+
+Done items moved out of pending.md on 18 Dec 2026.
+
+Linting later (owner, 8 Dec)
+- Headings synced to Styles on test (18 Dec, owner "map and sync styles"): the theme CSS that overrode theme.json was removed (12 files; backup `theme-styles-sync-test-20261218.tgz`). Home hero headline, logo wall heading, About closing heading, Strategy eyebrow heading, showcase, approach and process map headings, Contact card titles, article body h2, "published on" title and case study section headings now take theme.json weight and line height. FAQ questions (theme.json Lines style) and blog card titles already followed theme.json; unchanged. Re-measured on 10 pages: all match at 1200; at 375 and 768 the sector names (`.sector-name` h3, line height 1.5) still differ: not changed, owner to say.
+- Article text: 17px at 27px comes from theme.json `settings.custom.article`, so it follows theme.json; no change.
+- Buttons synced on test (18 Dec): the service hero button now takes theme.json padding 12 by 20 and weight 600 (its padding, weight and line height overrides removed from `site-shell.css`).
+- Not possible in Styles (checked 18 Dec): no image filter control for a dark-theme contrast filter, and no muted, loop or controls setting for video (only corner radius). These stay in code.
