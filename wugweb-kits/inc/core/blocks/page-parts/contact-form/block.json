@@ -99,12 +99,12 @@
     "pillarIcons": {
       "type": "object",
       "default": {
-        "strategy": "briefcase",
-        "brand": "users",
-        "experience": "cpu",
-        "engineering": "zap",
+        "strategy": "compass",
+        "brand": "palette",
+        "experience": "layout-dashboard",
+        "engineering": "code",
         "growth": "chart-bar",
-        "operations": "clock"
+        "operations": "workflow"
       }
     },
     "optinText": {
@@ -170,7 +170,7 @@
         {
           "title": "Agile execution",
           "text": "Dedicated squad, bi-weekly sprints, and direct Slack communication.",
-          "icon": "zap"
+          "icon": "rocket"
         }
       ]
     },
