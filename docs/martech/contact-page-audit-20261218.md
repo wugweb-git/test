@@ -51,3 +51,10 @@ Read this file, then do Parts A, B and C on test. Part D and the image item are 
 
 ### Finish
 Backups `contact-form-test-20261218.tgz`, `sprite-test-20261218.svg` and a settings export before each part. After each part: check the page returns 200, one h1, no overflow at 375, 768 and 1200px, the three states (field errors, success, failure) by revealing the panels in the page (never press Send), purge Cloudflare by hostname `test.wugweb.com` only, add one line to `docs/pending.md`, commit and push.
+
+## Owner items, status 19 Dec 2026 (owner: fix)
+
+- Hero pill: now "Accepting select projects" on test (the dated "for Q3/Q4" removed, nothing added). wugweb.com not changed; it follows at the final sync.
+- Disclosure label "Add more detail (optional)": kept as written (sentence case, no dash, plain words).
+- Names for the literal sizes in the form's `style.css` (640, 768, 1024, 800, 98, 44, 48, 24, 8, 2 and 1 px): not done. Naming them as tokens means editing `theme.json`, which is locked until the owner names the exact change. The viewport values already exist as `settings.viewport` (767 and 1199).
+- Office imagery: no office or studio photo exists in the media library (only the 13 team headshots used on About). Nothing inserted; a real photo has to come from the owner.
