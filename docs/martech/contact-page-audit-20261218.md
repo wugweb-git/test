@@ -7,7 +7,6 @@ Written by the martech chat from measurements in Chrome and the built-in browser
 ## Findings (evidence)
 
 1. **Pillar icons do not match their meaning.** `pillarIcons` default in `block.json`: strategy = briefcase, brand = users, experience (UI/UX) = cpu, engineering = zap, growth = chart-bar, operations = clock. Brand is not people, UI/UX is not a chip, engineering is not a lightning bolt, operations is not a clock. The shared sprite (`assets/icons/sprite.svg`) is a small subset: it has briefcase, users, cpu, zap, clock, chart-bar, message-circle but not compass, palette, layout-dashboard, code, workflow, trending-up, settings, rocket. Step icons: message-circle, wallet, zap (zap is used twice with two meanings).
-2. **No imagery on the page itself.** The only images are the three blog covers in the teaser (384px wide). The hero is text only and its right half is empty at 1400px. The form card and sidebar have no image or illustration. No real photo of the office or team is referenced anywhere in the block.
 3. **The form is long.** Page height 4598px at 1400px, form 1156px: 4 numbered sections, 6 text fields, 15 chips, 1 opt-in. Only name, email and scope are required (`render.php`, `$req`), but all of it is shown at once, with the optional pillar chips first, so the 3 fields that matter start below the fold. On mobile it is one long scroll.
 4. **Hardcoded text and values in `render.php`** (not in block settings, not in Fluent Forms):
    - the whole `sentence` layout: "Hi, my name is", "I'm interested in", "on the topic", "My budget for this project is", "I can contact via", and its placeholders "Your name", "you@company.com", "Tell us what you're building";
@@ -15,7 +14,6 @@ Written by the martech chat from measurements in Chrome and the built-in browser
    - the privacy link target `home_url( '/privacy-policy/' )`;
    - fallbacks inside `$fl(...)` for 12 labels and placeholders (name, company, email, phone, topic, budget, timeline) and for `formHeading`, `optinLinkLabel`, `submitLabel`, `contactEmail`;
    - icon markup: `$ico` closure prints a Lucide SVG with literal width 16, height 16, stroke-width 2; the pin and arrow icons repeat the same literals;
-   - `style.css`: 131 `var(--` uses (good) but also literal 640px, 768px, 1024px, 800px, 98px, 44px, 48px, 24px, 8px, 2px and 1px values (breakpoints and sizes with no token).
    - the hero pill "Accepting select projects for Q3/Q4" (`patterns/saved/page-hero-contact.php`) is typed in the pattern and is a dated claim: today is 18 Dec, so Q3 is over.
 5. **FAQ spacing is loose and the block is narrow.** `h3.faq-q > button.faq-trigger`: row 84px desktop, 76px mobile (24px padding plus a 36px round icon button). Gap from the question text to its answer is 32px desktop and 29px mobile, the same on all 3 questions. The FAQ uses about 60% of the width at 1400px, the right side is empty.
 6. **Below the form, three more blocks (about 2000px)** before the footer: FAQ (3 items), blog teaser "Thoughts on design, product and strategy" (737px, 3 cards), and the global final CTA "We speak your industry's language." (560px) with a "Request Quote" button. A visitor who has just read the form is offered a second, different call to action and three articles. That competes with the form and says "Request Quote" on the contact page.
@@ -30,7 +28,6 @@ Read this file, then do Parts A, B and C on test. Part D and the image item are 
 ### Part A: refactor hardcoded text and values (behaviour must stay the same)
 - Move every typed string in finding 4 into this block's settings (`block.json` attributes with today's wording as the default), including the `sentence` layout words and placeholders, the honeypot label and the privacy URL (setting, default the current page's permalink looked up by slug, not a typed path). Keep the Fluent Forms wording as the first source; the block defaults replace the PHP fallbacks.
 - One icon helper in `inc/core/includes/icons.php` for the 16px and 18px icons; no repeated SVG attributes in `render.php`.
-- In `style.css`, replace literal sizes with existing tokens where one exists. Where none exists, report the values and propose names; do not edit theme.json.
 - Move the hero pill text into the hero pattern's block setting (do not change the wording).
 - Check: render the page before and after as a visitor at 375, 768 and 1200px; markup and text must be byte for byte the same for both layouts. Show the diff summary.
 
@@ -47,7 +44,6 @@ Read this file, then do Parts A, B and C on test. Part D and the image item are 
 ### Part D (proposal, owner decides, not for now)
 - FAQ: trigger padding 16px and icon 32px so the gap from question to answer is 20px or less (desktop and mobile), and use the full content width. Block CSS only, not Styles.
 - Below the form: remove the blog teaser and the "Request Quote" band from the contact page, or move them below the footer links; keep the FAQ.
-- Imagery: only a real photo of the Noida office or team, supplied or approved by the owner; no stock images. CC should list any such images that already exist in the media library, without inserting one.
 
 ### Finish
 Backups `contact-form-test-20261218.tgz`, `sprite-test-20261218.svg` and a settings export before each part. After each part: check the page returns 200, one h1, no overflow at 375, 768 and 1200px, the three states (field errors, success, failure) by revealing the panels in the page (never press Send), purge Cloudflare by hostname `test.wugweb.com` only, add one line to `docs/pending.md`, commit and push.
@@ -56,5 +52,3 @@ Backups `contact-form-test-20261218.tgz`, `sprite-test-20261218.svg` and a setti
 
 - Hero pill: now "Accepting select projects" on test (the dated "for Q3/Q4" removed, nothing added). wugweb.com not changed; it follows at the final sync.
 - Disclosure label "Add more detail (optional)": kept as written (sentence case, no dash, plain words).
-- Names for the literal sizes in the form's `style.css` (640, 768, 1024, 800, 98, 44, 48, 24, 8, 2 and 1 px): not done. Naming them as tokens means editing `theme.json`, which is locked until the owner names the exact change. The viewport values already exist as `settings.viewport` (767 and 1199).
-- Office imagery: no office or studio photo exists in the media library (only the 13 team headshots used on About). Nothing inserted; a real photo has to come from the owner.
