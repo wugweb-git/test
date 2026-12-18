@@ -18,6 +18,8 @@ Updated 18 Dec 2026. Open items first; parked items are in their sections at the
 Sites and accounts
 - R2 dashed file names (checked 18 Dec): both the dashed originals and the new hyphen names are still in R2, for example `assets/unsorted/ar – 1.png` and `ar-1.png`. 73 dashed originals and the 24 old clip and poster names from 17 Dec: remove or keep, owner (no media deleted without a yes). Lists: `r2-dash-renames-test-20261218.tsv`, `r2-unused-dashed-originals-test-20261218.txt`.
 - R2 unreferenced files: the owner views the remaining unsorted, personal, audit and old blog files on the R2 `_audit/` pages (`docs/r2-unreferenced-2026-12-07.txt`).
+- R2: the old names from the 7 Dec unsorted renames cannot be identified (no list on record); nothing removed.
+- Five R2 folders no case study claims: bodyshop, hyatt-restaurants, others, pvr-cinemas, tecnotree. R2 serves the live media through [cdn.wugweb.com](http://cdn.wugweb.com); under the owner's media hold of 8 Dec nothing is deleted until the owner decides. Folders not re-listed since 19 Nov. Moved here 17 Dec 2026 from the wugweb-web-engineering record (page since trashed).
 
 Case studies
 - Context for 473 (Adneto Merchant Platform; linked from 490, 474, 472, 471, 488, 450 and client 335); rulings on 464, 466, 468 (no body).
@@ -26,12 +28,15 @@ Case studies
 - The 172 unused files imported from prod (attachments from 3743 up, meta `_wugweb_framer_src`) stay until the owner decides (media hold).
 - Facts: source and date for the five Gratify figures (488); a newer Airtel figure (480), if any.
 - RideEV social branding (Dribbble shot 21087917): add a social branding section to 487 and link the shot, or leave it unlinked.
+- Sanity <code>platform</code> field (Website, Mobile App and so on) has no home in WordPress. Skip it, or add a delivery-format taxonomy.
 
 Pages and copy
 - Services hub Approach section: steps from the owner, if wanted.
 - Page titles outside the 50 to 60 rule (test, 18 Dec): contact error 44, thank you 34, offline 24; offline has no description. The offline title is typed in theme code (`pwa-endpoints.php`). Owner to decide on any fix.
 - Brand FAQ, not on the page (from the old saved copy, backup `faq-list-copies-test-20261218.json`, page 21): topics RankWeb's 8 do not cover, to add later as RankWeb rows if wanted: price; who we partner with; brand consistency; unique branding needs; motion and sound. No answers written.
 - Brand page: wugweb.com's last FAQ answer is cut off ("We spearhead brand activation,"); ours reads "We spearhead brand activation." until the owner gives the full line.
+- Unpublished pages Impact, Reviews and Subscription (17 Dec 2026, owner: keep for now, fix later). On [wugweb.com](http://wugweb.com) their links are hidden, not fixed: the footer, the HTML sitemap and the About reviews band skip any page that is not published, and the links to /reviews/ and /subscription/ in posts 3587 and 3588 were removed (link text kept; backup posts-3587-3588-before-unlink-20261217.tsv). Links come back by themselves when a page is published again, except the two post links, which need re-adding. Fix the pages and decide which links return. Working order from now on: fix on test first, then update [wugweb.com](http://wugweb.com).
+- Footer CTA laptop and phone art is hidden on purpose, as on UAT (it reads as dark slabs on yellow). Show it only on the owner's word.
 
 SEO
 - og:type `article` for case studies (`seo-engine.php` line 102): apply or leave (proposal, 18 Dec).
@@ -41,6 +46,7 @@ SEO
 Clean-up and repos
 - `wugweb_site`: restore or commit the 145 deleted backups, including `backups/_unsorted-remaining.json` (status not confirmed).
 - Voice samples S-001 to S-007 (`wugweb_site/.claude/skills/wugweb-voice/`, uncommitted): for each, unedited, edited by others, or AI-assisted? And commit the four files to wugweb_site? (status not confirmed)
+- Governance (17 Dec) now holds character limits, accessibility, design system sync (theme.json, Styles, blocks, patterns, templates, Site Editor) and the list of hardcoded blocks still in use. Owner to decide which hardcoded blocks move to editable data or retire.
 
 ## Open: work (Claude can do on the owner's go)
 
@@ -90,3 +96,4 @@ Parked (content and numbers)
 - Cookie policy: lists only Google Tag Manager, Google Analytics and Razorpay; update after all integrations are in (owner, 6 Dec).
 - Skipped 3 Dec: Growth thin industries strip and work grid; unrelated related posts on Operations and Engineering; blog section B merges and 410s.
 - Location page (later): location searches ("best ui ux agency noida" and similar) rank 1 to 2 with no clicks.
+- Impact and Subscription blocks are only in the drafts impact-old and subscription-old: owner to say convert or retire. (owner: ignore for now, 18 Dec)
