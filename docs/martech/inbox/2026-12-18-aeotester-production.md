@@ -1,5 +1,7 @@
 # AEOTester read-only audit of production wugweb.com, 18 Dec 2026
 
+**Status, checked 19 Dec 2026 on wugweb.com (read only):** (1) `/cdn-cgi/l/email-protection`: 0 links in the HTML of 10 key pages; the address itself returns 404, as expected for a removed link. Done. (2) Empty alt: 0 images lack the attribute; 51 carry `alt=""` on the 10 pages (tool logos, service card covers, client logos). Empty alt is correct only where the image is decorative next to its own text; the owner decides per group, nothing changed. (3) Markdown for Agents: `Accept: text/markdown` already returns `text/markdown` on the home page. (4) Content-Signal: not in robots.txt; an owner policy choice. (5) Author signals: posts carry a `Person` author; case studies and pages carry none by the owner's schema rule, so not changed.
+
 Sample of 12 pages, one per template. Score 118 of 127 (93%). Run read only; nothing was changed.
 
 # AEOTester report

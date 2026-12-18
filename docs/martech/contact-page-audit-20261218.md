@@ -1,5 +1,7 @@
 # Contact page audit and refactor brief (test.wugweb.com/contact-us/, 18 Dec 2026)
 
+**Status, checked 19 Dec 2026 on test and wugweb.com (read only):** Parts A to D are in place. Required fields (name, email, topic) come first and the rest sit in one closed "Add more detail (optional)" group; the pillar and step icons are the ones in the block settings; no blog teaser and no Request Quote band; one h1. At 1400px the form is 580px high and the page 2460px (was 1156 and 4598); at 375px the form is 726px and the page 2956px. The FAQ row is 60px and the answer starts 21px below the question text at 375 and 1400. No sideways scroll. Both sites match. Still the owner's: the label wording "Add more detail (optional)", the hero pill "Accepting select projects for Q3/Q4" (dated claim), names for tokenless values, and office imagery (`docs/pending.md`, contact line).
+
 Written by the martech chat from measurements in Chrome and the built-in browser (desktop 1400px, mobile 375px) and a read of `wugweb-kits/inc/core/blocks/page-parts/contact-form/`. Nothing was changed. Claude Code does the work below, on test only. Governance applies: back up first, theme.json and Styles stay untouched, British English, sentence case, no dashes in visible text, no invented facts, purge Cloudflare by hostname only, record in `docs/pending.md`, commit and push.
 
 ## Findings (evidence)

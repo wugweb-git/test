@@ -187,10 +187,12 @@ Copied on 17 Dec 2026; originals unchanged. Screened the same way: the GA4 and S
 | File | Original path | What it is | Date | Size |
 |---|---|---|---|---|
 | `2026-12-11-kits-audit-2026-12-11-full.md` | `docs/kits-audit-2026-12-11-full.md` | Kits audit, 11 Dec 2026: every doc against theme.json, Styles and theme CSS | 2026-12-11 | 10.4 KB |
-| `2026-12-17-taxonomy-recommendations-2026-12-17.csv` | `docs/taxonomy-recommendations-2026-12-17.csv` | CSV: id,type,title,taxonomy,term,action,confidence,evidence | 2026-12-17 | 54.8 KB |
+| `2026-12-17-taxonomy-recommendations-2026-12-17.csv` | `docs/taxonomy-recommendations-2026-12-17.csv` | CSV: id,type,title,taxonomy,term,action,confidence,evidence
+ | 2026-12-17 | 54.8 KB |
 | `2026-11-29-ga4-pages-wugweb-2026-11-29.csv` | `ga4-pages-wugweb-2026-11-29.csv` | CSV: rank,page_path,views,active_users,views_per_user,avg_engagement_time,event_count | 2026-11-29 | 11.7 KB |
 | `2026-11-29-search-console-wugweb-2026-11-29-2.csv` | `search-console-wugweb-2026-11-29-2.csv` | CSV: property,kind,item,clicks,impressions,ctr,position | 2026-11-29 | 17.7 KB |
-| `2026-11-29-search-console-wugweb-2026-11-29.csv` | `search-console-wugweb-2026-11-29.csv` | CSV: property,kind,item,clicks,impressions,ctr,position | 2026-11-29 | 13.7 KB |
+| `2026-11-29-search-console-wugweb-2026-11-29.csv` | `search-console-wugweb-2026-11-29.csv` | CSV: property,kind,item,clicks,impressions,ctr,position
+ | 2026-11-29 | 13.7 KB |
 | `2026-11-29-wugweb-seo-report-2026-11-29.md` | `wugweb-seo-report-2026-11-29.md` | wugweb.com SEO and analytics report, 29 Nov 2026 | 2026-11-29 | 5.5 KB |
 
 Not copied again: 87 files already here with the same content, and `pattern-moves-20261207.tsv` and `r2-unreferenced-2026-12-07.txt` (already here as `.csv` and `.md`).
@@ -201,3 +203,24 @@ Not copied again: 87 files already here with the same content, and `pattern-move
 |---|---|
 | `docs/pending.md` | Current version holds the server's IP address. The 11 Dec copy `2026-12-11-pending.md` stays as it was. |
 | `docs/wugweb_site/docs/research/case-study-system-2026-10-19/code-map.md` | Holds an email address (admin@wugweb.com); not a research export, left out to be safe. |
+
+## Added after 11 Dec
+
+Files that sit in this folder and were not in the first copy (listed 19 Dec 2026).
+
+| File | What it is | Size |
+|---|---|---|
+| `2026-12-11-wugweb-page-seo.csv` | Page SEO plan, first version (11 Dec) | 16 KB |
+| `search-console-wugweb-2026-11-30.csv` | Search Console export, 30 Nov | 20 KB |
+| `2026-12-18-wugweb-page-seo-v2.csv` | Page SEO plan v2: final rendered titles for 22 pages | 12 KB |
+| `2026-12-18-seo-dry-run.csv` | Dry run of the title changes | 12 KB |
+| `2026-12-18-seo-verify.csv` | Rendered titles checked after the change | 4 KB |
+| `2026-12-18-sitemap-check.md` | Sitemap check, 18 Dec | 8 KB |
+| `2026-12-18-aeotester-production.md` | AEOTester read-only audit of wugweb.com, with 19 Dec status | 12 KB |
+| `2026-12-18-cc-prompt-page-seo.md` | Prompt: page SEO titles on test, with 19 Dec status | 4 KB |
+| `2026-12-18-cc-prompt-rest-of-work.md` | Prompt: rest of the page SEO work, test only | 4 KB |
+| `2026-12-18-corrections-check.md` | Corrections check, 18 Dec (all struck) | 8 KB |
+| `2026-12-18-governance-audit.md` | `governance.md` audit, 18 Dec | 8 KB |
+| `2026-12-18-notion-pending-closed.md` | Notion build record, Pending section as closed on 18 Dec | 8 KB |
+
+The 17 Dec "Skipped" row for `docs/pending.md` is out of date: the current file holds no IP address (checked 19 Dec).
