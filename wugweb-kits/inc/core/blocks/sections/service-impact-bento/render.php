@@ -158,7 +158,7 @@ if ($variant === 'about') {
   // About values (owner, 8 Dec 2026: the wugweb.com About values section, its arrangement only, every look from this
   // block's tiles): a picture beside a card with the heading and line, then four value cards in a row, each with a
   // feather tag and its number; the last is a full video with its title only, as on wugweb.com.
-  $v_feather = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.086 18.412A2 2 0 0112.67 19H5v-7.672a2 2 0 01.586-1.414L11.75 3.75a6 6 0 118.49 8.49z"/><path d="M16 8 2 22"/><path d="M17.488 15H9"/></svg>'; // Lucide feather, ISC licence
+  $v_feather = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . wugweb_icon_use('feather') . '</svg>'; // Lucide feather from the shared sprite (icons-plan.md)
   $v_items = array(
     array('t' => 'Bold', 'p' => 'We balance distinctive expression with measurable results.', 'tag' => 'Expression'),
     array('t' => 'Adaptive', 'p' => 'We build flexible solutions without sacrificing creative vision.', 'tag' => 'Flexibility'),
@@ -305,7 +305,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
       <<?php echo $tag; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- tag name is a fixed a/div choice; attributes escaped ?><?php echo !empty($t['href']) ? ' href="' . esc_url($t['href']) . '"' : ''; ?> class="<?php echo esc_attr(implode(' ', $cls)); ?>">
         <?php if (!empty($t['tag']) || !empty($t['n'])) : ?>
           <span class="bento-top">
-            <?php if (!empty($t['tag'])) : ?><span class="bento-tag"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo $t['tag'][0] === 'feather' ? '<path d="M14.086 18.412A2 2 0 0112.67 19H5v-7.672a2 2 0 01.586-1.414L11.75 3.75a6 6 0 118.49 8.49z"/><path d="M16 8 2 22"/><path d="M17.488 15H9"/>' : wugweb_icon_use($t['tag'][0]); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed markup (Lucide feather, ISC) or the sprite ?></svg><?php echo esc_html($t['tag'][1]); ?></span><?php endif; ?>
+            <?php if (!empty($t['tag'])) : ?><span class="bento-tag"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use($t['tag'][0]); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in wugweb_icon_use() ?></svg><?php echo esc_html($t['tag'][1]); ?></span><?php endif; ?>
             <?php if (!empty($t['n'])) : ?><span class="bento-top-n" aria-hidden="true"><?php echo esc_html($t['n']); ?></span><?php endif; ?>
           </span>
         <?php endif; ?>

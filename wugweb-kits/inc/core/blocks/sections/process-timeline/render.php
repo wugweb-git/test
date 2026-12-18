@@ -72,7 +72,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
               <img src="<?php echo esc_url($a['image']); ?>" alt="" loading="lazy" decoding="async" />
             <?php else : ?>
               <span class="approach-visual-mark" aria-hidden="true">
-                <svg class="approach-icon" viewBox="0 0 16 16" focusable="false"><path d="<?php echo esc_attr(wugweb_pt_icon_for($t)); ?>" /></svg>
+                <svg class="approach-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="<?php echo esc_attr(wugweb_pt_icon_for($t)); ?>" /></svg>
                 <span class="approach-meter">
                   <?php for ($j = 0; $j < $count; $j++) : ?><span class="approach-seg<?php echo $j <= $i ? ' is-on' : ''; ?>"></span><?php endfor; ?>
                 </span>
