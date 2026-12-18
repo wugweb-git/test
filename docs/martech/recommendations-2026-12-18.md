@@ -27,7 +27,7 @@ Replaces `recommendations-2026-12-11.md`. That file assumed the site was still o
 
 ## Page titles on test (18 Dec)
 
-Live on test, 18 Dec (re-fetched twice, no cache-buster needed): 22 of 22 render the v2 title, 50 to 60 characters, all 200. Ten went through Rank Math, four through the service map (`service-data.json`, committed under an owner exception recorded in governance). Cloudflare was purged by hostname for test only (owner). Final titles and page-level fields are in `inbox/2026-12-18-wugweb-page-seo-v2.csv`. Next is wugweb.com, which is your go; production's home title still says "for Noida".
+Live on test, 18 Dec (re-fetched twice, no cache-buster needed): 22 of 22 render the v2 title, 50 to 60 characters, all 200. Ten went through Rank Math, four through the service map (`service-data.json`, committed under an owner exception recorded in governance). Cloudflare was purged by hostname for test only (owner). Final titles and page-level fields are in `inbox/2026-12-18-wugweb-page-seo-v2.csv`. wugweb.com still has the old titles on 16 pages (read only, 18 Dec); Impact, Reviews and Subscription are unpublished there, so 19 apply. The 18 Dec ruling says work done on test counts as done on production, but the titles have not reached production, so someone still has to copy them.
 
 Also done on test (18 Dec): the service diagrams use `aria-label` instead of SVG `<title>` elements (0 left, owner yes); the 16 FAQ List pages no longer keep a saved copy of their questions, so RankWeb is the only source and the editor matches the page. Home keeps its 5 questions in the FAQPage schema, hidden on the page (owner, confirming 6 Dec). That breaks the `wugweb-seo` rule that FAQPage questions must be visible, by choice.
 
@@ -112,7 +112,7 @@ The site is positioned as a UI/UX design agency, with Growth and Operations as t
 
 ## Open decisions for you
 
-1. Copy the 22 titles to wugweb.com (your go). Production's home title still says "for Noida".
+1. Copy the 19 titles to wugweb.com. `pending.md` no longer keeps a list of work to copy (ruling, 18 Dec), and production still shows the old titles, so this can be missed. Production's home title still says "for Noida".
 2. Notion: update the Digital Marketing page to point at the 18 Dec files, and say whether the martech Notion restructure from 11 Dec goes ahead.
 3. Remove the 11 Dec martech files, or replace the two Meta IDs in them with a placeholder, after the Notion update. Git history keeps them either way.
 4. Record a governance ruling on the title suffix: Rank Math always adds " | Wugweb" to pages with no title of their own; custom titles render exactly as stored.
