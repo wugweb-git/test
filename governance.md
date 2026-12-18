@@ -249,8 +249,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 3 pages (56, 53, 18), post meta | Reviews, Contact, About: Rank Math SEO title now contains the focus keyphrase (owner approved the text) | `page-titles-keyphrase-test-20261218.tsv` |
 | 18 Dec | 4 posts (3587, 3588, 3589, 3375), post meta | Rank Math focus keyword set where empty (owner) | `focus-kw-posts-test-20261218.tsv` |
 | 18 Dec | 2 pages (63, 692), post meta | Contact error and thank you: Rank Math SEO title rewritten to 50 to 60 characters (owner) | `page-titles-test-20261218b.tsv` |
+| 18 Dec | 19 case study drafts (3724 to 3742) | Titles given the shared prefix "Presync copy 8 Dec: <client>:"; slugs and status unchanged (owner) | `presync-titles-test-20261218.tsv` |
 
-46 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 8 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+47 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 8 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
