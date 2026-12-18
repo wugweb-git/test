@@ -34,6 +34,9 @@ $msgs = array(
 	'message-too-short' => array( 'topic', sprintf( $m['message-too-short'], WUGWEB_CONTACT_MIN_MESSAGE ) ),
 );
 $rate_msg = sprintf( $m['rateText'], $cmail );
+// Scope character counter (owner, 18 Dec 2026): wording from `messages`, the minimum from the field's data-min.
+$tlen = mb_strlen( trim( (string) $v['topic'] ) );
+$count_text = $tlen >= WUGWEB_CONTACT_MIN_MESSAGE ? (string) $m['countMet'] : strtr( (string) $m['countBelow'], array( '{count}' => (string) $tlen, '{min}' => (string) WUGWEB_CONTACT_MIN_MESSAGE ) );
 $errs = array();
 foreach ( $flags as $f1 ) {
 	if ( isset( $msgs[ $f1 ] ) ) { $errs[ $msgs[ $f1 ][0] ] = $msgs[ $f1 ][1]; }
@@ -51,7 +54,7 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 <div class="form-card">
 <h2 class="sr-only" id="enquiry-heading"><?php echo esc_html( $a['formHeading'] ?? 'Send an enquiry' ); ?></h2>
 <?php if ( $errs || $rate ) : ?><div class="form-alert" role="alert" tabindex="-1" data-form-alert><p><strong><?php echo esc_html( $rate ? $m['rateTitle'] : $m['alertTitle'] ); ?></strong> <?php echo esc_html( $rate ? $rate_msg : $m['alertText'] ); ?></p></div><?php endif; ?>
-<form aria-labelledby="enquiry-heading" class="contact-form-v2" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate<?php echo $shown ? ' hidden' : ''; ?> data-contact-form data-min="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" data-messages="<?php echo esc_attr( wp_json_encode( array_merge( array_map( function ( $m ) { return $m[1]; }, $msgs ), array( 'required' => $m['required'], 'rate' => $m['rateTitle'] . ' ' . $rate_msg, 'sending' => $m['sending'], 'offline' => $m['offline'], 'timeout' => $m['timeout'], 'online' => $m['online'] ) ) ) ); ?>">
+<form aria-labelledby="enquiry-heading" class="contact-form-v2" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate<?php echo $shown ? ' hidden' : ''; ?> data-contact-form data-min="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" data-messages="<?php echo esc_attr( wp_json_encode( array_merge( array_map( function ( $m ) { return $m[1]; }, $msgs ), array( 'required' => $m['required'], 'rate' => $m['rateTitle'] . ' ' . $rate_msg, 'sending' => $m['sending'], 'countBelow' => $m['countBelow'], 'countMet' => $m['countMet'], 'offline' => $m['offline'], 'timeout' => $m['timeout'], 'online' => $m['online'] ) ) ) ); ?>">
 <input type="hidden" name="action" value="wugweb_contact"><input type="hidden" name="wg_ts" value="" data-ts>
 <label class="hp-field" aria-hidden="true">Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
 
@@ -86,7 +89,7 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 </div></fieldset>
 
 <fieldset class="form-section"><legend class="section-title"><?php echo esc_html( $titles[2] ); ?></legend>
-<div class="field-group"><label for="cf-topic"><?php echo esc_html( $fl( 'topic', 'label', 'Scope & objectives' ) ); ?> <?php echo $star; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></label><textarea id="cf-topic" name="topic" rows="5" required minlength="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" placeholder="<?php echo esc_attr( $fl( 'topic', 'placeholder', 'Briefly describe your goals, challenge or vision' ) ); ?>"<?php echo $e( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_textarea( $v['topic'] ); ?></textarea><?php echo $err( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div></fieldset>
+<div class="field-group"><label for="cf-topic"><?php echo esc_html( $fl( 'topic', 'label', 'Scope & objectives' ) ); ?> <?php echo $star; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></label><textarea id="cf-topic" name="topic" rows="5" required minlength="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" data-min="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" placeholder="<?php echo esc_attr( $fl( 'topic', 'placeholder', 'Briefly describe your goals, challenge or vision' ) ); ?>"<?php echo $e( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_textarea( $v['topic'] ); ?></textarea><p class="cf-count" data-cf-count><?php echo esc_html( $count_text ); ?></p><span class="sr-only" aria-live="polite" data-cf-count-live></span><?php echo $err( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div></fieldset>
 
 <fieldset class="form-section"><legend class="section-title"><?php echo esc_html( $titles[3] ); ?></legend>
 <div class="range-group"><p class="group-label" id="cf-budget-l"><?php echo esc_html( $fl( 'budget', 'label', 'Estimated budget' ) ); ?></p><div class="chips-row" role="radiogroup" aria-labelledby="cf-budget-l">

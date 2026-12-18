@@ -22,13 +22,40 @@
   var byProblem = { 'missing-name': 'cf-name', 'invalid-email': 'cf-email', 'message-too-short': 'cf-topic' };
   function show(el, msg) {
     var id = 'err-' + el.name, old = document.getElementById(id);
+    if (!msg) { if (old) old.remove(); el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); return; }
+    if (old && old.textContent === msg) return; /* unchanged: no new node, nothing re-read */
     if (old) old.remove();
-    if (!msg) { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); return; }
     var p = document.createElement('p'); p.className = 'field-error wb-icon-before wb-i-circle-alert'; p.id = id; p.textContent = msg;
     el.parentNode.appendChild(p); el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', id);
   }
-  function check(r) { var el = document.getElementById(r[0]); if (!el) return null; var ok = r[2](el.value); show(el, ok ? '' : M[r[1]]); return ok ? null : el; }
-  rules.forEach(function (r) { var el = document.getElementById(r[0]); if (el) el.addEventListener('blur', function () { check(r); }); });
+  /* Late in, early out (owner, 18 Dec 2026): a field stays quiet while it is first typed in and is checked on blur.
+     Once it has shown an error it is re-checked on every input, so the error clears the moment the value is valid. */
+  function check(r) { var el = document.getElementById(r[0]); if (!el) return null; var ok = r[2](el.value); if (!ok) el.setAttribute('data-cf-shown', '1'); show(el, ok ? '' : M[r[1]]); return ok ? null : el; }
+  rules.forEach(function (r) {
+    var el = document.getElementById(r[0]); if (!el) return;
+    if (el.getAttribute('aria-invalid') === 'true') el.setAttribute('data-cf-shown', '1'); /* error sent back by the server */
+    el.addEventListener('blur', function () { check(r); });
+    el.addEventListener('input', function () { if (el.hasAttribute('data-cf-shown')) check(r); });
+  });
+  /* Scope counter: "{count} of {min} characters" until the minimum, then the met line. The number is not a live region;
+     the separate polite region speaks only when the minimum is crossed, once each way. */
+  var topic = document.getElementById('cf-topic'), counter = card.querySelector('[data-cf-count]'), live = card.querySelector('[data-cf-count-live]');
+  if (topic && counter) {
+    var cmin = parseInt(topic.getAttribute('data-min'), 10) || MIN, wasMet = null;
+    var countLine = function (n) { return n >= cmin ? (M.countMet || '') : (M.countBelow || '').replace('{count}', n).replace('{min}', cmin); };
+    var count = function () {
+      var n = topic.value.trim().length, met = n >= cmin;
+      counter.textContent = countLine(n);
+      if (live && wasMet !== null && met !== wasMet) live.textContent = countLine(n);
+      wasMet = met;
+    };
+    topic.addEventListener('input', count); count();
+  }
+  function goTo(el) { /* first invalid field: focus it and bring it, with its label, below the sticky header */
+    var target = el.closest('.field-group') || el, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.focus({ preventScroll: true });
+    target.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' });
+  }
   function busy(on) { if (!btn) return; btn.disabled = on; if (btnLabel) btnLabel.textContent = on ? (M.sending || 'Sending…') : btnText; }
   function result(state) {
     var panel = panels[state]; if (!panel) return false;
@@ -59,7 +86,7 @@
   f.addEventListener('submit', function (e) {
     var first = null;
     rules.forEach(function (r) { var el = check(r); if (el && !first) first = el; });
-    if (first) { e.preventDefault(); first.focus(); return; }
+    if (first) { e.preventDefault(); goTo(first); return; }
     if (!window.fetch || !window.FormData || !panels.success) return; /* plain post: the server redirects */
     e.preventDefault();
     busy(true);
@@ -74,8 +101,8 @@
         if (s === 'success') { lead(); result('success'); return; }
         if (s === 'invalid') {
           busy(false); var firstBad = null;
-          (j.problems || []).forEach(function (p) { var id = byProblem[p] || ('cf-' + p.replace(/^missing-/, '')); var el = document.getElementById(id); if (el) { show(el, M[p] || M.required); if (!firstBad) firstBad = el; } });
-          if (firstBad) firstBad.focus();
+          (j.problems || []).forEach(function (p) { var id = byProblem[p] || ('cf-' + p.replace(/^missing-/, '')); var el = document.getElementById(id); if (el) { el.setAttribute('data-cf-shown', '1'); show(el, M[p] || M.required); if (!firstBad) firstBad = el; } });
+          if (firstBad) goTo(firstBad);
           return;
         }
         if (s === 'rate') { busy(false); notice(M.rate); return; }

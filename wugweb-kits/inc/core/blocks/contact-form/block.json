@@ -165,7 +165,9 @@
         "sending": "Sending…",
         "offline": "You are offline, so nothing was sent. Your answers are kept here: send again when you are back online.",
         "timeout": "The connection dropped before we heard back. Your answers are kept: check your connection and send again.",
-        "online": "You are back online. Send when ready."
+        "online": "You are back online. Send when ready.",
+        "countBelow": "{count} of {min} characters",
+        "countMet": "Enough to start"
       }
     }
   },
