@@ -1,6 +1,8 @@
 # Prompt for Claude Code: page SEO titles on test.wugweb.com
 
-**Status, checked 19 Dec 2026:** 22 pages compared with `2026-12-18-wugweb-page-seo-v2.csv` on test and wugweb.com. 17 match exactly on both. Different on both sites: About ("About Wugweb: the team behind a digital experience agency") and Contact ("Contact Wugweb to start a project or book a strategy call"), changed later the same day when the owner approved titles that contain the focus keyphrase (`governance.md`, page 56, 53, 18 row). Reviews differs on test only for the same reason; Impact, Reviews and Subscription are drafts on wugweb.com (404). The CSV is the earlier plan, not the live state.
+Status, 19 Dec 2026: done. All 22 page titles were applied and checked on 18 Dec (see `recommendations-2026-12-18.md` and the governance table). Everything below is struck.
+
+~~**Status, checked 19 Dec 2026:** 22 pages compared with `2026-12-18-wugweb-page-seo-v2.csv` on test and wugweb.com. 17 match exactly on both. Different on both sites: About ("About Wugweb: the team behind a digital experience agency") and Contact ("Contact Wugweb to start a project or book a strategy call"), changed later the same day when the owner approved titles that contain the focus keyphrase (`governance.md`, page 56, 53, 18 row). Reviews differs on test only for the same reason; Impact, Reviews and Subscription are drafts on wugweb.com (404). The CSV is the earlier plan, not the live state.~~
 
 ~~Paste into Claude Code from the repo root.~~
 
