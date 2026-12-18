@@ -92,7 +92,7 @@
 @media (min-width:768px){.wp-block-gallery.is-style-slider>figure.wp-block-image{flex-basis:calc((100% - var(--slide-gap,var(--gap-4))) / 2)!important}}
 @media (min-width:1024px){.wp-block-gallery.is-style-slider:is(.columns-3,.columns-default)>figure.wp-block-image{flex-basis:calc((100% - var(--slide-gap,var(--gap-4)) * 2) / 3)!important}}
 .wp-block-gallery.is-style-slider.has-nested-images figure.wp-block-image img{aspect-ratio:var(--slide-ratio,4/3);object-fit:cover;border-radius:var(--slide-radius,var(--radius-lg));transition:scale var(--wb-slow) var(--wb-ease)}
-@media (hover:hover){.wp-block-gallery.is-style-slider.has-nested-images figure.wp-block-image:hover img{scale:1.03}}
+/* Slider image hover: Styles > Blocks > Image (Additional CSS). */
 
 .wp-block-gallery.is-style-circles{ /* ── Gallery: logo circles (--circle-size, --circle-bg, --circle-hover). Circles overlap a little; the one under the pointer lifts and fills. ── */ display:flex!important;flex-wrap:wrap!important;justify-content:center;gap:var(--gap-2) 0!important;padding-inline:calc(var(--circle-size,7.5rem) * .06)}
 .wp-block-gallery.is-style-circles.has-nested-images figure.wp-block-image{position:relative;flex:0 0 var(--circle-size,7.5rem)!important;width:var(--circle-size,7.5rem)!important;height:var(--circle-size,7.5rem);margin:0 calc(var(--circle-size,7.5rem) * -.06)!important;padding:calc(var(--circle-size,7.5rem) * .24);display:grid;place-items:center;border-radius:50%;background:var(--circle-bg,var(--neutral-8));border:0;transition:background-color var(--wb-mid) var(--wb-ease),translate var(--wb-mid) var(--wb-spring)}
