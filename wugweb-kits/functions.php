@@ -140,7 +140,6 @@ require_once __DIR__ . '/inc/styles-lock.php'; // Styles locked (owner, 9 Dec 20
 require_once __DIR__ . '/inc/insightweb-site.php';
 require_once __DIR__ . '/inc/core/includes/icons.php';
 require_once __DIR__ . '/inc/core/includes/video.php';
-require_once __DIR__ . '/inc/amplitude.php';
 require_once __DIR__ . '/inc/ab-testing.php';
 require_once __DIR__ . '/inc/landing-ui.php';
 require_once __DIR__ . '/inc/admin-comments-hidden.php';

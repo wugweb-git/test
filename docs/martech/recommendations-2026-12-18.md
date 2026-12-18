@@ -56,7 +56,7 @@ Validated 18 Dec 2026: struck lines are done, decided or superseded (checked aga
 
 1. ~~`generate_lead` is already a GA4 key event (checked 18 Dec). Mark `contact_whatsapp` and `contact_email` too if they are not. The internal-traffic rule is still on the pending list. Done (owner, 18 Dec).~~
 2. Verify GTM and every tag fires once on production (not checked by me). Keep RankWeb's tracker-wait setting off, as it broke the Meta pixel.
-3. Amplitude belongs in InsightWeb, not the theme (owner, 17 Dec; not done).
+3. ~~Amplitude belongs in InsightWeb, not the theme (owner, 17 Dec; not done).~~ Done 18 Dec: theme loader removed (owner); InsightWeb adds it.
 4. Segment bot traffic in GA4 reporting. Cloudflare bot rules already exist.
 5. One UTM sheet in Notion for every campaign. Direct was about half of sessions.
 6. Consent Mode v2: verify the four consent signals. The DPDP duties start 13 May 2027. Remove unused pixels; keep one chat widget (tawk.to and Crisp both run).
