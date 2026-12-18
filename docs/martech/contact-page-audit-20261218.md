@@ -50,5 +50,5 @@ Backups `contact-form-test-20261218.tgz`, `sprite-test-20261218.svg` and a setti
 
 ## Owner items, status 19 Dec 2026 (owner: fix)
 
-- Hero pill: now "Accepting select projects" on test (the dated "for Q3/Q4" removed, nothing added). wugweb.com not changed; it follows at the final sync.
+- Hero pill: now "Accepting select projects" on test (the dated "for Q3/Q4" removed, nothing added). wugweb.com keeps its pill as it is (owner, 19 Dec: keep it).
 - Disclosure label "Add more detail (optional)": kept as written (sentence case, no dash, plain words).
