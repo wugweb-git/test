@@ -344,7 +344,7 @@ There is no Marketing inserter category yet. The bootstrap registers `wugweb-lay
 
 | Block | Variations | Note |
 |---|---|---|
-| Tag (`core/post-terms`) | Tag_Chip, Tag_Pill, Tag_Blend | Done 8 Dec. `core/tag-cloud` has the Blend style but no Blend entry in `theme.json` yet: add it |
+| Tag (`core/post-terms`) | Tag_Chip, Tag_Pill, Tag_Blend | Done 8 Dec. `core/tag-cloud` has the Blend style but no Blend entry in `theme.json` yet: add it. Checked 19 Dec: still open; `theme.json` holds `chip` and `pill` for `core/tag-cloud` but no `blend`. `theme.json` is locked, so this waits for the owner to name the exact change |
 | Date (`core/post-date`) | Date_Published, Date_Modified | Keep |
 | Read time (`core/post-time-to-read`) | Read time_Default | `wugweb/read-time` (1 draft synced, 1 saved pattern file) becomes deprecated:Time to Read |
 | Search bar (`core/search`) | Search bar_Default | Keep. No styles today |

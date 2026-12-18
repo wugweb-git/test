@@ -23,7 +23,7 @@ Standing decisions and rules moved out of `pending.md` on 18 Dec 2026 (owner: pe
 - Buttons an editor sets to yellow by hand keep their yellow.
 - `wugweb-cdn-host.php` stays as a safety net (11 Dec).
 - 11 Dec: contact form copy to Gmail is wanted; DISALLOW_FILE_EDIT not needed; keep Site Kit sign-in-with-google on test.
-- Phrase split (11 Dec): home keeps "ui/ux design agency", Experience keeps "ui/ux design services".
+- Phrase split (11 Dec): home keeps "ui/ux design agency", Experience keeps "ui/ux design services". Changed 19 Dec (owner): the Home title and description now say "Digital Experience agency" (no places); the focus keywords on Home are unchanged.
 - Growth phrases: option A, no copy change (7 Dec). Do not chase "digital marketing agency". Split of effort: about 50% technical SEO and measurement, 40% updating existing content, 10% new buyer posts.
 - Media hold (8 Dec): no attachment is deleted until the owner decides; `wugweb-media-hold.php` refuses every delete.
 - Old blog thumbnails (8 Dec): never used, no animal photos on the site; UAT covers stay as featured, social and schema image on every post.
@@ -35,7 +35,7 @@ Standing decisions and rules moved out of `pending.md` on 18 Dec 2026 (owner: pe
 - 460, 450 and 475 stay (Behance). 3367 stays a draft with noindex beside 489. 463 and 467 indexed.
 - Post 118 keeps the test date (20 Feb 2021). The Credits Engagement field is filled on the client, not on the case study.
 - Which global section shows where stays per page (7 Dec: stick to the list).
-- One 404 only, the one with the game (6 Dec). Skip link removed (PWA, never ask again).
+- One 404 only, the one with the game (6 Dec). Skip link removed (PWA, never ask again). Checked 19 Dec: the theme prints a skip link on every page of both sites (restored 11 Dec, commit 2d141f2); owner to rule, see `docs/pending.md`.
 - Subscription FAQ "client portal" line stays; FAQ page timelines kept; Sanity case study `platform` field skipped (6 Dec).
 - RankWeb "Let trackers wait" stays off unless the fbq fix ships.
 
