@@ -5,7 +5,7 @@ Updated 18 Dec 2026. Open items first; parked and done items are in their sectio
 ## Open: owner, act first
 
 - Form entries on wugweb.com (checked 18 Dec, read only): Fluent Forms holds 5 Contact enquiry entries (#4 to #8, from 10 days to 9 hours ago), all unread. Not opened, so they stay unread. Owner to read them and say which are tests.
-- 11 client records published with internal notes (326, 328, 329, 330, 331, 333, 334, 337, 338, 339, 370); 326 has a credentials-related note. Recommend: set to private after backup. Needs your yes (status not confirmed).
+- 11 client records with internal notes (326, 328, 329, 330, 331, 333, 334, 337, 338, 339, 370) set to private on test, 18 Dec (owner). They now return 404 to visitors. Backup clients-private-test-20261218.json. wugweb.com not touched: waits for the owner's go.
 - Theme auto-deploy is off: the deploy workflow skips itself because the repository secrets (SSH key, host, port, user, theme path) are not set, so a push does not reach test; AGENTS.md says it does. Theme files reach test only when copied by hand. Add the secrets or correct AGENTS.md: owner.
 - DMARC (checked 18 Dec): the record is still p=none; p=quarantine waits for clean reports (11 to 17 Dec: 2 pass, 8 fail; most from an unknown sender, 1 from Tech Futures Interactive). MTA-STS: the TXT record exists but mta-sts.wugweb.com does not answer, so there is no policy page.
 - GA4 internal traffic (checked 18 Dec in GA4): the "Owner" rule is in the Google tag; the Internal Traffic data filter is still Testing. Google warns activating it cannot be undone. Owner to say activate. A changing home IP needs the rule updated.

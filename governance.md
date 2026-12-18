@@ -241,8 +241,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 14 tool terms | Parent category set for the 14 tools that had none (owner: place them; checked on Google) | `tool-parents-test-20261218.tsv` |
 | 18 Dec | 1 page (About, 18) | Clutch link reads "Rated 4.8 from 30 reviews" (Clutch profile, 18 Dec) | `about-reviews-clutch-test-20261218.html` |
 | 18 Dec | 73 platform terms | Empty "Icon or logo" filled: 4 from R2 `assets/platforms/` (Framer CMS, Framer Marketplace, Made in Webflow, Wix Partner), 69 Brandfetch logo addresses (shown from Brandfetch's CDN, nothing copied or uploaded) | `platform-icons-test-20261218.json` |
+| 18 Dec | 11 client records | Set to private (owner): 326, 328, 329, 330, 331, 333, 334, 337, 338, 339, 370 | `clients-private-test-20261218.json` |
 
-38 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+39 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
