@@ -307,6 +307,150 @@ What has been changed without going through wp-admin, and how WordPress and its 
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
+## Theme inventory (checked 18 Dec 2026, the same files in the repo, on test and on wugweb.com)
+
+Everything the theme `wugweb-kits/` adds to WordPress. Counts are computed from the files; keep them current.
+
+**Theme settings (`theme.json`, version 3; locked, see Design system sync):** 36 colours, 6 gradients, 1 font family (Inter Tight), 12 font sizes, 20 spacing sizes, 8 shadows, content and wide width 1200px, viewports mobile to 767px and tablet to 1199px, 215 block style entries, styles for 11 elements (headings h1 to h6, link, button, caption, cite), 30 custom value groups (`settings.custom`), 10 custom templates and 2 template parts declared.
+
+| Part | Count | Where |
+|---|---|---|
+| Custom blocks | 63, in 6 group folders (sections 25, cards 10, unused 10, page-parts 8, components 6, marketing 4) | `inc/core/blocks/<group>/<block>/`, listed below |
+| Templates | 23 | `templates/` |
+| Template parts | 6 (header, footer, global sections, post loop, case study loop, case study more) | `parts/` |
+| Patterns | 252 files in 11 folders (saved 99, generateblocks 37, sections 28, cards 16, data 15, charts 14, pages 13, landing 10, post 9, heroes 6, overlays 5) | `patterns/` |
+| Block style variation files | 33 (landing 13, cards 10, case study 5, sections 4, heroes 1) | `styles/` |
+| Block styles registered in PHP | 22 | `functions.php` |
+| Stylesheets | 13 | `assets/css/` |
+| Scripts | 13, plus vendor GSAP | `assets/js/` (`wugweb-motion.js` is never edited) |
+| PHP modules | 23 in `inc/`, 36 in `inc/core/includes/` | Loaded from `functions.php` and `inc/core/bootstrap.php` |
+| Custom fields (Secure Custom Fields) | 31 JSON files: field groups, the `case_study` post type, 11 taxonomies | `acf-json/` |
+| Post types and taxonomies registered in PHP | `case_study`, `client`; `discipline`, `industry` and the client taxonomies | `post-types.php`, `notion-schema.php` |
+| Data files read by the theme | 14, listed below | `inc/core/`, `inc/core/includes/`, `inc/`, `assets/` |
+
+### Custom blocks (63)
+
+"Used" counts saved content on test (pages, saved patterns) and theme files (templates, parts, patterns). Kind: server means a `render.php` builds the block on each page view.
+
+| Group | Block | Title | Settings | Kind | Used |
+|---|---|---|---|---|---|
+| cards | `blog-card` | Blog card | 8 | server | 1 saved pattern on test; 1 theme file; named in 2 PHP files |
+| cards | `case-study-card` | Portfolio card (old, use Portfolio card) | 4 | server, front-end script | No use found |
+| cards | `chart` | Chart card | 8 | server, front-end script | 13 theme files; named in 1 PHP file |
+| cards | `client-card` | Client card | 8 | server | No use found |
+| cards | `editorial-card` | Blog card (old, use Blog card) | 1 | server | 1 saved pattern on test; 1 theme file |
+| cards | `industry-card` | Industry card | 8 | server | No use found |
+| cards | `media-card` | Media card | 8 | server | 4 theme files |
+| cards | `portfolio-card` | Portfolio card | 8 | server, front-end script | 1 saved pattern on test; 5 theme files; named in 1 PHP file |
+| cards | `stat-card` | Data card | 10 | server, front-end script | 3 saved patterns on test; 2 theme files; named in 2 PHP files |
+| cards | `team-card` | Team card | 8 | server | 1 saved pattern on test |
+| components | `cookie-consent` | Cookie consent | 14 | server, front-end script | No use found |
+| components | `form-status` | Contact form_Status | 18 | server, front-end script | 2 pages on test; named in 1 PHP file |
+| components | `overlay` | Overlay | 5 | server, front-end script | 5 theme files |
+| components | `published-at` | Platforms_Also published on | 1 | server | 6 theme files |
+| components | `read-time` | Read time | 0 | server | 1 saved pattern on test; 1 theme file |
+| components | `taxonomy-filter` | Filter bar | 1 | server | 1 saved pattern on test; 3 theme files |
+| marketing | `cta-band` | Yellow CTA | 9 | server, front-end script | 7 pages, 1 saved pattern on test; 2 theme files; named in 1 PHP file |
+| marketing | `inline-cta` | Inline CTA | 11 | server | 1 page on test; 1 theme file |
+| marketing | `service-mid-cta` | Service mid CTA | 1 | server | No use found |
+| marketing | `sticky-bar` | Sticky bar | 8 | server, front-end script | 5 theme files |
+| page-parts | `article-meta-toc` | Article meta (old) | 1 | server, front-end script | 1 saved pattern on test; 1 theme file |
+| page-parts | `article-post` | Article | 2 | server, front-end script | 6 theme files |
+| page-parts | `article-share-newsletter` | Share and newsletter | 1 | server, front-end script | 1 saved pattern on test; 1 theme file |
+| page-parts | `case-study-post` | Case study | 5 | server, front-end script | 7 theme files |
+| page-parts | `contact-form` | Contact form | 14 | server, front-end script | 1 page, 1 saved pattern on test; 2 theme files; named in 1 PHP file |
+| page-parts | `legal-hub` | Legal | 3 | server, front-end script | 4 pages on test; 1 theme file |
+| page-parts | `reviews-page` | Reviews | 0 | server | No use found |
+| page-parts | `sitemap-index` | Sitemap | 1 | server | 1 page on test; 1 theme file |
+| sections | `about-section` | About | 1 | server | 3 pages on test |
+| sections | `blog-cards` | Blog_Mosaic | 1 | server | 1 theme file |
+| sections | `blog-index` | Blog_Index | 1 | server, front-end script | 1 page on test; 2 theme files |
+| sections | `capability-showcase` | Capability showcase | 1 | server, front-end script | 6 pages, 1 saved pattern on test; 1 theme file |
+| sections | `case-studies-grid` | Portfolio_Grid | 4 | server, front-end script | 7 pages, 1 saved pattern on test; 1 theme file; named in 1 PHP file |
+| sections | `clients-served` | Clients_Wall | 3 | server | 6 pages, 1 saved pattern on test; named in 1 PHP file |
+| sections | `faq-list` | FAQ | 3 | server, front-end script | 16 pages, 2 saved patterns on test; 1 theme file; named in 2 PHP files |
+| sections | `framework-loop` | Framework loop | 1 | server, front-end script | 5 pages, 1 saved pattern on test; 1 theme file; named in 1 PHP file |
+| sections | `hero-section` | Hero_Home | 8 | server | 1 page, 1 saved pattern on test; 1 theme file |
+| sections | `industries-directory` | Industries_Directory | 2 | server | 1 page on test; 1 theme file |
+| sections | `industries-served` | Industries_Grid | 5 | server | 6 pages, 1 saved pattern on test; 1 theme file; named in 2 PHP files |
+| sections | `intro-statement` | Home_Intro | 3 | server, front-end script | 1 page, 1 saved pattern on test; 1 theme file |
+| sections | `marquee` | Clients_Marquee | 4 | server, front-end script | 1 page, 1 saved pattern on test; 2 theme files |
+| sections | `page-hero` | Hero | 23 | server, front-end script | named in 1 PHP file |
+| sections | `post-cross-sell-rail` | Blog_Related | 1 | server | 1 saved pattern on test; 6 theme files |
+| sections | `process-timeline` | Process timeline | 3 | server, front-end script | 7 pages, 1 saved pattern on test; 1 theme file; named in 1 PHP file |
+| sections | `recent-thoughts` | Blog_Latest | 5 | server | 8 pages, 1 saved pattern on test; 1 theme file; named in 2 PHP files |
+| sections | `section-intro` | Intro | 3 | server | 1 page on test; 2 theme files |
+| sections | `service-impact-bento` | Impact bento | 6 | server, front-end script | 8 pages, 1 saved pattern on test; 1 theme file |
+| sections | `service-related-work` | Portfolio_Related | 2 | server | 1 theme file |
+| sections | `service-stack` | Services_Stack | 1 | server, front-end script | 1 page on test; 1 theme file |
+| sections | `service-tags` | Services_Teaser | 4 | server, front-end script | 1 page, 1 saved pattern on test; 1 theme file; named in 1 PHP file |
+| sections | `service-tools` | Tool grid | 2 | server | 6 pages on test |
+| sections | `toolkit-grid` | Tool grid (old, use Tool grid) | 1 | server | 1 saved pattern on test |
+| sections | `work-index` | Portfolio_Index | 1 | server, front-end script | 1 page on test; 3 theme files |
+| unused | `announcement-bar` | Announcement bar | 7 | server, front-end script | No use found |
+| unused | `case-study-brief-matrix` | Case study brief matrix | 1 | server | 1 saved pattern on test; 1 theme file |
+| unused | `copyright-year` | Copyright year | 0 | server | 1 saved pattern on test; 1 theme file |
+| unused | `impact-page` | Impact page | 0 | server | 1 page on test |
+| unused | `pillar-scope` | Pillar switcher | 1 | server, front-end script | 1 saved pattern on test; 1 theme file |
+| unused | `service-hero-metrics` | Service hero metrics | 1 | server | No use found |
+| unused | `service-page` | Service page | 1 | server | named in 1 PHP file |
+| unused | `source-note` | Source note | 4 | server | No use found |
+| unused | `subscription-page` | Subscription page | 0 | server, front-end script | 1 page on test; 1 theme file |
+| unused | `testimonial-card` | Testimonial card | 7 | server | No use found |
+
+10 blocks have no use found in saved content, theme files or PHP: `case-study-card`, `client-card`, `industry-card`, `cookie-consent`, `service-mid-cta`, `reviews-page`, `announcement-bar`, `service-hero-metrics`, `source-note`, `testimonial-card`. `cookie-consent` is printed by code (see Hardcoded blocks). Keeping all 63 is the owner's ruling (18 Dec); none is removed without the owner's yes.
+
+### Text typed into templates and parts
+
+Not editable from a page; edit the file, or the part in the Site Editor (then export it back to the file).
+
+| File | Typed text |
+|---|---|
+| `parts/header.html` | Menu labels (Home, About, Services, Works, Blog), "Let's Talk", "Get in touch", email, WhatsApp, phone, Terms of Service, Privacy Policy, copyright line |
+| `parts/footer.html` | "Let's build great experiences together", email, phone, copyright line |
+| `parts/post-loop.html` | Empty state "Nothing found here yet." |
+| `parts/case-study-loop.html` | Empty state "No case studies here yet." |
+| `parts/case-study-more.html` | Heading "More from the project" |
+| `templates/archive.html`, `home.html`, `index.html` | Heading "Articles" |
+| `templates/search.html` | Heading "Results" |
+| `templates/taxonomy-discipline.html`, `taxonomy-industry.html` | Heading "Case studies" |
+
+Hardcoded copy inside blocks is in "Hardcoded blocks still in use" above.
+
+### Data files the theme reads
+
+Content that lives in a file, not in WordPress. A change is a theme change: commit, deploy, and copy to wugweb.com on the owner's go.
+
+| File | Holds | Read by |
+|---|---|---|
+| `inc/core/includes/service-data.json` | Service copy, tiers, tools, SEO titles for the service pages | 7 section blocks, `cta-band`, `service-data.php`, `service-seo-sync.php`, `insightweb-site.php` |
+| `inc/core/includes/service-tags-data.json` | The six home service tags | `service-tags` |
+| `inc/core/includes/logos.json` | Client logos | `marquee`, `clients-served`, `reviews-page`, `section-query.php`, `logo-mark.php`, 3 patterns, `wugweb-query-panel.js` |
+| `inc/core/media-manifest.json` | Case study media list | `case-study-post` |
+| `inc/core/video-posters.json` | Video poster images | `case-study-post`, `r2-media.php`, `video.php`, `seo-engine.php` |
+| `inc/core/img-dims.json`, `img-dims-extra.json` | Image widths and heights | `r2-media.php`, `case-study-post` |
+| `inc/core/r2-remap.json`, `r2-variants.json` | Media addresses and sizes on the CDN | `r2-media.php` |
+| `inc/core/registry-numbers.json` | Admin registry numbers | `admin-registry.php` |
+| `inc/ab-experiments.json` | A/B experiments | `ab-testing.php` |
+| `inc/core/includes/lucide-sector-icons.json`, `assets/data/user_styles.json`, `assets/brand/brand-map.json` | Sector icons, saved styles copy, brand map | No PHP or JS reader found |
+
+## Where the rules live
+
+When two disagree, this file wins. The owner's latest explicit word wins over all of them.
+
+| File | Covers |
+|---|---|
+| `governance.md` (this file) | Sites, working order, scope, never list, SEO fields, limits, accessibility, design system chain, hardcoded blocks, changes to WordPress, inventory, copy rules |
+| `AGENTS.md` | How agents work in the repo and on the sites, what they never do, visible copy, SEO fields, talking to the owner |
+| `docs/rulings.md` | Owner rulings and working rules in force |
+| `docs/pending.md` | Running record: what was done, backups, what is open |
+| `docs/layout-shell.md` | Page shell: 1200 container, section gutters, padding, one h1, landmarks |
+| `docs/kits_design_system/` | Tokens, components, motion, icons, widgets |
+| `wugweb-kits/docs/naming.md`, `wugweb-kits/docs/block-map.md` | Block names and the verdict on every block |
+| `docs/tracking-events.md` | Analytics event names and labels |
+| `docs/martech/skills-to-load.md` | Skills for martech and SEO sessions |
+| `docs/content-structure-master.md`, `docs/cms-fields-schema-template.md` | Content structure and CMS fields |
+
 ## Copy rules for anything visitors read
 
 British English, sentence case, no dashes in visible text, real data only, never overclaim.
