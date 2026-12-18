@@ -6,7 +6,7 @@
 
 ---
 
-## A. UX metrics: post 170, "Measuring UX Success: The UX Metrics That Matter"
+## ~~A. UX metrics: post 170, "Measuring UX Success: The UX Metrics That Matter"~~
 
 Current: `https://test.wugweb.com/blog/measuring-ux-success/`, 883 words (audit scan, 29 Nov), title "Measuring UX Success: The UX Metrics That Matter | Wugweb" (57 characters).
 
@@ -29,7 +29,7 @@ Owner question: approve items 1 to 4, or list which metrics the team uses in pra
 
 ---
 
-## B. User research: post 201, "User-Centric Design: Why User Research Should Drive Your Product Strategy"
+## ~~B. User research: post 201, "User-Centric Design: Why User Research Should Drive Your Product Strategy"~~
 
 Current: `https://test.wugweb.com/blog/user-centric-design-why-user-research-should-drive-your-product-strategy/`, 867 words (body read on test). H2s: Understanding user-centric design; The importance of user research; Understanding user needs; Identifying market opportunities; Validating assumptions; Enhancing user experience; Driving data-driven decisions; How to build a user research product strategy; Common pitfalls to avoid; Turning insights into action.
 
@@ -52,7 +52,7 @@ Owner question: approve items 1 to 6 as a plan, and confirm that "B2B" describes
 
 ---
 
-## C. Design systems: post 159, "Top 10 Design Systems for UX/UI in 2026" (2026 refresh, AI tools angle)
+## ~~C. Design systems: post 159, "Top 10 Design Systems for UX/UI in 2026" (2026 refresh, AI tools angle)~~
 
 ~~Plan below.~~ Superseded 17 Dec (owner): 159 is a 2023 post. On test it is back to its 2023 title, SEO fields and address `/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/`; the 2026 address returns 404. No 2026 refresh.
 
@@ -81,6 +81,6 @@ Owner questions: which address (A or B); approve the refresh plan; confirm the A
 
 ---
 
-## D. Not in this file
+## ~~D. Not in this file~~
 
 ~~The video commerce post (162) is in the blog audit verdicts (file 04). The cohort says keep it as it is; the audit says rewrite. See the conflict there.~~ Settled 17 Dec: owner said fix it; 162 rewritten on test.

@@ -10,7 +10,7 @@ Limits for every post: rendered title 60 characters or fewer; description 140 to
 
 ---
 
-## B1: What UI/UX design costs
+## ~~B1: What UI/UX design costs~~
 
 Primary phrase: **ui ux design cost**
 - Searches a month, India: 20 (Ubersuggest, 7 Dec 2026, difficulty 5).
@@ -33,7 +33,7 @@ Must not: market price ranges or competitor prices without a source; no client n
 
 ---
 
-## B2: Choosing a UX agency
+## ~~B2: Choosing a UX agency~~
 
 Primary phrase: **how to choose a ux agency**
 - Searches a month, India: 0 (Ubersuggest, 7 Dec 2026). The phrase is too small to target on its own.
@@ -57,7 +57,7 @@ Must not: name a competitor; claim an award or ranking without a source; client 
 
 ---
 
-## B3: Redesign or rebuild
+## ~~B3: Redesign or rebuild~~
 
 Primary phrase: **ux redesign agency**
 - The brief gives 8.9 from OpenSEO, 29 Nov 2026. The unit is not stated in the brief. Treat the figure as unvalidated until the owner or the tool confirms it.
@@ -81,13 +81,13 @@ Must not: cost figures (brief field 12); timings only as the approximate sprint 
 
 ---
 
-## Shared rules
+## ~~Shared rules~~
 
 - The owner byline sets "we" or "I". Until the owner decides, drafts use "we" (Wugweb). If the owner bylines a person, the pronoun switches to "I" and the byline is set in the post, not in the draft.
 - No client is named without permission on record. The owner's 7 Dec note gives permission for 472, 489, 478 and 487 to be named.
 - Dates on the posts follow the publish date; no date is invented.
 
-## Owner questions (once, listed in the log)
+## ~~Owner questions (once, listed in the log)~~
 
-- Author for each post, a goal and a date (brief field 2 and 13).
-- B1: the ₹95,000 figure and the subscription exclusions (see file 09).
+- ~~Author for each post, a goal and a date (brief field 2 and 13).~~
+- ~~B1: the ₹95,000 figure and the subscription exclusions (see file 09).~~

@@ -8,7 +8,7 @@ Check for every number and claim: the text below makes no figures and names no c
 
 ---
 
-## Post 201, "User-Centric Design: Why User Research Should Drive Your Product Strategy"
+## ~~Post 201, "User-Centric Design: Why User Research Should Drive Your Product Strategy"~~
 
 **Title (rendered, 47 characters):** B2B User Research for Product Strategy | Wugweb
 
@@ -34,7 +34,7 @@ Heading: Research on a small budget
 
 ---
 
-## Post 170, "Measuring UX Success: The UX Metrics That Matter"
+## ~~Post 170, "Measuring UX Success: The UX Metrics That Matter"~~
 
 **Title (rendered, 57 characters):** unchanged, Measuring UX Success: The UX Metrics That Matter | Wugweb
 
@@ -56,7 +56,7 @@ This example is illustrative. It is not a client result.
 
 ---
 
-## Post 159, "Top 10 Design Systems for UX/UI in 2026"
+## ~~Post 159, "Top 10 Design Systems for UX/UI in 2026"~~
 
 **Title (rendered, 59 characters):** Top UX/UI design systems for 2026, and how AI fits | Wugweb
 
@@ -68,8 +68,8 @@ This example is illustrative. It is not a client result.
 
 ---
 
-## What the owner approves
+## ~~What the owner approves~~
 
-1. The 201 title, description, two new sections and the opening paragraph.
-2. The 170 new section and example, and the internal link.
-3. The 159 title and description. The AI section waits for the tools list.
+1. ~~The 201 title, description, two new sections and the opening paragraph.~~
+2. ~~The 170 new section and example, and the internal link.~~
+3. ~~The 159 title and description. The AI section waits for the tools list.~~
