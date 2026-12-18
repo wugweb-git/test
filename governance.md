@@ -165,20 +165,20 @@ Rule: a section shows what its Content panel or its data says, never a hidden li
 
 | Block | Typed in code | Where used | Editable in the editor | Why still hardcoded |
 |---|---|---|---|---|
-| about-section (stats band) | Stat labels; numbers counted live | About, Services, Brand | No | Numbers come from live counts |
+| about-section (stats, values, reviews, culture) | None since 18 Dec: every label, line and list is in the block's settings; stat numbers counted live | About, Services, Brand | Yes | Moved to settings (owner, 18 Dec) |
 | impact-page | Whole page | Impact (unpublished) | No | Marked "retire"; page kept for now (owner) |
 | subscription-page | Whole page, prices | Subscription (unpublished) | No | Marked "retire"; page kept for now (owner) |
-| legal-hub | Legal nav and crumb | 2 patterns | Title and date only | Not recorded |
+| legal-hub | None since 18 Dec: legal menu, crumb and labels are in the block's settings | 4 legal pages, 1 theme file | Yes | Moved to settings (owner, 18 Dec) |
 | pillar-scope | Six pillars, summaries, colours | Saved pattern | No | Marked "retire" |
 | service-stack | Six panels and tiers | Services pattern | Yes (`panels`) | Defaults until the panels are set |
 | service-impact-bento | Tools, tile copy, values | Service pages | Only the "why" reasons | Owner-sourced copy, noted in the code |
 | service-tags | Six home tags (`service-tags-data.json`) | Home | Heading, lede, button | Data file, not a CMS field yet |
 | capability-showcase, framework-loop, process-timeline, toolkit-grid | Service copy (`service-data.json`) | Service pages | No | Data file, not a CMS field yet |
-| cta-band, industries-served, clients-served | Service copy (`service-data.json`) | Footer part, service pages | Yes (attributes override) | Defaults per service |
+| cta-band, industries-served, clients-served | None on pages since 18 Dec: the 5 service pages carry their own wording in the block (written from `service-data.json`), pictures, alt text and labels are settings; `service-data.json` is only the fallback for a new service page | Footer part, service pages | Yes | Moved to settings and page content (owner, 18 Dec) |
 | service-mid-cta, service-hero-metrics | Logo link, copy | Not placed | No | Marked "retire" (hero metrics) |
 | form-status | None since 18 Dec: success and error wording is in the block's settings | Contact form (states, not pages) | Yes | Moved to settings (owner, 18 Dec) |
 | marquee | Brand names (text source) | 2 saved patterns | No (logo source is data) | Not recorded |
-| work-index | Pillar filter chips | Work archive, 2 patterns | No | Not recorded |
+| work-index | None since 18 Dec: filter chips, the words that sort case studies under them, and every label are in the block's settings | Work page, Work archive | Yes | Moved to settings (owner, 18 Dec) |
 | industries-directory | Intro paragraph | Industries pattern | No | Not recorded |
 | cookie-consent | Banner copy (block defaults) | Printed by code, not placed | No in practice | Not recorded |
 | article-share-newsletter | Share links | Post template | n/a | Functional links, not copy |
@@ -303,8 +303,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | Pages' Rank Math focus keyword, test (13 pages) and wugweb.com (10 pages) | Title word made the main focus keyword, the old phrases kept after it, so Rank Math's title check passes with no visible change (owner: fix) | `focus-kw-pages-test-20261218.json`, `focus-kw-pages-wugweb-20261218.json`; wugweb.com's 3 drafts (55, 56, 57) synced to test after, `focus-kw-drafts-wugweb-20261218.json` |
 | 18 Dec | test: 1 post (4079) | Empty auto-draft removed; wugweb.com's favicon attachment 4079 copied in with its 6 meta rows and file, so the two sites' content matches (owner) | `autodraft-4079-test-20261218.tsv` |
 | 18 Dec | 14 InsightWeb tables, InsightWeb options | InsightWeb data copied from wugweb.com (owner): all 14 tables replaced with production rows (scores: the 12 shared columns; test's newer keyword-rank columns empty until the next scoring run), production option values written over test's; 3 test-only options kept. Test keeps its newer InsightWeb files | `insightweb-tables-test-20261218.sql.gz`, `insightweb-options-test-20261218.sql.gz` |
+| 18 Dec | 5 pages (20, 22, 23, 24, 25), post content | Yellow CTA, Clients wall and Industries grid wording written into each service page's blocks (it was taken from `service-data.json` at render); saved through WordPress, so each page has a revision; pages render byte for byte the same (owner) | `service-block-wording-test-20261218.json` |
 
-58 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+59 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
