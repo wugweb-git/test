@@ -30,20 +30,12 @@ Case studies
 Pages and copy
 - Services hub Approach section: steps from the owner, if wanted.
 - Page titles outside the 50 to 60 rule (test, 18 Dec): contact error 44, thank you 34, offline 24; offline has no description. The offline title is typed in theme code (`pwa-endpoints.php`). Owner to decide on any fix.
-- Term data nobody has entered (empty on test and in Notion): client Website and Date, most icons, platform details on the 23 unlinked platforms, every SEO title, description and focus keyword; project types have no data. Owner to supply, or leave empty. Notion client logos still use the old r2.dev address.
 - Term links left for the owner: the 49 tool and 20 platform `cat-*` group terms match rows in Notion's Categories database, not Tools or Platforms, so they are not linked. Near-miss names not linked: Airtel Xstream Play (Notion: Airtel Xstream), Hyatt Restaurants (Hyatt), LinkedIn Sales Navigator (LinkedIn), Stayweb PMS (Stayweb), Wugweb Kits (Kits by Wugweb), tag Data Visualisation (Data Visualization), atomic service Performance Optimisation (Performance Optimization). Japan, Taiwan and Switzerland and one industry are in Notion with no term on test, so Nipro, Koung Sheen and Philip Morris have no country and Philip Morris no industry. Sector persona is "TBD" in Notion.
 - Client logo fields: "Logo for the home logo wall" (28 clients, the grey wall files) and "Logo" (320, full colour) hold different files, so they were not merged; turning them into Media Library images would mean uploading, which the media rules forbid. Keep both, or say which one wins.
 - Brand FAQ, not on the page (from the old saved copy, backup `faq-list-copies-test-20261218.json`, page 21): topics RankWeb's 8 do not cover, to add later as RankWeb rows if wanted: price; who we partner with; brand consistency; unique branding needs; motion and sound. No answers written.
-- impact-page and subscription-page blocks are used only by the drafts `impact-old` and `subscription-old` and one pattern; the published Impact and Subscription pages do not use them: convert or retire.
-- Impact page (55) images: campaign banner, poster, social post; Animal Writes cover (the draft animal testing one); Nawabi Tails; Robin Hood Army.
 - Brand page: wugweb.com's last FAQ answer is cut off ("We spearhead brand activation,"); ours reads "We spearhead brand activation." until the owner gives the full line.
-- About partnership picture (media 3922) shows two people meeting, not the team. Owner said use "this image" on 18 Dec, but no image came with the message: send it, or name its R2 file.
 
 SEO
-- "wugweb": Home or About keeps it.
-- One owner page per shared phrase across the six services (AI, research, accessibility, performance, optimisation, change; keyword map section 9.3), and the RankWeb change so pillar pages win shared phrases over blog posts.
-- Growth capabilities against the Notion Sub Service table: Notion lists SEO, Performance marketing and campaigns, Content strategy, Social media marketing, none of which the page shows; the page's Growth operations and AI-powered growth are not in Notion. Align one to the other.
-- Spam links: disavow file once the referring-domain list is exported.
 - og:type `article` for case studies (`seo-engine.php` line 102): apply or leave (proposal, 18 Dec).
 - Test sitemaps (owner said yes 18 Dec; cache cleared on test, backup `rankmath-sitemap-cache-test-20261218.tgz`): the rebuild gave the same 5 posts and no case study sitemap, so the cache was not the cause. Cause: Rank Math skips items whose stored canonical differs from their address; on test 101 posts and all 19 case studies carry production canonicals copied with the content. Not changed; owner to decide whether test should be fixed (`docs/martech/inbox/2026-12-18-sitemap-check.md`).
 - Notion one-pass update (martech chat). The 11 Dec martech files stay in the repo until it is done; they carry outdated claims (listed in the corrections check).
@@ -56,10 +48,8 @@ Clean-up and repos
 
 ## Open: work (Claude can do on the owner's go)
 
-- Service pages: use the agreed discipline to sub service map as keywords (read the service page build first; shown to the owner before deploying) (status not confirmed).
 - Rank Math: `www.test` DNS record (owner, hPanel), links ratio.
 - Taxonomy: tool source field (client terms and post tags done: every published case study has a client, every post has tags).
-- Case study Template 2: More from the project holds the tags, plus testimonial and Also published on where needed; reassign the published case studies to Template 2 and hide the rest (on the owner's word) (status not confirmed).
 - Block folders not regrouped: regroup when the other session is idle (status not confirmed).
 - Spacing: 139 other uses of section spacing in 23 block stylesheets each need a value decision (status not confirmed).
 - InsightWeb keyword data: conflicts on product designer, design systems and product strategy; 129 rising terms unreviewed (status not confirmed).
