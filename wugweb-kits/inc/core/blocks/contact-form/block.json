@@ -132,6 +132,27 @@
         "sentence"
       ],
       "default": "sections"
+    },
+    "contactEmail": {
+      "type": "string",
+      "default": "hello@wugweb.com"
+    },
+    "messages": {
+      "type": "object",
+      "default": {
+        "missing-name": "Enter your name.",
+        "invalid-email": "Enter a work email, like name@company.com.",
+        "message-too-short": "Tell us a little more: at least %d characters.",
+        "required": "This is required.",
+        "alertTitle": "Check the highlighted fields.",
+        "alertText": "Your answers are kept below.",
+        "rateTitle": "Too many enquiries from this connection today.",
+        "rateText": "Email %s and we will pick it up.",
+        "sending": "Sending…",
+        "offline": "You are offline, so nothing was sent. Your answers are kept here: send again when you are back online.",
+        "timeout": "The connection dropped before we heard back. Your answers are kept: check your connection and send again.",
+        "online": "You are back online. Send when ready."
+      }
     }
   },
   "icon": "email",

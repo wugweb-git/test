@@ -2,7 +2,8 @@
 /** Form Status: what happens after the enquiry form is sent. state = success | error. */
 $ok = ( $attributes['state'] ?? 'success' ) !== 'error';
 $inline = ! empty( $attributes['inline'] ); // inside the contact form: shown in place after a send, no page change
-$mail = 'hello@wugweb.com';
+$a = $attributes; // all wording is in this block's settings (block.json defaults), edited in the editor
+$mail = (string) ( $a['email'] ?? 'hello@wugweb.com' );
 $icon = $ok
 	? '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . wugweb_icon_use('check') . '</svg>'
 	: '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . wugweb_icon_use('circle-alert') . '</svg>';
@@ -11,18 +12,17 @@ $icon = $ok
 <div class="form-status-card" role="<?php echo $ok ? 'status' : 'alert'; ?>" tabindex="-1" <?php echo $inline ? 'data-form-result' : 'data-form-status'; ?>>
 <span class="form-status-icon"><?php echo $icon; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
 <?php if ( $ok ) : ?>
-<h2 class="form-status-title">Your enquiry is in.</h2>
-<p class="form-status-lede">We have it and our team has been notified. Here is what happens next.</p>
-<ol class="form-status-steps">
-<li><span class="step-num">01</span><div><strong>We review it</strong><p>Within one business day, someone reads your enquiry and the pillars you picked.</p></div></li>
-<li><span class="step-num">02</span><div><strong>We reply by email</strong><p>You will hear from us at the address you gave, with a time for a 30-minute strategy call.</p></div></li>
-<li><span class="step-num">03</span><div><strong>You get a proposal</strong><p>Scope, deliverables, timeline and pricing, after we have talked.</p></div></li>
-</ol>
-<p class="form-status-note">Nothing in your inbox after a day? Check spam, or write to <a href="mailto:<?php echo esc_attr( $mail ); ?>"><?php echo esc_html( $mail ); ?></a>.</p>
-<div class="form-status-actions"><a class="btn btn-solid" href="<?php echo esc_url( home_url( '/work/' ) ); ?>">See our work</a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( '/blog/' ) ); ?>">Read the blog</a></div>
+<h2 class="form-status-title"><?php echo esc_html( $a['successTitle'] ?? '' ); ?></h2>
+<p class="form-status-lede"><?php echo esc_html( $a['successLede'] ?? '' ); ?></p>
+<?php if ( ! empty( $a['successSteps'] ) ) : ?><ol class="form-status-steps">
+<?php foreach ( array_values( (array) $a['successSteps'] ) as $i => $st ) : ?><li><span class="step-num"><?php echo esc_html( sprintf( '%02d', $i + 1 ) ); ?></span><div><strong><?php echo esc_html( $st['title'] ?? '' ); ?></strong><p><?php echo esc_html( $st['text'] ?? '' ); ?></p></div></li>
+<?php endforeach; ?></ol><?php endif; ?>
+
+<p class="form-status-note"><?php echo esc_html( $a['successNote'] ?? '' ); ?> <a href="mailto:<?php echo esc_attr( $mail ); ?>"><?php echo esc_html( $mail ); ?></a>.</p>
+<div class="form-status-actions"><a class="btn btn-solid" href="<?php echo esc_url( home_url( (string) ( $a['successPrimaryUrl'] ?? '/work/' ) ) ); ?>"><?php echo esc_html( $a['successPrimaryLabel'] ?? '' ); ?></a><a class="btn btn-ghost" href="<?php echo esc_url( home_url( (string) ( $a['successSecondaryUrl'] ?? '/blog/' ) ) ); ?>"><?php echo esc_html( $a['successSecondaryLabel'] ?? '' ); ?></a></div>
 <?php else : ?>
-<h2 class="form-status-title">We could not save your enquiry.</h2>
-<p class="form-status-lede">This was a problem on our side, not with what you entered. Nothing was sent. Try again, or reach us directly and we will pick it up from there.</p>
-<div class="form-status-actions"><?php if ( $inline ) : ?><button type="button" class="btn btn-solid" data-form-retry>Try again</button><?php else : ?><a class="btn btn-solid" href="<?php echo esc_url( home_url( '/contact-us/#enquiry' ) ); ?>">Try again</a><?php endif; ?><a class="btn btn-ghost" href="mailto:<?php echo esc_attr( $mail ); ?>">Email <?php echo esc_html( $mail ); ?></a><a class="btn btn-ghost" href="https://wa.me/919205996219" target="_blank" rel="noopener noreferrer">WhatsApp us</a></div>
+<h2 class="form-status-title"><?php echo esc_html( $a['errorTitle'] ?? '' ); ?></h2>
+<p class="form-status-lede"><?php echo esc_html( $a['errorLede'] ?? '' ); ?></p>
+<div class="form-status-actions"><?php if ( $inline ) : ?><button type="button" class="btn btn-solid" data-form-retry><?php echo esc_html( $a['errorRetryLabel'] ?? '' ); ?></button><?php else : ?><a class="btn btn-solid" href="<?php echo esc_url( home_url( (string) ( $a['errorRetryUrl'] ?? '/contact-us/#enquiry' ) ) ); ?>"><?php echo esc_html( $a['errorRetryLabel'] ?? '' ); ?></a><?php endif; ?><a class="btn btn-ghost" href="mailto:<?php echo esc_attr( $mail ); ?>"><?php echo esc_html( $a['errorEmailLabel'] ?? '' ); ?> <?php echo esc_html( $mail ); ?></a><a class="btn btn-ghost" href="<?php echo esc_url( (string) ( $a['whatsappUrl'] ?? '' ) ); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html( $a['whatsappLabel'] ?? '' ); ?></a></div>
 <?php endif; ?>
 </div></<?php echo $inline ? 'div' : 'section'; ?>>

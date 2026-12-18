@@ -21,14 +21,18 @@ $v = array( 'name' => '', 'company' => '', 'email' => '', 'phone' => '', 'topic'
 $token = isset( $_GET['cft'] ) ? sanitize_key( wp_unslash( $_GET['cft'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
 if ( $token ) { $saved = get_transient( 'wg_cfv_' . $token ); if ( is_array( $saved ) ) { $v = array_merge( $v, $saved ); } }
 $flags = isset( $_GET['cf'] ) ? array_filter( explode( ',', sanitize_text_field( wp_unslash( $_GET['cf'] ) ) ) ) : array(); // phpcs:ignore WordPress.Security.NonceVerification
+// Every message the form shows is in this block's `messages` setting (block.json defaults), not typed here.
+$m = wp_parse_args( (array) ( $a['messages'] ?? array() ), (array) ( WP_Block_Type_Registry::get_instance()->get_registered( 'wugweb/contact-form' )->attributes['messages']['default'] ?? array() ) );
+$cmail = (string) ( $a['contactEmail'] ?? 'hello@wugweb.com' );
 $msgs = array(
-	'missing-name' => array( 'name', 'Enter your name.' ), 'invalid-email' => array( 'email', 'Enter a work email, like name@company.com.' ),
-	'message-too-short' => array( 'topic', 'Tell us a little more: at least ' . WUGWEB_CONTACT_MIN_MESSAGE . ' characters.' ),
+	'missing-name' => array( 'name', $m['missing-name'] ), 'invalid-email' => array( 'email', $m['invalid-email'] ),
+	'message-too-short' => array( 'topic', sprintf( $m['message-too-short'], WUGWEB_CONTACT_MIN_MESSAGE ) ),
 );
+$rate_msg = sprintf( $m['rateText'], $cmail );
 $errs = array();
 foreach ( $flags as $f1 ) {
 	if ( isset( $msgs[ $f1 ] ) ) { $errs[ $msgs[ $f1 ][0] ] = $msgs[ $f1 ][1]; }
-	elseif ( 0 === strpos( $f1, 'missing-' ) && isset( $ff[ substr( $f1, 8 ) ] ) ) { $errs[ substr( $f1, 8 ) ] = 'This is required.'; } // other fields marked required in Fluent Forms
+	elseif ( 0 === strpos( $f1, 'missing-' ) && isset( $ff[ substr( $f1, 8 ) ] ) ) { $errs[ substr( $f1, 8 ) ] = $m['required']; } // other fields marked required in Fluent Forms
 }
 $rate = in_array( 'rate', $flags, true );
 $e = function ( $k ) use ( $errs ) { return isset( $errs[ $k ] ) ? ' aria-invalid="true" aria-describedby="err-' . esc_attr( $k ) . '"' : ''; };
@@ -39,8 +43,8 @@ $pin = '<svg stroke-linejoin="round" stroke-linecap="round" width="16" height="1
 ?><div <?php echo get_block_wrapper_attributes( array( 'class' => 'contact-v2-body wrap is-' . $layout, 'id' => 'enquiry' ) ); ?>><div class="contact-v2-grid">
 <div class="form-card">
 <h2 class="sr-only" id="enquiry-heading"><?php echo esc_html( $a['formHeading'] ?? 'Send an enquiry' ); ?></h2>
-<?php if ( $errs || $rate ) : ?><div class="form-alert" role="alert" tabindex="-1" data-form-alert><p><strong><?php echo $rate ? 'Too many enquiries from this connection today.' : 'Check the highlighted fields.'; ?></strong> <?php echo $rate ? 'Email hello@wugweb.com and we will pick it up.' : 'Your answers are kept below.'; ?></p></div><?php endif; ?>
-<form aria-labelledby="enquiry-heading" class="contact-form-v2" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate data-contact-form data-min="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" data-messages="<?php echo esc_attr( wp_json_encode( array_merge( array_map( function ( $m ) { return $m[1]; }, $msgs ), array( 'required' => 'This is required.', 'rate' => 'Too many enquiries from this connection today. Email hello@wugweb.com and we will pick it up.', 'sending' => 'Sending…', 'offline' => 'You are offline, so nothing was sent. Your answers are kept here: send again when you are back online.', 'timeout' => 'The connection dropped before we heard back. Your answers are kept: check your connection and send again.', 'online' => 'You are back online. Send when ready.' ) ) ) ); ?>">
+<?php if ( $errs || $rate ) : ?><div class="form-alert" role="alert" tabindex="-1" data-form-alert><p><strong><?php echo esc_html( $rate ? $m['rateTitle'] : $m['alertTitle'] ); ?></strong> <?php echo esc_html( $rate ? $rate_msg : $m['alertText'] ); ?></p></div><?php endif; ?>
+<form aria-labelledby="enquiry-heading" class="contact-form-v2" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate data-contact-form data-min="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" data-messages="<?php echo esc_attr( wp_json_encode( array_merge( array_map( function ( $m ) { return $m[1]; }, $msgs ), array( 'required' => $m['required'], 'rate' => $m['rateTitle'] . ' ' . $rate_msg, 'sending' => $m['sending'], 'offline' => $m['offline'], 'timeout' => $m['timeout'], 'online' => $m['online'] ) ) ) ); ?>">
 <input type="hidden" name="action" value="wugweb_contact"><input type="hidden" name="wg_ts" value="" data-ts>
 <label class="hp-field" aria-hidden="true">Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
 

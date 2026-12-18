@@ -48,6 +48,83 @@
     "inline": {
       "type": "boolean",
       "default": false
+    },
+    "email": {
+      "type": "string",
+      "default": "hello@wugweb.com"
+    },
+    "successTitle": {
+      "type": "string",
+      "default": "Your enquiry is in."
+    },
+    "successLede": {
+      "type": "string",
+      "default": "We have it and our team has been notified. Here is what happens next."
+    },
+    "successSteps": {
+      "type": "array",
+      "default": [
+        {
+          "title": "We review it",
+          "text": "Within one business day, someone reads your enquiry and the pillars you picked."
+        },
+        {
+          "title": "We reply by email",
+          "text": "You will hear from us at the address you gave, with a time for a 30-minute strategy call."
+        },
+        {
+          "title": "You get a proposal",
+          "text": "Scope, deliverables, timeline and pricing, after we have talked."
+        }
+      ]
+    },
+    "successNote": {
+      "type": "string",
+      "default": "Nothing in your inbox after a day? Check spam, or write to"
+    },
+    "successPrimaryLabel": {
+      "type": "string",
+      "default": "See our work"
+    },
+    "successPrimaryUrl": {
+      "type": "string",
+      "default": "/work/"
+    },
+    "successSecondaryLabel": {
+      "type": "string",
+      "default": "Read the blog"
+    },
+    "successSecondaryUrl": {
+      "type": "string",
+      "default": "/blog/"
+    },
+    "errorTitle": {
+      "type": "string",
+      "default": "We could not save your enquiry."
+    },
+    "errorLede": {
+      "type": "string",
+      "default": "This was a problem on our side, not with what you entered. Nothing was sent. Try again, or reach us directly and we will pick it up from there."
+    },
+    "errorRetryLabel": {
+      "type": "string",
+      "default": "Try again"
+    },
+    "errorRetryUrl": {
+      "type": "string",
+      "default": "/contact-us/#enquiry"
+    },
+    "errorEmailLabel": {
+      "type": "string",
+      "default": "Email"
+    },
+    "whatsappLabel": {
+      "type": "string",
+      "default": "WhatsApp us"
+    },
+    "whatsappUrl": {
+      "type": "string",
+      "default": "https://wa.me/919205996219"
     }
   },
   "icon": "yes-alt",
