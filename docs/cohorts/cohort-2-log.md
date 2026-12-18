@@ -149,7 +149,7 @@ Open with the peer's list: the helper skills are optional under the brief. To ru
 
 ## Applied on test (7 Dec, after the owner's yes in chat)
 
-Backup, taken before every write: `/home/u544169507/wugweb-test-backups/cohort2-20261207/posts-before-20261207-101207.json` (sha1 c5ecf3e6..., posts 17, 154, 3375, 474, 478, 479, 480, 482: title, content, rank math title and description). Production not touched. Nothing deleted or unpublished.
+Backup, taken before every write: `/home/<host-user>/wugweb-test-backups/cohort2-20261207/posts-before-20261207-101207.json` (sha1 c5ecf3e6..., posts 17, 154, 3375, 474, 478, 479, 480, 482: title, content, rank math title and description). Production not touched. Nothing deleted or unpublished.
 
 | Post | Change | Verified on rendered page |
 |---|---|---|
@@ -198,7 +198,7 @@ Still not applied: post 201 and 170 and 159 refreshes (no approved body text), p
 
 ## Applied on test (owner approved the exact text, 7 Dec)
 
-Backup before the write: `/home/u544169507/wugweb-test-backups/cohort2-20261207/refresh-201-170-159-before-20261207-101858.json` (sha1 d75ab0a7...).
+Backup before the write: `/home/<host-user>/wugweb-test-backups/cohort2-20261207/refresh-201-170-159-before-20261207-101858.json` (sha1 d75ab0a7...).
 
 - **201 (B2B research):** rank math title "B2B User Research for Product Strategy | Wugweb" (47); description (145); opening paragraph replaced; two sections added (B2B, small budget). Nothing deleted.
 - **170 (UX metrics):** two sections added at the top (quantitative and qualitative definitions; worked example, labelled illustrative). Title unchanged. Nothing deleted.

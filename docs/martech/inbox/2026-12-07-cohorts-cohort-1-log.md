@@ -150,7 +150,7 @@ Other sessions' uncommitted files in `wugweb-kits/` (`inc/core/bootstrap.php` mo
 ## Update, item 10 H1 applied on test (7 Dec 2026)
 
 - **Done:** the Experience page H1 changed from "Experience" to "UI/UX design services". Page: `https://test.wugweb.com/services/experience/` (post 22).
-- **Backup:** `/home/u544169507/wugweb-test-backups/post22-20261207-pre-h1.html` on test (md5 `157c5a35722978f422a9b4e46ef65481`). Restore by writing that file back as post 22's content.
+- **Backup:** `/home/<host-user>/wugweb-test-backups/post22-20261207-pre-h1.html` on test (md5 `157c5a35722978f422a9b4e46ef65481`). Restore by writing that file back as post 22's content.
 - **Check:** one H1 on the rendered page, text "UI/UX design services". Caches purged (`wp cache flush`, `wp litespeed-purge all`). Page title was already "UI/UX design services: research, UX and UI design | Wugweb"; not changed.
 - **Not changed:** the page title, the other headings and the production site. No deletion.
 - **Still open:** Approach section (items 11 and 18), home proof block (item 10), Growth ticks (item 12, taxonomy, not covered by the owner's yes).

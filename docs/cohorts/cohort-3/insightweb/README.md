@@ -5,7 +5,7 @@ Server: test.wugweb.com only. Production and animalwrites were not touched. No `
 ## Result first
 
 - **Applied (c):** intent and page type written to all 499 keywords. Nothing else in the keywords table changed.
-- **Backup (before any write):** `/home/u544169507/wugweb-test-backups/insightweb-keywords-before-2026-12-07.json` on the test server. Local copy: `insightweb-keywords-before-2026-12-07.json` in this folder. It holds the keywords table, `kw_map` (empty) and `kw_pages` (151 rows).
+- **Backup (before any write):** `/home/<host-user>/wugweb-test-backups/insightweb-keywords-before-2026-12-07.json` on the test server. Local copy: `insightweb-keywords-before-2026-12-07.json` in this folder. It holds the keywords table, `kw_map` (empty) and `kw_pages` (151 rows).
 - **Dry run (a):** 13 rising terms proposed for dismissal. Nothing dismissed. Waits for the owner's yes.
 - **Dry run (b):** the real count is not 101. The 101 are OpenSEO rows marked `new-guide`; 76 are agency terms, 93 are candidates once UI/UX service, core, hiring and brand terms are added. 8 should not go to home. Nothing changed. Waits for the owner's yes.
 
