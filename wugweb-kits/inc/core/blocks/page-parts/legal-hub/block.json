@@ -57,6 +57,51 @@
     "updated": {
       "type": "string",
       "default": ""
+    },
+    "links": {
+      "type": "array",
+      "default": [
+        {
+          "slug": "privacy-policy",
+          "label": "Privacy Policy",
+          "url": "/privacy-policy/"
+        },
+        {
+          "slug": "terms-of-use",
+          "label": "Terms of Use",
+          "url": "/terms-of-use/"
+        },
+        {
+          "slug": "refund-policy",
+          "label": "Refund Policy",
+          "url": "/refund-policy/"
+        },
+        {
+          "slug": "cookie-policy",
+          "label": "Cookie Policy",
+          "url": "/cookie-policy/"
+        }
+      ]
+    },
+    "crumbLabel": {
+      "type": "string",
+      "default": "Legal & Policies"
+    },
+    "crumbUrl": {
+      "type": "string",
+      "default": "/privacy-policy/"
+    },
+    "navLabel": {
+      "type": "string",
+      "default": "Legal pages"
+    },
+    "cookieLabel": {
+      "type": "string",
+      "default": "Cookie settings"
+    },
+    "updatedLabel": {
+      "type": "string",
+      "default": "Updated"
     }
   },
   "icon": "privacy",

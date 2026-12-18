@@ -49,6 +49,110 @@
         "values"
       ],
       "default": "culture"
+    },
+    "statsItems": {
+      "type": "array",
+      "default": [
+        {
+          "label": "Years of experience",
+          "text": "Expertise that drives meaningful results."
+        },
+        {
+          "label": "Projects delivered",
+          "text": "Creative solutions built with purpose."
+        },
+        {
+          "label": "Industries served",
+          "text": "Sector fluency built case by case."
+        },
+        {
+          "label": "Brands transformed",
+          "text": "From strategy to standout visuals."
+        }
+      ]
+    },
+    "valuesTitle": {
+      "type": "string",
+      "default": "Our values"
+    },
+    "valuesLede": {
+      "type": "string",
+      "default": "Creating projects at the nexus of design and technology, bringing the future into the present. We develop comprehensive strategies, looking from a hybrid and more coherent perspective. Then we give it a life of its own by equipping it with cutting-edge systems that allow it to adapt to and live in the wild, ever-evolving environment."
+    },
+    "valuesItems": {
+      "type": "array",
+      "default": [
+        {
+          "number": "01",
+          "title": "Bold",
+          "text": "We balance distinctive expression with measurable results."
+        },
+        {
+          "number": "02",
+          "title": "Adaptive",
+          "text": "We build flexible solutions without sacrificing creative vision."
+        },
+        {
+          "number": "03",
+          "title": "Distinct",
+          "text": "We reject sameness, crafting experiences with unique identities."
+        },
+        {
+          "number": "04",
+          "title": "Start Smart, Start Small",
+          "text": "We start focused, prove value early, and scale what works."
+        }
+      ]
+    },
+    "reviewsTitle": {
+      "type": "string",
+      "default": "Engage visitors and convert them into loyal customers."
+    },
+    "reviewsPlatforms": {
+      "type": "array",
+      "default": [
+        {
+          "name": "Clutch",
+          "url": "https://clutch.co/profile/wugweb"
+        },
+        {
+          "name": "DesignRush",
+          "url": "https://www.designrush.com/agency/profile/wugweb"
+        },
+        {
+          "name": "GoodFirms",
+          "url": "https://www.goodfirms.co/company/wugweb"
+        }
+      ]
+    },
+    "reviewsLinkLabel": {
+      "type": "string",
+      "default": "Read our reviews"
+    },
+    "reviewsMoreLabel": {
+      "type": "string",
+      "default": "All reviews and recognition"
+    },
+    "cultureTitle": {
+      "type": "string",
+      "default": "Culture reigns supreme"
+    },
+    "cultureText": {
+      "type": "string",
+      "default": "Establishing a robust foundational culture within our organisation is vital to Wugweb's long-term vision, growth, and success. We are driven by four core values: intimacy, transparency, urgency, and pivoting."
+    },
+    "cultureItems": {
+      "type": "array",
+      "default": [
+        "We create trust",
+        "We listen closely",
+        "We define your value",
+        "We pivot",
+        "We hustle",
+        "We form connections",
+        "We get cosy",
+        "We get our hands dirty"
+      ]
     }
   },
   "icon": "groups",

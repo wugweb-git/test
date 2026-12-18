@@ -97,15 +97,27 @@
     },
     "laptopUrl": {
       "type": "string",
-      "default": ""
+      "default": "https://cdn.wugweb.com/assets/brand/Laptop.png"
     },
     "mobileUrl": {
       "type": "string",
-      "default": ""
+      "default": "https://cdn.wugweb.com/assets/brand/Mobile.png"
     },
     "pillar": {
       "type": "string",
       "default": ""
+    },
+    "laptopAlt": {
+      "type": "string",
+      "default": "Ready to start a project card, desktop layout"
+    },
+    "mobileAlt": {
+      "type": "string",
+      "default": "Ready to start a project card, mobile layout"
+    },
+    "socialLabel": {
+      "type": "string",
+      "default": "Wugweb on social media"
     }
   },
   "keywords": [

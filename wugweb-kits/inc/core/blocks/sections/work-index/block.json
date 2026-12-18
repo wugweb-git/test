@@ -43,6 +43,71 @@
     "limit": {
       "type": "integer",
       "default": 200
+    },
+    "pillars": {
+      "type": "array",
+      "default": [
+        {
+          "name": "Strategy",
+          "keywords": "strategy, consulting, research, branding-strategy"
+        },
+        {
+          "name": "Brand",
+          "keywords": "brand, identity, naming"
+        },
+        {
+          "name": "Experience",
+          "keywords": "ux, ui, design, experience, product"
+        },
+        {
+          "name": "Engineering",
+          "keywords": "development, engineering, web, app, tech, saas, platform"
+        },
+        {
+          "name": "Growth",
+          "keywords": "marketing, growth, seo, martech, lead"
+        },
+        {
+          "name": "Operations",
+          "keywords": "operations, qa, automation, devops, support"
+        }
+      ]
+    },
+    "fallbackPillar": {
+      "type": "string",
+      "default": "Experience"
+    },
+    "fallbackCategory": {
+      "type": "string",
+      "default": "UX Design"
+    },
+    "allLabel": {
+      "type": "string",
+      "default": "All"
+    },
+    "listTitle": {
+      "type": "string",
+      "default": "Case studies"
+    },
+    "filterLabel": {
+      "type": "string",
+      "default": "Filter case studies"
+    },
+    "searchLabel": {
+      "type": "string",
+      "default": "Search case studies"
+    },
+    "searchPlaceholder": {
+      "type": "string",
+      "default": "Search by client, title or discipline"
+    },
+    "emptyText": {
+      "type": "string",
+      "default": "No case studies match your search."
+    },
+    "clearLabel": {
+      "type": "string",
+      "default": "Clear search and filters"
     }
   },
   "icon": "portfolio",

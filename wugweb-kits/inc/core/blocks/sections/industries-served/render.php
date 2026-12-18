@@ -35,7 +35,7 @@ foreach ($sectors as $s) {
 $sd = $attributes['pillar'] ?? '' ? (wugweb_core_service_data($attributes['pillar'])['industries'] ?? array()) : array();
 $heading = wugweb_core_attr_or_pillar('wugweb/industries-served', $attributes, 'heading', $sd['heading'] ?? null);
 $intro = wugweb_core_attr_or_pillar('wugweb/industries-served', $attributes, 'intro', $sd['intro'] ?? null);
-$cta = $attributes['buttonLabel'] ?? 'Explore All Industries'; $href = $attributes['buttonUrl'] ?? '/industries/';
+$cta = (string) ($attributes['buttonLabel'] ?? ''); $href = (string) ($attributes['buttonUrl'] ?? ''); // block settings; defaults in block.json
  // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?><section <?php echo get_block_wrapper_attributes(array('class' => 'sectors-section', 'id' => 'sectors', 'aria-labelledby' => 'sectors-title')); ?>><div class="wrap">
 <div class="sectors-head"><h2 id="sectors-title" data-reveal><?php echo esc_html($heading); ?></h2><?php if ($intro): ?><p class="sectors-intro" data-reveal><?php echo esc_html($intro); ?></p><?php endif; ?></div>
 <ul class="sectors-grid" role="list"><?php foreach ($items as $i => $c): ?><li class="sectors-item" data-reveal data-reveal-delay="<?php echo esc_attr((string) (min($i, 7) * 0.05)); ?>"><a class="sector-card wp-block-group" href="<?php echo esc_url($href . '#' . $c[1]); ?>"><div class="sector-icon-tile"><?php echo $c[3]; // phpcs:ignore ?></div><div class="sector-text"><h3 class="sector-name"><?php echo esc_html($c[0]); ?></h3><p class="sector-industries"><?php echo esc_html($c[2]); ?></p></div></a></li><?php endforeach; ?></ul>
