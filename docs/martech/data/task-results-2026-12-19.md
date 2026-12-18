@@ -22,6 +22,8 @@ Both sites are the same on every line below except the must-use plugin `wugweb-t
 
 ## T3. InsightWeb tables (row counts only, approximate)
 
+The rest of T3 (date ranges, plugin commands, failing sources) was sent to the InsightWeb session on 19 Dec; its answer is recorded here when it arrives.
+
 | Table | test | wugweb.com |
 |---|---|---|
 | keywords | 835 | 876 |
@@ -45,7 +47,8 @@ Empty on both: `kw_map`, `psi_backup`, `rec_links`. Not done: date range per tab
 
 - Signed in as the repo owner account.
 - Repo `test`: 0 open pull requests, 0 open issues labelled seo, tracking or martech. The last 8 Actions runs (18 Dec) are success, except one cancelled theme deploy.
-- Repo `Kits` (not edited from here): 3 open pull requests (numbers 103 to 105); the last 8 runs on 18 Dec include 1 failure and 1 cancelled run of "Kits Suite CI/CD"; 0 open issues with those labels. Not done: the last 20 commits.
+- Repo `Kits` (not edited from here): 3 open pull requests (numbers 103 to 105); the last 8 runs on 18 Dec include 1 failure and 1 cancelled run of "Kits Suite CI/CD", both on the run titled "RankWeb SEO Score: one table check a request, a cheaper AI-log check, a translator note" (pull request 104, open); 0 open issues with those labels.
+- Last 20 commits, 18 Dec UTC. `test`: all docs and record commits (SEO title and description for Home, rulings, brief for thin pages, cc-tasks results, audit strikes, contact page records). `Kits`: all InsightWeb work (Keyword Rank G6 eligibility rule, export nonce and capability checks, fallback estimate label, Clarity retry test, PENDING status), pull requests 75 to 82 merged, and one RankWeb install commit.
 
 ## Not run
 
