@@ -310,8 +310,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 4 posts (203, 198, 174, 3375), post content | 23 bold-only label paragraphs made heading blocks, one level under the heading above (h3, or h4 under an h3), wording unchanged; saved through WordPress, so each post has a revision (owner: finish the pending items in `docs/article-post.md`) | `post-label-headings-test-20261218.json` |
 | 18 Dec | 4 case studies (478, 479, 480, 482), post content | Long copy: the narrowed outcome and conclusion lines of `docs/cohorts/cohort-2/06-case-study-rewrites.md` (owner: do what is pending); lines marked "owner to confirm" and the short summaries left as they were | `case-studies-478-482-before-narrow-test-20261218.tsv` |
 | 18 Dec | 2 case studies (478, 479), post content | Summary lists: "Poor Mobile Experience" (478) and "Outdated Visual Language" (479) removed, and the Impact heading and its outcome list removed from both (owner) | `case-studies-478-479-before-summary-test-20261218.tsv` |
+| 18 Dec | 1 page (Contact, 53), post content | Blog teaser (`wugweb/recent-thoughts`) and closing CTA band (`wugweb/cta-band`) removed from the page; the theme no longer adds the global ones on contact-us (`global-sections.php`); hero, form and FAQ unchanged. Saved through WordPress, revision 4131 (owner approved Part D of the contact brief) | `page-53-content-before-d2-test-20261218.json` |
 
-65 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+66 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
