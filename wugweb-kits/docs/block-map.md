@@ -451,17 +451,17 @@ Each block's spec labels its behaviour at @375, @768 and @1200 (not yet written:
 
 ## To do, in order
 
-1. Owner signs off the verdicts in this map (keep 26, merge 8, pattern 19, retire 10).
-2. Add the `wugweb-marketing` category; move Yellow CTA, Service mid CTA and Inline CTA in and rename them. Decide on Sticky bar and Announcement bar.
-3. Hero: fold `hero-section` into Hero_Home, move the eight "Hero: Service" pages to Hero_Service, take the article and case study hero parts into Hero_Blog post and Hero_Case study, then retire `service-hero-metrics`.
-4. FAQ: move the 16 FAQ List pages to the FAQ variation and repoint synced 3013 and 535.
-5. Grids to patterns: Portfolio_* and Blog_* first (their cards already print through the card blocks), then Clients_* and Industries_* with Client card and Industry card.
-6. Merge the small aliases: Editorial card, Case study card, Read time, Article meta, Form status, Toolkit grid; deprecate with pointers for one release.
-7. Split Article Share & Newsletter into Share and Newsletter.
-8. One-page bodies to patterns: About, Reviews, Legal, Sitemap, Intro, Home intro, Services teaser, Services stack.
+1. ~~Owner signs off the verdicts in this map (keep 26, merge 8, pattern 19, retire 10).~~ Dropped (owner ruling 18 Dec: keep all 63 blocks; the merge, pattern and retire proposal is dropped).
+2. ~~Add the `wugweb-marketing` category; move Yellow CTA, Service mid CTA and Inline CTA in and rename them. Decide on Sticky bar and Announcement bar.~~ Verified 18 Dec: Yellow CTA, Service mid CTA, Inline CTA and Sticky bar are in `wugweb-marketing`; Announcement bar is in `unused`.
+3. ~~Hero: fold `hero-section` into Hero_Home, move the eight "Hero: Service" pages to Hero_Service, take the article and case study hero parts into Hero_Blog post and Hero_Case study, then retire `service-hero-metrics`.~~ Dropped (owner ruling 18 Dec: keep all 63 blocks; the merge, pattern and retire proposal is dropped).
+4. ~~FAQ: move the 16 FAQ List pages to the FAQ variation and repoint synced 3013 and 535.~~ Dropped (owner ruling 18 Dec: keep all 63 blocks; the merge, pattern and retire proposal is dropped).
+5. ~~Grids to patterns: Portfolio_* and Blog_* first (their cards already print through the card blocks), then Clients_* and Industries_* with Client card and Industry card.~~ Dropped (owner ruling 18 Dec: keep all 63 blocks; the merge, pattern and retire proposal is dropped).
+6. ~~Merge the small aliases: Editorial card, Case study card, Read time, Article meta, Form status, Toolkit grid; deprecate with pointers for one release.~~ Dropped (owner ruling 18 Dec: keep all 63 blocks; the merge, pattern and retire proposal is dropped).
+7. ~~Split Article Share & Newsletter into Share and Newsletter.~~ Dropped (owner ruling 18 Dec: keep all 63 blocks; the merge, pattern and retire proposal is dropped).
+8. ~~One-page bodies to patterns: About, Reviews, Legal, Sitemap, Intro, Home intro, Services teaser, Services stack.~~ Dropped (owner ruling 18 Dec: keep all 63 blocks; the merge, pattern and retire proposal is dropped).
 9. Tokens: remove the 2 hex colours in `subscription-page` (or retire it) and replace px literals with tokens, starting with `article-post` (122) and `blog-card` (28).
 10. Move off-shell steps to 768 or 1200 and write the @375, @768, @1200 line in each kept block's spec; then lock settled blocks, patterns and templates.
-11. Retire the unused blocks once the owner agrees, after checking the deprecated pointers render.
+11. ~~Retire the unused blocks once the owner agrees, after checking the deprecated pointers render.~~ Dropped (owner ruling 18 Dec: keep all 63 blocks; the merge, pattern and retire proposal is dropped).
 
 ## Not now
 

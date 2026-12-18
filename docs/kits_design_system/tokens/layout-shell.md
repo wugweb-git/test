@@ -441,7 +441,7 @@ Findings from this pass, not fixed here:
   the shell gives 48. It is on spec at 375 and 768.
 - `/work/[slug]`: 6 of its sections have no `id` (five `.bento` sections and
   the screens carousel), so 93 of 99 sections carry an id, not all.
-- `/contact-us` has no `section` inside `main`; its content sits in one `div`.
+- ~~`/contact-us` has no `section` inside `main`; its content sits in one `div`.~~ Verified 18 Dec on test: 2 sections inside main.
 - Grid columns (4 / 8 / 12) were not measured: the homepage has no `.grid`
   element to read them from.
 
