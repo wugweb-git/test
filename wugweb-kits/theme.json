@@ -1478,7 +1478,8 @@
           "pill-nav": {
             "css": "&{--pill-bg:color-mix(in srgb, var(--wp--preset--color--ash) 82%, transparent);--pill-blur:var(--blur-md);--pill-radius:var(--wp--custom--radius--lg)}"
           }
-        }
+        },
+        "css": "&:is(.post-card:not(.post-card--row),.featured-card,:where(.work-grid > li) > *,.related-card,.media-card,.stat-card-wrap:not(.is-style-dark),.platform-card,.toolkit-category,.more-card,.sector-card,:where(.svc-gallery) > *,.service-tools-cat,.is-style-link-card,.is-style-notched:has(a),.is-style-folder:has(a),:is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study):has(a)){transition:transform var(--wp--custom--card--duration) var(--wp--custom--easing--editorial)}\n&:is(.post-card:not(.post-card--row),.featured-card,:where(.work-grid > li) > *,.related-card,.media-card,.stat-card-wrap:not(.is-style-dark),.platform-card,.toolkit-category,.more-card,.sector-card,:where(.svc-gallery) > *,.service-tools-cat,.is-style-link-card,.is-style-notched:has(a),.is-style-folder:has(a),:is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study):has(a)):hover{transform:translateY(var(--wp--custom--card--lift))}"
       },
       "core/heading": {
         "typography": {

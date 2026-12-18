@@ -7,7 +7,7 @@
     color: var(--fg);
     transition: transform var(--duration-ms-350) var(--easing-editorial);
   }
-.post-card:hover{ /* Shared PostCard CSS (components/PostCard.astro) used by blog-card / editorial-card / recent-thoughts / post-cross-sell-rail. This comment sits after the first rule on purpose: the RankWeb CSS optimiser drops a first rule that follows a comment. */  transform: translateY(-3px); }
+/* Shared PostCard CSS (components/PostCard.astro) used by blog-card / editorial-card / recent-thoughts / post-cross-sell-rail. This comment sits after the first rule on purpose: the RankWeb CSS optimiser drops a first rule that follows a comment.  Lift on hover: Styles > Blocks > Group (Additional CSS). */
   .pc-thumb-wrap { position: relative; overflow: hidden; aspect-ratio: 4/3; flex-shrink: 0; border-radius:var(--radius-lg); }
   .pc-thumb { width: 100%; height: 100%; object-fit: cover; display: block;}
   

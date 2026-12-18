@@ -127,7 +127,7 @@
 .wp-block-group.is-style-link-card :is(h2,h3,h4){font-size:var(--fluid-h5);line-height:var(--core-line-height-snug)}
 .wp-block-group.is-style-link-card :is(h2,h3,h4)::after{content:" \2197";display:inline-block;color:var(--wb-muted);transition:translate var(--wb-fast) var(--wb-ease)}
 @media (hover:hover){
-  .wp-block-group.is-style-link-card:hover{translate:0 var(--wb-lift);box-shadow:var(--hover-card-shadow)}
+  .wp-block-group.is-style-link-card:hover{box-shadow:var(--hover-card-shadow);}
   .wp-block-group.is-style-link-card:hover :is(h2,h3,h4)::after{translate:2px -2px}
 }
 .wp-block-group.is-style-link-card:active{scale:var(--wb-press)}
@@ -227,7 +227,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 .wp-block-group.is-style-notched a::before{content:"";position:absolute;inset:0;z-index:var(--layer-base)}
 .wp-block-group.is-style-notched:has(a:focus-visible){outline:var(--stroke-regular) solid var(--color-yellow);outline-offset:-5px}
 .wp-block-group.is-style-notched a:focus-visible{outline:none}
-@media (hover:hover){.wp-block-group.is-style-notched:has(a):hover{translate:0 var(--wb-lift)}.wp-block-group.is-style-notched:hover::after{rotate:45deg}}
+@media (hover:hover){.wp-block-group.is-style-notched:hover::after{rotate:45deg}}
 .wp-block-group.is-style-notched:has(a):active{scale:var(--wb-press)}
 @media (max-width:639.98px){.wp-block-group.is-style-notched{--notch:3.25rem;min-height:14rem}}
 
@@ -264,7 +264,7 @@ p.is-style-chip{ /* ── Chip (paragraph): small rounded label (colours, radiu
 @media (hover:hover){
   .wp-block-group.is-style-folder:hover::before{width:calc(var(--tab-width,42%) + 8%)}
   .wp-block-group.is-style-folder:hover::after{left:calc(var(--tab-width,42%) + 8%)}
-  .wp-block-group.is-style-folder:has(a):hover{translate:0 var(--wb-lift)}
+  
 }
 
 .wp-block-columns.is-style-rising{ /* ── Rising folders (columns): each column’s folder is taller than the one before, like a bar chart (--rise-base, --rise-step) ── */ align-items:flex-end!important}

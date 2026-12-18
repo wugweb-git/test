@@ -99,7 +99,7 @@
   .related-grid.is-posts > li { display: flex; min-width: 0; }
   .related-grid.is-posts > li > .post-card { flex: 1; }
   .related-card { text-decoration: none; display: flex; flex-direction: column; height: 100%; border-radius:var(--radius-lg); overflow: hidden; background: var(--color-surface-elevated); box-shadow: var(--shadow-sm); transition: box-shadow var(--duration-normal) ease, transform var(--duration-normal) ease; }
-  .related-card:hover { transform: var(--hover-card-transform); box-shadow: var(--shadow-lg); }
+  .related-card:hover { box-shadow: var(--shadow-lg);}
   .related-visual { width: 100%; aspect-ratio: 16 / 10; overflow: hidden; position: relative; background: color-mix(in srgb, var(--neutral-10) 20%, transparent); }
   .related-visual img, .related-visual video { width: 100%; height: 100%; object-fit: cover; display: block;}
   .related-visual-empty { position: absolute; inset: 0; background: radial-gradient(120% 80% at 100% 0%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 55%), linear-gradient(160deg, var(--color-surface-elevated) 0%, var(--color-surface-page) 100%); }

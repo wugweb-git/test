@@ -21,7 +21,7 @@ $wrap = get_block_wrapper_attributes(array('class' => 'wrap toolkit-section wugw
   <h2 data-reveal id="toolkit-section-title"><?php echo esc_html($tk['title']); ?></h2>
   <div class="toolkit-grid">
     <?php foreach ($tk['groups'] as $cat => $items) : ?>
-    <div class="glass-panel toolkit-category" data-reveal>
+    <div class="glass-panel toolkit-category wp-block-group" data-reveal>
       <div class="toolkit-category-header"><?php echo esc_html($cat); ?></div>
       <ul class="toolkit-items">
         <?php foreach ($items as $item) : $ic = wugweb_tool_icon_by_name($item) ?: ($icons[strtolower((string) $item)] ?? ''); ?>

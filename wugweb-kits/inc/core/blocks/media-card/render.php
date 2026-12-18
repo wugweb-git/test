@@ -11,7 +11,7 @@ $alt = (string) ($attributes['imageAlt'] ?? '');
 $right = ($attributes['mediaSide'] ?? 'left') === 'right';
 if ($title === '' && $text === '' && $img === '') { return; }
 $tag = $url !== '' ? 'a' : 'div';
-$wrap = get_block_wrapper_attributes(array('class' => 'media-card' . ($right ? ' is-media-right' : ''), 'data-reveal' => ''));
+$wrap = get_block_wrapper_attributes(array('class' => 'media-card wp-block-group' . ($right ? ' is-media-right' : ''), 'data-reveal' => ''));
 $open = '<' . $tag . ' ' . $wrap . ($url !== '' ? ' href="' . esc_url($url) . '"' : '') . '>';
 echo $open; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- tag name is a fixed a/div choice; attributes escaped 
 ?>

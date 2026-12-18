@@ -11,7 +11,7 @@ $platforms = array(array('Clutch', 'https://clutch.co/profile/wugweb'), array('D
   </div>
   <div class="platform-grid">
     <?php foreach ($platforms as $p) : ?>
-    <a href="<?php echo esc_url($p[1]); ?>" target="_blank" rel="noopener noreferrer" class="platform-card glass-panel" data-reveal>
+    <a href="<?php echo esc_url($p[1]); ?>" target="_blank" rel="noopener noreferrer" class="platform-card wp-block-group glass-panel" data-reveal>
       <span class="wugweb-ph platform-logo-ph" style="--ph-ar:120/26" aria-hidden="true"></span>
       <span class="platform-name"><?php echo esc_html($p[0]); ?></span>
       <span class="platform-cta">View profile</span>
@@ -22,7 +22,7 @@ $platforms = array(array('Clutch', 'https://clutch.co/profile/wugweb'), array('D
 <section class="wrap reviews-section" id="reviews-section-4" aria-labelledby="reviews-section-4-title">
   <div class="section-header"><h2 data-reveal id="reviews-section-4-title">Other recognition</h2></div>
   <div class="platform-grid">
-    <a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" class="platform-card glass-panel" data-reveal>
+    <a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" class="platform-card wp-block-group glass-panel" data-reveal>
       <span class="platform-name">DPIIT Recognised Startup</span>
       <span class="platform-sub">Department for Promotion of Industry and Internal Trade, Government of India</span>
       <span class="platform-cta">View registry</span>

@@ -1,5 +1,5 @@
 .wugweb-card{position:relative;display:flex;flex-direction:column;gap:var(--grid-gap,16px);padding:var(--grid-gap,16px);border-radius:var(--radius-lg);background:var(--wp--preset--color--ash);color:var(--wp--preset--color--neutral-1);overflow:hidden;transition:background var(--duration-normal) var(--easing-out),transform var(--duration-normal) var(--easing-editorial)}
-.wugweb-card:hover,.wugweb-card:focus-within{background:var(--wp--preset--color--neutral-7);transform:var(--hover-card-transform)}
+.wugweb-card:hover,.wugweb-card:focus-within{background:var(--wp--preset--color--neutral-7);}
 .wugweb-card a{color:inherit;text-decoration:none}
 .wugweb-card a::after{content:"";position:absolute;inset:0}
 .wugweb-card__media{margin:calc(var(--grid-gap,16px) * -1) calc(var(--grid-gap,16px) * -1) 0;aspect-ratio:4/3;overflow:hidden}

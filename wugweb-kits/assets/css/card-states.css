@@ -1,10 +1,6 @@
 :root{ /* Card states, one set for every clickable card: lift, media zoom, press, focus ring. Values live in theme.json custom.card. */ --card-lift:var(--wp--custom--card--lift,-3px);--card-zoom:var(--wp--custom--card--zoom,1.05);--card-press:var(--wp--custom--card--press,.98);--card-dur:var(--wp--custom--card--duration,.35s);--card-media-dur:var(--wp--custom--card--media-duration,.6s);--card-ease:var(--easing-editorial)}
 :is(.post-card,.featured-card,.work-grid > li > a,.related-card,.case-related-link,a.media-card,.stat-card-wrap){transition:transform var(--card-dur) var(--card-ease)}
 
-@media (hover:hover) and (prefers-reduced-motion:no-preference){
-  :is(.post-card:not(.post-card--row),.featured-card,.work-grid > li > a,.related-card,.case-related-link,a.media-card,.stat-card-wrap:not(.is-style-dark)):hover{transform:translateY(var(--card-lift))}
-  
-}
 @media (hover:none) and (prefers-reduced-motion:no-preference){
   :is(.post-card,.featured-card,.work-grid > li > a,.related-card,.case-related-link,a.media-card):active{transform:scale(var(--card-press))}
 }
@@ -16,7 +12,7 @@
    This file only holds layout and states that Styles has no control for. */ position:relative;min-width:0;margin-block:0;transition:transform var(--duration-normal) var(--easing-smooth),box-shadow var(--duration-normal) var(--easing-smooth),background-color var(--duration-normal) var(--easing-smooth),border-color var(--duration-normal) var(--easing-smooth)}
 :is(.is-style-card-logo,.is-style-card-team,.is-style-card-stat,.is-style-card-value,.is-style-card-testimonial,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study) :is(p,h2,h3,h4,figure){margin-block:0}
 /* Clickable cards: lift on hover, press on click, ring on keyboard focus. */
-@media (hover:hover) and (pointer:fine){:is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study):has(a):hover{transform:translateY(-4px);box-shadow:var(--hover-card-shadow)}}
+@media (hover:hover) and (pointer:fine){:is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study):has(a):hover{box-shadow:var(--hover-card-shadow);}}
 :is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study):has(a:active){transform:scale(.98)}
 :is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study):has(:focus-visible){outline:2px solid var(--color-yellow);outline-offset:3px}
 :is(.is-style-card-logo,.is-style-card-media,.is-style-card-industry,.is-style-card-case-study) a:focus-visible{outline:none}
@@ -101,6 +97,6 @@
 .impact-slot--stat .impact-stat-label{max-width:var(--measure-min);margin:0;opacity:var(--opacity-90)}
 :is(.is-style-card-impact,.is-style-card-impact-expanded) p strong{font-weight:var(--font-weight-semibold,600);color:var(--color-text-primary,inherit)}
 @media (prefers-reduced-motion:reduce){:is(.is-style-card-impact,.is-style-card-impact-expanded),:is(.is-style-card-impact,.is-style-card-impact-expanded) .impact-slot .wp-block-cover__image-background{transition:none;transform:none!important}}
-/* Image hover lives in Styles > Blocks > Image (Additional CSS), which cannot hold media queries: on touch screens and under reduced motion the same tokens switch the zoom and the timing off. */
-@media (hover:none){html:root{--wp--custom--card--zoom:1}}
-@media (prefers-reduced-motion:reduce){html:root{--wp--custom--card--zoom:1;--wp--custom--card--duration:0s;--wp--custom--card--media-duration:0s}}
+/* Image hover lives in Styles > Blocks > Image and card lift in Styles > Blocks > Group (Additional CSS), which cannot hold media queries: on touch screens and under reduced motion the same tokens switch the zoom and the timing off. */
+@media (hover:none){html:root{--wp--custom--card--zoom:1;--wp--custom--card--lift:0px}}
+@media (prefers-reduced-motion:reduce){html:root{--wp--custom--card--zoom:1;--wp--custom--card--lift:0px;--wp--custom--card--duration:0s;--wp--custom--card--media-duration:0s}}

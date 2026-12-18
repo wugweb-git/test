@@ -31,7 +31,7 @@
     text-decoration: none;
     transition: box-shadow var(--duration-normal) var(--easing-out), transform var(--duration-normal) var(--easing-out);
   }
-  .platform-card:hover { transform: var(--hover-card-transform); box-shadow: var(--hover-card-shadow); }
+  .platform-card:hover { box-shadow: var(--hover-card-shadow);}
   .platform-logo-ph { width: 120px; border-radius:var(--r-2); }
   .platform-name { font-weight:var(--font-weight-semibold); color: var(--fg); font-size:var(--fluid-body-md); }
   .platform-sub { color: var(--fg-muted); font-size:var(--fluid-body-sm); }
@@ -101,7 +101,7 @@
     border-radius:var(--radius-lg);
     text-decoration: none;
     transition: box-shadow var(--duration-normal) var(--easing-out), transform var(--duration-normal) var(--easing-out);  }
-  .reviews-teaser:hover { transform: var(--hover-card-transform); box-shadow: var(--hover-card-shadow); }
+  .reviews-teaser:hover { box-shadow: var(--hover-card-shadow);}
   .reviews-teaser h2 { font-size:var(--t-h2); max-width: 20ch; color: var(--fg); }
   .reviews-teaser p { margin-top:var(--gap-2); color: var(--fg-muted); max-width: 45ch; }
 
