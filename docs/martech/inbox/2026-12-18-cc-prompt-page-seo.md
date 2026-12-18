@@ -1,6 +1,6 @@
 # Prompt for Claude Code: page SEO titles on test.wugweb.com
 
-Paste into Claude Code from the repo root.
+~~Paste into Claude Code from the repo root.~~
 
 ```text
 Read governance.md and AGENTS.md first. They are binding. Then read docs/martech/inbox/2026-12-18-wugweb-page-seo-v2.csv (22 pages).
