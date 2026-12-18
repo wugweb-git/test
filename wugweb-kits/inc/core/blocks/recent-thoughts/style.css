@@ -1,5 +1,5 @@
 .blog-teaser{
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
   }
 .blog-teaser-head{
     display: flex;

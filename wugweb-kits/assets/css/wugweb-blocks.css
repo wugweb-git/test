@@ -118,10 +118,10 @@ body.wugweb-tenant-wugweb{ /* global.css base: body line-height 1.5 (a plugin se
 @media (min-width:1024px){.wp-block-group.is-style-team-cards{grid-template-columns:repeat(5,1fr);gap:var(--gap-4)}}
 .wp-block-group.is-style-team-cards:hover .team-card{filter:brightness(.62)}
 .wp-block-group.is-style-team-cards:hover .team-card:hover{filter:none}
-.wp-block-group.is-style-team-block,.team-block{padding-block:var(--space-section-xl)}
+.wp-block-group.is-style-team-block,.team-block{padding-block:var(--section-y)}
 .team-heading{margin-top:var(--gap-3);font-size:var(--fluid-h2);letter-spacing:var(--wp--custom--tracking--tight);max-width:18ch;color:var(--fg-muted)}
 .team-heading strong{color:var(--fg);}
-.wp-block-group.stats-wrap,.wp-block-group.values-wrap{padding-block:var(--space-section-xl);}
+.wp-block-group.stats-wrap,.wp-block-group.values-wrap{padding-block:var(--section-y);}
 .values-lede{margin-top:var(--gap-5);max-width:65ch;color:var(--fg-muted)}
 
 .wp-site-blocks>*{ /* Section rhythm (global.css ”Section rhythm”): every top-level section takes --section-y, one enforcement point. */ margin-block:0}

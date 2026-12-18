@@ -1,4 +1,4 @@
-.form-status{padding-block:0 var(--space-section-lg)}
+.form-status{padding-block:0 var(--section-y)}
 .form-status-card{max-width:720px;margin-inline:auto;background:var(--surface-elevated);border:0;border-radius:var(--radius-sm);padding:var(--gap-8);display:flex;flex-direction:column;align-items:center;text-align:center;gap:var(--gap-4)}
 .form-status-card:focus{outline:none}
 .form-status-card:focus-visible{outline:var(--focus-input);outline-offset:4px}

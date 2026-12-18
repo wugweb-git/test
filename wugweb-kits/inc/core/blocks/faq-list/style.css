@@ -1,4 +1,4 @@
-.faq-block { padding-block:var(--space-section-xl); }
+.faq-block { padding-block:var(--section-y); }
   .faq-head h2 { font-size:var(--t-h2); max-width: 22ch; }
   .faq-lede {
     margin-top:var(--gap-3); max-width: 46ch;

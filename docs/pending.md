@@ -48,7 +48,7 @@ Clean-up and repos
 - Case studies 474 (Bankco) and 488 (Gratify): rewrite the visible copy so it stops reading like Adneto product marketing (owner said fix, 7 Dec). Draft in `docs/case-study-474-488-rewrite-draft.md`, waiting for the owner's yes on the exact text (18 Dec).
 - Taxonomy: tool source done where a source exists (18 Dec): 485 Valyu ticked AWS, Google Cloud and Serverless from its own text. The other 16 published case studies with no tools name none in their text, and Notion and Sanity list no tools for them.
 - Block folders not regrouped: regroup when the other session is idle (status not confirmed).
-- Spacing: 139 other uses of section spacing in 23 block stylesheets each need a value decision (status not confirmed).
+- Spacing: done on test (18 Dec). All 138 uses of the section spacing sizes (xs, sm, md, lg, xl) in 28 block and section stylesheets now use the one section token `--section-y` (48, 70, 96 by width). Every size already resolved to the same value, so nothing moves on the page. theme.json and Styles not touched. Backup theme-section-spacing-test-20261218.tgz. wugweb.com not touched.
 - InsightWeb keyword data: the 3 owner conflicts settled on test (18 Dec): each phrase keeps one owner page (design system: post 159; product designer: post 111; product strategy: /services/strategy/). Focus keywords on 184, 131, 144, 187, 173 and 156 now lead with a phrase from their own title, the old phrase kept second. Backup focus-kw-conflicts-test-20261218.json. 129 rising terms still unreviewed.
 
 ## Parked and backlog

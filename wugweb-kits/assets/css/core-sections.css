@@ -1,7 +1,7 @@
 /* Core-block sections (owner, 17 Dec 2026). Reviews page, Sitemap and About culture and reviews bands are core blocks now, so the styles of the custom blocks they replaced load here, on the front end and in the editor canvas. Copied unchanged from the block style.css files, then the core-block rules at the end. */
   
   .reviews-section{ /* Full-width section with a 48rem content column carved by padding (was a
-     48rem cap on the section itself, so the section was not full width). */  padding-block:var(--space-section-md); }
+     48rem cap on the section itself, so the section was not full width). */  padding-block:var(--section-y); }
   .section-header { max-width: 48rem; }
   .section-header h2 { margin-top:var(--gap-3); }
   .section-lead { margin-top:var(--gap-4); color: var(--fg-muted); }
@@ -67,7 +67,7 @@
   .sitemap {  }
   .static-head h1 { font-size:var(--t-h1); margin-top:var(--gap-4); max-width: 18ch; }
   .static-lede { margin-top:var(--gap-5); max-width: 55ch; color: var(--fg-muted); font-size:var(--t-l); line-height:var(--lh-l); }
-  .sitemap-grid { display: grid; gap:var(--gap-8); margin-top:var(--space-section-lg); padding-top:var(--space-section-md); }
+  .sitemap-grid { display: grid; gap:var(--gap-8); margin-top:var(--section-y); padding-top:var(--section-y); }
   @media (min-width: 640px) { .sitemap-grid { grid-template-columns: repeat(2, 1fr); } }
   @media (min-width: 1024px) { .sitemap-grid { grid-template-columns: repeat(3, 1fr); } }
   .sitemap-col-head { display: flex; align-items: baseline; gap:var(--gap-3); border-bottom:0; padding-bottom:var(--gap-3); margin-bottom:var(--gap-4); }
@@ -107,7 +107,7 @@
 
 .culture-visual.wugweb-ph{aspect-ratio:1/1.1;border-radius:var(--radius-md)}
 
-.wp-block-wugweb-about-section.stats,.wp-block-wugweb-about-section.values{padding-block:var(--space-section-xl);}
+.wp-block-wugweb-about-section.stats,.wp-block-wugweb-about-section.values{padding-block:var(--section-y);}
 .stats ul,.values-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-6)}
 @media (min-width:1024px){.stats ul{gap:var(--gap-8)}}
 .values-list{margin-top:var(--gap-12)}
@@ -157,7 +157,7 @@
 .platform-card .platform-cta a:focus-visible{outline:0}
 .platform-card .platform-cta a:focus-visible::after{outline:var(--focus-primary);outline-offset:var(--focus-offset)}
 .sitemap :where(.wp-block-group,.wp-block-heading,p,ul){margin-block:0}
-.sitemap .sitemap-grid{margin-top:var(--space-section-lg)}
+.sitemap .sitemap-grid{margin-top:var(--section-y)}
 .sitemap .sitemap-col-head{margin-bottom:var(--gap-4)}
 .sitemap .sitemap-col li{margin-bottom:var(--gap-2)}
 .sitemap-col-head .sitemap-n{margin:0}

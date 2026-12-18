@@ -36,7 +36,7 @@
        The old site sits it at ~35%; centring lands near that without
        hard-coding an offset that drifts as the copy changes. */
     margin-block:auto;
-    padding-bottom:var(--space-section-lg);
+    padding-bottom:var(--section-y);
   }
 
   .hero-headline {
@@ -84,7 +84,7 @@
     bottom: var(--gap-8);
     z-index: var(--layer-base);
     width: 1px;
-    height: var(--space-section-lg);
+    height: var(--section-y);
     background: var(--line);
     transform: translateX(-50%);
   }

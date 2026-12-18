@@ -182,7 +182,7 @@
   .industries-page{ /* ─────────────────────────────────────────────────────────────────────
      LAYOUT & THEME INTEGRATION
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-bottom:var(--space-section-xl);
+    padding-bottom:var(--section-y);
     
     
     overflow-x: hidden;
@@ -211,7 +211,7 @@
   .directory-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 02: SECTOR DIRECTORY (rows: SectorRow.astro)
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
   }
 
   .directory-list {
@@ -222,7 +222,7 @@
   .cross-experience-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 03: CROSS INDUSTRY EXPERIENCE
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
   }
 
   .cross-grid {
@@ -322,7 +322,7 @@
   .missing-industry-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 04: DON’T SEE YOUR INDUSTRY?
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-md);
+    padding-block:var(--section-y);
   }
 
   .missing-inner {

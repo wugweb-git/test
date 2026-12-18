@@ -1,6 +1,6 @@
-  .legal-hub { padding-block:var(--space-page-head) var(--space-section-xl); }
+  .legal-hub { padding-block:var(--space-page-head) var(--section-y); }
 
-  .legal-hub-head { margin-bottom:var(--space-section-md); }
+  .legal-hub-head { margin-bottom:var(--section-y); }
   .legal-hub-crumb {
     display: inline-block;
     font-family: var(--font-body);

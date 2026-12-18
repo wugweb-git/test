@@ -10,7 +10,7 @@
   width: 100%;
   margin-inline:auto;
   padding-inline:var(--shell-gutter, 1rem);
-  padding-block:var(--space-section-xl) var(--space-section-sm);
+  padding-block:var(--section-y) var(--section-y);
 }
 .case-summary {
   margin:var(--space-page-lg) 0 0;
@@ -24,7 +24,7 @@
 .case-hero{ /* Hero (CaseHeroastro) */ 
   display: grid;
   gap:var(--space-page-lg);
-  padding-block-end:var(--space-section-md);
+  padding-block-end:var(--section-y);
   border-bottom:0;
 }
 .case-hero-client {
@@ -92,7 +92,7 @@
 
 .case-chapter{ /* Chapter (CaseChapterastro) */ 
   scroll-margin-top: var(--header-height, 72px);
-  padding-block:var(--space-section-md);
+  padding-block:var(--section-y);
 }
 .case-chapter + .case-chapter { border-top:0; }
 .case-chapter-head { margin-block-end:var(--space-page-lg); }
@@ -206,7 +206,7 @@
 .case-video-toggle:focus-visible,
 .case-video-media:focus-visible { outline: var(--focus-primary); outline-offset: 2px; }
 
-.case-stats{ /* Stats and results (CaseStatsastro) */  margin:var(--space-section-sm) 0; display: grid; gap:var(--space-page-md); }
+.case-stats{ /* Stats and results (CaseStatsastro) */  margin:var(--section-y) 0; display: grid; gap:var(--space-page-md); }
 .case-stats-head {
   margin:0;
   color: var(--color-text-muted);
@@ -252,7 +252,7 @@
 .case-stat-sep { margin-inline:var(--gap-1); }
 /* --breakpoint-md */ @media (min-width: 768px) { .case-stats-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
-.case-credits{ /* Credits (CaseCreditsastro) */  margin:var(--space-section-sm) 0; display: grid; gap:var(--space-page-md); }
+.case-credits{ /* Credits (CaseCreditsastro) */  margin:var(--section-y) 0; display: grid; gap:var(--space-page-md); }
 .case-credits-head {
   margin:0;
   color: var(--color-text-muted);
@@ -273,7 +273,7 @@
 .case-credits-list dt { color: var(--color-text-muted); font-weight:var(--wp--custom--font-weight--regular); }
 .case-credits-list dd { margin:0; color: var(--color-text-primary); overflow-wrap: anywhere; }
 
-.case-presence{ /* Presence (CasePresenceastro) */  margin:var(--space-section-sm) 0; display: grid; gap:var(--space-page-md); }
+.case-presence{ /* Presence (CasePresenceastro) */  margin:var(--section-y) 0; display: grid; gap:var(--space-page-md); }
 .case-presence-head {
   margin:0;
   color: var(--color-text-muted);
@@ -306,7 +306,7 @@
   font-size:var(--fluid-caption);
 }
 
-.case-related{ /* Related and next (CaseRelatedastro) */  margin:var(--space-section-md) 0; display: grid; gap:var(--space-page-md); }
+.case-related{ /* Related and next (CaseRelatedastro) */  margin:var(--section-y) 0; display: grid; gap:var(--space-page-md); }
 .case-related-head {
   margin:0;
   color: var(--color-text-muted);
@@ -354,7 +354,7 @@
 /* --breakpoint-lg */ @media (min-width: 1024px) { .case-related:not(.case-related--next) .case-related-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .case-related--next .case-related-list { grid-template-columns: 1fr; }
 
-.case-closing{ /* Closing media: WordPress stand-in for the Astro All screens block (files no chapter claimed; plain figures; no viewer). */  margin:var(--space-section-sm) 0; display: grid; gap:var(--space-page-md); }
+.case-closing{ /* Closing media: WordPress stand-in for the Astro All screens block (files no chapter claimed; plain figures; no viewer). */  margin:var(--section-y) 0; display: grid; gap:var(--space-page-md); }
 .case-closing-grid { display: grid; gap:var(--space-page-md); grid-template-columns: minmax(0, 1fr); }
 .case-closing .case-figure,
 .case-closing .case-video { margin:0; }
@@ -499,10 +499,10 @@
 }
 
 .case-screens{ /* All screens (CaseScreensastro): chips with counts; one set of thumbnails at a time. Thumbnails keep their own ratio. */ 
-  margin:var(--space-section-md) 0;
+  margin:var(--section-y) 0;
   display: grid;
   gap:var(--space-page-md);
-  padding-block-start:var(--space-section-sm);
+  padding-block-start:var(--section-y);
   border-block-start:0;
   min-inline-size: 0;
 }

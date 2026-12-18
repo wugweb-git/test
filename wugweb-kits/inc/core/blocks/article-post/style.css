@@ -435,7 +435,7 @@
 .wugweb-article-post.is-part-hero .post-layout.wrap{ /* Hero and body as two blocks (part ”hero” / ”body”): together they space exactly like the single block. */ padding-bottom:0}
 .wugweb-article-post.is-part-body .post-layout.wrap{padding-top:0}
 
-.post-more{ /* More part: next and previous articles in their own section below the article */  padding-block:0 var(--space-section-md); }
+.post-more{ /* More part: next and previous articles in their own section below the article */  padding-block:0 var(--section-y); }
 .post-more .article-prevnext { margin-top:0; }
 
 .is-style-resources .article-body > :is(ul, ol){ /* Resources style for blog template 2: each list in the article becomes a set of resource cards */  list-style: none; margin-inline:0; padding:0; display: grid; grid-template-columns: minmax(0, 1fr); gap:var(--gap-4); }

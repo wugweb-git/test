@@ -2,7 +2,7 @@
   .sub-page{ /* ─────────────────────────────────────────────────────────────────────
      LAYOUT & THEME INTEGRATION
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-bottom:var(--space-section-xl);
+    padding-bottom:var(--section-y);
     
     
     overflow-x: hidden;
@@ -38,8 +38,8 @@
   .hero-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 1 — HERO & QUEUE
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-top:calc(var(--space-section-xl) * 1.5);
-    padding-bottom:var(--space-section-lg);
+    padding-top:calc(var(--section-y) * 1.5);
+    padding-bottom:var(--section-y);
     display: grid;
     gap:var(--gap-8);
     align-items: center;
@@ -214,7 +214,7 @@
   .how-it-works{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 2 — HOW IT WORKS
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
     border-top:0;
   }
 
@@ -284,7 +284,7 @@
   .core-rule-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 3 — CORE RULE & PIPELINE
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
   }
 
   .core-rule-grid {
@@ -432,7 +432,7 @@
   .capabilities-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 4 — CAPABILITIES SELECTOR
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
   }
 
   .capabilities-interactive {
@@ -533,7 +533,7 @@
   .explorer-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 5 — REQUEST EXPLORER
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
   }
 
   .explorer-filters {
@@ -695,7 +695,7 @@
   .speed-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 6 — SPEED TIMELINE
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
   }
 
   .speed-inner {
@@ -774,7 +774,7 @@
   .included-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 7 — INCLUDED & CHECKLIST
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
   }
 
   .included-grid {
@@ -834,7 +834,7 @@
   .boundaries-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 8 — BOUNDARIES ACCORDION
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
   }
 
   .boundaries-accordion, .faq-accordion {
@@ -904,7 +904,7 @@
   .pricing-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 9 — PRICING
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
   }
 
   .pricing-card {
@@ -988,7 +988,7 @@
   .pause-cancel-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 13 — PAUSE / CANCEL CONTROLS
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-md);
+    padding-block:var(--section-y);
   }
 
   .pc-inner {
@@ -1057,14 +1057,14 @@
   .faq-section{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 14 — FAQ (ACCORDION)
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-block:var(--space-section-xl);
+    padding-block:var(--section-y);
   }
 
   .final-cta{ /* ─────────────────────────────────────────────────────────────────────
      SECTION 15 — FINAL CTA
      ───────────────────────────────────────────────────────────────────── */ 
-    padding-top:var(--space-section-xl);
-    padding-bottom:var(--space-section-md);
+    padding-top:var(--section-y);
+    padding-bottom:var(--section-y);
   }
 
   .final-inner {

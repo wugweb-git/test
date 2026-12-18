@@ -70,7 +70,7 @@
 .wugweb-blog-index .bn-copy p{margin:var(--gap-2) 0 0;color:var(--fg-muted)}
 .wugweb-blog-index .bn-form{margin:0;max-width:none}
 
-.wugweb-blog-index .blog-main{ /* ── Showcase blocks (all card variants, Webflow index rhythm) ── */ padding-block:var(--space-section-sm)}
+.wugweb-blog-index .blog-main{ /* ── Showcase blocks (all card variants, Webflow index rhythm) ── */ padding-block:var(--section-y)}
 .wugweb-blog-index .blog-extra{display:flex;flex-direction:column;gap:var(--gap-12);margin-bottom:var(--gap-12)}
 .wugweb-blog-index.is-filtered .blog-extra{display:none}
 .wugweb-blog-index:not(.is-filtered) .blog-grid > li[data-dup]{display:none}
