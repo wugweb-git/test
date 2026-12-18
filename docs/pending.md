@@ -27,6 +27,7 @@ Case studies
 - Career Health Assessment Platform (449): name the client and Claude ticks it.
 - The 19 `-presync` draft copies (3724 to 3742) on both sites: keep or remove. Undo data in `~/wugweb-test-backups/framer-apply-20261208-before.json`.
 - The 172 unused files imported from prod (attachments from 3743 up, meta `_wugweb_framer_src`) stay until the owner decides (media hold).
+- 488: PCI DSS and GDPR wording removed pending Adneto's confirmation; the five removed figures can return once sourced.
 - Facts: source and date for the five Gratify figures (488); a newer Airtel figure (480), if any.
 - RideEV social branding (Dribbble shot 21087917): add a social branding section to 487 and link the shot, or leave it unlinked.
 - Sanity <code>platform</code> field (Website, Mobile App and so on) has no home in WordPress. Skip it, or add a delivery-format taxonomy.
@@ -51,7 +52,6 @@ Clean-up and repos
 ## Open: work (Claude can do on the owner's go)
 
 - Rank Math: `www.test` DNS record (owner, hPanel). Links ratio: the analyser warning is from its 8 Dec run (35 internal, 20 external links on Home); Home now has 42 internal and 9 external (18 Dec), so it clears when the analyser is run again in wp-admin.
-- Case studies 474 (Bankco) and 488 (Gratify): rewrite the visible copy so it stops reading like Adneto product marketing (owner said fix, 7 Dec). Draft in `docs/case-study-474-488-rewrite-draft.md`, waiting for the owner's yes on the exact text (18 Dec).
 - 17 of 19 published case studies have no tools; no source lists them (Notion case studies have no Tools column).
 - Block folders not regrouped: regroup when the other session is idle (status not confirmed).
 - Presync drafts 3724 to 3742 (19 case studies, test, 18 Dec, owner): kept as drafts, retitled "Presync copy 8 Dec: <client>: <title>" so they group under one shared title prefix (the "(test version before prod sync, 8 Dec)" suffix dropped). Slugs, status and fields unchanged; none published or deleted. Backup presync-titles-test-20261218.tsv. Still to do: the production copy (wugweb.com not touched).

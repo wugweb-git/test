@@ -252,8 +252,10 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 2 pages (63, 692), post meta | Contact error and thank you: Rank Math SEO title rewritten to 50 to 60 characters (owner) | `page-titles-test-20261218b.tsv` |
 | 18 Dec | 19 case study drafts (3724 to 3742) | Titles given the shared prefix "Presync copy 8 Dec: <client>:"; slugs and status unchanged (owner) | `presync-titles-test-20261218.tsv` |
 | 18 Dec | 2 pages (63, 692) | Contact error and Thank you set to draft: they are states of the contact form, shown on Contact (owner) | `form-state-pages-status-test-20261218.csv` |
+| 18 Dec | 1 case study (474), post content | Bankco: long copy (the "Framer site copy" section the page shows) replaced with the owner approved rewrite; short version, media, hero, title and SEO fields unchanged | `case-studies-474-488-before-rewrite-test-20261218.tsv` |
+| 18 Dec | 1 case study (488), post content | Gratify: long copy replaced with the owner approved rewrite (About merged into one paragraph, five unsourced figures and the PCI DSS and GDPR wording removed); short version, media, hero, title and SEO fields unchanged | `case-studies-474-488-before-rewrite-test-20261218.tsv` |
 
-48 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 8 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+50 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 8 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
