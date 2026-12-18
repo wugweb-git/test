@@ -59,3 +59,5 @@ Standing decisions and rules moved out of `pending.md` on 18 Dec 2026 (owner: pe
 - 18 Dec (owner): case studies 481, 474 and 488 stay without atomic services; their bodies name no deliverable. Services and Discipline are ticked on all 19 published.
 - 18 Dec (owner): Blog 3, 4 and 5 templates keep the Blog 1 look; no separate layouts are built.
 - 18 Dec (owner): keep all 63 blocks (the 8 Dec merge, pattern and retire proposal is dropped) and keep `wugweb-kits/docs/block-map.md` in sync with the theme.
+- 19 Dec (owner): no location pages (Noida, Delhi, Ghaziabad or a Delhi NCR page). The agency line is "Digital Experience agency", not "UI/UX design agency". Nothing on the sites changed with this ruling; the Home title and description stay as set on 18 Dec until the owner names a change.
+- 19 Dec (owner): the paid keyword and SERP read is on hold until there are more similar requests.
