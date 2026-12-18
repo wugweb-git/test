@@ -4,6 +4,7 @@ Standing decisions and rules moved out of `pending.md` on 18 Dec 2026 (owner: pe
 
 ## Owner rulings in force
 
+- 18 Dec: the 17 published case studies with no tools stay without tools.
 - 18 Dec: no size-matched fallback font: theme.json and Styles keep `Inter Tight, system-ui, sans-serif` ("never").
 - 18 Dec: every item left open in `docs/cohorts-2026-12-07.md` and `docs/article-post.md` is resolved (owner).
 - 18 Dec: the 18 platforms with no icon stay without one (no source found or no website on record).
