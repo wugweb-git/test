@@ -52,6 +52,7 @@
     topic.addEventListener('input', count); count();
   }
   function goTo(el) { /* first invalid field: focus it and bring it, with its label, below the sticky header */
+    var more = el.closest('details'); if (more && !more.open) more.open = true; /* a field in the closed optional group: open it first */
     var target = el.closest('.field-group') || el, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     el.focus({ preventScroll: true });
     target.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' });

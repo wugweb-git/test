@@ -79,11 +79,15 @@
     "sectionTitles": {
       "type": "array",
       "default": [
-        "01. What pillar are you focusing on?",
-        "02. Tell us about yourself",
-        "03. Project details & goals",
+        "01. Tell us about yourself",
+        "02. Project details & goals",
+        "03. What pillar are you focusing on?",
         "04. Investment & timeline"
       ]
+    },
+    "detailsLabel": {
+      "type": "string",
+      "default": "Add more detail (optional)"
     },
     "pillarText": {
       "type": "object",
