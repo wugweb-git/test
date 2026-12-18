@@ -5,13 +5,9 @@ Updated 18 Dec 2026. Open items first; parked items are in their sections at the
 ## Open: owner, act first
 
 - Form entries on wugweb.com (checked 18 Dec, read only): Fluent Forms holds 5 Contact enquiry entries (#4 to #8, from 10 days to 9 hours ago), all unread. Not opened, so they stay unread. Owner to read them and say which are tests.
-- 11 client records with internal notes (326, 328, 329, 330, 331, 333, 334, 337, 338, 339, 370) set to private on test, 18 Dec (owner). They now return 404 to visitors. Backup clients-private-test-20261218.json. wugweb.com not touched: waits for the owner's go.
 - Theme auto-deploy is off: the deploy workflow skips itself because the repository secrets (SSH key, host, port, user, theme path) are not set, so a push does not reach test; AGENTS.md says it does. Theme files reach test only when copied by hand. Add the secrets or correct AGENTS.md: owner.
 - DMARC (checked 18 Dec): the record is still p=none; p=quarantine waits for clean reports (11 to 17 Dec: 2 pass, 8 fail; most from an unknown sender, 1 from Tech Futures Interactive). MTA-STS: the TXT record exists but mta-sts.wugweb.com does not answer, so there is no policy page.
-- GA4 internal traffic: the Internal Traffic data filter (rule "Owner", traffic_type internal, exclude) set from Testing to Active on 18 Dec on the owner's go; Google says this cannot be undone and is not retroactive. A changing home IP needs the rule updated.
-- Public repo: the hosting account user name is in backup paths on 10 lines in 8 files (`docs/cohorts/` logs and their `docs/martech/inbox/` copies), and two Meta account IDs are in `docs/martech/recommendations-2026-12-11.md` (lines 40, 46). Also in git history. Remove or keep: owner.
 - Media for the 16 case studies with none (drafted 8 Dec: 443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469); Claude then fills Cover image URL, Thumbnail video URL and Thumbnail poster URL. To bring one back: `wp post update <ID> --post_status=publish` (old status in `~/wugweb-test-backups/cs-unpublish-20261208.txt`).
-- Year against Timeline (test, 18 Dec, owner): Year set to the last Timeline year: 481 2022 (was 2021), 482 2024 (was 2023), 484 2021 (was 2019), 486 2021 (was 2022). All four pages 200 and show the new year. Backup cs-year-test-20261218.tsv. Cloudflare purge for test not done: the Cloudflare connector is not signed in. wugweb.com not touched.
 - Cloudflare cache purge for test.wugweb.com (Custom Purge by hostname) not done after the contact form change; the Cloudflare connector is not signed in. The page already serves the new markup.
 
 ## Open: owner (decisions and things only the owner can do)
@@ -34,14 +30,12 @@ Case studies
 
 Pages and copy
 - Services hub Approach section: steps from the owner, if wanted.
-- Page titles outside the 50 to 60 rule (test, 18 Dec): contact error 44, thank you 34, offline 24; offline has no description. The offline title is typed in theme code (`pwa-endpoints.php`). Owner to decide on any fix.
 - Brand FAQ, not on the page (from the old saved copy, backup `faq-list-copies-test-20261218.json`, page 21): topics RankWeb's 8 do not cover, to add later as RankWeb rows if wanted: price; who we partner with; brand consistency; unique branding needs; motion and sound. No answers written.
 - Brand page: wugweb.com's last FAQ answer is cut off ("We spearhead brand activation,"); ours reads "We spearhead brand activation." until the owner gives the full line.
 - Unpublished pages Impact, Reviews and Subscription (17 Dec 2026, owner: keep for now, fix later). On [wugweb.com](http://wugweb.com) their links are hidden, not fixed: the footer, the HTML sitemap and the About reviews band skip any page that is not published, and the links to /reviews/ and /subscription/ in posts 3587 and 3588 were removed (link text kept; backup posts-3587-3588-before-unlink-20261217.tsv). Links come back by themselves when a page is published again, except the two post links, which need re-adding. Fix the pages and decide which links return. Working order from now on: fix on test first, then update [wugweb.com](http://wugweb.com).
 - Footer CTA laptop and phone art is hidden on purpose, as on UAT (it reads as dark slabs on yellow). Show it only on the owner's word.
 
 SEO
-- Test sitemaps (owner said yes 18 Dec; cache cleared on test, backup `rankmath-sitemap-cache-test-20261218.tgz`): the rebuild gave the same 5 posts and no case study sitemap, so the cache was not the cause. Cause: Rank Math skips items whose stored canonical differs from their address; on test 101 posts and all 19 case studies carry production canonicals copied with the content. Not changed; owner to decide whether test should be fixed (`docs/martech/inbox/2026-12-18-sitemap-check.md`).
 - Notion one-pass update (martech chat). The 11 Dec martech files stay in the repo until it is done; they carry outdated claims (listed in the corrections check).
 
 Clean-up and repos
