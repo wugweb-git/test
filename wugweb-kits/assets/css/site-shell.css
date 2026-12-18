@@ -1030,12 +1030,12 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 /* Mobile menu: links fade and rise in, ~40ms apart (layout-shell.md). */
 @keyframes wugweb-nav-in{from{opacity:0;transform:translateY(var(--gap-3))}to{opacity:1;transform:none}}
 @media (max-width:767.98px) and (prefers-reduced-motion:no-preference){
-  .site-header-inner[data-open='true'] .site-links>*{animation:wugweb-nav-in var(--duration-normal) var(--easing-out) both}
-  .site-header-inner[data-open='true'] .site-links>:nth-child(2){animation-delay:calc(var(--nav-stagger) * 1)}
-  .site-header-inner[data-open='true'] .site-links>:nth-child(3){animation-delay:calc(var(--nav-stagger) * 2)}
-  .site-header-inner[data-open='true'] .site-links>:nth-child(4){animation-delay:calc(var(--nav-stagger) * 3)}
-  .site-header-inner[data-open='true'] .site-links>:nth-child(5){animation-delay:calc(var(--nav-stagger) * 4)}
-  .site-header-inner[data-open='true'] .site-links>:nth-child(6){animation-delay:calc(var(--nav-stagger) * 5)}
+  .site-header-inner[data-open='true'] .site-links :is(.wp-block-navigation-item,.mobile-cta){animation:wugweb-nav-in var(--duration-normal) var(--easing-out) both}
+  .site-header-inner[data-open='true'] .site-links .wp-block-navigation-item:nth-child(2){animation-delay:calc(var(--nav-stagger) * 1)}
+  .site-header-inner[data-open='true'] .site-links .wp-block-navigation-item:nth-child(3){animation-delay:calc(var(--nav-stagger) * 2)}
+  .site-header-inner[data-open='true'] .site-links .wp-block-navigation-item:nth-child(4){animation-delay:calc(var(--nav-stagger) * 3)}
+  .site-header-inner[data-open='true'] .site-links .wp-block-navigation-item:nth-child(5){animation-delay:calc(var(--nav-stagger) * 4)}
+  .site-header-inner[data-open='true'] .site-links .mobile-cta{animation-delay:calc(var(--nav-stagger) * 5)}
   .site-header-inner[data-open='true'] .menu-meta{animation:wugweb-nav-in var(--duration-normal) var(--easing-out) calc(var(--nav-stagger) * 6) both}
   /* Hide on scroll down, show on scroll up (owner, 9 Dec 2026). */
   header.wp-block-template-part{transition:transform var(--duration-normal) var(--easing-out)}
@@ -1069,3 +1069,34 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 .footer-contact-link{display:flex}
 /* Editor canvas (owner, 17 Dec 2026): the Site Editor and block editor show templates, parts, patterns and pages on the theme.json page colours (neutral-9 background, neutral-1 text), as on the front end. */
 body.editor-styles-wrapper{background-color:var(--wp--preset--color--neutral-9);color:var(--wp--preset--color--neutral-1)}
+
+/* Header as core blocks (owner, 18 Dec 2026): Site Logo, Navigation, Buttons and Paragraph blocks, edited in the Site Editor.
+   Same look as the old hand-written header: the rules above style the bar; these map them onto the block markup. */
+.site-header-inner .nav-top>*,.site-header-inner .site-links>*,.site-header-inner .menu-meta>*,.menu-contact-group>*,.menu-contact>*{margin:0}
+.site-header-inner .menu-meta>.menu-legal,.site-header-inner .menu-meta>.menu-copyright{margin-top:var(--gap-3)}
+.nav-top .site-logo{display:inline-flex;align-items:center;flex-shrink:0;line-height:var(--core-line-height-none)}
+.nav-top .site-logo a{display:inline-flex}
+.nav-top .site-logo img{display:block;height:var(--nav-logo-height);width:auto;max-width:none}
+.site-links .wp-block-navigation{gap:inherit;font-size:inherit;font-weight:inherit}
+.site-links .wp-block-navigation .wp-block-navigation__container{gap:inherit;margin:0;padding:0;list-style:none;flex-wrap:nowrap}
+.site-links .wp-block-navigation .wp-block-navigation-item__content{text-decoration:none;color:var(--fg);padding:var(--gap-2) var(--gap-4);border-radius:var(--radius-sm);background:var(--neutral-6);transition:background var(--duration-spring) var(--ease-spring),color var(--duration-spring) var(--ease-spring)}
+.site-links .wp-block-navigation .wp-block-navigation-item__content:hover{background:var(--color-surface-hover)}
+.site-links .wp-block-navigation .wp-block-navigation-item__content.is-active{font-weight:var(--font-weight-semibold);background:var(--color-surface-hover)}
+@media (max-width:767.98px){
+  .site-header-inner[data-open='true'] .site-links .wp-block-navigation,
+  .site-header-inner[data-open='true'] .site-links .wp-block-navigation .wp-block-navigation__container{flex-direction:column;align-items:stretch;width:100%;gap:var(--gap-2)}
+  .site-header-inner[data-open='true'] .site-links .wp-block-navigation-item{width:100%}
+  .site-header-inner[data-open='true'] .site-links .wp-block-navigation .wp-block-navigation-item__content{width:100%;text-align:left;padding:var(--gap-4);font-weight:var(--font-weight-bold);font-size:var(--type-h3);min-height:clamp(48px,12.5svw,56px);display:flex;align-items:center;justify-content:flex-start;line-height:var(--core-line-height-tight)}
+}
+@media (min-width:768px){
+  .site-header-inner .nav-top>.site-links{margin-left:auto}
+  .site-links .wp-block-navigation .wp-block-navigation-item__content{font-size:var(--nav-link-size);font-weight:var(--font-weight-regular);line-height:var(--nav-link-line);padding-block:var(--nav-link-pad-block);padding-inline:var(--nav-link-pad-inline);box-sizing:border-box;height:var(--control-size);display:inline-flex;align-items:center}
+  .site-links .wp-block-navigation .wp-block-navigation-item__content.is-active{font-weight:var(--font-weight-medium)}
+}
+.menu-contact{position:relative}
+.menu-contact-value{color:var(--fg)}
+.menu-contact-value a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:var(--gap-2)}
+.menu-contact-value a::before{content:"";width:14px;height:14px;flex-shrink:0;background:currentColor;-webkit-mask:var(--menu-icon) center/contain no-repeat;mask:var(--menu-icon) center/contain no-repeat}
+.menu-contact-value a::after{content:"";position:absolute;inset:0} /* the whole row is the link, as before */
+.menu-contact.is-mail{--menu-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='20' height='16' x='2' y='4' rx='2'/%3E%3Cpath d='m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7'/%3E%3C/svg%3E")}
+.menu-contact.is-whatsapp{--menu-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7.9 20A9 9 0 1 0 4 16.1L2 22z'/%3E%3Cpath d='M9.2 8.6c0 3 2.2 5.2 5.2 5.2l1-1.4-1.9-1-.9.7a3.6 3.6 0 0 1-1.6-1.6l.7-.9-1-1.9z'/%3E%3C/svg%3E")}

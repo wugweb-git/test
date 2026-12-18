@@ -7,6 +7,10 @@
 if (!defined('ABSPATH')) { exit; }
 
 add_filter('render_block', function ($html, $block) {
+    if (($block['blockName'] ?? '') === 'core/template-part' && ($block['attrs']['slug'] ?? '') === 'header') {
+        // Header copyright line follows the current year too (header as core blocks, owner, 18 Dec 2026).
+        return preg_replace('#(<p class="[^"]*menu-copyright[^"]*">.*?to )\d{4}#s', '${1}' . gmdate('Y'), $html);
+    }
     if (($block['blockName'] ?? '') !== 'core/template-part' || ($block['attrs']['slug'] ?? '') !== 'footer') { return $html; }
     if (strpos($html, 'footer-links') === false) { return $html; }
     $hide = function ($m) {

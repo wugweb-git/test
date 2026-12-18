@@ -36,11 +36,20 @@ function wugweb_mark_active_nav($html) {
     if (strpos($html, 'id="site-nav"') === false) return $html;
     $path = trailingslashit((string) wp_parse_url(add_query_arg(array()), PHP_URL_PATH));
     $extra = array();
-    return preg_replace_callback('#<a href="([^"]+)" class="nav-link">#', function ($m) use ($path, $extra) {
-        $href = str_replace('/our-work/', '/work/', trailingslashit((string) wp_parse_url($m[1], PHP_URL_PATH)));
+    $is_on = function ($url) use ($path, $extra) {
+        $href = str_replace('/our-work/', '/work/', trailingslashit((string) wp_parse_url($url, PHP_URL_PATH)));
         $on = $path === $href || strpos($path, $href) === 0 && $href !== '/';
         foreach ($extra[$href] ?? array() as $alt) { if (strpos($path, $alt) === 0) $on = true; }
-        return $on ? '<a href="' . $m[1] . '" class="nav-link is-active" aria-current="page">' : $m[0];
+        return $on;
+    };
+    $html = preg_replace_callback('#<a href="([^"]+)" class="nav-link">#', function ($m) use ($is_on) {
+        return $is_on($m[1]) ? '<a href="' . $m[1] . '" class="nav-link is-active" aria-current="page">' : $m[0];
+    }, $html);
+    // Header menu as a core Navigation block (owner, 18 Dec 2026): same rule, on the block's links.
+    return preg_replace_callback('#<a class="wp-block-navigation-item__content"([^>]*?)\shref="([^"]+)"([^>]*)>#', function ($m) use ($is_on) {
+        if (!$is_on($m[2])) return $m[0];
+        $rest = $m[1] . ' href="' . $m[2] . '"' . $m[3];
+        return '<a class="wp-block-navigation-item__content is-active"' . $rest . (strpos($rest, 'aria-current') === false ? ' aria-current="page"' : '') . '>';
     }, $html);
 }
 add_filter('render_block_core/html', 'wugweb_mark_active_nav');

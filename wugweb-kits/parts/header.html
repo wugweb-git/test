@@ -1,12 +1,23 @@
-<div class="site-header"><nav class="site-header-inner" id="site-nav" data-open="false" aria-label="Primary"><div class="nav-top"><a href="/" class="site-logo" aria-label="wugweb, home"><img src="https://cdn.wugweb.com/assets/brand/Logo%20Large.svg" alt="wugweb" width="149" height="54" class="site-logo-img"></a><div class="site-links" id="nav-menu"><a href="/" class="nav-link">Home</a><a href="/about/" class="nav-link">About</a><a href="/services/" class="nav-link">Services</a><a href="/work/" class="nav-link">Works</a><a href="/blog/" class="nav-link">Blog</a>
+<!-- wp:group {"metadata":{"name":"Header"},"className":"site-header","layout":{"type":"default"}} -->
+<div class="wp-block-group site-header"><!-- wp:group {"metadata":{"name":"Header bar"},"anchor":"site-nav","className":"site-header-inner","layout":{"type":"default"}} -->
+<div id="site-nav" class="wp-block-group site-header-inner"><!-- wp:group {"metadata":{"name":"Bar"},"className":"nav-top","layout":{"type":"default"}} -->
+<div class="wp-block-group nav-top"><!-- wp:site-logo {"width":149,"className":"site-logo"} /-->
+
+<!-- wp:group {"metadata":{"name":"Menu"},"anchor":"nav-menu","className":"site-links","layout":{"type":"default"}} -->
+<div id="nav-menu" class="wp-block-group site-links"><!-- wp:navigation {"ariaLabel":"Primary","overlayMenu":"never","className":"nav-links","metadata":{"name":"Menu links"},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<!-- wp:navigation-link {"label":"Home","url":"/","kind":"custom","isTopLevelLink":true} /-->
+<!-- wp:navigation-link {"label":"About","url":"/about/","kind":"custom","isTopLevelLink":true} /-->
+<!-- wp:navigation-link {"label":"Services","url":"/services/","kind":"custom","isTopLevelLink":true} /-->
+<!-- wp:navigation-link {"label":"Work","url":"/work/","kind":"custom","isTopLevelLink":true} /-->
+<!-- wp:navigation-link {"label":"Blog","url":"/blog/","kind":"custom","isTopLevelLink":true} /-->
+<!-- /wp:navigation -->
 
 <!-- wp:buttons {"className":"nav-cta mobile-cta"} -->
 <div class="wp-block-buttons nav-cta mobile-cta"><!-- wp:button {"className":"is-style-primary"} -->
 <div class="wp-block-button is-style-primary"><a class="wp-block-button__link wp-element-button" href="/contact-us/">Let's Talk</a></div>
 <!-- /wp:button --></div>
-<!-- /wp:buttons -->
-
-</div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
 
 <!-- wp:buttons {"className":"nav-cta desktop-cta"} -->
 <div class="wp-block-buttons nav-cta desktop-cta"><!-- wp:button {"className":"is-style-primary"} -->
@@ -14,4 +25,41 @@
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 
-<button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span></button></div><div class="menu-meta" id="nav-meta"><div class="menu-contact-group"><a class="menu-contact" href="mailto:hello@wugweb.com"><span class="menu-contact-label">Get in touch</span><span class="menu-contact-value"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="menu-icon-svg"><use href="/wp-content/themes/wugweb-kits/assets/icons/sprite.svg#mail"></use></svg> hello@wugweb.com</span></a><a class="menu-contact" href="https://wa.me/919205996219" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp +91 92059 96219 (opens in a new tab)"><span class="menu-contact-label">WhatsApp</span><span class="menu-contact-value"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="menu-icon-svg"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"></path><path d="M9.2 8.6c0 3 2.2 5.2 5.2 5.2l1-1.4-1.9-1-.9.7a3.6 3.6 0 0 1-1.6-1.6l.7-.9-1-1.9z"></path></svg> +91 92059 96219</span></a></div><div class="menu-legal"><a href="/terms-of-use/">Terms of Service</a><a href="/privacy-policy/">Privacy Policy</a></div><p class="menu-copyright">Copyright 2020 to 2026 © Wugweb®</p></div></nav></div>
+<!-- wp:html {"metadata":{"name":"Menu toggle"}} -->
+<button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span></button>
+<!-- /wp:html --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"Menu details"},"anchor":"nav-meta","className":"menu-meta","layout":{"type":"default"}} -->
+<div id="nav-meta" class="wp-block-group menu-meta"><!-- wp:group {"metadata":{"name":"Contact"},"className":"menu-contact-group","layout":{"type":"default"}} -->
+<div class="wp-block-group menu-contact-group"><!-- wp:group {"metadata":{"name":"Email"},"className":"menu-contact is-mail","layout":{"type":"default"}} -->
+<div class="wp-block-group menu-contact is-mail"><!-- wp:paragraph {"className":"menu-contact-label"} -->
+<p class="menu-contact-label">Get in touch</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"menu-contact-value"} -->
+<p class="menu-contact-value"><a href="mailto:hello@wugweb.com">hello@wugweb.com</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"WhatsApp"},"className":"menu-contact is-whatsapp","layout":{"type":"default"}} -->
+<div class="wp-block-group menu-contact is-whatsapp"><!-- wp:paragraph {"className":"menu-contact-label"} -->
+<p class="menu-contact-label">WhatsApp</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"menu-contact-value"} -->
+<p class="menu-contact-value"><a href="https://wa.me/919205996219" target="_blank" rel="noreferrer noopener">+91 92059 96219</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"metadata":{"name":"Legal links"},"className":"menu-legal"} -->
+<p class="menu-legal"><a href="/terms-of-use/">Terms of use</a><a href="/privacy-policy/">Privacy Policy</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"metadata":{"name":"Copyright"},"className":"menu-copyright"} -->
+<p class="menu-copyright">© 2020 to 2026 Wugweb. All rights reserved.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
