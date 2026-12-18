@@ -2,7 +2,7 @@
 
 Replaces the 9 Dec summary (`kits-audit-2026-12-09.md`), which did not cover all 37 docs.
 
-**Status, checked 19 Dec 2026 on test (rendered Home, keyboard focus; nothing changed).** Only the biggest group was spot-checked, and only on two element types. Focus rings (group 1, T1 to T9 and C1 to C3): a nav link and a button both render a yellow solid 2px ring with a 3px offset, so for those two the grey-ring finding no longer holds. More measured 19 Dec on the blog post "The AI-Powered CX Singularity": card zoom token reads 1.03 and card duration 0.3s, so T34 and T35 now match the target; the featured image radius is 16px, so T36 matches on that page (other images not checked); article body paragraphs read 17px with line height 27px, so T39 now matches (the 20px and 30px first measured was the lede, `article-intro`; `theme.json` holds bodySize 17px, ledeSize 20px, lineHeight 27px, and the site follows it; nothing changed). Link hover colour read from `theme.json` instead (owner: follow `theme.json`): T11 to T15 all hold #DFDFDF (neutral-2) on hover for links, breadcrumbs, post title, post terms, the Rank Math blocks and freeform, so they match the target and the audit's neutral-1 and yellow no longer apply. The other T and C items were not re-measured and stay as listed. `theme.json` and Styles are locked (`governance.md`), so every T item waits for the owner to name the exact change.
+**Status, checked 19 Dec 2026 on test (rendered Home, keyboard focus; nothing changed).** Only the biggest group was spot-checked, and only on two element types. Focus rings (group 1, T1 to T9 and C1 to C3): a nav link and a button both render a yellow solid 2px ring with a 3px offset, so for those two the grey-ring finding no longer holds. More measured 19 Dec on the blog post "The AI-Powered CX Singularity": card zoom token reads 1.03 and card duration 0.3s, so T34 and T35 now match the target; the featured image radius is 16px, so T36 matches on that page (other images not checked); article body paragraphs read 17px with line height 27px, so T39 now matches (the 20px and 30px first measured was the lede, `article-intro`; `theme.json` holds bodySize 17px, ledeSize 20px, lineHeight 27px, and the site follows it; nothing changed). Link hover colour read from `theme.json` instead (owner: follow `theme.json`): T11 to T15 all hold #DFDFDF (neutral-2) on hover for links, breadcrumbs, post title, post terms, the Rank Math blocks and freeform, so they match the target and the audit's neutral-1 and yellow no longer apply. The other T and C items were not re-measured and stay as listed. `theme.json` and Styles are locked (`governance.md`), so every T item waits for the owner to name the exact change. Second check, 19 Dec, read against the current `theme.json`: nine rows are already fixed and struck (T11, T33 to T40). The rest are still open, and `theme.json` and the saved Styles change only when you name the exact change.
 
 **How this was done:** all 39 files in `docs/kits_design_system/` were read (37 owner docs plus `README.md` and `icons-plan.md`, flagged as not from the owner), with `theme.json`, all 34 files in `styles/`, and the theme CSS. Nothing was changed.
 
@@ -48,7 +48,7 @@ Replaces the 9 Dec summary (`kits-audit-2026-12-09.md`), which did not cover all
 | T8 | S/landing lines focus | neutral-1 | yellow | no |
 | T9 | S/landing underline focus | neutral-1 | yellow | no |
 | T10 | custom.input.borderFocus | `--accent-warm` (grey) | yellow (interaction.md:3) | generic inputs yes; blog search no |
-| T11 | elements.link :hover | neutral-1 #F4F4F4 | #DFDFDF (interaction.md:5) | no |
+| ~~T11~~ | elements.link :hover | neutral-1 #F4F4F4 | #DFDFDF (interaction.md:5) | no | Fixed, checked 19 Dec in theme.json: link hover is now neutral-2 (#DFDFDF) |
 | T12 | breadcrumbs link hover | neutral-1 | #DFDFDF | no |
 | T13 | core/post-title link hover | yellow | #DFDFDF; yellow only in allowed places | no |
 | T14 | core/post-terms link hover | yellow | same as T13 | no |
@@ -70,14 +70,14 @@ Replaces the 9 Dec summary (`kits-audit-2026-12-09.md`), which did not cover all
 | T30 | styles.css input padding | .7rem 1rem | 12px 16px | yes |
 | T31 | core/search input radius | 4px | 8px (widgets.md:50, components.md:127) | no (blog search pill is an owner ruling) |
 | T32 | styles.css label colour | neutral-2 | `--fg-muted` (widgets.md:49) | contact form only |
-| T33 | custom.input.disabledOpacity | 0.5 | 0.4 (opacity.md:28) | no |
-| T34 | custom.card.zoom | 1.05 | 1.03 (interaction.md:15) | no |
-| T35 | custom.card.duration | 0.35s | 300ms (interaction.md:23) | no |
-| T36 | core/post-featured-image radius | 8px | 16px (radius.md:36) | partly |
-| T37 | core/post-featured-image hover | scale 1.04, xslow, editorial | 1.03, normal, smooth (motion.md:99) | unconfirmed |
-| T38 | core/gallery img radius | 8px | 16px (radius.md:36) | no |
-| T39 | custom.article body | 16 / 17px, lh 1.7 | 17px / 27px (blog-post.md:37) | no |
-| T40 | custom.article lede | 17 / 18px | 20px (blog-post.md:34) | no |
+| ~~T33~~ | custom.input.disabledOpacity | 0.5 | 0.4 (opacity.md:28) | no | Fixed, checked 19 Dec in theme.json: disabled opacity is now 0.4 |
+| ~~T34~~ | custom.card.zoom | 1.05 | 1.03 (interaction.md:15) | no | Fixed, checked 19 Dec in theme.json: card zoom is now 1.03 |
+| ~~T35~~ | custom.card.duration | 0.35s | 300ms (interaction.md:23) | no | Fixed, checked 19 Dec in theme.json: card duration is now 0.3s |
+| ~~T36~~ | core/post-featured-image radius | 8px | 16px (radius.md:36) | partly | Fixed, checked 19 Dec in theme.json: featured image radius is now lg (16px) |
+| ~~T37~~ | core/post-featured-image hover | scale 1.04, xslow, editorial | 1.03, normal, smooth (motion.md:99) | unconfirmed | Fixed, checked 19 Dec in theme.json: featured image hover is now scale 1.03, normal, smooth |
+| ~~T38~~ | core/gallery img radius | 8px | 16px (radius.md:36) | no | Fixed, checked 19 Dec in theme.json: gallery image radius is now lg (16px) |
+| ~~T39~~ | custom.article body | 16 / 17px, lh 1.7 | 17px / 27px (blog-post.md:37) | no | Fixed, checked 19 Dec in theme.json: article body is now 17px / 27px |
+| ~~T40~~ | custom.article lede | 17 / 18px | 20px (blog-post.md:34) | no | Fixed, checked 19 Dec in theme.json: article lede is now 20px |
 | T41 | styles.css blog featured/landscape title | 500, lh 1.12 | H2 700, lh 1.375 (typography.md) | unconfirmed |
 | T42 | core/query-title | 600, lh 1.25 | 700, 1.375 | unconfirmed |
 | T43 | wugweb/page-hero | lh .96 | 1.2 | no |
