@@ -1,6 +1,6 @@
 # test.wugweb.com: pending
 
-Updated 18 Dec 2026. Pending items only: done items are in git history, the governance DB-writes table and the Notion build record; standing rulings and rules are in `docs/rulings.md`. Work done on test counts as done on production (owner, 18 Dec).
+Updated 18 Dec 2026. Open items first; parked and done items are in their sections at the bottom; older done items are in git history, the governance DB-writes table and the Notion build record; standing rulings and rules are in `docs/rulings.md`. Work done on test counts as done on production (owner, 18 Dec).
 
 ## Open: owner, act first
 
@@ -76,7 +76,7 @@ SEO
 
 ## Open: work (Claude can do on the owner's go)
 
-- Block map (`wugweb-kits/docs/block-map.md`, written by a subagent): not yet checked by Claude; 63 blocks, 26 keep, 8 merge, 19 to patterns, 10 retire (proposal).
+- Block map (`wugweb-kits/docs/block-map.md`, written by a subagent): usage counts recounted in 46ca4de, the keep, merge, retire suggestions are still the 8 Dec proposal; 63 blocks, 26 keep, 8 merge, 19 to patterns, 10 retire (proposal).
 - svw/svh: owner prefers them for viewport sizes (11 Dec); converting the 29 `vw` and 8 `vh` size values is not done yet.
 - LiteSpeed loads 21 separate script files and about 144 KB of inline CSS per page: combining them could speed pages but needs a careful check.
 - Repo copy on test is blocked by the root .htaccess rule; better long term: deploy the repo outside public_html.
