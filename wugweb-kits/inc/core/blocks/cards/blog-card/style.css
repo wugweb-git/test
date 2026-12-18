@@ -32,7 +32,7 @@
   .pc-excerpt { font-size:var(--t-sm); color: var(--fg-muted); line-height:var(--lh-s); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .pc-meta { display: flex; flex-wrap: wrap; align-items: center; gap:var(--gap-3); margin-top:var(--gap-1); font-family: var(--font-body); font-size:var(--t-micro); color: var(--fg-muted); }
   .pc-meta span:not(:last-child)::after {
-    content: ''; display: inline-block; width: 1px; height: 0.85em; background: var(--line-strong); margin-left:var(--gap-3); vertical-align: -0.1em;
+    content: ''; display: inline-block; width: var(--wp--custom--stroke--thin); height: 0.85em; background: var(--line-strong); margin-left:var(--gap-3); vertical-align: -0.1em;
   }
 
   .pc-thumb-fallback{ /* No-cover state: its own visual, not a broken image */ 
@@ -64,7 +64,7 @@
       background: var(--color-surface-elevated);
       /* 480 is a comfortable single-column reading cap; centres itself on
          anything wider (phones up through small portrait tablets). */
-      max-width: 480px;
+      max-width: var(--wp--custom--blog-card--max-width);
       width: 100%;
       margin-inline:auto;
     }
@@ -109,7 +109,7 @@
       background: var(--color-surface-elevated);
       /* 480 is a comfortable single-column reading cap; centres itself on
          anything wider (phones up through small portrait tablets). */
-      max-width: 480px;
+      max-width: var(--wp--custom--blog-card--max-width);
       width: 100%;
       margin-inline:auto;
     }
