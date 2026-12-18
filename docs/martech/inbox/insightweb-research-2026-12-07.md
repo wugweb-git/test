@@ -59,19 +59,19 @@ Top pages by views: home 266, /contact-us 29, /work 29, /services 24, /about 23,
 
 ## Search demand (InsightWeb store, 28 days to 5 Dec, mixed properties, see audit)
 
-- Location searches have no page: "ui ux web development agency in noida and greater noida, india", "best ui ux agency noida", "ui ux design agencies in delhi". They rank 1 to 2 on the live home page with no clicks.
+- ~~Location searches have no page: "ui ux web development agency in noida and greater noida, india", "best ui ux agency noida", "ui ux design agencies in delhi". They rank 1 to 2 on the live home page with no clicks.~~ Closed (owner, 19 Dec): no location pages; local searches go through the Google Business Profile.
 - Hiring searches have no owner page: "best ui ux agency", "ux redesign agency", "ui ux design company india" (positions about 5 to 9).
 - Blog near page one: video commerce (most impressions, about position 22 to 29, 0 clicks), measuring UX success ("ux metrics" at 15), user research post (16).
 - Page one with no clicks, so the title and description need work: "b2b user research" 3.2, "emotional design" 3.2, accessibility queries about 4, "nomad vs supabase" 6.6.
-- Design systems post: test slug still says 2023; it ranks 61 to 78 for "best design systems".
+- ~~Design systems post: test slug still says 2023; it ranks 61 to 78 for "best design systems".~~ Closed: slugs are fixed, no redirects (governance.md); the address returns 200 on test and wugweb.com (19 Dec).
 - Trend (Rank Math monthly totals, live site): about 750 to 1,470 impressions a month through 2026, peak 2,506 in Aug 2026; clicks 16 to 42 a month.
 
 ## Before the production move
 
-- Two ranked blog addresses return 404 on test: `/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/` (the only blog click in the window) and `/blog/when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers/`. The house rule says no redirects for old addresses; the owner decides if these two are an exception. Verified 7 Dec: test 404, www 308.
-- test.wugweb.com is in Google on its own (blog posts with impressions). After the move, test must be noindexed or locked so it does not compete with www.
-- InsightWeb's site address is test.wugweb.com; it needs pointing at the live site after the move.
-- Animal Writes tables and backlinks stay out of production.
+- ~~Two ranked blog addresses return 404 on test: `/blog/future-proofing-your-designs-the-top-10-design-systems-for-ux-ui-designers-in-2023/` (the only blog click in the window) and `/blog/when-ux-meets-cx-creating-seamless-experiences-for-users-and-customers/`. The house rule says no redirects for old addresses; the owner decides if these two are an exception. Verified 7 Dec: test 404, www 308.~~ Closed (owner, 7 Dec): let both 404, no redirect. Checked 19 Dec: the design systems address now returns 200 on both sites; the when-ux-meets-cx address returns 404 on both.
+- ~~test.wugweb.com is in Google on its own (blog posts with impressions). After the move, test must be noindexed or locked so it does not compete with www.~~ Done: test sends `X-Robots-Tag: noindex, nofollow` (checked 19 Dec).
+- ~~InsightWeb's site address is test.wugweb.com; it needs pointing at the live site after the move.~~ Done: `insightweb_drv_domain` is wugweb.com on test and on wugweb.com (checked 19 Dec).
+- Animal Writes tables and backlinks stay out of production. Checked 19 Dec: test no longer has them (7 empty tables dropped 18 Dec, owner). wugweb.com still holds 7 empty `wwl_aw_*` tables (0 rows each); dropping them needs your named yes, in the final sync.
 - PageSpeed lab, 6 Dec: home mobile 78 (LCP 2.52 s at the limit, TBT 623 ms), home desktop CLS 0.15 (over 0.1), /work/ mobile LCP 2.57 s.
 
 ## Pasted research, checked
