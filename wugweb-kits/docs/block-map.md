@@ -35,7 +35,7 @@ Layers used in the tables: **block** (one item or one control), **bigger block**
 | Core blocks registered on test | 116 |
 | Block styles on wugweb blocks | `blog-card` 5 in block.json (4 also in PHP), `editorial-card` 5, `portfolio-card` 3, `media-card` 4, `stat-card` 2, `article-post` 2, `client-card`, `industry-card`, `team-card`, `testimonial-card` 1 each (Default only); `case-study-post` 5 JSON styles in `styles/case-study`. The other 52 blocks have none |
 | Styles on `core/group` | 30 from `register_block_style` (live registry) plus 22 JSON styles in `styles/` = 52. The earlier note said 50; the gap is not resolved |
-| Verdicts | keep 26, merge 8, turn into pattern 19, retire 10 (proposal) |
+| Verdicts | keep all 63 (owner, 18 Dec 2026). The 8 Dec proposal (keep 26, merge 8, turn into pattern 19, retire 10) is dropped; the per-block verdicts below are kept only as its record |
 | Used in no template, part, pattern file, database row or code path | 18 Dec: `announcement-bar`, `case-study-card`, `client-card`, `industry-card`, `page-hero`, `reviews-page`, `service-hero-metrics`, `service-mid-cta`, `source-note`, `testimonial-card`; `service-page` is not rendered but feeds `inc/seo-engine.php` |
 | Used only in saved pattern files or draft rows (nothing live) | 18 Dec: `article-meta-toc`, `blog-cards`, `case-study-brief-matrix`, `chart`, `copyright-year`, `editorial-card`, `impact-page`, `overlay`, `pillar-scope`, `read-time`, `subscription-page` |
 | Live synced patterns placed on no live page | 534 `wugweb-blog-teaser` (Recent Blog Posts), 3012 `toolkit-tool-groups-experience` (Toolkit Grid), 3013 `accordion-faq-questions` (FAQ List) |
