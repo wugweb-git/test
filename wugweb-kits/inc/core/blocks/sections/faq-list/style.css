@@ -106,3 +106,9 @@
     .faq-trigger { padding:var(--gap-6); }
     .faq-panel { padding:0 var(--gap-6) var(--gap-6); }
   }
+
+  /* Contact page only (owner, 18 Dec 2026): the FAQ that follows the contact form is tighter (16px row padding, 32px toggle)
+     and uses the full content width. FAQ on other pages is unchanged. */
+  .wp-block-wugweb-contact-form ~ .faq-block .faq-list { max-width: none; }
+  .wp-block-wugweb-contact-form ~ .faq-block .faq-trigger { padding: var(--gap-4) var(--gap-6); }
+  .wp-block-wugweb-contact-form ~ .faq-block .faq-toggle { --chip-size: var(--gap-8); }
