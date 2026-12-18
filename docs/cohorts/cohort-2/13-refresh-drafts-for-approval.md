@@ -1,6 +1,6 @@
 # Item 2c, exact text for approval: refreshes for 201, 170 and 159
 
-**Mostly done (checked on test, 18 Dec 2026):** Done: 201 title, description, both sections and the opening; 170 section and example. 159 superseded. Open: the links from the Experience service page to 201 and 170 (see file 03).
+**Closed (18 Dec 2026):** Done on test: 201 title, description, both sections and the opening; 170 section and example. 159 superseded. The links from the Experience service page were resolved by the owner on 18 Dec (`docs/cohorts-2026-12-07.md`, cohort 2 item 3).
 
 ~~Status: drafts for your approval. Nothing is on the site. Each change goes live only after your yes to the exact text below. Visible copy: British English, sentence case, no dashes, no FAQ block, no HowTo.~~
 

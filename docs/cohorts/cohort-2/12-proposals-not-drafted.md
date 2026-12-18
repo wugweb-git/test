@@ -1,6 +1,6 @@
 # Items 2i and voice check: proposals not drafted, and the mechanical voice check
 
-**Closed (18 Dec 2026):** 1 is settled: 159 stays a 2023 post with no AI refresh. 3 was run on 7 Dec. 2, the location page: owner, 18 Dec: no location page; local searches are served through the Google Business Profile (local SEO) instead.
+**Closed (18 Dec 2026):** 1 is settled: 159 stays a 2023 post with no AI refresh. 3 was run on 7 Dec. 2, the location page: owner, 18 Dec: no location page; local searches go through the Google Business Profile "Wugweb - Creative UX Design Agency" (checked on Google 18 Dec: verified, 5.0 from 17 reviews; no phone on the profile, and its address writes the unit as "C, 001/A2" where the site has "C-001/A2"; both are edits in the owner's Google account).
 
 ~~Status: proposals only. Not drafted, as the owner asked.~~
 
