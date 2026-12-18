@@ -35,8 +35,10 @@ For zones wugweb.com and test.wugweb.com, last 30 days, to `docs/martech/data/cl
 ## T5. GitHub
 `gh auth status`; for wugweb-git/test and wugweb-git/Kits: open PRs, last 20 commits, failing Actions runs, open issues labelled seo, tracking or martech.
 
-## T6. Framer shutdown (do before 12 Dec if possible)
-Archive of the Framer pages and metadata is in `docs/martech/framer/`. Owner decision needed on redirects (see framer-404-redirect-candidates CSV). If approved: WRITE task to add 301s for the confident matches only, on test first.
+## ~~T6. Framer shutdown (do before 12 Dec if possible)~~
+~~Archive of the Framer pages and metadata is in `docs/martech/framer/`. Owner decision needed on redirects (see framer-404-redirect-candidates CSV). If approved: WRITE task to add 301s for the confident matches only, on test first.~~
+
+Superseded 19 Dec: governance.md rules no redirects for old or Framer addresses (owner, 17 Dec); the archive in `docs/martech/framer/` is kept as a record. No redirect task is run.
 
 ## T7. Tracking verification (browser, signed out)
 At 375 px and 1200 px on test: which of Amplitude, GTM, Clarity, Hotjar, Meta, Pinterest, OpenAI fire before and after consent; dataLayer events on one enquiry and one newsletter signup; GA4 DebugView if the owner allows.
