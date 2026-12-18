@@ -136,6 +136,13 @@ add_filter('robots_txt', function ($out) {
     return rtrim($out) . "\n\nSitemap: " . $o . (wugweb_rank_math_active() ? '/sitemap_index.xml' : '/wp-sitemap.xml') . "\n";
 }, 99);
 
+// robots.txt Content-Signal (owner, 19 Dec 2026: allow all, as for the AI crawlers): search, AI answers and AI training are all permitted.
+add_filter('robots_txt', function ($out) {
+    $out = (string) $out;
+    if (stripos($out, 'Content-Signal:') !== false) return $out;
+    return preg_replace('/^User-agent:\s*\*\s*$/mi', "$0\nContent-Signal: search=yes, ai-input=yes, ai-train=yes", $out, 1);
+}, 100);
+
 /* ── 2. Test host out of search: OFF since 7 Dec 2026 (owner: "Lift on test now") ── */
 // The test host is indexable; canonical and og URLs still point to the production origin (section 1).
 // Test host is noindex again since wugweb.com went live (owner, 11 Dec 2026). To open it: add_filter('wugweb_test_noindex', '__return_false').
