@@ -304,8 +304,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | test: 1 post (4079) | Empty auto-draft removed; wugweb.com's favicon attachment 4079 copied in with its 6 meta rows and file, so the two sites' content matches (owner) | `autodraft-4079-test-20261218.tsv` |
 | 18 Dec | 14 InsightWeb tables, InsightWeb options | InsightWeb data copied from wugweb.com (owner): all 14 tables replaced with production rows (scores: the 12 shared columns; test's newer keyword-rank columns empty until the next scoring run), production option values written over test's; 3 test-only options kept. Test keeps its newer InsightWeb files | `insightweb-tables-test-20261218.sql.gz`, `insightweb-options-test-20261218.sql.gz` |
 | 18 Dec | 5 pages (20, 22, 23, 24, 25), post content | Yellow CTA, Clients wall and Industries grid wording written into each service page's blocks (it was taken from `service-data.json` at render); saved through WordPress, so each page has a revision; pages render byte for byte the same (owner) | `service-block-wording-test-20261218.json` |
+| 18 Dec | wugweb.com: 5 pages (20, 22, 23, 24, 25), post content | Same service page block wording as on test, written through WordPress (revisions kept); with the 10 block files copied from test, both sites' theme files are identical and the 17 checked pages render byte for byte as before (owner: sync) | `~/wugweb-prod-backups/service-block-wording-wugweb-20261218.json`, `theme-blocks-settings-wugweb-20261218.tgz` |
 
-59 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+60 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
