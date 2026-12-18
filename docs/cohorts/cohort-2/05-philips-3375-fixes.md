@@ -1,6 +1,6 @@
 # Item 2e: Philips post 3375, fix list
 
-**Mostly done (checked on test, 18 Dec 2026):** Done: 1 to 3 (Philips spelling in title, body and SEO title), 4 (description option A), 5 (cover set), 6 (0 dashes on the rendered page). Open: 7, the 17 images (credit, remove or replace), and whether the post stays published. Both are the owner's call.
+**Closed (18 Dec 2026):** Done: 1 to 3 (Philips spelling in title, body and SEO title), 4 (description option A), 5 (cover set), 6 (0 dashes on the rendered page). 7 and publication: owner, 18 Dec: no change to the images, the post stays published.
 
 ~~Status: proposal. Nothing written to test. The post is published on test.~~
 Read on test, 7 Dec 2026: post 3375, "Phillips Tablet Assisted Selling App" (post type: post, status: publish, 1,555 words, 17 image tags, no featured image).

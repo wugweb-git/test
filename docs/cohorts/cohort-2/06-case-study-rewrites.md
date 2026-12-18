@@ -1,6 +1,6 @@
 # Item 2f: case studies 474, 488 (Adneto marketing tone) and templated outcome text in 478, 479, 480, 482
 
-**Mostly done (test, 18 Dec 2026):** Done: 474 and 488 rewritten (owner approved, 18 Dec). 478, 479, 480 and 482: the narrowed outcome and conclusion lines below are on test, the 20 million figure is gone, and "Stronger Employer Brand" (479) and "Strengthened Digital Presence" (482) are cut. Backup `case-studies-478-482-before-narrow-test-20261218.tsv`. Open: the two lines marked "owner to confirm" (478 mobile, 479 visual language), and the short summary lists at the top of each case study, which this file does not cover.
+**Closed (test, 18 Dec 2026):** 474 and 488 rewritten (owner approved). 478, 479, 480 and 482: the narrowed outcome and conclusion lines below are on test, the 20 million figure is gone, "Stronger Employer Brand" (479) and "Strengthened Digital Presence" (482) are cut (backup `case-studies-478-482-before-narrow-test-20261218.tsv`). Owner, 18 Dec: remove the two "owner to confirm" lines (478 "Poor Mobile Experience", 479 "Outdated Visual Language") and the Impact claims in the summaries of 478 and 479: done (backup `case-studies-478-479-before-summary-test-20261218.tsv`).
 
 ~~Status: proposals for the owner. Nothing written to test. Each rewrite only narrows a claim; no claim is added.~~
 

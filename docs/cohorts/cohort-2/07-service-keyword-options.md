@@ -1,6 +1,6 @@
 # Item 2g: service page keyword items (growth phrases A or B, owner page per shared phrase)
 
-**Open:** Nothing here was decided: Growth option A or B and the owner page for each shared phrase are the owner's choice.
+**Closed (owner, 18 Dec 2026):** Growth takes option A: no copy change. The owner page per shared phrase (section 2) was not ruled on and stays as the candidates listed.
 
 ~~Status: options for the owner to choose. No copy written. Nothing changed on test.~~
 

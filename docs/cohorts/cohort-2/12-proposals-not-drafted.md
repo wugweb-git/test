@@ -1,6 +1,6 @@
 # Items 2i and voice check: proposals not drafted, and the mechanical voice check
 
-**Mostly closed (18 Dec 2026):** 1 is settled: 159 stays a 2023 post with no AI refresh, so neither A nor B applies. 3 was run on 7 Dec. Open: 2, the location page, waits for the 60-day click read after the home title change.
+**Closed (18 Dec 2026):** 1 is settled: 159 stays a 2023 post with no AI refresh. 3 was run on 7 Dec. 2, the location page: owner, 18 Dec: no location page; local searches are served through the Google Business Profile (local SEO) instead.
 
 ~~Status: proposals only. Not drafted, as the owner asked.~~
 
