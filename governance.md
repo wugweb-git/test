@@ -242,10 +242,14 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 1 page (About, 18) | Clutch link reads "Rated 4.8 from 30 reviews" (Clutch profile, 18 Dec) | `about-reviews-clutch-test-20261218.html` |
 | 18 Dec | 73 platform terms | Empty "Icon or logo" filled: 4 from R2 `assets/platforms/` (Framer CMS, Framer Marketplace, Made in Webflow, Wix Partner), 69 Brandfetch logo addresses (shown from Brandfetch's CDN, nothing copied or uploaded) | `platform-icons-test-20261218.json` |
 | 18 Dec | 11 client records | Set to private (owner): 326, 328, 329, 330, 331, 333, 334, 337, 338, 339, 370 | `clients-private-test-20261218.json` |
+| 18 Dec | 7 tables | Empty `wp_aw_*` tables (Animal Writes leftovers, 0 rows) dropped (owner) | `aw-tables-test-20261218.sql` |
+| 18 Dec | 8 SCF rows | "Design tokens" field group (2817, 6 fields) and "Design System" options page (2857) removed with their theme JSON files; the theme falls back to its defaults (owner) | `scf-design-system-posts-test-20261218.tsv`, `scf-design-system-json-test-20261218.tgz` |
+| 18 Dec | 1 case study (485) | Tools AWS, Google Cloud, Serverless ticked from its own text (owner) | `cs-485-tools-test-20261218.txt` |
+| 18 Dec | 6 posts, post meta | Rank Math focus keywords on 184, 131, 144, 187, 173, 156 lead with a phrase from their own title, so design system, product designer and product strategy each have one owner page (owner) | `focus-kw-conflicts-test-20261218.json` |
 | 18 Dec | 3 pages (56, 53, 18), post meta | Reviews, Contact, About: Rank Math SEO title now contains the focus keyphrase (owner approved the text) | `page-titles-keyphrase-test-20261218.tsv` |
 | 18 Dec | 4 posts (3587, 3588, 3589, 3375), post meta | Rank Math focus keyword set where empty (owner) | `focus-kw-posts-test-20261218.tsv` |
 
-39 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+43 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 

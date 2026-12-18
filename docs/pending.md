@@ -30,8 +30,6 @@ Case studies
 Pages and copy
 - Services hub Approach section: steps from the owner, if wanted.
 - Page titles outside the 50 to 60 rule (test, 18 Dec): contact error 44, thank you 34, offline 24; offline has no description. The offline title is typed in theme code (`pwa-endpoints.php`). Owner to decide on any fix.
-- Term links left for the owner: the 49 tool and 20 platform `cat-*` group terms match rows in Notion's Categories database, not Tools or Platforms, so they are not linked. Near-miss names not linked: Airtel Xstream Play (Notion: Airtel Xstream), Hyatt Restaurants (Hyatt), LinkedIn Sales Navigator (LinkedIn), Stayweb PMS (Stayweb), Wugweb Kits (Kits by Wugweb), tag Data Visualisation (Data Visualization), atomic service Performance Optimisation (Performance Optimization). Japan, Taiwan and Switzerland and one industry are in Notion with no term on test, so Nipro, Koung Sheen and Philip Morris have no country and Philip Morris no industry. Sector persona is "TBD" in Notion.
-- Client logo fields: "Logo for the home logo wall" (28 clients, the grey wall files) and "Logo" (320, full colour) hold different files, so they were not merged; turning them into Media Library images would mean uploading, which the media rules forbid. Keep both, or say which one wins.
 - Brand FAQ, not on the page (from the old saved copy, backup `faq-list-copies-test-20261218.json`, page 21): topics RankWeb's 8 do not cover, to add later as RankWeb rows if wanted: price; who we partner with; brand consistency; unique branding needs; motion and sound. No answers written.
 - Brand page: wugweb.com's last FAQ answer is cut off ("We spearhead brand activation,"); ours reads "We spearhead brand activation." until the owner gives the full line.
 
@@ -41,18 +39,17 @@ SEO
 - Notion one-pass update (martech chat). The 11 Dec martech files stay in the repo until it is done; they carry outdated claims (listed in the corrections check).
 
 Clean-up and repos
-- Clean-up on test: drop the 7 empty `wp_aw_*` tables; remove the SCF Design System field group and options page 2857 (Inactive, empty), or keep it off (status not confirmed).
 - `wugweb_site`: restore or commit the 145 deleted backups, including `backups/_unsorted-remaining.json` (status not confirmed).
 - Voice samples S-001 to S-007 (`wugweb_site/.claude/skills/wugweb-voice/`, uncommitted): for each, unedited, edited by others, or AI-assisted? And commit the four files to wugweb_site? (status not confirmed)
-- 22 files exist only on the test theme folder (macOS `._` files, `.bak` copies, `admin-columns.php`, `admin-icons.php`); the stray `parts/._header.html` shows in the editor as a template part. Delete after a backup on the owner's yes (status not confirmed).
 
 ## Open: work (Claude can do on the owner's go)
 
-- Rank Math: `www.test` DNS record (owner, hPanel), links ratio.
-- Taxonomy: tool source field (client terms and post tags done: every published case study has a client, every post has tags).
+- Rank Math: `www.test` DNS record (owner, hPanel). Links ratio: the analyser warning is from its 8 Dec run (35 internal, 20 external links on Home); Home now has 42 internal and 9 external (18 Dec), so it clears when the analyser is run again in wp-admin.
+- Case studies 474 (Bankco) and 488 (Gratify): rewrite the visible copy so it stops reading like Adneto product marketing (owner said fix, 7 Dec). Draft in `docs/case-study-474-488-rewrite-draft.md`, waiting for the owner's yes on the exact text (18 Dec).
+- Taxonomy: tool source done where a source exists (18 Dec): 485 Valyu ticked AWS, Google Cloud and Serverless from its own text. The other 16 published case studies with no tools name none in their text, and Notion and Sanity list no tools for them.
 - Block folders not regrouped: regroup when the other session is idle (status not confirmed).
 - Spacing: 139 other uses of section spacing in 23 block stylesheets each need a value decision (status not confirmed).
-- InsightWeb keyword data: conflicts on product designer, design systems and product strategy; 129 rising terms unreviewed (status not confirmed).
+- InsightWeb keyword data: the 3 owner conflicts settled on test (18 Dec): each phrase keeps one owner page (design system: post 159; product designer: post 111; product strategy: /services/strategy/). Focus keywords on 184, 131, 144, 187, 173 and 156 now lead with a phrase from their own title, the old phrase kept second. Backup focus-kw-conflicts-test-20261218.json. 129 rising terms still unreviewed.
 
 ## Parked and backlog
 
