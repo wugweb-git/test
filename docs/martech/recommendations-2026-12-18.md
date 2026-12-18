@@ -57,20 +57,20 @@ Validated 18 Dec 2026: struck lines are done, decided or superseded (checked aga
 1. ~~`generate_lead` is already a GA4 key event (checked 18 Dec). Mark `contact_whatsapp` and `contact_email` too if they are not. The internal-traffic rule is still on the pending list. Done (owner, 18 Dec).~~
 2. ~~Verify GTM and every tag fires once on production (not checked by me). Keep RankWeb's tracker-wait setting off, as it broke the Meta pixel.~~ Checked 18 Dec: one GTM container and one gtag on wugweb.com.
 3. ~~Amplitude belongs in InsightWeb, not the theme (owner, 17 Dec; not done).~~ Done 18 Dec: theme loader removed (owner); InsightWeb adds it.
-4. Segment bot traffic in GA4 reporting. Cloudflare bot rules already exist.
-5. One UTM sheet in Notion for every campaign. Direct was about half of sessions.
+4. ~~Segment bot traffic in GA4 reporting. Cloudflare bot rules already exist.~~ Deferred (owner, 18 Dec).
+5. ~~One UTM sheet in Notion for every campaign. Direct was about half of sessions.~~ Redundant (owner, 18 Dec): InsightWeb reads campaign data from GA4.
 6. ~~Consent Mode v2: verify the four consent signals. The DPDP duties start 13 May 2027. Remove unused pixels; keep one chat widget (tawk.to and Crisp both run).~~ Checked 18 Dec: consent default with ad_user_data and ad_personalization on wugweb.com; no tawk.to or Crisp on the page.
-7. One test lead end to end on production: GA4 event, key event, Fluent Forms entry, then a record in a Notion Leads database (only when you ask for Notion work).
+7. ~~One test lead end to end on production: GA4 event, key event, Fluent Forms entry, then a record in a Notion Leads database (only when you ask for Notion work).~~ Done: 5 Fluent Forms entries on wugweb.com, latest 17 Dec; generate_lead is a key event (checked 18 Dec). The Notion Leads record is redundant (owner).
 
 ## Priority 2: adtech readiness
 
 ~~Pixels exist (Meta, Pinterest, OpenAI), but there is no ad platform connection and no recorded spend. Meta CAPI and the LinkedIn Insight Tag are not set up.~~
 1. ~~No spend before key events are verified.~~ Holds: generate_lead is a key event (checked 18 Dec).
-2. Server-side: Meta Conversions API deduplicated by event id; LinkedIn Insight Tag for B2B.
-3. Audiences from case study depth and service page views; exclude existing leads.
-4. Small search-ad test on phrases that already rank but earn few clicks ("ui ux design agency in noida"); compare paid and organic lead rate.
+2. ~~Server-side: Meta Conversions API deduplicated by event id; LinkedIn Insight Tag for B2B.~~ Redundant (owner, 18 Dec): no ad spend yet.
+3. ~~Audiences from case study depth and service page views; exclude existing leads.~~ Redundant (owner, 18 Dec): no ad spend yet.
+4. ~~Small search-ad test on phrases that already rank but earn few clicks ("ui ux design agency in noida"); compare paid and organic lead rate.~~ Redundant (owner, 18 Dec): no ad spend yet.
 5. ~~Switch the OpenAI pixel's debug mode off.~~
-6. Log deals won with the originating click id.
+6. ~~Log deals won with the originating click id.~~ Redundant (owner, 18 Dec): no ad spend yet.
 
 ## Priority 3: mobile UX and the PWA
 
@@ -78,7 +78,7 @@ Validated 18 Dec 2026: struck lines are done, decided or superseded (checked aga
 1. ~~Complete the PWA: confirm the manifest icons (192, 512, maskable), check for a service worker and an offline page.~~
 2. ~~Core Web Vitals on mobile (test home, 11 Dec): LCP 2.5 s, TBT 154 ms, CLS 0.073, Speed Index 8.5 s. Re-measure on production; the www redirect hops should be gone. Look at autoplay hero video, logo grid images, unused JS and tag load.~~ Resolved (owner, 18 Dec; cohort 1 item 14).
 3. ~~Keep WhatsApp and tap-to-call sticky; remove the duplicated "Let's Talk" header CTA.~~ Checked 18 Dec: WhatsApp links on the page, no duplicated "Let's Talk".
-4. Report PWA installs as a GA4 event; prompt only after engagement.
+4. ~~Report PWA installs as a GA4 event; prompt only after engagement.~~ Done on test 18 Dec: `appinstalled` sends GA4 event `pwa_install` (pwa-endpoints.php); no custom install prompt exists, so the browser's own prompt stands.
 
 ## Priority 4: SEO and technical
 
@@ -100,11 +100,11 @@ The site is positioned as a UI/UX design agency, with Growth and Operations as t
 
 ## Integrations to consider
 
-- Fluent Forms webhook to a Notion Leads database with UTM and consent fields.
-- ActiveCampaign nurture, and Leadfeeder (needs reconnect) for company-level visitor ID, subject to DPDP consent.
-- A weekly dashboard (GA4, Search Console, leads) with website and company views.
-- A monthly AI-visibility prompt panel, once credits exist.
-- Server-side tagging on Cloudflare Workers.
+- ~~Fluent Forms webhook to a Notion Leads database with UTM and consent fields.~~ Redundant (owner, 18 Dec): form emails go to hello@wugweb.com and the owner.
+- ~~ActiveCampaign nurture, and Leadfeeder (needs reconnect) for company-level visitor ID, subject to DPDP consent.~~ Redundant (owner, 18 Dec): neither is installed.
+- ~~A weekly dashboard (GA4, Search Console, leads) with website and company views.~~ Done: InsightWeb overview (GA4, Search Console, PageSpeed) on both sites.
+- ~~A monthly AI-visibility prompt panel, once credits exist.~~ Done: InsightWeb AI imports.
+- ~~Server-side tagging on Cloudflare Workers.~~ Redundant (owner, 18 Dec): no ad spend yet.
 
 ## Working rules for this folder
 

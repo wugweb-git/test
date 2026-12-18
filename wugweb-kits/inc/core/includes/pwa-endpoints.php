@@ -49,7 +49,7 @@ add_action('wp_head', function(){
 add_action('wp_footer', function(){
     if (is_admin() || is_user_logged_in() || is_preview() || wugweb_pwa_disabled()) return;
     $sw_url=esc_url(home_url('/sw.js'));
-    echo '<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("'.esc_js($sw_url).'",{scope:"/"});});}</script>';
+    echo '<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("'.esc_js($sw_url).'",{scope:"/"});});}window.addEventListener("appinstalled",function(){if(typeof window.gtag==="function"){window.gtag("event","pwa_install",{page_path:location.pathname});}});</script>'; // PWA install reported to GA4 (martech recommendations 18 Dec, priority 3)
 }, 99);
 /** Answer /manifest.webmanifest and /sw.js directly with 200: no trailing-slash redirect (a redirecting worker script cannot register). */
 function wugweb_pwa_serve($route){
