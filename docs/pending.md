@@ -56,7 +56,6 @@ Clean-up and repos
 
 ## Open: work (Claude can do on the owner's go)
 
-- Service pages: body links to /services/ and sibling services.
 - Service pages: use the agreed discipline to sub service map as keywords (read the service page build first; shown to the owner before deploying) (status not confirmed).
 - Rank Math: focus keyword against title on 10 pages, minify CSS and JS, `www.test` DNS record, links ratio.
 - Taxonomy: tool source field (client terms and post tags done: every published case study has a client, every post has tags).
