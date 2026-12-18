@@ -21,7 +21,7 @@ add_action('wp_head', function () {
         . "window.amplitude.track('Page Viewed');"
         . wugweb_amplitude_events_js()
         . "})();";
-    echo '<script type="text/plain" data-wugweb-consent="analytics" src="' . esc_url($loader) . '"></script>' . "\n";
+    echo '<script type="text/plain" data-wugweb-consent="analytics" data-src="' . esc_url($loader) . '"></script>' . "\n"; // data-src: nothing is fetched or listed as a script file until consent (18 Dec 2026)
     echo '<script type="text/plain" data-wugweb-consent="analytics">' . $init . '</script>' . "\n"; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- $init is built from esc_js output and constants
 }, 3);
 

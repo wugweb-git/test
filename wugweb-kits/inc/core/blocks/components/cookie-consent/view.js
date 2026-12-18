@@ -16,10 +16,11 @@
       chain = chain.then(function () {
         return new Promise(function (res) {
           var s = document.createElement('script');
-          Array.prototype.forEach.call(old.attributes, function (at) { if (at.name !== 'type' && at.name !== 'data-wugweb-consent') s.setAttribute(at.name, at.value); });
-          if (old.src) { s.onload = s.onerror = function () { res(); }; s.src = old.getAttribute('src'); } else { s.text = old.text; }
+          var src = old.getAttribute('data-src') || old.getAttribute('src'); /* held scripts carry their address in data-src (18 Dec 2026) */
+          Array.prototype.forEach.call(old.attributes, function (at) { if (at.name !== 'type' && at.name !== 'data-wugweb-consent' && at.name !== 'data-src') s.setAttribute(at.name, at.value); });
+          if (src) { s.onload = s.onerror = function () { res(); }; s.src = src; } else { s.text = old.text; }
           old.parentNode.replaceChild(s, old);
-          if (!old.src) res();
+          if (!src) res();
         });
       });
     });
