@@ -8,18 +8,23 @@ Rules for every task
 - Raw exports go to `docs/martech/data/private/` (add to .gitignore). Aggregates go to `docs/martech/data/`.
 - Secrets are read from env vars or `~/.wugweb/` on this Mac, never printed.
 
-## T1. Server and WordPress inventory (Hostinger over SSH)
-Save `docs/martech/data/server-inventory.md`: `wp core version`, `php -v`, `wp plugin list --fields=name,status,version,update --format=csv`, `wp theme list --format=csv`, object cache status, disk use of wp-content/uploads, PHP memory limit, active must-use plugins, cron events due (`wp cron event list`).
+## ~~T1. Server and WordPress inventory (Hostinger over SSH)~~
+~~Save `docs/martech/data/server-inventory.md`: `wp core version`, `php -v`, `wp plugin list --fields=name,status,version,update --format=csv`, `wp theme list --format=csv`, object cache status, disk use of wp-content/uploads, PHP memory limit, active must-use plugins, cron events due (`wp cron event list`).~~
 
-## T2. Leads, aggregates only (Fluent Forms)
-Table `wp_fluentform_submissions` (prefix may differ). Save counts only, to `docs/martech/data/leads-aggregate.csv`:
-- by form_id and by day: count; by status
-- by source_url (landing page), device, country, city
-- spam vs real if a status column separates them
-- first and last submission date per form
-Do not select `response`, name, email or phone. Add a note on how entry IP is stored (real visitor IP through Cloudflare).
+Verified 19 Dec: results in `data/task-results-2026-12-19.md` (both sites).
+
+## ~~T2. Leads, aggregates only (Fluent Forms)~~
+~~Table `wp_fluentform_submissions` (prefix may differ). Save counts only, to `docs/martech/data/leads-aggregate.csv`:~~
+~~- by form_id and by day: count; by status~~
+~~- by source_url (landing page), device, country, city~~
+~~- spam vs real if a status column separates them~~
+~~- first and last submission date per form~~
+~~Do not select `response`, name, email or phone. Add a note on how entry IP is stored (real visitor IP through Cloudflare).~~
+
+Verified 19 Dec: counts in `data/task-results-2026-12-19.md`.
 
 ## T3. InsightWeb data (ad and search data via the plugin)
+Partly done 19 Dec: table row counts for both sites are in `data/task-results-2026-12-19.md`. Still to do: date ranges, the plugin command list, failing sources.
 - `wp db query "SHOW TABLES LIKE '%insightweb%'"`, then row counts and date range per table.
 - Export aggregates for: Search Console days and queries, GA4 pages, Meta, Pinterest and OpenAI ads insights, Clarity, keywords and recommendations tables. Date range and source on every file.
 - `wp insightweb --help` (if it exists): list the commands and settings keys by name only, never values.
@@ -33,6 +38,7 @@ For zones wugweb.com and test.wugweb.com, last 30 days, to `docs/martech/data/cl
 - Worker and R2 list (names only)
 
 ## T5. GitHub
+Partly done 19 Dec: sign-in, open pull requests, recent runs and labelled issues are in `data/task-results-2026-12-19.md`. Still to do: the last 20 commits.
 `gh auth status`; for wugweb-git/test and wugweb-git/Kits: open PRs, last 20 commits, failing Actions runs, open issues labelled seo, tracking or martech.
 
 ## ~~T6. Framer shutdown (do before 12 Dec if possible)~~
