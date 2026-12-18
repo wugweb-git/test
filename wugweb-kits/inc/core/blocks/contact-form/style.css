@@ -149,6 +149,7 @@
 .contact-v2-grid{display:grid;gap:var(--gap-10)}
 @media (min-width:1024px){.contact-v2-grid{grid-template-columns:1.8fr 1fr;align-items:start}}
 .contact-form-v2{display:flex;flex-direction:column;gap:var(--gap-8)}
+.contact-form-v2[hidden]{display:none} /* the result panel replaces the whole form after a send (owner, 8 Dec 2026) */
 .contact-form-v2 fieldset{border:0;margin:0;padding:0;min-width:0}
 .form-section{display:flex;flex-direction:column;gap:var(--gap-4)}
 .section-title{font-family:var(--core-font-family-base);font-size:var(--t-h5);font-weight:var(--font-weight-semibold);color:var(--fg);padding:0;margin-bottom:var(--gap-4)}
