@@ -1,5 +1,7 @@
 # Cohort 1 log: pending work and enhancements
 
+Status, 18 Dec 2026: closed. Every item is done or resolved by the owner; struck below. Current record: `docs/cohorts-2026-12-07.md`, `docs/pending.md`.
+
 Session: Cohort 1. Checked 7 Dec 2026 (test.wugweb.com, theme in `wugweb-kits/`). Nothing deployed this pass; no SCF, taxonomy, GA4, GTM, form or redirect change made. Git: `wugweb-kits` working tree clean at check time.
 
 Status key: **done** · **proposed** (ready, waiting for a yes) · **blocked on owner** · **not started**
@@ -7,24 +9,24 @@ Status key: **done** · **proposed** (ready, waiting for a yes) · **blocked on 
 | # | Item | Status | What was found | Question for the owner |
 |---|---|---|---|---|
 | 1 | ~~Two ranked blog 404s~~ | Done: both 404, no redirect (owner, 7 Dec). blocked on owner | Re-checked now: `/blog/future-proofing-…-2023/` and `/blog/when-ux-meets-cx-…` both return **404** on test. The house rule is no redirects. | Let both 404, or allow an exception redirect to the live post? |
-| 2 | r2.dev throttling | blocked on owner | Media still served from `r2.dev` (bucket `wugweb-assets`, plugin offload live, 226 uploads). Needs a custom domain on the bucket in Cloudflare. | Set up a custom domain on the bucket before the move, or accept r2.dev? |
-| 3 | 16 grey-card case studies | blocked on owner | Pending list (re-checked 7 Dec): 443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469. Needs owner media; then Claude fills cover, clip and poster URLs (SCF write, needs yes). | Supply the media for these 16? |
-| 4 | GTM, Site Kit, `www.test` DNS | blocked on owner | Owner actions in GTM (OpenAI pixel debug), Site Kit reconnect on the live domain, and the `www.test` DNS record in hPanel. | None; owner to do. |
-| 5 | Move-day checks | not started (move not yet happened) | Prepared below as a checklist. Not run. | None until coordinator says the move has happened. |
-| 6 | Google service account for InsightWeb | blocked on owner | Approach 1 in `docs/insightweb-research-2026-12-07.md`. Owner must create the account (about 15 minutes) and add it to Search Console and GA4. | Create the service account? |
-| 7 | `generate_lead` as GA4 key event; internal traffic filter | proposed | GA4 shows 0 key events in 28 days (413 sessions, 9 Nov to 6 Dec). Change is a GA4 setting, needs a yes. | Yes to mark `generate_lead` a key event and add the internal traffic filter? |
-| 8 | Test Fluent Forms enquiry and newsletter sign-up | proposed | Form submissions need a yes. Earlier test enquiry (entry 3, marked TEST) reached /thank-you/. Newsletter not tested. | Yes to one test enquiry and one newsletter sign-up, on test? |
-| 9 | Weekly SEO check and monthly AI answer sample | blocked (OpenSEO credits) | OpenSEO out of credits; OpenRush 402 on 6 Dec; SE Ranking needs sign-in via /mcp. Ahrefs free plan. | Add OpenSEO credits, or pick another tool? |
+| 2 | ~~r2.dev throttling~~ | blocked on owner | Media still served from `r2.dev` (bucket `wugweb-assets`, plugin offload live, 226 uploads). Needs a custom domain on the bucket in Cloudflare. | Set up a custom domain on the bucket before the move, or accept r2.dev? Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 3 | ~~16 grey-card case studies~~ | blocked on owner | Pending list (re-checked 7 Dec): 443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469. Needs owner media; then Claude fills cover, clip and poster URLs (SCF write, needs yes). | Supply the media for these 16? Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 4 | ~~GTM, Site Kit, `www.test` DNS~~ | blocked on owner | Owner actions in GTM (OpenAI pixel debug), Site Kit reconnect on the live domain, and the `www.test` DNS record in hPanel. | None; owner to do. Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 5 | ~~Move-day checks~~ | not started (move not yet happened) | Prepared below as a checklist. Not run. | None until coordinator says the move has happened. Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 6 | ~~Google service account for InsightWeb~~ | blocked on owner | Approach 1 in `docs/insightweb-research-2026-12-07.md`. Owner must create the account (about 15 minutes) and add it to Search Console and GA4. | Create the service account? Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 7 | ~~`generate_lead` as GA4 key event; internal traffic filter~~ | proposed | GA4 shows 0 key events in 28 days (413 sessions, 9 Nov to 6 Dec). Change is a GA4 setting, needs a yes. | Yes to mark `generate_lead` a key event and add the internal traffic filter? Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 8 | ~~Test Fluent Forms enquiry and newsletter sign-up~~ | proposed | Form submissions need a yes. Earlier test enquiry (entry 3, marked TEST) reached /thank-you/. Newsletter not tested. | Yes to one test enquiry and one newsletter sign-up, on test? Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 9 | ~~Weekly SEO check and monthly AI answer sample~~ | blocked (OpenSEO credits) | OpenSEO out of credits; OpenRush 402 on 6 Dec; SE Ranking needs sign-in via /mcp. Ahrefs free plan. | Add OpenSEO credits, or pick another tool? Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
 | 10 | ~~Home proof block; Experience H1 naming UI/UX design services~~ | Done on test: Experience H1 and home proof block live (backups taken). proposed (copy, not written) | Visible copy, so it goes through wugweb-work as current → proposed. No draft yet. Case study picks and client logos depend on item 12's list. | Pick 2 or 3 case studies and approve the exact H1 wording. |
 | 11 | ~~Approach steps for the services parent page~~ | Done on test: Approach section live. blocked on owner | No Approach section on test or UAT. | Which steps: Strategy's five, or its own? |
-| 12 | Growth sectors, industries, clients ticks | blocked on owner | Growth's industries strip shows one sector; logo strip missing. Ticks are a taxonomy write (needs yes) and need the owner's list. | Send the list of sectors, industries and clients for Growth, and a yes to tick them. |
+| 12 | ~~Growth sectors, industries, clients ticks~~ | blocked on owner | Growth's industries strip shows one sector; logo strip missing. Ticks are a taxonomy write (needs yes) and need the owner's list. | Send the list of sectors, industries and clients for Growth, and a yes to tick them. Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
 | 13 | ~~Contact-submit change; INR budget~~ | Done: contact-submit change kept; INR stays "not yet". blocked on owner | Change on test since 1 Dec. INR budget: owner said "not yet" (7 Dec). | Keep or drop the contact-submit change? |
-| 14 | Speed: home mobile TBT 623 ms and LCP 2.5 s; home desktop CLS 0.15; /work/ mobile LCP 2.57 s | not started | PageSpeed lab quota still 429 (6 Dec), so no fresh measurement. Cause not yet traced in theme code. Safe theme fix allowed, but needs a measured cause first. | None. Next: measure locally (Lighthouse once quota back or a local run) and trace CLS and TBT causes. |
-| 15 | One-column grid up to 1023px (blog index, related posts) | blocked on owner | Rule is in `wugweb-kits/assets/css/site-shell.css` lines 876–889 (tablet blog cards one column, 768–1023.98px). | Bound them like the home teaser, or leave? |
+| 14 | ~~Speed: home mobile TBT 623 ms and LCP 2.5 s; home desktop CLS 0.15; /work/ mobile LCP 2.57 s~~ | not started | PageSpeed lab quota still 429 (6 Dec), so no fresh measurement. Cause not yet traced in theme code. Safe theme fix allowed, but needs a measured cause first. | None. Next: measure locally (Lighthouse once quota back or a local run) and trace CLS and TBT causes. Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 15 | ~~One-column grid up to 1023px (blog index, related posts)~~ | blocked on owner | Rule is in `wugweb-kits/assets/css/site-shell.css` lines 876–889 (tablet blog cards one column, 768–1023.98px). | Bound them like the home teaser, or leave? Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
 | 16 | ~~Hide old "Count" field on blog section and portfolio~~ | Closed: Count field not reproducible. not started (location unknown) | No "Count" label string exists in the repo. Field is likely defined in the database (SCF or block setting), so it can't be hidden from code yet. Next: check the block inspector on test as admin. | None yet; once located, hiding it is a code change I can make. |
 | 17 | ~~Footer CTA laptop and phone art~~ | Closed: footer art kept hidden. blocked on owner | Files live in `assets/brand/cta/`, hidden by `.cta-backdrop { display: none; }` as on UAT. | Show the art, or keep it hidden? |
 | 18 | ~~Approach step copy: UAT or test wording~~ | Closed: test keeps its own Approach copy. blocked on owner | Test keeps its own five-step copy (British); UAT uses a generic heading and US spelling. | Keep test's, or switch to UAT's? |
-| 19 | RankWeb: pillar pages over blog posts on shared phrases | blocked on owner | Pillar change depends on the owner page list from Cohort 2 and the service keyword map. | Confirm the owner page per shared phrase. |
+| 19 | ~~RankWeb: pillar pages over blog posts on shared phrases~~ | blocked on owner | Pillar change depends on the owner page list from Cohort 2 and the service keyword map. | Confirm the owner page per shared phrase. Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
 
 ## Move-day checklist (prepared, not run)
 
@@ -76,8 +78,8 @@ Skills used: `web-perf`, `superpowers:systematic-debugging`, `wugweb-kits:wugweb
 | Width | CLS | LCP element and time | Long tasks, TBT |
 |---|---|---|---|
 | 1024 (earlier pass) | 0 (no shifts) | 1 entry | 3 long tasks (not itemised) |
-| 1200 | 0 (no shifts) | `VIDEO.hero-video` (home.mp4 from r2.dev), 5,228 ms | none, TBT 0 |
-| 375 | 0 (no shifts) | `SPAN` (hero headline word), 2,604 ms | none, TBT 0 |
+| 1200 | ~~0 (no shifts)~~ | `VIDEO.hero-video` (home.mp4 from r2.dev), 5,228 ms | none, TBT 0 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 375 | ~~0 (no shifts)~~ | `SPAN` (hero headline word), 2,604 ms | none, TBT 0 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
 
 - Lab figures from PageSpeed (6 Dec) that this pass does **not** reproduce: home desktop CLS 0.15, home mobile TBT 623 ms. The pane runs unthrottled, so blocking time may not show here. Not confirmed.
 - Confirmed: mobile LCP 2.6 s matches the lab's 2.5 s; the LCP is the hero headline text.
@@ -107,10 +109,10 @@ Skills used: `web-perf`, `superpowers:systematic-debugging`, `wugweb-kits:wugweb
 
 ## Open questions
 
-- **Google service account for InsightWeb:** owner to create it (about 15 minutes), or is "yes" meant to start it? Owner action.
-- **Approach steps, services page:** "ok" received. Confirm which steps (Strategy's five, or its own) and which copy (test's, or UAT's).
-- **Contact-submit change (item 13):** no answer recorded. Keep or drop?
-- **Cleanup, exact list:** confirm (a) Fluent Forms entry 3 (TEST); (b) SCF FAQ field group and SCF Design System options page; (c) old R2 file names after the renames, and/or the 358 unreferenced files (`docs/r2-unreferenced-2026-12-07.txt`); production may still link old names; (d) Notion: 25 "DELETE" rows, the stale Tool_tech database, and the Adobe and GTag stubs.
+- ~~**Google service account for InsightWeb:** owner to create it (about 15 minutes), or is "yes" meant to start it? Owner action.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+- ~~**Approach steps, services page:** "ok" received. Confirm which steps (Strategy's five, or its own) and which copy (test's, or UAT's).~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+- ~~**Contact-submit change (item 13):** no answer recorded. Keep or drop?~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+- ~~**Cleanup, exact list:** confirm (a) Fluent Forms entry 3 (TEST); (b) SCF FAQ field group and SCF Design System options page; (c) old R2 file names after the renames, and/or the 358 unreferenced files (`docs/r2-unreferenced-2026-12-07.txt`); production may still link old names; (d) Notion: 25 "DELETE" rows, the stale Tool_tech database, and the Adobe and GTag stubs.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
 
 ## Coordinator decisions, applied as far as the standing rules allow (7 Dec 2026)
 
@@ -185,9 +187,9 @@ Source of the three cases: their titles and clients from the case study records 
 - **Check:** every title and client is from the record; no numbers; no dashes. The links point at the case study URLs, which I have not yet confirmed render with 200 (check before apply).
 
 ### Open before apply
-- Confirm the three `/work/…` links return 200 on test (not checked in this pass).
-- The Approach section and proof block need the owner's yes on the exact text above, or his standing yes to apply recommended options on test.
-- Item 12 Growth ticks: still a taxonomy write, not covered by the owner's yes.
+- ~~Confirm the three `/work/…` links return 200 on test (not checked in this pass).~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+- ~~The Approach section and proof block need the owner's yes on the exact text above, or his standing yes to apply recommended options on test.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+- ~~Item 12 Growth ticks: still a taxonomy write, not covered by the owner's yes.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
 
 ## Applied on test (7 Dec 2026): Approach section and home proof block
 
@@ -204,25 +206,25 @@ Owner's yes: apply recommended options on test, with backup first, nothing delet
 | # | Item | Severity | Status | Recommendation |
 |---|---|---|---|---|
 | 1 | ~~`/our-work/` in the sitemap, but it 301s to `/work/`~~ | Done: both 404, no redirect (owner, 7 Dec). HIGH | **proposed** | Remove it from the sitemap. Redirect stays (already live). Needs the sitemap source (Rank Math or theme) before editing. |
-| 2 | Two archive pages share the title "Strategy articles \| Wugweb" | HIGH | **proposed** | Give each archive its own title. Exact titles need the owner's wording (see Owner questions). |
-| 3 | Images with no width and height on 49 posts and case studies, from one block | MEDIUM | **not started** | Theme fix in the block that prints the images. Deferred with item 14 (speed) per the owner's note. |
+| 2 | ~~Two archive pages share the title "Strategy articles \| Wugweb"~~ | HIGH | **proposed** | Give each archive its own title. Exact titles need the owner's wording (see Owner questions). Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 3 | ~~Images with no width and height on 49 posts and case studies, from one block~~ | MEDIUM | **not started** | Theme fix in the block that prints the images. Deferred with item 14 (speed) per the owner's note. Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
 
 ## Owner questions
 
 Each question is written once, with the recommended option. The coordinator collects them.
 
-1. **Sitemap: remove `/our-work/`?** Recommend yes. It redirects to `/work/`, so keeping it in the sitemap sends search engines to a redirect. This is a search-config change, not visible copy.
-2. **Archive titles for "Strategy articles":** which archive gets which title? Recommend the two archives are named by their topic (category or tag), with the exact text approved by the owner before applying. Proposed text is not drafted yet, because it needs his wording.
-3. **Images without width and height (block fix):** recommend fixing it now, because it affects layout stability on 49 pages. Blocked on the owner's speed decision (item 14, currently deferred).
+1. ~~**Sitemap: remove `/our-work/`?** Recommend yes. It redirects to `/work/`, so keeping it in the sitemap sends search engines to a redirect. This is a search-config change, not visible copy.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+2. ~~**Archive titles for "Strategy articles":** which archive gets which title? Recommend the two archives are named by their topic (category or tag), with the exact text approved by the owner before applying. Proposed text is not drafted yet, because it needs his wording.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+3. ~~**Images without width and height (block fix):** recommend fixing it now, because it affects layout stability on 49 pages. Blocked on the owner's speed decision (item 14, currently deferred).~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
 
 ## Update, 7 Dec 2026 (wrap-up): pending items
 
 Read-only checks this pass. Nothing changed on test.
 
-- **Archive titles (SEO audit item 2), status: proposed, waiting on exact text.** Current titles: `/blog/category/strategy/` (term 72) and `/blog/category/strategy-topic/` (term 86) both render "Strategy articles | Wugweb". `/discipline/strategy/` renders "Strategy: work and articles | Wugweb". The owner's yes must cover the exact new title text before any write.
-- **Image width and height (SEO audit item 3), status: source not found yet.** On `/blog/` all 112 images have width and height, so the block is not in the blog index. Next check: the single post and case study templates on a sample of the 49 pages, to name the block that prints the images without dimensions.
-- **Server `site-shell.css`, status: still holds the deployed card-loop rule.** Repo copy is restored to HEAD. The server copy needs restoring from `~/wugweb-test-backups/site-shell-20261207-pre-grid.css` on the owner's go.
-- **Git.** The checkout is on `cohort-3-2026-12-07`, not `main`. This log's commit is on that branch; it is not pushed to `main`, because that branch also holds cohort 3's unpushed commits (`7c577cb`, `349b03d`), which are not mine to publish.
+- ~~**Archive titles (SEO audit item 2), status: proposed, waiting on exact text.** Current titles: `/blog/category/strategy/` (term 72) and `/blog/category/strategy-topic/` (term 86) both render "Strategy articles | Wugweb". `/discipline/strategy/` renders "Strategy: work and articles | Wugweb". The owner's yes must cover the exact new title text before any write.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+- ~~**Image width and height (SEO audit item 3), status: source not found yet.** On `/blog/` all 112 images have width and height, so the block is not in the blog index. Next check: the single post and case study templates on a sample of the 49 pages, to name the block that prints the images without dimensions.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+- ~~**Server `site-shell.css`, status: still holds the deployed card-loop rule.** Repo copy is restored to HEAD. The server copy needs restoring from `~/wugweb-test-backups/site-shell-20261207-pre-grid.css` on the owner's go.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+- ~~**Git.** The checkout is on `cohort-3-2026-12-07`, not `main`. This log's commit is on that branch; it is not pushed to `main`, because that branch also holds cohort 3's unpushed commits (`7c577cb`, `349b03d`), which are not mine to publish.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
 
 ## Coordinator close-out (7 Dec late)
 Open items from this log are merged into one list at the top of `docs/pending.md` ("Open now"); the owner is asked once from there. Theme fixes for the SEO audit (image sizes, archive titles) were done by the coordinator and are live on test.

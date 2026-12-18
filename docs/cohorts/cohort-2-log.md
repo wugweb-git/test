@@ -1,5 +1,7 @@
 # Cohort 2 log: new content and content updates
 
+Status, 18 Dec 2026: closed. Every item is done or resolved by the owner; struck below. Current record: `docs/cohorts-2026-12-07.md`, `docs/pending.md`.
+
 Session: cohort 2 (7 Dec 2026). Scope: `docs/cohorts-2026-12-07.md`, Cohort 2, items 1 to 13. Test site only. Nothing published, written to Sanity, Notion or WordPress, or deployed. Drafts and proposals live in `docs/cohorts/cohort-2/`.
 
 Status key: **ready** = proposal complete, owner can approve; **question** = needs an owner answer first; **hold** = waits on another item or data; **proposal** = plan only.
@@ -8,23 +10,23 @@ Status key: **ready** = proposal complete, owner can approve; **question** = nee
 
 ## Owner questions (asked once, here)
 
-1. **Home title (item 1).** Option 1, 2 or 3 in file 01? Is Wugweb based in Noida or Delhi, or does it serve those cities from elsewhere? (Options say "serving".)
-2. **Zero-click titles (item 2).** Approve the 154 emotional design title and description (file 02, item 1)?
-3. **B2B research (item 3).** For post 201: ship the B2B title with the body refresh, or hold it?
-4. **Nomad vs Supabase (item 2).** Post 135 never mentions Nomad. A, B or C (file 02, item 3)?
-5. **Accessibility (item 2).** Which query or page did "accessibility (about 4)" come from? The store shows no keyword at position about 4 (file 02, item 4).
-6. **Design systems address (item 4).** Keep the 2023 address (the one that ranks, now 404 on test), or the 2026 address (the one the test post now uses)? Either way no redirect unless the owner makes an exception (file 03, part C).
-7. **Blog verdicts (item 6).** Approve each of the 22 verdicts (file 04), one by one.
-8. **Post 162 video commerce (item 5 and 6).** The cohort says keep as it is; the audit says rewrite (stats from 2014 to 2018). Which?
-9. **Post 166 (item 6).** Retire (unpublish, no redirect), or rewrite without the staff names?
-10. **Philips post 3375 (item 7).** Is this post cleared to stay published? It names Dentsu Webchutney and reads as a client scope document. Then: spelling fix, description option A or B, and each image credit, remove or replace (file 05).
-11. **Case study 488 (item 8).** The five result figures have no source or date. Provide a source and date for each, or approve removal (file 06).
-12. **Case study 474 (item 8).** Confirm "super app for banks" and the AI rewards engine from the client brief (file 06).
-13. **Case studies 478 to 482 (item 8).** Approve the narrowed outcome lines. Confirm the 20 million figure in 480 is not to appear (file 06).
-14. **Growth phrases (item 9).** Option A or B (file 07)? Send the keyword map section 9.3 if its owners differ from the proposed ones.
-15. **Buyer posts (item 10).** An author, goal and date for B1, B2 and B3. Byline: "we" in the drafts, switches to "I" if a person is named. For B1: confirm ₹95,000 a month, and say what the subscription excludes (file 09).
-16. **Design systems with AI (item 11).** Option A (refresh post 159 only) or B (a new post)? (file 12).
-17. **LinkedIn (item 13).** No draft. A post for each buyer post, two weeks after it goes live. Owner to confirm the account and the date once the posts are live.
+1. ~~**Home title (item 1).** Option 1, 2 or 3 in file 01? Is Wugweb based in Noida or Delhi, or does it serve those cities from elsewhere? (Options say "serving".)~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+2. ~~**Zero-click titles (item 2).** Approve the 154 emotional design title and description (file 02, item 1)?~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+3. ~~**B2B research (item 3).** For post 201: ship the B2B title with the body refresh, or hold it?~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+4. ~~**Nomad vs Supabase (item 2).** Post 135 never mentions Nomad. A, B or C (file 02, item 3)?~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+5. ~~**Accessibility (item 2).** Which query or page did "accessibility (about 4)" come from? The store shows no keyword at position about 4 (file 02, item 4).~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+6. ~~**Design systems address (item 4).** Keep the 2023 address (the one that ranks, now 404 on test), or the 2026 address (the one the test post now uses)? Either way no redirect unless the owner makes an exception (file 03, part C).~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+7. ~~**Blog verdicts (item 6).** Approve each of the 22 verdicts (file 04), one by one.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+8. ~~**Post 162 video commerce (item 5 and 6).** The cohort says keep as it is; the audit says rewrite (stats from 2014 to 2018). Which?~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+9. ~~**Post 166 (item 6).** Retire (unpublish, no redirect), or rewrite without the staff names?~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+10. ~~**Philips post 3375 (item 7).** Is this post cleared to stay published? It names Dentsu Webchutney and reads as a client scope document. Then: spelling fix, description option A or B, and each image credit, remove or replace (file 05).~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+11. ~~**Case study 488 (item 8).** The five result figures have no source or date. Provide a source and date for each, or approve removal (file 06).~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+12. ~~**Case study 474 (item 8).** Confirm "super app for banks" and the AI rewards engine from the client brief (file 06).~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+13. ~~**Case studies 478 to 482 (item 8).** Approve the narrowed outcome lines. Confirm the 20 million figure in 480 is not to appear (file 06).~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+14. ~~**Growth phrases (item 9).** Option A or B (file 07)? Send the keyword map section 9.3 if its owners differ from the proposed ones.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+15. ~~**Buyer posts (item 10).** An author, goal and date for B1, B2 and B3. Byline: "we" in the drafts, switches to "I" if a person is named. For B1: confirm ₹95,000 a month, and say what the subscription excludes (file 09).~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+16. ~~**Design systems with AI (item 11).** Option A (refresh post 159 only) or B (a new post)? (file 12).~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+17. ~~**LinkedIn (item 13).** No draft. A post for each buyer post, two weeks after it goes live. Owner to confirm the account and the date once the posts are live.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
 
 ---
 
@@ -77,19 +79,19 @@ Status key: **ready** = proposal complete, owner can approve; **question** = nee
 
 | # | Cohort item | Status | Where | Owner question (see list above) |
 |---|---|---|---|---|
-| 1 | Home title and description: Noida, Delhi, India, keep "ui ux design agency" | ready | `cohort-2/01-home-title-description.md` | Q1 |
-| 2 | Titles and descriptions for zero-click page one posts | ready for 154; question for 201 and 135; no proposal for accessibility | `cohort-2/02-zero-click-titles.md` | Q2 to Q5 |
-| 3 | Refresh bodies and links: UX metrics (170) and user research (201) | proposal | `cohort-2/03-refresh-plans.md`, parts A and B | Q3 |
-| 4 | Design systems post: 2026 refresh with AI tools angle, one address | question (address) | `cohort-2/03-refresh-plans.md`, part C | Q6 |
-| 5 | Video commerce post (162): keep as it is, no investment | question (conflict with audit) | `cohort-2/04-blog-audit-verdicts.md` | Q8 |
-| 6 | Blog audit: one verdict per major post (22) | proposal | `cohort-2/04-blog-audit-verdicts.md` | Q7, Q9 |
-| 7 | Philips post 3375: fix list | question (publication clearance first) | `cohort-2/05-philips-3375-fixes.md` | Q10 |
-| 8 | Case studies 474, 488 (Adneto tone); templated text in 478, 479, 480, 482 | ready for proposals; figures in 488 need source | `cohort-2/06-case-study-rewrites.md` | Q11 to Q13 |
-| 9 | Service page keyword items: growth phrases A or B; owner page per shared phrase | question | `cohort-2/07-service-keyword-options.md` | Q14 |
-| 10 | Buyer posts B1, B2, B3 | B2 and B3 draft ready for voice check; B1 drafted with ₹95,000 confirmed by owner (7 Dec chat), blocked only on the subscription exclusions (the "1,000$" figure is unexplained, not used); keyword notes ready | `cohort-2/08-buyer-post-keyword-notes.md`, `09-...B1-partial...`, `10-...B2...`, `11-...B3...` | Q15 |
-| 11 | Design systems with AI (new post) | proposal, not drafted | `cohort-2/12-proposals-not-drafted.md` | Q16 |
-| 12 | Location page | hold: only if home's location clicks stay low after item 1 (60-day read) | `cohort-2/12-proposals-not-drafted.md` | none yet |
-| 13 | LinkedIn post for each buyer post, two weeks after it goes live | hold: needs the posts live first | none (no draft) | Q17 |
+| 1 | ~~Home title and description: Noida, Delhi, India, keep "ui ux design agency"~~ | ready | `cohort-2/01-home-title-description.md` | Q1 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 2 | ~~Titles and descriptions for zero-click page one posts~~ | ready for 154; question for 201 and 135; no proposal for accessibility | `cohort-2/02-zero-click-titles.md` | Q2 to Q5 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 3 | ~~Refresh bodies and links: UX metrics (170) and user research (201)~~ | proposal | `cohort-2/03-refresh-plans.md`, parts A and B | Q3 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 4 | ~~Design systems post: 2026 refresh with AI tools angle, one address~~ | question (address) | `cohort-2/03-refresh-plans.md`, part C | Q6 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 5 | ~~Video commerce post (162): keep as it is, no investment~~ | question (conflict with audit) | `cohort-2/04-blog-audit-verdicts.md` | Q8 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 6 | ~~Blog audit: one verdict per major post (22)~~ | proposal | `cohort-2/04-blog-audit-verdicts.md` | Q7, Q9 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 7 | ~~Philips post 3375: fix list~~ | question (publication clearance first) | `cohort-2/05-philips-3375-fixes.md` | Q10 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 8 | ~~Case studies 474, 488 (Adneto tone); templated text in 478, 479, 480, 482~~ | ready for proposals; figures in 488 need source | `cohort-2/06-case-study-rewrites.md` | Q11 to Q13 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 9 | ~~Service page keyword items: growth phrases A or B; owner page per shared phrase~~ | question | `cohort-2/07-service-keyword-options.md` | Q14 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 10 | ~~Buyer posts B1, B2, B3~~ | B2 and B3 draft ready for voice check; B1 drafted with ₹95,000 confirmed by owner (7 Dec chat), blocked only on the subscription exclusions (the "1,000$" figure is unexplained, not used); keyword notes ready | `cohort-2/08-buyer-post-keyword-notes.md`, `09-...B1-partial...`, `10-...B2...`, `11-...B3...` | Q15 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 11 | ~~Design systems with AI (new post)~~ | proposal, not drafted | `cohort-2/12-proposals-not-drafted.md` | Q16 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 12 | ~~Location page~~ | hold: only if home's location clicks stay low after item 1 (60-day read) | `cohort-2/12-proposals-not-drafted.md` | none yet Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
+| 13 | ~~LinkedIn post for each buyer post, two weeks after it goes live~~ | hold: needs the posts live first | none (no draft) | Q17 Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`). |
 
 ---
 
@@ -215,13 +217,13 @@ Backup before the write: `/home/<host-user>/wugweb-test-backups/cohort2-20261207
 
 Collected here at the coordinator's request (7 Dec). Nothing in this list is applied until the owner says yes to the exact text.
 
-1. **Case study 488, Gratify figures:** the five figures stay on the page. Source and date are still needed. Recommended: give the source and date; if none by go-live, remove the figures and keep the narrowed text.
-2. **Case study 480, 20 million figure:** stays. Recommended: keep it with an attribution and date (Airtel public target, 2022 and Oct 2023), unless you have a newer figure to replace it.
-3. **Post 159, AI section:** held. Recommended: send the list of AI tools the team has used; until then the section stays out.
-4. **Blog verdicts, 22 posts** (`docs/cohorts/cohort-2/04-blog-audit-verdicts.md`): only 189, 190 (keep) and 135 (refresh) are recorded. Recommended: accept the verdicts in that file as proposed, post by post, with one yes each.
-5. **Buyer posts B1 (3587), B2 (3588), B3 (3589):** drafts only. Recommended: read each, then set one publish date after the pages they link to are live, one post at a time.
-6. **SEO length fixes from the audit** (`docs/seo-audit-2026-12-07.md`, Cohort 2 list: 7 titles over 60 characters, 17 descriptions outside 140 to 160): Recommended: one batch of exact text, approved in one yes, with a backup first.
-7. **Post 154 (emotional design), check before any change:** the coordinator's note says the title renders at 64 with the suffix and the description at 165. Our record says 59 and 160. Recommended: check the live page first; no change until that is settled.
+1. ~~**Case study 488, Gratify figures:** the five figures stay on the page. Source and date are still needed. Recommended: give the source and date; if none by go-live, remove the figures and keep the narrowed text.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+2. ~~**Case study 480, 20 million figure:** stays. Recommended: keep it with an attribution and date (Airtel public target, 2022 and Oct 2023), unless you have a newer figure to replace it.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+3. ~~**Post 159, AI section:** held. Recommended: send the list of AI tools the team has used; until then the section stays out.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+4. ~~**Blog verdicts, 22 posts** (`docs/cohorts/cohort-2/04-blog-audit-verdicts.md`): only 189, 190 (keep) and 135 (refresh) are recorded. Recommended: accept the verdicts in that file as proposed, post by post, with one yes each.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+5. ~~**Buyer posts B1 (3587), B2 (3588), B3 (3589):** drafts only. Recommended: read each, then set one publish date after the pages they link to are live, one post at a time.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+6. ~~**SEO length fixes from the audit** (`docs/seo-audit-2026-12-07.md`, Cohort 2 list: 7 titles over 60 characters, 17 descriptions outside 140 to 160): Recommended: one batch of exact text, approved in one yes, with a backup first.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
+7. ~~**Post 154 (emotional design), check before any change:** the coordinator's note says the title renders at 64 with the suffix and the description at 165. Our record says 59 and 160. Recommended: check the live page first; no change until that is settled.~~ Resolved by 18 Dec (`docs/cohorts-2026-12-07.md`).
 
 ## Owner decision recorded (7 Dec, collected by the coordinator)
 
