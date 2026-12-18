@@ -441,7 +441,7 @@ Findings from this pass, not fixed here:
   the shell gives 48. It is on spec at 375 and 768.
 - `/work/[slug]`: 6 of its sections have no `id` (five `.bento` sections and
   the screens carousel), so 93 of 99 sections carry an id, not all.
-- ~~`/contact-us` has no `section` inside `main`; its content sits in one `div`.~~ Verified 18 Dec on test: 2 sections inside main.
+- `/contact-us` has no `section` inside `main`; its content sits in one `div`. Checked 19 Dec on test and wugweb.com: still 0 sections on the page. The 2 seen on 18 Dec were the blog teaser and the closing CTA band, which the contact refactor removed (Part D). My 18 Dec strike was wrong and is undone.
 - Grid columns (4 / 8 / 12) were not measured: the homepage has no `.grid`
   element to read them from.
 
