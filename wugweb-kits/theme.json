@@ -700,7 +700,17 @@
         "sm": "20px",
         "md": "32px",
         "lg": "40px",
-        "xl": "48px"
+        "xl": "48px",
+        "head": "clamp(4rem, 12svw, 11rem)"
+      },
+      "chip": {
+        "size": "2.25rem",
+        "glyph": "1rem"
+      },
+      "typeGraphic": {
+        "l": "clamp(4rem, 14cqi, 12rem)",
+        "m": "clamp(2.5rem, 9cqi, 7rem)",
+        "s": "clamp(1.75rem, 6cqi, 4rem)"
       },
       "spaceSection": {
         "xs": "var(--space-section-xs)",

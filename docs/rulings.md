@@ -52,3 +52,4 @@ Standing decisions and rules moved out of `pending.md` on 18 Dec 2026 (owner: pe
 - After deploying a new pattern file, clear the theme pattern cache (`wp eval "wp_get_theme()->delete_pattern_cache();"`), or a template shows nothing where the pattern goes.
 - Wugweb Registry stays open: new blocks and patterns take the next number, never reused. Next free: B-59, P-66.
 - The `wugweb-block-repo` rule at the top of test.wugweb.com's root .htaccess (test/, _import/, _review/ return 403) survives deploys; keep it.
+- 18 Dec: `site-shell.css` tokens read Styles first (`var(--wp--…, fallback)`), never their own value. Added to theme.json custom: `spacePage.head`, `chip.size`, `chip.glyph`, `typeGraphic.l`, `m`, `s`. Muted text is neutral-3 #BABABA. `--color-accent-lime` removed (unused).
