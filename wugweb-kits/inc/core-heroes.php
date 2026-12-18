@@ -25,7 +25,7 @@ function wugweb_hero_cs_data($id) {
     $id = (int) $id;
     if (isset($cache[$id])) { return $cache[$id]; }
     $hero = null;
-    $dir = get_theme_file_path('inc/core/blocks/case-study-post');
+    $dir = get_theme_file_path('inc/core/blocks/page-parts/case-study-post');
     if ($id && get_post_type($id) === 'case_study' && is_readable($dir . '/layout-v2-resolver.php')) {
         require_once $dir . '/layout-v2-resolver.php';
         require_once $dir . '/layout-v2-components.php';

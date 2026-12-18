@@ -6,5 +6,5 @@ add_action('init', function(){
    $post=get_post(); if(!$post)return null; $key=sanitize_key($source_args['key']??''); return $key==='copyright_year'?gmdate('Y'):$post->post_meta[$key]??get_post_meta($post->ID,$key,true);
   }));
  }
- register_block_type(__DIR__.'/../blocks/read-time');
+ register_block_type(__DIR__.'/../blocks/components/read-time');
 });

@@ -52,7 +52,7 @@ function wugweb_cl2_parse_results($lines) {
 /** Poster for a video file (inc/core/video-posters.json: video key -> poster key), or ''. */
 function wugweb_cl2_poster($src) {
     static $map = null;
-    if (null === $map) { $f = dirname(__DIR__, 2) . '/video-posters.json'; $map = is_readable($f) ? (array) json_decode((string) file_get_contents($f), true) : array(); }
+    if (null === $map) { $f = dirname(__DIR__, 3) . '/video-posters.json'; $map = is_readable($f) ? (array) json_decode((string) file_get_contents($f), true) : array(); }
     if (!$map || !function_exists('wugweb_r2_key_from_url')) { return ''; }
     $k = wugweb_r2_key_from_url($src);
     return ($k !== '' && !empty($map[$k])) ? wugweb_r2_key_url($map[$k]) : '';

@@ -19,7 +19,7 @@ function wugweb_case_layout_v2_active() {
 /** CSS + the small video-toggle script, only on a case-study page that renders v2. */
 function wugweb_case_layout_v2_enqueue() {
     $dir = __DIR__;
-    $uri = get_theme_file_uri('inc/core/blocks/case-study-post');
+    $uri = get_theme_file_uri('inc/core/blocks/page-parts/case-study-post');
     $ver = (string) wp_get_theme()->get('Version');
     $css = $dir . '/layout-v2.css'; $js = $dir . '/layout-v2.js';
     wp_enqueue_style('wugweb-case-layout-v2', $uri . '/layout-v2.css', array(), is_readable($css) ? $ver . '.' . filemtime($css) : $ver);

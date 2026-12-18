@@ -1,6 +1,6 @@
 # Block map (test.wugweb.com, 8 Dec 2026; usage recounted 18 Dec 2026)
 
-Source: the theme repo (`inc/core/blocks/*/block.json`, `templates`, `parts`, `patterns`, `functions.php`, `styles`) and the live database and block registry on test, read on 8 Dec 2026 with read-only WP-CLI (`wp db query`, `wp eval` reads). WordPress 7.1.5. Nothing was written on the server.
+Source: the theme repo (`inc/core/blocks/<group>/*/block.json`, `templates`, `parts`, `patterns`, `functions.php`, `styles`) and the live database and block registry on test, read on 8 Dec 2026 with read-only WP-CLI (`wp db query`, `wp eval` reads). WordPress 7.1.5. Nothing was written on the server.
 
 **Recount, 18 Dec 2026:** the T, P, Pat, DB live and DB draft columns were counted again from the theme files and the test database (read only). DB columns: published or draft rows by post type, plus saved patterns ("synced", with their IDs). Names, verdicts, the Code column and the sections below the usage tables are still the 8 Dec reading; verdicts are the 8 Dec proposal, not decisions. The Framer case study template is gone (removed 18 Dec), and the page hero block is no longer used anywhere (heroes are core blocks since 17 and 18 Dec).
 

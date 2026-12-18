@@ -39,7 +39,9 @@ add_action('init', function () {
         // page sections
         'service-tags', 'intro-statement', 'hero-section', 'industries-served', 'clients-served', 'case-studies-grid', 'recent-thoughts', 'cta-band', 'page-hero', 
     );
-    foreach ($blocks as $b) { register_block_type(__DIR__ . '/blocks/' . $b); }
+    $dirs = array(); // block folders sit in group folders: blocks/<group>/<block> (owner, 18 Dec 2026)
+    foreach ((array) glob(__DIR__ . '/blocks/*/*', GLOB_ONLYDIR) as $d) { $dirs[basename($d)] = $d; }
+    foreach ($blocks as $b) { if (isset($dirs[$b])) { register_block_type($dirs[$b]); } }
     register_block_pattern_category('wugweb-cards', array('label' => 'Cards'));
     foreach (array('blog','portfolio','industry','client','team','stat','testimonial') as $c) {
         register_block_pattern('wugweb-core/' . $c . '-card', array('title' => ucfirst($c) . ' Card', 'categories' => array('wugweb-cards'), 'content' => '<!-- wp:wugweb/' . $c . '-card /-->'));
@@ -74,4 +76,4 @@ require_once __DIR__ . '/includes/contact-submit.php';
 require_once __DIR__ . '/includes/r2-media.php';
 require_once __DIR__ . '/includes/img-dimensions.php';
 require_once __DIR__ . '/includes/term-columns.php';
-require_once __DIR__ . '/blocks/case-study-post/layout-v2-helpers.php';
+require_once __DIR__ . '/blocks/page-parts/case-study-post/layout-v2-helpers.php';

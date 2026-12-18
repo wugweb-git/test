@@ -3,7 +3,7 @@
  * Amplitude Browser SDK (project "default", US region).
  * Sends one "Page Viewed" event per page load. The loader and init are emitted as
  * type="text/plain" scripts with data-wugweb-consent="analytics", so they only run after the
- * visitor allows analytics in the cookie-consent block (inc/core/blocks/cookie-consent/view.js).
+ * visitor allows analytics in the cookie-consent block (inc/core/blocks/components/cookie-consent/view.js).
  * The project API key is public and ingestion-scoped; it is meant to ship in the page.
  */
 defined('ABSPATH') || exit;

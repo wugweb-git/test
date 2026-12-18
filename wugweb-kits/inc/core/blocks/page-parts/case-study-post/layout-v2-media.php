@@ -41,7 +41,7 @@ function wugweb_cl3_manifest() {
     static $m = null;
     if (null !== $m) { return $m; }
     $m = array();
-    $f = dirname(__DIR__, 2) . '/media-manifest.json';
+    $f = dirname(__DIR__, 3) . '/media-manifest.json';
     $j = is_readable($f) ? json_decode((string) file_get_contents($f), true) : null;
     if (!is_array($j)) { return $m; }
     $rm = function_exists('wugweb_r2_remap') ? wugweb_r2_remap() : array();
@@ -254,7 +254,7 @@ function wugweb_cl3_has_script_blocks(array $blocks) {
 function wugweb_cl3_enqueue_script() {
     $file = __DIR__ . '/layout-v2-blocks.js';
     $ver = (string) wp_get_theme()->get('Version');
-    wp_enqueue_script('wugweb-case-layout-v2-blocks', get_theme_file_uri('inc/core/blocks/case-study-post/layout-v2-blocks.js'), array(), is_readable($file) ? $ver . '.' . filemtime($file) : $ver, true);
+    wp_enqueue_script('wugweb-case-layout-v2-blocks', get_theme_file_uri('inc/core/blocks/page-parts/case-study-post/layout-v2-blocks.js'), array(), is_readable($file) ? $ver . '.' . filemtime($file) : $ver, true);
 }
 
 

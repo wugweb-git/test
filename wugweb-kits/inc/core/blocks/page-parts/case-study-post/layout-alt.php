@@ -10,7 +10,7 @@
  */
 defined('ABSPATH') || exit;
 
-$alt_uri = get_theme_file_uri('inc/core/blocks/case-study-post');
+$alt_uri = get_theme_file_uri('inc/core/blocks/page-parts/case-study-post');
 $alt_css = __DIR__ . '/layout-alt.css';
 wp_enqueue_style('wugweb-case-layout-alt', $alt_uri . '/layout-alt.css', array(), (string) (is_readable($alt_css) ? filemtime($alt_css) : '1'));
 if ($layout === 'editorial' && $part !== 'hero') {

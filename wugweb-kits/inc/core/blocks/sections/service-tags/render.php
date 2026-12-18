@@ -1,5 +1,5 @@
 <?php
-$tags = json_decode((string) file_get_contents(__DIR__ . '/../../includes/service-tags-data.json'), true) ?: array();
+$tags = json_decode((string) file_get_contents(__DIR__ . '/../../../includes/service-tags-data.json'), true) ?: array();
  // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?><section <?php echo get_block_wrapper_attributes(array('class' => 'wrap services tone-recessed', 'id' => 'services-content', 'data-scroll' => 'rise', 'aria-labelledby' => 'services-content-title')); ?>>
 <h2 data-reveal id="services-content-title"><?php echo esc_html($attributes['heading'] ?? 'UI/UX design and brand systems that drive meaning'); ?></h2>
 <p class="services-lede" data-reveal><?php echo esc_html($attributes['lede'] ?? 'The unexpected is becoming the norm. We build digital products ready for what is possible and what is probable: experiences that adapt, evolve and perform.'); ?></p>
