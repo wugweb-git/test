@@ -21,6 +21,7 @@ Test may be ahead of production (work not yet released).
 
 ## Scope (owner, 17 Dec 2026)
 
+- **Prompts to agents start with "do only what is listed".**
 - **Do only what was asked.** No extra fixes, clean-ups, checks or improvements beyond the request. Something else noticed is reported in one line, never acted on.
 - **Not one inch beyond the request (owner, 18 Dec 2026).** Before every write ask: did the request name this exact thing? If not, do not write it, however small, related or helpful it looks, and never to "keep things consistent" or "fix a mismatch". An agent that changes something it was not asked to change has broken this rule even if the change was right. Report it in one line instead.
 - **Never decide for the owner.** Deleting, unpublishing, merging or "deduplicating" content is done only when the owner names it.
@@ -33,13 +34,14 @@ Test may be ahead of production (work not yet released).
 - **Least destructive option.** Unpublish or draft rather than delete; trash rather than delete for good. Permanent deletion needs the owner's yes for that item.
 - **No media deletion.** The media hold (`wugweb-media-hold.php`) refuses every attachment delete until the owner decides.
 - **Hands off production.** Agents read wugweb.com to compare or check, never write to it.
+- **Scan before committing.** Before committing files to the public repo, scan them for keys, tokens, server addresses, user names, account IDs and personal email addresses.
 
 ## After any change
 
 - Check the pages it touches return 200 and show the change, on the site you changed.
-- Purge caches: the site's own cache, then Cloudflare (Purge Everything), or wait up to 1 hour.
+- Purge caches: the site's own cache, then Cloudflare by hostname only (test.wugweb.com, Custom Purge), or wait up to 1 hour. Never Purge Everything: test and production share one Cloudflare zone, so it clears production's cache too.
 - Record it in `docs/pending.md` (what changed, where, the backup name), commit and push.
-- Owner-facing open items also go on the Notion page "test.wugweb.com: WordPress build record and pending" (Wugweb HQ / Wugweb Website).
+- Owner-facing open items also go on the Notion page "test.wugweb.com: WordPress build record and pending" (Wugweb HQ / Wugweb Website). The martech chat edits Notion only when the owner asks.
 
 ## Where things live
 
@@ -83,6 +85,9 @@ Hostinger's own must-use plugins (`hostinger-auto-updates`, `hostinger-preview-d
 - Case study titles stay in Title Case as written, for example "Crafting Digital Authority for an AI Loyalty Platform" (17 Dec); the sentence case rule does not apply to them.
 - Docs live in `docs/`; SEO and related docs (SEO, martech, tracking) live in `docs/martech/` (18 Dec).
 - Home FAQ (owner, 18 Dec 2026, confirming 6 Dec): the 5 RankWeb questions stay in the Home FAQPage schema and stay hidden on the page. A same-day change that removed them from the schema was reverted on the owner's word.
+- The Home FAQ is a deliberate exception (owner decision): 5 questions kept hidden on the page and in the FAQPage schema, although the `wugweb-seo` skill allows FAQPage only where the page shows the questions. Governance wins.
+- Test's sitemaps are short because 101 posts and all 19 case studies carry production canonicals copied with the content (owner, 18 Dec: left as it is).
+- `docs/session-files-2026-12-18/` stays in the repo (owner, 18 Dec).
 - `wugweb-kits/inc/core/includes/service-data.json` may be committed for the 18 Dec service SEO titles (Services, Strategy, Brand, Growth), as an exception to the rule that it is never staged, so the next theme deploy keeps those titles (18 Dec).
 
 ### Skills for martech and SEO work (owner, 18 Dec 2026)
@@ -106,7 +111,7 @@ Every page, post, case study and archive on both sites.
 
 | Field | Rule |
 |---|---|
-| SEO title (Rank Math title) | 50 to 60 characters **as rendered** (Rank Math's range; owner, 17 Dec) in `<title>`, counting the suffix. The site adds " \| Wugweb" only when the title does not already name Wugweb and the total still fits in 60; a title without the suffix is not a fault. Count characters, not HTML entities. |
+| SEO title (Rank Math title) | 50 to 60 characters **as rendered** (Rank Math's range; owner, 17 Dec) in `<title>`, counting the suffix. Rank Math adds " \| Wugweb" to pages with no SEO title of their own; a custom SEO title renders exactly as stored. The theme adds the suffix only on term archives, and only if the total is 60 or fewer. A title without the suffix is not a fault. Count characters, not HTML entities. |
 | SEO description (Rank Math description) | 140 to 160 characters. Ends on a whole word, never cut mid-word. |
 | Slug | One address per page. Slugs are fixed: never change a published slug, add no redirects for old or Framer addresses, never reuse a retired slug. A retired page returns 410 or 404 and leaves the sitemap. Lower case, words joined by hyphens. Posts live at `/blog/<slug>/`, case studies at `/work/<slug>/`. |
 | Excerpt | Written, never left empty or cut from the body. Blog cards do not show it (owner, 11 Dec). Share text falls back to it when a page has no SEO description. Length: not yet set by the owner. |
@@ -182,7 +187,7 @@ What has been changed without going through wp-admin, and how WordPress and its 
 
 **WordPress core and plugin files: no edits.** Core files match WordPress's checksums; only `license.txt`, `readme.html` and `wp-config-sample.php` are removed. 9 of 11 plugins match their published checksums; RankWeb and InsightWeb are Wugweb's own and have no public checksums. Behaviour is changed only from the theme and the must-use plugins listed above.
 
-**How the theme alters WordPress and its plugins** (`wugweb-kits/`, 211 hooks in all):
+**How the theme alters WordPress and its plugins** (`wugweb-kits/`, 81 in the table below, 22 of them block styles rather than hooks):
 
 | What | Count | Where |
 |---|---|---|
@@ -194,7 +199,7 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | Block styles | 22 | registered by the theme |
 | Robots, sitemaps, canonical redirect | 5 filters | `wp_robots`, `wp_sitemaps_*`, `redirect_canonical` |
 
-**Direct database writes by agents (17 and 18 Dec, heroes and Services FAQ).** Written by WP-CLI scripts straight to the posts table, not through the editor, so **WordPress keeps no revision of them**: the backup is the only way back.
+**Direct database writes by agents, 17 and 18 Dec.** Written by WP-CLI scripts straight to the posts table, not through the editor, so **WordPress keeps no revision of them**: the backup is the only way back.
 
 | Date | Rows written | What | Backup |
 |---|---|---|---|
@@ -237,9 +242,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 | 18 Dec | 1 page (About, 18) | Clutch link reads "Rated 4.8 from 30 reviews" (Clutch profile, 18 Dec) | `about-reviews-clutch-test-20261218.html` |
 | 18 Dec | 73 platform terms | Empty "Icon or logo" filled: 4 from R2 `assets/platforms/` (Framer CMS, Framer Marketplace, Made in Webflow, Wix Partner), 69 Brandfetch logo addresses (shown from Brandfetch's CDN, nothing copied or uploaded) | `platform-icons-test-20261218.json` |
 
-48 writes in all, to 34 records: 19 pages, 14 saved patterns and 1 FAQ field. Plus 19 Rank Math SEO title writes to 18 pages' post meta (18 Dec; Reviews twice). Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+38 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 7 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
-From now on, an agent that writes to the database outside the editor adds its row to the table above.
+From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
 ## Copy rules for anything visitors read
 
