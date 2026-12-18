@@ -129,14 +129,14 @@ Position spread: 38 keywords at 1 to 3 (191 impressions), 53 at 4 to 10 (221), 1
 
 ## Recommendations, in order
 
-1. **Fix measurement first (this week).** Service account for InsightWeb (reads live and test without the Site Kit filter); contact form submit as a GA4 key event. Without both, no later change can be judged.
-2. **Win the location searches you already rank for.** 22% of impressions at position 2.2 with 1 click. The home title and description do not name Noida, Delhi or India; wugweb-work proposes a home title and description that do, inside the 60 and 140 to 160 limits. The parked location page becomes the second step if clicks stay low.
+1. **Fix measurement first (this week).** Service account for InsightWeb (reads live and test without the Site Kit filter); contact form submit as a GA4 key event. Without both, no later change can be judged. Status 19 Dec: the snapshot of 18 Dec records `generate_lead` as a GA4 key event, and the plugin session reports GA4 ok on 18 Dec on both sites; the service account and the key event were not re-checked here, so this stays open.
+2. ~~**Win the location searches you already rank for.** 22% of impressions at position 2.2 with 1 click. The home title and description do not name Noida, Delhi or India; wugweb-work proposes a home title and description that do, inside the 60 and 140 to 160 limits. The parked location page becomes the second step if clicks stay low.~~ Superseded 19 Dec (owner, `docs/rulings.md`): no location pages, and the Home title and description now say "Digital Experience agency" with no places.
 3. **Agency searches stay on home (revised 7 Dec).** Google already sends them to home: 31 keywords, 82 impressions, position 12.2; home title and focus already say "ui/ux design agency". Moving them to Experience would split one intent across two pages. Instead: a proof block on home (two or three case study links, client logos), and the Experience H1 ("Experience") names UI/UX design services. No careers page: job seeker demand is about 30 impressions and existing posts cover it.
 4. **Fix page one posts with no clicks.** 53 keywords at 4 to 10 earn nothing: accessibility (4), emotional design (3.2), b2b user research (3.2), nomad vs supabase (6.6). Title and description rewrites only, through wugweb-work.
 5. **Push the near misses into the top 10.** UX metrics (15 to 25) and user research (14 to 16): refresh body and internal links from the Experience service page.
 6. **Decide on video commerce.** 22% of impressions but off the agency audience and 0 clicks. Verdict: keep as is, no investment; it does not reach buyers.
 7. **Design systems post.** Refresh for 2026 and pick one address; today it sits at 68.
-8. **Clean before the move.** Animal Writes tables and links off test, noise rising terms dismissed, test noindexed after the move, InsightWeb pointed at the live site.
+8. **Clean before the move.** Animal Writes tables and links off test, noise rising terms dismissed, test noindexed after the move, InsightWeb pointed at the live site. Status 19 Dec: no Animal Writes tables on test or wugweb.com (checked); the other parts (noise rising terms, InsightWeb pointed at the live site) were not re-checked.
 
 Blog impressions come mostly from the United States while buyers searching for an agency are in India; blog refreshes earn reach, location and hiring pages earn leads.
 
