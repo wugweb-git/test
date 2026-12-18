@@ -232,4 +232,4 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
 .contact-form-v2 :is(.field-group,input,textarea){scroll-margin-top:calc(var(--header-height) + var(--gap-4))}
 /* Mobile (owner, 18 Dec 2026): the form card gives its width to the fields below 768, as the sidebar panels do; budget and timeline chips sit in two even columns below 640. */
 @media (max-width:767.98px){.contact-v2-body:not(.is-sentence) .form-card{padding:var(--gap-6)}}
-@media (max-width:639.98px){.contact-v2-body:not(.is-sentence) .chips-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.contact-v2-body:not(.is-sentence) .radio-chip span{justify-content:center;text-align:center;inline-size:100%}}
+@media (max-width:639.98px){.contact-v2-body:not(.is-sentence) .chips-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.contact-v2-body:not(.is-sentence) .radio-chip span{justify-content:center;text-align:center;inline-size:100%;block-size:100%}}
