@@ -22,6 +22,7 @@ Test may be ahead of production (work not yet released).
 ## Scope (owner, 17 Dec 2026)
 
 - **Do only what was asked.** No extra fixes, clean-ups, checks or improvements beyond the request. Something else noticed is reported in one line, never acted on.
+- **Not one inch beyond the request (owner, 18 Dec 2026).** Before every write ask: did the request name this exact thing? If not, do not write it, however small, related or helpful it looks, and never to "keep things consistent" or "fix a mismatch". An agent that changes something it was not asked to change has broken this rule even if the change was right. Report it in one line instead.
 - **Never decide for the owner.** Deleting, unpublishing, merging or "deduplicating" content is done only when the owner names it.
 - **No guesses presented as findings.** Say what is known; say plainly what is not.
 - **Compare first.** Before writing a file or a value, check what is already there and compare. Never overwrite or duplicate without looking.
@@ -96,6 +97,8 @@ Martech and SEO sessions load the skills listed in `docs/martech/skills-to-load.
 - Enter passwords, accept terms or grant sign-ins on the owner's behalf.
 - Touch the Animal Writes production site.
 - Re-add the skip link, or edit `assets/js/wugweb-motion.js`.
+- Edit theme.json or the saved Styles record unless the owner names the exact change (see Design system sync).
+- Change anything the request did not name.
 
 ## SEO fields, slugs and excerpts (owner, 17 Dec 2026)
 
@@ -141,7 +144,7 @@ Every page on both sites. Details in `docs/layout-shell.md` and `docs/kits_desig
 
 One chain, top to bottom: **tokens, then theme.json, then Styles (Appearance > Editor > Styles), then blocks, then patterns, then templates and parts, then saved page content.** Each level reads the one above it and never restyles it from outside. Order recorded in `wugweb-kits/docs/block-map.md`.
 
-- **theme.json and Styles are the source.** Theme CSS follows them. theme.json is locked (444) on the server; changing it or Styles needs the owner's yes. The saved Styles record must stay equal to theme.json: a value saved in the Site Editor overrides the file, so any Styles edit is copied back into theme.json the same day.
+- **theme.json and Styles are one thing, and they are immutable (owner, 18 Dec 2026).** theme.json and the saved Styles record (Appearance > Editor > Styles) are kept identical and treated as a single source. No agent edits either one: no change to theme.json, no save, reset or regeneration of the Styles record, no command that rewrites it, no change to the file lock (444 on the server). The only exception is an instruction from the owner that names the exact change; then both are changed together, in that same task, and nothing else. If an agent finds that they differ, it reports the difference in one line and changes nothing. Every page, template, pattern, block and CSS file on the site uses their values; theme CSS follows them, never the other way round, and a value that has a token is never hardcoded.
 - **The Site Editor shows everything** (`/wp-admin/site-editor.php`): every block, variation, state, pattern, template and part in the code is visible and editable there, with the same values. Nothing lives only in code.
 - **States and viewports.** Styles states follow the layout shell: Mobile up to 767px, Tablet 768 to 1199px, Default 1200px and up (theme.json `settings.viewport`). Looks (colour, type, spacing, border, radius, shadow) are set in Styles per state; behaviour states (hover, focus, open, dismissed, reduced motion) stay in the block's own CSS and script. States are named `<Block>_<Variation> / <State>`; interactive core blocks carry their states in theme.json.
 - **Core first.** A core block styled in theme.json comes before a custom block. One block per job, never one block per state. Variations are block styles or patterns, not copies of a block.
