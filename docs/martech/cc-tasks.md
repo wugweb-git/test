@@ -31,12 +31,13 @@ Verified 19 Dec: counts in `data/task-results-2026-12-19.md`.
 
 Verified 19 Dec: exact row counts and the 14 `wp insightweb` commands re-checked on both sites; date ranges and setting names are the InsightWeb session's read (18 Dec), recorded in `data/task-results-2026-12-19.md`. Source status (Clarity, never-run sources, Bing, GA4, OpenRush) is not recorded here: the owner gave it to another session.
 
-## T4. Cloudflare analytics (API token, read scopes)
-For zones wugweb.com and test.wugweb.com, last 30 days, to `docs/martech/data/cloudflare-30d.md`:
-- requests, cached share, bandwidth, status code mix, top 404 paths, top countries
-- bot score split and verified bots (Googlebot, GPTBot, ClaudeBot, Bingbot)
-- security events, firewall and rate-limit rules in force, cache rules, SSL mode, DNS records list (names and types)
-- Worker and R2 list (names only)
+## ~~T4. Cloudflare analytics (API token, read scopes)~~
+Delegated 19 Dec (owner): handled outside this session, so it is closed here.
+~~For zones wugweb.com and test.wugweb.com, last 30 days, to `docs/martech/data/cloudflare-30d.md`:~~
+- ~~requests, cached share, bandwidth, status code mix, top 404 paths, top countries~~
+- ~~bot score split and verified bots (Googlebot, GPTBot, ClaudeBot, Bingbot)~~
+- ~~security events, firewall and rate-limit rules in force, cache rules, SSL mode, DNS records list (names and types)~~
+- ~~Worker and R2 list (names only)~~
 
 ## ~~T5. GitHub~~
 ~~`gh auth status`; for wugweb-git/test and wugweb-git/Kits: open PRs, last 20 commits, failing Actions runs, open issues labelled seo, tracking or martech.~~
