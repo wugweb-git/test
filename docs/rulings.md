@@ -55,3 +55,4 @@ Standing decisions and rules moved out of `pending.md` on 18 Dec 2026 (owner: pe
 - 18 Dec: `site-shell.css` tokens read Styles first (`var(--wp--…, fallback)`), never their own value. Added to theme.json custom: `spacePage.head`, `chip.size`, `chip.glyph`, `typeGraphic.l`, `m`, `s`. Muted text is neutral-3 #BABABA. `--color-accent-lime` removed (unused).
 - 18 Dec (owner): case studies 481, 474 and 488 stay without atomic services; their bodies name no deliverable. Services and Discipline are ticked on all 19 published.
 - 18 Dec (owner): Blog 3, 4 and 5 templates keep the Blog 1 look; no separate layouts are built.
+- 18 Dec (owner): keep all 63 blocks (the 8 Dec merge, pattern and retire proposal is dropped) and keep `wugweb-kits/docs/block-map.md` in sync with the theme.
