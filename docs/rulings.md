@@ -53,3 +53,5 @@ Standing decisions and rules moved out of `pending.md` on 18 Dec 2026 (owner: pe
 - Wugweb Registry stays open: new blocks and patterns take the next number, never reused. Next free: B-59, P-66.
 - The `wugweb-block-repo` rule at the top of test.wugweb.com's root .htaccess (test/, _import/, _review/ return 403) survives deploys; keep it.
 - 18 Dec: `site-shell.css` tokens read Styles first (`var(--wp--…, fallback)`), never their own value. Added to theme.json custom: `spacePage.head`, `chip.size`, `chip.glyph`, `typeGraphic.l`, `m`, `s`. Muted text is neutral-3 #BABABA. `--color-accent-lime` removed (unused).
+- 18 Dec (owner): case studies 481, 474 and 488 stay without atomic services; their bodies name no deliverable. Services and Discipline are ticked on all 19 published.
+- 18 Dec (owner): Blog 3, 4 and 5 templates keep the Blog 1 look; no separate layouts are built.

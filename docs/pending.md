@@ -57,12 +57,10 @@ Clean-up and repos
 ## Open: work (Claude can do on the owner's go)
 
 - Service pages: use the agreed discipline to sub service map as keywords (read the service page build first; shown to the owner before deploying) (status not confirmed).
-- Rank Math: focus keyword against title on 10 pages, minify CSS and JS, `www.test` DNS record, links ratio.
+- Rank Math: `www.test` DNS record (owner, hPanel), links ratio. Focus keyword in title and minify done 18 Dec.
 - Taxonomy: tool source field (client terms and post tags done: every published case study has a client, every post has tags).
-- Case study Services, Atomic services and Discipline ticks from reading each case study (left to the other session, 7 Dec) (status not confirmed).
 - Case study Template 2: More from the project holds the tags, plus testimonial and Also published on where needed; reassign the published case studies to Template 2 and hide the rest (on the owner's word) (status not confirmed).
 - Block folders not regrouped: regroup when the other session is idle (status not confirmed).
-- Blog 3, 4 and 5 templates (`single-research`, `single-blog-4`, `single-blog-5`) render like Blog 1 until the article block gets layouts (status not confirmed).
 - Spacing: 139 other uses of section spacing in 23 block stylesheets each need a value decision (status not confirmed).
 - InsightWeb keyword data: conflicts on product designer, design systems and product strategy; 129 rising terms unreviewed (status not confirmed).
 
