@@ -11,7 +11,7 @@
     gap:var(--gap-4);
     margin-top:var(--gap-8);
   }
-  @media (min-width: 640px) {
+  @media (min-width: 768px) {
     .platform-grid { grid-template-columns: repeat(3, 1fr); }
   }
 

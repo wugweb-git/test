@@ -8,7 +8,7 @@
     margin-top:calc(var(--stagger, 0) * var(--gap-8));
     transition: box-shadow var(--duration-normal) var(--easing-smooth),                filter var(--duration-normal) var(--easing-smooth);
   }
-  @media (min-width: 1024px) { .team-card { margin-top:calc(var(--stagger, 0) * var(--gap-10)); } }
+  @media (min-width: 1200px) { .team-card { margin-top:calc(var(--stagger, 0) * var(--gap-10)); } }
 
   .team-photo{ /* Ratio fixed at every breakpoint; only the image scales inside it, and
      uniformly, so nothing is ever skewed (governance §8). */ 

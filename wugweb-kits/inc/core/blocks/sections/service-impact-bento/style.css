@@ -32,7 +32,7 @@
 
   .bento { display: grid; gap:var(--gap-4); margin-top:var(--gap-12); grid-template-columns: 1fr; }
   @media (min-width: 768px) { .bento { grid-template-columns: repeat(2, 1fr); } }
-  @media (min-width: 1024px) { .bento { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 1200px) { .bento { grid-template-columns: repeat(3, 1fr); } }
 
   .bento-col { display: flex; flex-direction: column; gap:var(--gap-4); }
 
@@ -61,7 +61,7 @@
 
   /* Three-column layout: drop the floors and let the weights set proportions,
      so no single tall floor pushes its column past the others. */
-  @media (min-width: 1024px) {
+  @media (min-width: 1200px) {
     .bento-col { min-height: 39rem; }
     .bento-tile{ /* shrink 0 is load-bearing: an explicit min-height overrides the automatic
        flex minimum, so with shrink:1 a tile can compress below its own content
@@ -337,7 +337,7 @@
 .bento-values-grid{display:grid;gap:var(--gap-4);margin:var(--gap-4) 0 0;padding:0;list-style:none}
 .bento-values-grid .bento-tile{min-height:17rem}
 @media (min-width:768px){.bento-values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:1024px){.bento-values-intro{grid-template-columns:5fr 7fr}.bento-values-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.bento-values-grid .bento-tile{min-height:20rem}}
+@media (min-width:1200px){.bento-values-intro{grid-template-columns:5fr 7fr}.bento-values-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.bento-values-grid .bento-tile{min-height:20rem}}
 
 .bento-note{ /* Notification card on a text tile (services variant, owner 8 Dec 2026: the wugweb.com storytelling tile’s card, in
    this block’s tokens): a dimmed card behind, the live one in front, at the top of the tile. */ position:relative;z-index:var(--layer-base);display:grid;margin-bottom:auto;padding-top:var(--gap-4);padding-bottom:var(--gap-6)}

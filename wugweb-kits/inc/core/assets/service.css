@@ -19,7 +19,7 @@
 .wugweb-service-mid-cta-button{display:inline-block;padding:var(--wp--preset--spacing--g-3) var(--wp--preset--spacing--g-4);min-height:44px;background:var(--wp--preset--color--neutral-10);color:var(--wp--preset--color--neutral-1);border-radius:var(--radius-sm);text-decoration:none;font-weight:var(--wp--custom--font-weight--medium);transition:transform var(--duration-instant) var(--easing-out)}
 .wugweb-service-mid-cta-button:active{transform:scale(.97)}
 .wugweb-fw-note{color:var(--wp--preset--color--neutral-3)}
-@media(max-width:1023.98px){.wugweb-service-hero-metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1199.98px){.wugweb-service-hero-metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:767.98px){.wugweb-service-hero-metrics-grid,.wugweb-service-impact-bento-grid,.wugweb-capability-showcase-grid{grid-template-columns:1fr}}
 
 @media(prefers-reduced-motion:reduce){.wugweb-card,.wugweb-capability-showcase-item,.wugweb-toolkit-grid-items span{transition:none}}

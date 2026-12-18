@@ -123,31 +123,31 @@
 }
 
 /* mobile/responsive rules ported from pages/contact-us.astro */
-@media (min-width: 1024px){
+@media (min-width: 1200px){
     .contact-v2-grid {
       grid-template-columns: 1.8fr 1fr;
     }
   }
-@media (min-width: 640px){
+@media (min-width: 768px){
     .inputs-row {
       grid-template-columns: 1fr 1fr;
     }
   }
-@media (min-width: 640px){
+@media (min-width: 768px){
     .form-footer {
       flex-direction: row;
       align-items: center;
       justify-content: space-between;
     }
   }
-@media (min-width: 640px){
+@media (min-width: 768px){
     .info-addresses { flex-direction: row; gap:var(--gap-6); }
     .info-addresses .info-item { flex: 1; min-width: 0; }
   }
 
 .contact-v2-body{ /* Native enquiry form (pages/contact-us.astro) */ padding-block:0 var(--section-y)}
 .contact-v2-grid{display:grid;gap:var(--gap-10)}
-@media (min-width:1024px){.contact-v2-grid{grid-template-columns:1.8fr 1fr;align-items:start}}
+@media (min-width:1200px){.contact-v2-grid{grid-template-columns:1.8fr 1fr;align-items:start}}
 .contact-form-v2{display:flex;flex-direction:column;gap:var(--gap-8)}
 .contact-form-v2[hidden]{display:none} /* the result panel replaces the whole form after a send (owner, 8 Dec 2026) */
 .contact-form-v2 fieldset{border:0;margin:0;padding:0;min-width:0}
@@ -164,7 +164,7 @@
 .cf-icon{flex:none}
 .pillar-desc{font-size:var(--t-sm);color:var(--fg-muted)}
 .inputs-row{display:grid;gap:var(--gap-4)}
-@media (min-width:640px){.inputs-row{grid-template-columns:1fr 1fr}}
+@media (min-width:768px){.inputs-row{grid-template-columns:1fr 1fr}}
 .field-group{display:flex;flex-direction:column;gap:var(--gap-2)}
 .field-group label,.group-label{font-family:var(--font-body);font-size:var(--ts-body-sm-size);color:var(--fg-muted);margin:0}
 .field-group input,.field-group textarea{background:var(--surface-2);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-sm);padding:var(--gap-3) var(--gap-4);color:var(--fg);font-family:var(--font-body);font-size:var(--fluid-body-md);min-height:var(--control-size);width:100%}
@@ -178,7 +178,7 @@
 .radio-chip input:checked+span{border-color:var(--accent-warm);color:var(--accent-warm);background:var(--surface-hover)}
 .range-group+.range-group{margin-top:var(--gap-6)}
 .form-footer{display:flex;flex-direction:column;gap:var(--gap-4);margin-top:var(--gap-4)}
-@media (min-width:640px){.form-footer{flex-direction:row;align-items:center;justify-content:space-between}}
+@media (min-width:768px){.form-footer{flex-direction:row;align-items:center;justify-content:space-between}}
 .checkbox-optin{display:flex;align-items:flex-start;gap:var(--gap-2);font-size:var(--t-sm);color:var(--fg-muted);max-width:45ch}
 .checkbox-optin input[type=checkbox]{margin-top:0;width:24px;height:24px;flex:none}
 .checkbox-optin a{color:var(--accent-warm)}
@@ -193,7 +193,7 @@
 .glass-panel{background:var(--surface-elevated);box-shadow:var(--shadow-sm);border:0;border-radius:var(--radius-lg);padding:var(--gap-6)}
 .card-title{font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);text-transform:uppercase;letter-spacing:var(--wp--custom--tracking--label);margin:0 0 var(--gap-4);}
 .info-list,.info-addresses{display:flex;flex-direction:column;gap:var(--gap-4)}
-@media (min-width:640px){.info-addresses{flex-direction:row;gap:var(--gap-6)}.info-addresses .info-item{flex:1;min-width:0}}
+@media (min-width:768px){.info-addresses{flex-direction:row;gap:var(--gap-6)}.info-addresses .info-item{flex:1;min-width:0}}
 .info-item{display:flex;flex-direction:column;gap:var(--gap-1)}
 .item-label{font-family:var(--font-body);font-size:var(--t-micro);color:var(--fg-muted)}
 .item-value{color:var(--fg);text-decoration:none;line-height:var(--lh-snug)}
@@ -232,6 +232,6 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
 .contact-form-v2 :is(.field-group,input,textarea){scroll-margin-top:calc(var(--header-height) + var(--gap-4))}
 /* Mobile (owner, 18 Dec 2026): the form card gives its width to the fields below 768, as the sidebar panels do; budget and timeline chips sit in two even columns below 640. */
 @media (max-width:767.98px){.contact-v2-body:not(.is-sentence) .form-card{padding:var(--gap-6)}}
-@media (max-width:639.98px){.contact-v2-body:not(.is-sentence) .chips-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.contact-v2-body:not(.is-sentence) .radio-chip span{justify-content:center;text-align:center;inline-size:100%;block-size:100%}}
+@media (max-width:767.98px){.contact-v2-body:not(.is-sentence) .chips-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.contact-v2-body:not(.is-sentence) .radio-chip span{justify-content:center;text-align:center;inline-size:100%;block-size:100%}}
 /* Newsletter opt-in: the whole label is the tap target, at least 44px tall (owner, 18 Dec 2026). */
 .contact-form-v2 .checkbox-optin{min-block-size:var(--control-size);cursor:pointer}

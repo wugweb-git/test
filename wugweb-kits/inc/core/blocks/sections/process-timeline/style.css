@@ -28,7 +28,7 @@
        than sitting as a short panel against a tall list. */
     align-items: stretch;
   }
-  @media (min-width: 1024px) {
+  @media (min-width: 1200px) {
     .approach-layout{ /* Even split. The cards were on 1.55fr against the CTA’s 1fr, which read as
        a main column with a sidebar bolted on rather than two halves. */  grid-template-columns: repeat(2, minmax(0, 1fr)); gap:var(--gap-6); }
     .approach-layout--solo{ /* No standing CTA (showCta false): the page’s own CTA follows, so the cards take the full row. */  grid-template-columns: minmax(0, 1fr); }
@@ -69,7 +69,7 @@
                 box-shadow var(--duration-normal) var(--easing-smooth),
                 filter var(--duration-normal) var(--easing-smooth);
   }
-  @media (min-width: 640px) { .approach-card { grid-template-columns: 8rem minmax(0, 1fr); } }
+  @media (min-width: 768px) { .approach-card { grid-template-columns: 8rem minmax(0, 1fr); } }
 
   .approach-card-visual {
     position: relative;
@@ -236,7 +236,7 @@
     margin-bottom:var(--gap-5);
     filter: drop-shadow(0 2px 12px color-mix(in srgb, var(--neutral-10) 70%, transparent));
   }
-  @media (min-width: 1024px) {
+  @media (min-width: 1200px) {
     .approach-cta { padding:var(--gap-8); }
     .approach-cta-inner{ /* Copy sits at the foot of the full-height panel, so the picture has room
        above it and the button lands level with the last card. */ 

@@ -85,7 +85,7 @@
 .wugweb-blog-index .picks-big .pc-thumb-wrap{aspect-ratio:16/10;border-radius:var(--radius-lg)}
 .wugweb-blog-index .blog-work-grid{display:grid;grid-template-columns:1fr;gap:var(--grid-gap)}
 @media (min-width:768px){.wugweb-blog-index .blog-work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:1024px){.wugweb-blog-index .blog-work-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1200px){.wugweb-blog-index .blog-work-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .wugweb-blog-index .related-card{ /* case-study card (same look as the related-card used on articles) */ text-decoration:none;display:flex;flex-direction:column;height:100%;border-radius:var(--radius-lg);overflow:hidden;background:var(--color-surface-elevated)}
 .wugweb-blog-index .related-visual{width:100%;aspect-ratio:16/10;overflow:hidden;position:relative;background:color-mix(in srgb,var(--neutral-10) 20%,transparent)}
 .wugweb-blog-index .related-visual img{width:100%;height:100%;object-fit:cover;display:block;}
@@ -102,7 +102,7 @@
 .wugweb-blog-index .bn-form{display:flex;flex-wrap:nowrap;align-items:stretch;gap:var(--gap-3)}
 .wugweb-blog-index .bn-form .nl-input{flex:1 1 auto;min-width:0;width:auto}
 .wugweb-blog-index .bn-form .btn{flex:0 0 auto}
-@media (max-width:639.98px){.wugweb-blog-index .bn-form{flex-wrap:wrap}.wugweb-blog-index .bn-form .btn{width:100%;justify-content:center}}
+@media (max-width:767.98px){.wugweb-blog-index .bn-form{flex-wrap:wrap}.wugweb-blog-index .bn-form .btn{width:100%;justify-content:center}}
 .wugweb-blog-index .blog-status{margin:0 0 var(--gap-4);font-size:var(--t-sm);color:var(--fg-muted);min-height:1.4em}
 .wugweb-blog-index .blog-status:empty{display:none}
 .wugweb-blog-index .blog-empty{display:flex;flex-direction:column;align-items:flex-start;gap:var(--gap-4);padding:var(--gap-10) 0;color:var(--fg-muted)}
@@ -111,7 +111,7 @@
 
 .wugweb-blog-index :is(.featured-grid,.picks-grid){ /* Mosaic layout owned by the theme (it used to come from GenerateBlocks’ generated CSS, so it vanished whenever that plugin was off). Featured: card left, list right. Picks: ruled rows left, big card right. One column below 1100px. */ display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap-10);align-items:start}
 .wugweb-blog-index :is(.featured-grid,.picks-grid)>*{margin-block:0} /* core Group’s flow spacing would push the second column down */
-@media (min-width:1024px){
+@media (min-width:1200px){
   .wugweb-blog-index .featured-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
   .wugweb-blog-index .picks-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
 }

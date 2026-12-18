@@ -28,7 +28,7 @@
   
   .svc-gallery-label { position: absolute; inset-inline: 0; bottom: 0; padding:var(--gap-7) var(--gap-4) var(--gap-3); font-family: var(--font-body); font-size:var(--t-micro); color: var(--neutral-1); background: linear-gradient(to top, color-mix(in srgb, var(--neutral-10) 70%, transparent), transparent); opacity: 0; transition: opacity var(--duration-normal) ease; }
   .svc-gallery a:hover .svc-gallery-label { opacity: 1; }
-  @media (max-width: 1023.98px) {
+  @media (max-width: 1199.98px) {
     .svc-panel { position: relative; height: auto; min-height: 0; padding-block:var(--section-y) var(--gap-12); }
     .svc-title { font-size:var(--t-h1); }
     .svc-gallery { grid-template-columns: repeat(2,1fr); }
@@ -41,7 +41,7 @@
 .svc-panel .svc-btn{ /* Source intends white buttons with ash text; the shared .btn surface was winning. */ background:var(--neutral-0);color:var(--color-ash)}
 .svc-panel .svc-btn:hover{background:var(--svc-accent);border-color:var(--svc-accent);color:var(--color-ash)}
 /* Touch targets: 44px tall tabs and buttons below desktop. */
-@media (max-width: 1023.98px) {
+@media (max-width: 1199.98px) {
   .svc-tab { min-height: 44px; }
   .svc-panel .svc-btn { min-height: 44px; display: inline-flex; align-items: center; }
 }

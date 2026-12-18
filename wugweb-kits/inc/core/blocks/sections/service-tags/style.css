@@ -211,10 +211,10 @@
      tablet  640–1023 40px chip / 20px glyph  (50%)
      desktop ≥1024px  44px chip / 24px glyph  (55%)
      The tag field sets both, so the chip never drifts from the label size. */  --tag-chip: 2.25rem; --tag-chip-glyph: var(--gap-4); }
-  @media (min-width: 640px) {
+  @media (min-width: 768px) {
     .tag-field { --tag-chip: 2.5rem; --tag-chip-glyph: var(--gap-5); }
   }
-  @media (min-width: 1024px) {
+  @media (min-width: 1200px) {
     .tag-field { --tag-chip: 2.75rem; --tag-chip-glyph: var(--gap-6); }
   }
 
@@ -226,7 +226,7 @@
      matched AT exactly 640px, so a 640px viewport got tablet chip sizing and
      phone padding at the same time. Source order decided the winner, which is
      not a decision anyone made. */
-  @media (max-width: 639.98px) {
+  @media (max-width: 767.98px) {
     .tag-field { min-height: 30rem; }
     .tag-face { padding:var(--gap-3) var(--gap-4); gap:var(--gap-3); }
   }

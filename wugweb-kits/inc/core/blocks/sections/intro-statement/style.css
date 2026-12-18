@@ -14,7 +14,7 @@
     margin-top:var(--gap-10);
   }
 
-  @media (min-width: 1024px) {
+  @media (min-width: 1200px) {
     .intro-body {
       grid-template-columns: 1.3fr 1fr;
     }

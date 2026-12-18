@@ -58,7 +58,7 @@
   }
 
   /* ── Mobile, 480–767.98: stacked, vertical ─────────────────────── */
-  @media (min-width: 640px) {
+  @media (min-width: 768px) {
     .sector-card {
       flex-direction: column; align-items: flex-start; justify-content: space-between;
       gap:var(--gap-6);
@@ -82,7 +82,7 @@
   }
 
   /* ── Desktop, ≥ 1024: 4 columns, full padding ───────────────────── */
-  @media (min-width: 1024px) {
+  @media (min-width: 1200px) {
     .sector-card {
       --tile: calc(var(--gap-8) * 2);               /* 64 */
       --glyph: var(--gap-10);                       /* 40 */

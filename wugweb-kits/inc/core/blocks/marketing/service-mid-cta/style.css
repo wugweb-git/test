@@ -54,7 +54,7 @@
     margin-bottom:var(--gap-5);
     filter: drop-shadow(0 2px 12px color-mix(in srgb, var(--neutral-10) 70%, transparent));
   }
-  @media (min-width: 1024px) {
+  @media (min-width: 1200px) {
     .approach-cta { padding:var(--gap-8); }
     .approach-cta-inner{ /* Copy sits at the foot of the full-height panel, so the picture has room
        above it and the button lands level with the last card. */ 

@@ -4,7 +4,7 @@
 .wp-block-wugweb-portfolio-card.is-style-compact h3{font-size:var(--fluid-body-md);margin-top:var(--gap-1)}
 .wp-block-wugweb-portfolio-card.is-style-compact .work-client{margin-top:var(--gap-2)}
 .wp-block-wugweb-portfolio-card.is-style-compact :is(img,video){aspect-ratio:16/9}
-@media (min-width:640px){
+@media (min-width:768px){
   .wp-block-wugweb-portfolio-card.is-style-row > a,
   .wp-block-wugweb-portfolio-card.is-style-row li > a{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:var(--gap-5);align-items:center}
   .wp-block-wugweb-portfolio-card.is-style-row :is(img,video,.wugweb-ph){grid-column:1;width:100%;aspect-ratio:4/3;object-fit:cover}

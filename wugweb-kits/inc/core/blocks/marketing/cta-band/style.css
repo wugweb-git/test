@@ -154,7 +154,7 @@
      through the middle. Lighten instead of disappearing. */ 
     background: var(--neutral-8);
   }
-  @media (min-width: 1024px) {
+  @media (min-width: 1200px) {
     .global-final-cta { min-height: 560px; }
   }
   @media (max-width: 767.98px) {

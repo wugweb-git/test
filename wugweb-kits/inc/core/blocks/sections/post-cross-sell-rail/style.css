@@ -5,4 +5,4 @@
 @media (min-width: 768px){.related-grid.is-posts{ grid-template-columns: repeat(3, minmax(0, 1fr)); }}
 .related-grid.is-posts > li{ display: flex; min-width: 0; }
 .related-grid.is-posts > li > .wugweb-bc{ flex: 1; }
-@media (min-width: 640px){.article-prevnext{ grid-template-columns: 1fr 1fr; }}
+@media (min-width: 768px){.article-prevnext{ grid-template-columns: 1fr 1fr; }}

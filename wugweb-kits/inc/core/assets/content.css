@@ -6,7 +6,7 @@
 .wugweb-section__card:hover,.wugweb-content-card:hover{background:var(--wp--preset--color--neutral-7)}
 .wugweb-content-card a{color:inherit}
 .wugweb-section__eyebrow,.wugweb-content-eyebrow{margin:0 0 var(--wp--preset--spacing--g-2);font-family:var(--wp--preset--font-family--body);font-size:var(--wp--preset--font-size--caption);font-weight:var(--wp--custom--font-weight--regular);letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--wp--preset--color--neutral-3)}
-@media(max-width:1023.98px){.wugweb-section__grid,.wugweb-content-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1199.98px){.wugweb-section__grid,.wugweb-content-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:767.98px){.wugweb-section__grid,.wugweb-content-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.wugweb-section__card,.wugweb-content-card{transition:none}}
 

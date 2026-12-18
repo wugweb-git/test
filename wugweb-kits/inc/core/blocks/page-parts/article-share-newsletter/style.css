@@ -19,5 +19,5 @@
     .post-layout:not(.has-cover) .post-hero, .post-layout:not(.has-cover) .post-body { max-width: 720px; }
   }
 @media (min-width: 768px){ .article-meta { grid-template-columns: repeat(5, max-content); } }
-@media (min-width: 640px){ .article-prevnext { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 768px){ .article-prevnext { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1200px){ .related-grid.is-posts { grid-template-columns: repeat(3, 1fr); } }

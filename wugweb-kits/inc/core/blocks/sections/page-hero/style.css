@@ -5,7 +5,7 @@
 .about-hero{ /* about */ padding-block:var(--space-page-head) 0}
 .about-hero-content h1{max-width:16ch}
 .about-hero-media{margin-top:var(--section-y)}
-@media (min-width:1024px){.about-hero-media{margin-top:var(--section-y)}}
+@media (min-width:1200px){.about-hero-media{margin-top:var(--section-y)}}
 .about-hero-frame{position:relative;border-radius:var(--radius-2xl);overflow:hidden}
 .about-hero-media video,.about-hero-media .wugweb-ph{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;background:color-mix(in srgb,var(--neutral-8) 60%,transparent)}
 .about-hero-media .wugweb-ph{background:var(--neutral-5);border-radius:0}
@@ -44,7 +44,7 @@
 .thank-you p{margin-top:var(--gap-5);max-width:45ch;margin-inline:auto;color:var(--fg-muted)}
 .thank-you-actions{display:flex;gap:var(--gap-4);justify-content:center;margin-top:var(--gap-10)}
 .hero-section.is-split{ /* split (footer/impact, footer/subscription) */ padding-top:calc(var(--section-y)*1.5);padding-bottom:var(--section-y);display:grid;gap:var(--gap-8);align-items:center}
-@media (min-width:1024px){.hero-section.is-split{grid-template-columns:1.1fr .9fr;gap:var(--gap-12)}}
+@media (min-width:1200px){.hero-section.is-split{grid-template-columns:1.1fr .9fr;gap:var(--gap-12)}}
 .is-split .hero-content h1{font-size:var(--fluid-display);line-height:var(--lh-display);letter-spacing:var(--wp--custom--tracking--tighter);margin-bottom:var(--gap-6)}
 .is-split .hero-lead{font-size:var(--fluid-body-lg);line-height:var(--lh-xl);color:var(--color-text-primary);margin-bottom:var(--gap-4);max-width:45ch}
 .hero-body{font-size:var(--fluid-body-md);line-height:var(--lh-body);color:var(--color-text-secondary);margin-bottom:var(--gap-8);max-width:50ch}
@@ -137,4 +137,4 @@
 .contact-v2-container .contact-card .contact-card-value{margin:0;font-size:var(--fluid-h5);font-weight:var(--font-weight-semibold);line-height:var(--lh-snug);color:var(--color-ash)}
 .contact-v2-container .contact-card .contact-card-value a{color:inherit;text-decoration:none}
 .contact-card-value a:hover{text-decoration:underline}
-/* --breakpoint-lg */ @media (min-width:1024px){.contact-v2-container:has(.contact-card){grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:var(--gap-12)}.contact-card{padding:var(--gap-8)}}
+/* --breakpoint-lg */ @media (min-width:1200px){.contact-v2-container:has(.contact-card){grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:var(--gap-12)}.contact-card{padding:var(--gap-8)}}

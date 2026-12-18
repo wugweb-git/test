@@ -12,7 +12,7 @@
     gap:var(--gap-4);
     margin-top:var(--gap-8);
   }
-  @media (min-width: 640px) {
+  @media (min-width: 768px) {
     .platform-grid { grid-template-columns: repeat(3, 1fr); }
   }
 
@@ -68,8 +68,8 @@
   .static-head h1 { font-size:var(--t-h1); margin-top:var(--gap-4); max-width: 18ch; }
   .static-lede { margin-top:var(--gap-5); max-width: 55ch; color: var(--fg-muted); font-size:var(--t-l); line-height:var(--lh-l); }
   .sitemap-grid { display: grid; gap:var(--gap-8); margin-top:var(--section-y); padding-top:var(--section-y); }
-  @media (min-width: 640px) { .sitemap-grid { grid-template-columns: repeat(2, 1fr); } }
-  @media (min-width: 1024px) { .sitemap-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 768px) { .sitemap-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1200px) { .sitemap-grid { grid-template-columns: repeat(3, 1fr); } }
   .sitemap-col-head { display: flex; align-items: baseline; gap:var(--gap-3); border-bottom:0; padding-bottom:var(--gap-3); margin-bottom:var(--gap-4); }
   .sitemap-n { font-family: var(--font-body); font-size:var(--t-micro); color: var(--color-accent-primary); letter-spacing:var(--wp--custom--tracking--wider); }
   .sitemap-col h2 { font-size:var(--t-h5); font-weight:var(--font-weight-semibold); }
@@ -109,7 +109,7 @@
 
 .wp-block-wugweb-about-section.stats,.wp-block-wugweb-about-section.values{padding-block:var(--section-y);}
 .stats ul,.values-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap-6)}
-@media (min-width:1024px){.stats ul{gap:var(--gap-8)}}
+@media (min-width:1200px){.stats ul{gap:var(--gap-8)}}
 .values-list{margin-top:var(--gap-12)}
 @media (min-width:768px){.stats ul,.values-list{grid-template-columns:repeat(4,1fr)}}
 .stats li,.values-list li{list-style:none}
@@ -141,7 +141,7 @@
 .reviews-more{margin:var(--gap-6) 0 0}
 .reviews-more a{color:var(--fg-muted);font-size:var(--fluid-body-sm)}
 @media (min-width:768px){.reviews-platforms{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:1024px){.reviews-band{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
+@media (min-width:1200px){.reviews-band{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
 
 
 /* Core-block versions */

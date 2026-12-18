@@ -82,7 +82,7 @@
   background: var(--color-surface-elevated);
 }
 .case-hero-media { inline-size: 100%; block-size: auto; display: block; }
-/* --breakpoint-lg */ @media (min-width: 1024px) {
+/* --breakpoint-lg */ @media (min-width: 1200px) {
   .case-hero {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
     align-items: start;
@@ -144,7 +144,7 @@
   line-height:var(--lh-body);
 }
 /* --breakpoint-md */ @media (min-width: 768px) { .case-points { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-/* --breakpoint-lg */ @media (min-width: 1024px) { .case-points { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* --breakpoint-lg */ @media (min-width: 1200px) { .case-points { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 .case-figure{ /* Figure (CaseFigureastro) */  margin:var(--space-page-lg) 0; display: grid; gap:var(--space-page-sm); }
 .case-figure-media {
@@ -351,7 +351,7 @@
 }
 .case-related-industry { margin:var(--space-page-xs) 0 0; color: var(--color-text-muted); font-size:var(--fluid-caption); }
 /* --breakpoint-md */ @media (min-width: 768px) { .case-related-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-/* --breakpoint-lg */ @media (min-width: 1024px) { .case-related:not(.case-related--next) .case-related-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* --breakpoint-lg */ @media (min-width: 1200px) { .case-related:not(.case-related--next) .case-related-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .case-related--next .case-related-list { grid-template-columns: 1fr; }
 
 .case-closing{ /* Closing media: WordPress stand-in for the Astro All screens block (files no chapter claimed; plain figures; no viewer). */  margin:var(--section-y) 0; display: grid; gap:var(--space-page-md); }
@@ -369,7 +369,7 @@
 }
 .case-closing-summary:focus-visible { outline: var(--focus-primary); outline-offset: 2px; }
 /* --breakpoint-md */ @media (min-width: 768px) { .case-closing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-/* --breakpoint-lg */ @media (min-width: 1024px) { .case-closing-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* --breakpoint-lg */ @media (min-width: 1200px) { .case-closing-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 .case-figure[hidden],
 .case-pair-item[hidden],
@@ -400,7 +400,7 @@
   background: var(--color-surface-elevated);
 }
 /* --breakpoint-md */ @media (min-width: 768px) { .case-mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-/* --breakpoint-lg */ @media (min-width: 1024px) { .case-mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* --breakpoint-lg */ @media (min-width: 1200px) { .case-mosaic { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 .case-wall{ /* Wall (CaseWallastro): 7 or more files in fixed 4/3 frames. The file is shown whole (contain); never cropped. */  display: grid; gap:var(--space-page-sm); margin:var(--space-page-lg) 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .case-wall-item { margin:0; min-inline-size: 0; }
@@ -415,7 +415,7 @@
   background: var(--color-surface-elevated);
 }
 /* --breakpoint-md */ @media (min-width: 768px) { .case-wall { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-/* --breakpoint-lg */ @media (min-width: 1024px) { .case-wall { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* --breakpoint-lg */ @media (min-width: 1200px) { .case-wall { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 .case-loop{ /* Loop (CaseLoopastro): the box takes the files own ratio (inline aspect-ratio from the manifest); so nothing jumps when it starts. */  margin:var(--space-page-lg) 0; display: grid; gap:var(--space-page-sm); }
 .case-loop-media {
@@ -568,13 +568,13 @@
   border-radius:var(--radius-xs);
   background: var(--color-surface-elevated);
 }
-/* --breakpoint-sm */ @media (min-width: 640px) { .case-screens-set[data-shape='wide'] .case-screens-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* --breakpoint-sm */ @media (min-width: 768px) { .case-screens-set[data-shape='wide'] .case-screens-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* --breakpoint-md */ @media (min-width: 768px) {
   .case-screens-chips { flex-wrap: wrap; overflow-x: visible; }
   .case-screens-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap:var(--space-page-sm); }
   .case-screens-set[data-shape='wide'] .case-screens-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-/* --breakpoint-lg */ @media (min-width: 1024px) {
+/* --breakpoint-lg */ @media (min-width: 1200px) {
   .case-screens-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); }
   .case-screens-set[data-shape='wide'] .case-screens-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
@@ -683,7 +683,7 @@
 .case-inserted > * { margin:0; max-width: 100%; }
 
 .case-stats-list{ /* Stats and results as numbered stat cards (same look as the About page stat cards and the Stat card group style). */  counter-reset: case-stat; }
-/* --breakpoint-lg */ @media (min-width: 1024px) { .case-stats-list:has(> :nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* --breakpoint-lg */ @media (min-width: 1200px) { .case-stats-list:has(> :nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .case-stat { counter-increment: case-stat; position: relative; display: flex; flex-direction: column; justify-content: space-between; gap:var(--gap-6); min-block-size: 15rem; padding:var(--gap-6); border-radius:var(--radius-lg); transition: background-color var(--duration-ms-700) var(--easing-out), color var(--duration-ms-700) var(--easing-out); }
 .case-stat::before { content: counter(case-stat, decimal-leading-zero); position: absolute; top: var(--gap-6); right: var(--gap-6); color: var(--fg-muted); font-size:var(--fluid-label); font-variant-numeric: tabular-nums; }
 .case-stat-value { font-size:var(--fluid-display); font-weight:var(--font-weight-regular); letter-spacing:var(--wp--custom--tracking--tight); font-variant-numeric: tabular-nums; margin-top:var(--gap-8); }
@@ -712,7 +712,7 @@
     border-top:0;
   }
 }
-/* --breakpoint-lg */ @media (min-width: 1024px) {
+/* --breakpoint-lg */ @media (min-width: 1200px) {
   .wugweb-case-study-v2.is-style-stacked .case-hero{ /* Stacked: text across the full width; cover full width below. */  grid-template-columns: minmax(0, 1fr); gap:var(--space-page-xl); }
   .wugweb-case-study-v2.is-style-stacked .case-hero-title { max-inline-size: 20ch; }
 
@@ -731,7 +731,7 @@
 .wugweb-case-study-v2.is-style-narrow .case-page{ /* Body at reading width (block style Reading width on the body part). */  grid-template-columns: minmax(0, 880px); }
 /* --breakpoint-md */ @media (min-width:768px){:is(.wugweb-case-study-v2.is-style-stacked,.wugweb-case-study-v2.is-style-centred) .case-hero :is(.article-ai){max-width:none}}
 .wugweb-case-study-v2.is-style-centred .case-hero :is(.article-ai){justify-content:center}
-/* --breakpoint-lg */ @media (min-width:1024px){.wugweb-case-study-v2.is-style-reverse .case-hero{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.wugweb-case-study-v2.is-style-reverse .case-hero-cover{order:-1}}
+/* --breakpoint-lg */ @media (min-width:1200px){.wugweb-case-study-v2.is-style-reverse .case-hero{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.wugweb-case-study-v2.is-style-reverse .case-hero-cover{order:-1}}
 /* --breakpoint-md */ @media (min-width:768px){
   .wugweb-case-study-v2:is(.is-style-stacked,.is-style-centred) .case-hero-meta:has(dt:nth-of-type(8)){display:block;columns:5 9rem;column-gap:var(--space-page-lg)}
   .wugweb-case-study-v2:is(.is-style-stacked,.is-style-centred) .case-hero-meta:has(dt:nth-of-type(8)) dt{break-after:avoid}

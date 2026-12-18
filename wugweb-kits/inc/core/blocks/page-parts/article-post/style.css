@@ -83,7 +83,7 @@
   .nl-input:focus { border-color: var(--accent); outline: none; box-shadow: var(--shadow-glow-accent); }
 
   .article-prevnext { display: grid; gap:var(--gap-4); margin-top:var(--gap-10); grid-template-columns: 1fr; }
-  @media (min-width: 640px) { .article-prevnext { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 768px) { .article-prevnext { grid-template-columns: 1fr 1fr; } }
   .pn-link { display: flex; flex-direction: column; gap:var(--gap-1); padding:var(--gap-5); text-decoration: none; background: var(--color-surface-elevated); border-radius:var(--radius-lg); box-shadow: var(--shadow-sm); transition: box-shadow var(--duration-normal) ease, transform var(--duration-normal) ease; }
   .pn-link:hover { transform: var(--hover-button-transform); box-shadow: var(--hover-card-shadow); }
   .pn-next { text-align: right; }

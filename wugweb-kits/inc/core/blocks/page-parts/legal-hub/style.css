@@ -31,7 +31,7 @@
     display: grid;
     gap:var(--grid-gap);
   }
-  @media (min-width: 1024px) {
+  @media (min-width: 1200px) {
     .legal-hub-grid{ /* Nav column sized to its longest label (”Cookie Settings”) plus
        breathing room, not a guessed fraction — content column takes the
        rest, up to whatever max-width the page’s own .legal/.static-page
@@ -50,7 +50,7 @@
     flex-direction: column;
     gap:var(--gap-1);
   }
-  @media (max-width: 1023.98px) {
+  @media (max-width: 1199.98px) {
     .legal-hub-nav ul { flex-direction: row; flex-wrap: wrap; gap:var(--gap-2); }
   }
 
@@ -75,7 +75,7 @@
                 color var(--duration-fast) var(--easing-out),
                 border-color var(--duration-fast) var(--easing-out);
   }
-  @media (max-width: 1023.98px) {
+  @media (max-width: 1199.98px) {
     .legal-hub-nav a,
     .legal-hub-action {
       width: auto;
