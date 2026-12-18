@@ -226,6 +226,7 @@ What has been changed without going through wp-admin, and how WordPress and its 
 |---|---|---|
 | Email addresses kept out of Cloudflare's email obfuscation | The innermost block that prints an email address is wrapped in `email_off` comments, so `hello@wugweb.com` stays a plain address and no `/cdn-cgi/l/email-protection` link appears | `inc/email-off.php` (a `render_block` filter), loaded from `functions.php` |
 | Amplitude held until consent by `data-src` | The loader carries its address in `data-src`, not `src`, until a visitor accepts analytics; the consent script reads `data-src`. Nothing from Amplitude loads before consent | `inc/amplitude.php`, `inc/core/blocks/components/cookie-consent/view.js` |
+| Header rebuilt as core blocks (owner) | Site Logo, Navigation, Buttons and Paragraph blocks instead of typed HTML; labels match the site (Work, Terms of use, the footer's copyright wording); the active link is marked on the Navigation block too; the copyright year in header and footer follows the current year. Same look at 375, 768 and 1200 (measured against the old header) | `parts/header.html`, `assets/css/site-shell.css`, `inc/core/includes/global-sections.php`, `inc/footer-links.php` |
 | Alt text on the CTA card pictures | "Ready to start a project card, desktop layout" and "... mobile layout" | `inc/core/blocks/marketing/cta-band/render.php` |
 
 **Outside the theme, on the servers:**
@@ -406,7 +407,7 @@ Not editable from a page; edit the file, or the part in the Site Editor (then ex
 
 | File | Typed text |
 |---|---|
-| `parts/header.html` | Menu labels (Home, About, Services, Works, Blog), "Let's Talk", "Get in touch", email, WhatsApp, phone, Terms of Service, Privacy Policy, copyright line |
+| `parts/header.html` | Core blocks since 18 Dec (Site Logo, Navigation, Buttons, Paragraph), editable in the Site Editor: menu labels (Home, About, Services, Work, Blog), "Let's Talk", "Get in touch", email, WhatsApp, phone, Terms of use, Privacy Policy, copyright line (year filled in automatically by `inc/footer-links.php`). The menu toggle is the one HTML block |
 | `parts/footer.html` | "Let's build great experiences together", email, phone, copyright line |
 | `parts/post-loop.html` | Empty state "Nothing found here yet." |
 | `parts/case-study-loop.html` | Empty state "No case studies here yet." |
