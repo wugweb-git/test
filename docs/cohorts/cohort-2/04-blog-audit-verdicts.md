@@ -1,18 +1,18 @@
 # Item 2d: blog audit, one proposed verdict per major post (22)
 
-**Closed:** Superseded 17 Dec, as below. Nothing left in this file.
+~~**Closed:** Superseded 17 Dec, as below. Nothing left in this file.~~
 
-Status (17 Dec 2026): superseded. The owner ruled "fix it": all 22 posts were rewritten or restructured on test, none retired. 211 (UX meets CX) was merged into 209 and set to draft. Record: `docs/blog-audit-2026-11-29.md` section 3.
+~~Status (17 Dec 2026): superseded. The owner ruled "fix it": all 22 posts were rewritten or restructured on test, none retired. 211 (UX meets CX) was merged into 209 and set to draft. Record: `docs/blog-audit-2026-11-29.md` section 3.~~
 
 ~~Status: proposals. The owner decides each post. Nothing is deleted, unpublished or redirected.~~
 
-Basis: the 29 Nov audit (`docs/blog-audit-2026-11-29.md`, section 3, "Content is bad") and the store data where a post has a query row (17 Nov to 6 Dec 2026). **Limit:** the verdicts take the audit's reasons. On 7 Dec this session re-read the opening and headings on test for posts 135, 154, 159 and 201 (and 125, 126 and 3375, outside this table). Posts 124, 166, 186, 170 and the rest of the list were not re-read here. Read each one on test before approving its verdict.
+~~Basis: the 29 Nov audit (`docs/blog-audit-2026-11-29.md`, section 3, "Content is bad") and the store data where a post has a query row (17 Nov to 6 Dec 2026). **Limit:** the verdicts take the audit's reasons. On 7 Dec this session re-read the opening and headings on test for posts 135, 154, 159 and 201 (and 125, 126 and 3375, outside this table). Posts 124, 166, 186, 170 and the rest of the list were not re-read here. Read each one on test before approving its verdict.~~
 
-Verdicts: keep, refresh, merge, retire. "Retire" is a proposal only. Under the house rule, a retired address returns 404 or 410 with no redirect and leaves the sitemap; it needs the owner's yes.
+~~Verdicts: keep, refresh, merge, retire. "Retire" is a proposal only. Under the house rule, a retired address returns 404 or 410 with no redirect and leaves the sitemap; it needs the owner's yes.~~
 
 ## ~~Rewrite or remove (15)~~
 
-| ID | Title | Proposed verdict | One-sentence reason | Search data (store) |
+| ~~ID~~ | Title | Proposed verdict | One-sentence reason | Search data (store) |
 |---|---|---|---|---|
 | ~~124~~ | A Guide to Evaluating Design Projects | Rewrite | The audit found the body pasted twice with two empty sections. | None |
 | ~~200~~ | Use this easy checklist to ensure a smooth design handoff | Rewrite | The body is pasted twice and says "hangovers" for handovers. | None |
@@ -32,7 +32,7 @@ Verdicts: keep, refresh, merge, retire. "Retire" is a proposal only. Under the h
 
 ## ~~Off-topic or stale, keep or cut (7)~~
 
-| ID | Title | Proposed verdict | One-sentence reason | Search data (store) |
+| ~~ID~~ | Title | Proposed verdict | One-sentence reason | Search data (store) |
 |---|---|---|---|---|
 | ~~188~~ | The 80/20 Path to Innovation: Lessons from Gandhi | Retire | Off-topic for a UI/UX agency blog. | None |
 | ~~189~~ | The AI-Native Marketing Team: Four New Roles | Keep or retire (owner) | Marketing, not the six services; it is recent (25 Jun 2026) and could stay as a point of view. | None |
@@ -44,13 +44,13 @@ Verdicts: keep, refresh, merge, retire. "Retire" is a proposal only. Under the h
 
 ## ~~The conflict to rule on~~
 
-**Post 162, video commerce.** The cohort plan (item 5) says "keep as it is, no investment". The audit says rewrite because its stats are from 2014 to 2018. The search data supports keeping it for reach (22% of impressions, 320 searches a month by Keyword Planner, 0 clicks) but not for leads. The owner's cohort decision is the latest explicit one. Proposed: keep the post, and replace its 2014 to 2018 figures with sourced 2026 figures or remove them. Owner to confirm.
+~~**Post 162, video commerce.** The cohort plan (item 5) says "keep as it is, no investment". The audit says rewrite because its stats are from 2014 to 2018. The search data supports keeping it for reach (22% of impressions, 320 searches a month by Keyword Planner, 0 clicks) but not for leads. The owner's cohort decision is the latest explicit one. Proposed: keep the post, and replace its 2014 to 2018 figures with sourced 2026 figures or remove them. Owner to confirm.~~
 
 ## ~~Other notes~~
 
-- 159 and 135 are in this table and in file 03 or 02. They are not part of the 15 by audit category.
-- 166 needs an owner decision before anything else: it is the one post the audit calls a reputational risk.
-- Dashes: the audit lists 27 posts with dashes in text. Cohort 3 fixes them, on a yes. Not part of these verdicts.
+- ~~159 and 135 are in this table and in file 03 or 02. They are not part of the 15 by audit category.~~
+- ~~166 needs an owner decision before anything else: it is the one post the audit calls a reputational risk.~~
+- ~~Dashes: the audit lists 27 posts with dashes in text. Cohort 3 fixes them, on a yes. Not part of these verdicts.~~
 
 ## ~~Owner questions~~
 

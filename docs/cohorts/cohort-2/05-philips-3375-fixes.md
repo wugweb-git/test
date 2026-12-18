@@ -1,11 +1,11 @@
 # Item 2e: Philips post 3375, fix list
 
-**Closed (18 Dec 2026):** Done: 1 to 3 (Philips spelling in title, body and SEO title), 4 (description option A), 5 (cover set), 6 (0 dashes on the rendered page). 7 and publication: owner, 18 Dec: no change to the images, the post stays published.
+~~**Closed (18 Dec 2026):** Done: 1 to 3 (Philips spelling in title, body and SEO title), 4 (description option A), 5 (cover set), 6 (0 dashes on the rendered page). 7 and publication: owner, 18 Dec: no change to the images, the post stays published.~~
 
 ~~Status: proposal. Nothing written to test. The post is published on test.~~
-Read on test, 7 Dec 2026: post 3375, "Phillips Tablet Assisted Selling App" (post type: post, status: publish, 1,555 words, 17 image tags, no featured image).
+~~Read on test, 7 Dec 2026: post 3375, "Phillips Tablet Assisted Selling App" (post type: post, status: publish, 1,555 words, 17 image tags, no featured image).~~
 
-**Stop before any fix.** The post reads as a scope-of-work document from Wug Web Services for Dentsu Webchutney, and it names the client in its description. The rule is no client named without a permission status on record. Owner to confirm the post is cleared for publication before the fixes below are applied, or to unpublish it.
+~~**Stop before any fix.** The post reads as a scope-of-work document from Wug Web Services for Dentsu Webchutney, and it names the client in its description. The rule is no client named without a permission status on record. Owner to confirm the post is cleared for publication before the fixes below are applied, or to unpublish it.~~
 
 ## ~~Fix list (current to proposed)~~
 
@@ -21,8 +21,8 @@ Read on test, 7 Dec 2026: post 3375, "Phillips Tablet Assisted Selling App" (pos
 
 ## ~~Other things the owner should know~~
 
-- The post is a scope-of-work document, not a case study. It has no outcome and no approval record. Its place in the blog should be decided with the blog audit verdicts (file 04), which does not list it.
-- Images are a mix of PNG and GIF. Animated GIFs of other companies' interfaces are the largest risk for copyright and for page weight.
+- ~~The post is a scope-of-work document, not a case study. It has no outcome and no approval record. Its place in the blog should be decided with the blog audit verdicts (file 04), which does not list it.~~
+- ~~Images are a mix of PNG and GIF. Animated GIFs of other companies' interfaces are the largest risk for copyright and for page weight.~~
 
 ## ~~Owner questions~~
 

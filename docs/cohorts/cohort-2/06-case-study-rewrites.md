@@ -1,20 +1,20 @@
 # Item 2f: case studies 474, 488 (Adneto marketing tone) and templated outcome text in 478, 479, 480, 482
 
-**Closed (test, 18 Dec 2026):** 474 and 488 rewritten (owner approved). 478, 479, 480 and 482: the narrowed outcome and conclusion lines below are on test, the 20 million figure is gone, "Stronger Employer Brand" (479) and "Strengthened Digital Presence" (482) are cut (backup `case-studies-478-482-before-narrow-test-20261218.tsv`). Owner, 18 Dec: remove the two "owner to confirm" lines (478 "Poor Mobile Experience", 479 "Outdated Visual Language") and the Impact claims in the summaries of 478 and 479: done (backup `case-studies-478-479-before-summary-test-20261218.tsv`).
+~~**Closed (test, 18 Dec 2026):** 474 and 488 rewritten (owner approved). 478, 479, 480 and 482: the narrowed outcome and conclusion lines below are on test, the 20 million figure is gone, "Stronger Employer Brand" (479) and "Strengthened Digital Presence" (482) are cut (backup `case-studies-478-482-before-narrow-test-20261218.tsv`). Owner, 18 Dec: remove the two "owner to confirm" lines (478 "Poor Mobile Experience", 479 "Outdated Visual Language") and the Impact claims in the summaries of 478 and 479: done (backup `case-studies-478-479-before-summary-test-20261218.tsv`).~~
 
 ~~Status: proposals for the owner. Nothing written to test. Each rewrite only narrows a claim; no claim is added.~~
 
-Read on test, 7 Dec 2026: the opening (about, challenges, solutions) and the closing outcome lines of each post. Post IDs and titles as on test. Case study slugs are unchanged.
+~~Read on test, 7 Dec 2026: the opening (about, challenges, solutions) and the closing outcome lines of each post. Post IDs and titles as on test. Case study slugs are unchanged.~~
 
-Rule used: any number needs its source and date, or it comes out. Any "significantly", "revolutionary", "vast", "seamlessly" or "testament" comes out unless a source backs it.
+~~Rule used: any number needs its source and date, or it comes out. Any "significantly", "revolutionary", "vast", "seamlessly" or "testament" comes out unless a source backs it.~~
 
 ---
 
 ## ~~474: Bankco (Adneto)~~
 
-Current title: "Revolutionising Financial Engagement with a Banking Super App". SEO title: "Bankco: Banking Super App for Rewards and Commerce | Wugweb".
+~~Current title: "Revolutionising Financial Engagement with a Banking Super App". SEO title: "Bankco: Banking Super App for Rewards and Commerce | Wugweb".~~
 
-| Passage | Current | Proposed | Why |
+| ~~Passage~~ | Current | Proposed | Why |
 |---|---|---|---|
 | ~~About~~ | Bankco is Adneto's flagship "Super App" product, engineered to revolutionize how financial institutions engage their customers. | Bankco is Adneto's super app for banks. It puts banking, commerce and rewards in one app. | "flagship" and "engineered to revolutionize" are marketing claims. "Super app for banks" is what the product is, to be confirmed against the client brief. |
 | ~~About~~ | Bankco's core mission is to transform a bank's digital presence into a vibrant ecosystem, driving customer loyalty, increasing engagement, and unlocking new revenue streams... | Cut the sentence. | Mission and "vibrant ecosystem" are unsourced. |
@@ -26,9 +26,9 @@ Current title: "Revolutionising Financial Engagement with a Banking Super App". 
 
 ## ~~488: Gratify (Adneto)~~
 
-Current title: "The AI Rewards Platform for Feedback and Engagement". SEO title: "Gratify: AI Rewards Platform for Brands & Merchants | Wugweb".
+~~Current title: "The AI Rewards Platform for Feedback and Engagement". SEO title: "Gratify: AI Rewards Platform for Brands & Merchants | Wugweb".~~
 
-| Passage | Current | Proposed | Why |
+| ~~Passage~~ | Current | Proposed | Why |
 |---|---|---|---|
 | ~~About~~ | Gratify is Adneto's dynamic Rewards & Feedback platform... Unlike a general loyalty program, Gratify provides a sophisticated, AI-driven engine designed to significantly boost revenue, enhance customer loyalty, and deepen engagement. | Gratify is Adneto's rewards and feedback platform for brands and merchants. It runs offers, feedback campaigns and an engagement hub. | Cut "sophisticated" and "significantly boost". The feature list is kept. |
 | ~~Outcome intro~~ | Gratify stands as a testament to intelligent customer engagement, providing brands and merchants with a powerful tool to drive measurable business outcomes. | Cut the sentence. | Opinion, no source. |
@@ -39,11 +39,11 @@ Current title: "The AI Rewards Platform for Feedback and Engagement". SEO title:
 
 ## ~~478: Cartier careers website redesign (templated outcome text)~~
 
-Current title: "Redesigning the Careers Website: Where Passion Meets Excellence".
+~~Current title: "Redesigning the Careers Website: Where Passion Meets Excellence".~~
 
-Pattern found: four outcome headings, each a bold phrase and a sentence, with no figure. Three of them claim a result the page cannot show ("attracted top talent", "enhanced candidate experience", "expanded talent diversity"). The Conclusion says the redesign "yielded significant positive outcomes".
+~~Pattern found: four outcome headings, each a bold phrase and a sentence, with no figure. Three of them claim a result the page cannot show ("attracted top talent", "enhanced candidate experience", "expanded talent diversity"). The Conclusion says the redesign "yielded significant positive outcomes".~~
 
-| Passage | Current | Proposed |
+| ~~Passage~~ | Current | Proposed |
 |---|---|---|
 | ~~Challenges~~ | "Poor Mobile Experience: Accessibility was limited on mobile devices." | "Mobile experience: the earlier site was hard to use on phones (owner to confirm from the brief)." |
 | ~~Conclusion, lead~~ | "The strategic redesign of Cartier's Career Website yielded significant positive outcomes, enhancing its position as a leading employer in the luxury sector" | "The redesigned careers site gives candidates a view of Cartier's culture, roles and application steps. No hiring results are stated on this page." |
@@ -54,9 +54,9 @@ Pattern found: four outcome headings, each a bold phrase and a sentence, with no
 
 ## ~~479: Inkompass (PMI, with Leo Burnett) (templated outcome text)~~
 
-Current title: "An Internship Website Cultivating Global Talent for a Smoke-Free Future".
+~~Current title: "An Internship Website Cultivating Global Talent for a Smoke-Free Future".~~
 
-| Passage | Current | Proposed |
+| ~~Passage~~ | Current | Proposed |
 |---|---|---|
 | ~~Challenges~~ | "Outdated Visual Language: The design failed to engage a younger, digital-first audience." | "Visual language: the earlier design looked dated to the team (owner to confirm)." |
 | ~~Conclusion, lead~~ | "...yielded substantial positive outcomes." | "The site shows the programme's benefits and career routes. No applicant figures are stated." |
@@ -65,13 +65,13 @@ Current title: "An Internship Website Cultivating Global Talent for a Smoke-Free
 | ~~Outcome: Enhanced Global Reach~~ | "successfully attracted potential interns from an expanded talent pool across the globe." | "The site shows PMI's international programmes." |
 | ~~Outcome: Stronger Employer Brand~~ | "...solidifying their reputation as a leading global employer." | Cut. |
 
-Note: "programme" is British spelling; the post uses "program" in places. Owner to confirm the house spelling for the client's own product name: "INKOMPASS" stays as the client writes it.
+~~Note: "programme" is British spelling; the post uses "program" in places. Owner to confirm the house spelling for the client's own product name: "INKOMPASS" stays as the client writes it.~~
 
 ## ~~480: Airtel Xstream Play festival page (templated outcome text)~~
 
-Current title: "Showcasing India's Unified Digital Entertainment on the Web".
+~~Current title: "Showcasing India's Unified Digital Entertainment on the Web".~~
 
-| Passage | Current | Proposed |
+| ~~Passage~~ | Current | Proposed |
 |---|---|---|
 | ~~Conclusion, lead~~ | "The Wugweb-designed Airtel Xstream Play Website page successfully served as a vital digital gateway, effectively communicating the platform's value and driving subscriber interest." | "The page explains the platform's value and its subscription options." |
 | ~~Outcome: Enhanced Offer Clarity~~ | "Improved user comprehension of Xstream Play's unique access models, particularly bundled free subscriptions..." | "The page explains the access models, including bundled free subscriptions." |
@@ -81,9 +81,9 @@ Current title: "Showcasing India's Unified Digital Entertainment on the Web".
 
 ## ~~482: Airtel Xsafe smart home security (templated outcome text)~~
 
-Current title: "Securing Homes: A Smart Home Security Website Built on Trust".
+~~Current title: "Securing Homes: A Smart Home Security Website Built on Trust".~~
 
-| Passage | Current | Proposed |
+| ~~Passage~~ | Current | Proposed |
 |---|---|---|
 | ~~Opening~~ | "Our core objective was to position Xsafe as a highly trusted, universally accessible, and indispensable home security solution..." | "The aim was to present Xsafe as a trusted home security product." |
 | ~~Outcome: Improved Product Understanding~~ | "Intuitive design and clear content made complex camera features easy to grasp." | "The page explains the camera features in plain terms." |
