@@ -112,7 +112,7 @@ The site is positioned as a UI/UX design agency, with Growth and Operations as t
 
 ## Open decisions for you
 
-1. Copy the 19 titles to wugweb.com. `pending.md` no longer keeps a list of work to copy (ruling, 18 Dec), and production still shows the old titles, so this can be missed. Production's home title still says "for Noida".
+1. ~~Copy the 19 titles to wugweb.com. `pending.md` no longer keeps a list of work to copy (ruling, 18 Dec), and production still shows the old titles, so this can be missed. Production's home title still says "for Noida".~~ Verified 18 Dec: all 201 Rank Math titles on wugweb.com match test; home title on both reads "UI/UX design agency in Noida, Delhi and India | Wugweb".
 2. Notion: update the Digital Marketing page to point at the 18 Dec files, and say whether the martech Notion restructure from 11 Dec goes ahead.
 3. Remove the 11 Dec martech files, or replace the two Meta IDs in them with a placeholder, after the Notion update. Git history keeps them either way.
 4. Record a governance ruling on the title suffix: Rank Math always adds " | Wugweb" to pages with no title of their own; custom titles render exactly as stored.

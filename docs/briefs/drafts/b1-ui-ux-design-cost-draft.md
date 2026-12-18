@@ -25,7 +25,7 @@ Cost follows scope and team seniority. Compare what each quote includes, not onl
 
 - A fixed project suits a defined piece of work with a known end.
 - A subscription suits ongoing design work, where requests come in over time.
-- [Owner to confirm: the subscription price is ₹95,000 a month. Question 1 in the brief: may the post state this figure?]
+- ~~[Owner to confirm: the subscription price is ₹95,000 a month. Question 1 in the brief: may the post state this figure?]~~ Verified 18 Dec: published post 3587 states ₹95,000 a month.
 
 ## 3. What a quote should list
 
