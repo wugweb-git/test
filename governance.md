@@ -47,7 +47,7 @@ Test may be ahead of production (work not yet released).
 
 | Thing | Source of truth | How it reaches the sites |
 |---|---|---|
-| Theme `wugweb-kits/` | This repo | Push to `main` deploys to test automatically (`.github/workflows/deploy-theme.yml`). Production is copied by hand after the owner's go. |
+| Theme `wugweb-kits/` | This repo | Push to `main` deploys to test automatically (`.github/workflows/deploy-theme.yml`; its server secrets were added 18 Dec). Its 18 Dec 06:44 run failed while connecting; those files had been copied by hand, so nothing is missing. Production is copied by hand after the owner's go. On 18 Dec the theme files in the repo, on test and on wugweb.com were identical. |
 | Must-use plugins | `dropins/mu-plugins/` | Copied by hand. `wugweb-test-no-tracking.php` goes to test only, never production. |
 | Error and maintenance pages | `dropins/php-error.php`, `dropins/maintenance.php` | Copied by hand to `wp-content/` on both sites. |
 | One-off scripts | `dropins/tools/` | Run with WP-CLI, dry run first. |
@@ -183,23 +183,62 @@ Rule: a section shows what its Content panel or its data says, never a hidden li
 | cookie-consent | Banner copy (block defaults) | Printed by code, not placed | No in practice | Not recorded |
 | article-share-newsletter | Share links | Post template | n/a | Functional links, not copy |
 
-## Changes made outside the WordPress screens (checked 18 Dec 2026, test)
+## Changes made outside the WordPress screens (checked 18 Dec 2026, test and wugweb.com)
 
 What has been changed without going through wp-admin, and how WordPress and its plugins are altered. Keep these counts current.
 
-**WordPress core and plugin files: no edits.** Core files match WordPress's checksums; only `license.txt`, `readme.html` and `wp-config-sample.php` are removed. 9 of 11 plugins match their published checksums; RankWeb and InsightWeb are Wugweb's own and have no public checksums. Behaviour is changed only from the theme and the must-use plugins listed above.
+**WordPress core and plugin files: no edits, on either site** (checked 18 Dec). Core files match WordPress's checksums on both sites; only `license.txt`, `readme.html` and `wp-config-sample.php` are removed. 9 of 12 plugins match their published checksums on both; the other 3 (InsightWeb, MailWeb and RankWeb, Wugweb's own) have none to check against. Plugin versions are the same on both sites. WordPress behaviour is changed only from the theme, the must-use plugins, the two drop-ins and the settings below.
 
-**How the theme alters WordPress and its plugins** (`wugweb-kits/`, 81 in the table below, 22 of them block styles rather than hooks):
+**How the theme changes WordPress and its plugins** (`wugweb-kits/`, the same files on test and wugweb.com): 113 filters, 7 hook removals, 5 block binding sources, 22 block styles, 2 post types, 3 taxonomies, 1 WP-CLI command.
 
 | What | Count | Where |
 |---|---|---|
+| Core block output (`render_block`, `render_block_data`, and per block: video, group, accordion and its item and heading, featured image, excerpt, time to read, HTML, template part) | 31 filters | `inc/core-heroes.php`, `inc/faq-accordion.php`, `inc/email-off.php`, `inc/a11y-names.php`, `inc/core/includes/` and others |
 | Rank Math output (title, description, canonical, robots, share URL, sitemap entry, search data) | 12 filters | `inc/seo-engine.php`, `inc/seo-head.php` |
-| RankWeb (its own FAQ accordion off; import prefixes) | 2 filters | `inc/seo-engine.php` |
-| Core block output (`render_block` and per block: video, group, accordion, featured image, excerpt, time to read, HTML, template part) | 29 filters | `inc/core-heroes.php`, `inc/faq-accordion.php` and others |
-| Core block settings and bindable attributes | 6 filters | `block_bindings_supported_attributes` (accordion title, video file and poster), `register_block_type_args` |
+| Admin screens (list columns, hidden columns, screen options, menu highlighting) | 18 filters | `inc/core/includes/` |
+| Page head and output (document title, site icon tags, language and body attributes, `the_content`, script and style addresses) | 9 filters | theme `inc/` |
+| Block settings and registry (`register_block_type_args`, bindable attributes for accordion title and video file and poster, block variations, block categories) | 8 filters | theme `inc/` |
+| Data and queries (`get_post_metadata`, query vars, REST, empty post check, taxonomy arguments, SCF field types, breadcrumb items) | 8 filters | theme `inc/` |
+| Robots, sitemaps, canonical redirect, robots.txt, test noindex | 7 filters | `wp_robots`, `wp_sitemaps_*`, `redirect_canonical`, `robots_txt` |
+| Media (attachment address and size from the CDN, image attributes, media library data and fields, deletion blocked) | 7 filters | `inc/core/includes/r2-media.php`, `img-dimensions.php` and others |
+| RankWeb (its FAQ accordion off, import prefixes, sidebar post types, bulk taxonomies) | 4 filters | `inc/seo-engine.php` and others |
+| Block templates (`get_block_templates`, `get_block_template`, `get_block_file_template`) | 3 filters | theme `inc/` |
+| Author name and avatar | 3 filters | theme `inc/` |
+| InsightWeb (rising lists and market) | 3 filters | theme `inc/` |
 | Block binding sources (text a block reads from a field; `wugweb/faq` also shows its rows in the editor, `assets/js/wugweb-faq-binding.js`) | 5 | `wugweb/hero`, `wugweb/faq`, `wugweb/post-meta`, `wugweb/record-field`, `wugweb/term-field` |
-| Block styles | 22 | registered by the theme |
-| Robots, sitemaps, canonical redirect | 5 filters | `wp_robots`, `wp_sitemaps_*`, `redirect_canonical` |
+| Block styles | 22 | `functions.php` |
+| Post types and taxonomies | 2 and 3 | `case_study` with `discipline` and `industry` (`post-types.php`); `client` and its taxonomies (`notion-schema.php`) |
+| WP-CLI command | 1 | `wp wugweb seo-sync` (`service-seo-sync.php`) |
+
+**WordPress behaviour the theme removes** (7 removals):
+
+| Removed | Why | Where |
+|---|---|---|
+| Skip link (`the_block_template_skip_link`, `wp_enqueue_block_template_skip_link`) | Owner: never re-add it | `global-sections.php` |
+| Block template viewport meta tag | The theme prints its own | `pwa-endpoints.php` |
+| `rel_canonical` | Only when Rank Math is off, so there is one canonical | `blog-schema.php` |
+| Other plugins' `delete_attachment` handlers | Media is never deleted (with the media hold plugin) | `r2-media.php` |
+| Two of the theme's own filters, removed after use | So they apply once | `r2-media.php`, `core-heroes.php` |
+
+**Changes added 18 Dec, both sites:**
+
+| Change | What it does | Where |
+|---|---|---|
+| Email addresses kept out of Cloudflare's email obfuscation | The innermost block that prints an email address is wrapped in `email_off` comments, so `hello@wugweb.com` stays a plain address and no `/cdn-cgi/l/email-protection` link appears | `inc/email-off.php` (a `render_block` filter), loaded from `functions.php` |
+| Amplitude held until consent by `data-src` | The loader carries its address in `data-src`, not `src`, until a visitor accepts analytics; the consent script reads `data-src`. Nothing from Amplitude loads before consent | `inc/amplitude.php`, `inc/core/blocks/components/cookie-consent/view.js` |
+| Alt text on the CTA card pictures | "Ready to start a project card, desktop layout" and "... mobile layout" | `inc/core/blocks/marketing/cta-band/render.php` |
+
+**Outside the theme, on the servers:**
+
+| Change | test | wugweb.com | Notes |
+|---|---|---|---|
+| Must-use plugins | 6 | 5 | Listed under "Must-use plugins by site"; identical apart from `wugweb-test-no-tracking` |
+| Drop-ins `maintenance.php` and `php-error.php` | yes | yes | Wugweb's own maintenance and error pages; source `dropins/` |
+| Core info files removed (`license.txt`, `readme.html`, `wp-config-sample.php`) | yes | yes | |
+| Hostinger's must-use plugins removed | yes | yes | Hostinger puts them back from time to time |
+| LiteSpeed JS combine (`optm-js_comb`) on | yes | yes | 18 Dec, owner; JS minify was already on |
+| Plugin auto-updates | on for 10 of 12 (not MailWeb, MotionKit) | on only for Rank Math and Site Kit | An automatic update on wugweb.com at 06:09 on 18 Dec left `.maintenance` behind and the site showed 503 until it was moved aside |
+| Cloudflare | Purge by hostname only | Same zone | Email obfuscation stays on; the theme opts the addresses out |
 
 **Direct database writes by agents, 17 and 18 Dec.** Written by WP-CLI scripts straight to the posts table, not through the editor, so **WordPress keeps no revision of them**: the backup is the only way back.
 
