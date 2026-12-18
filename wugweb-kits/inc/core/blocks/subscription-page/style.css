@@ -1131,7 +1131,7 @@
     padding:var(--p-8);
     position: relative;
     box-shadow: var(--shadow-dark-2xl);
-    max-height: 90vh;
+    max-height: 90svh;
     overflow-y: auto;
   }
 

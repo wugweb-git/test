@@ -21,8 +21,8 @@
     top: -10%;
     left: 50%;
     transform: translateX(-50%);
-    width: 80vw;
-    height: 80vh;
+    width: 80svw;
+    height: 80svh;
     background: radial-gradient(circle, color-mix(in srgb, var(--color-accent-primary) 15%, transparent) 0%, transparent 70%);
     z-index: var(--layer-behind);
     pointer-events: none;

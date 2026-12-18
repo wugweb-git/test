@@ -23,7 +23,7 @@
 .tag-field {
     position: relative;
     margin-top:var(--gap-10);
-    min-height: clamp(24rem, 42vw, 34rem);
+    min-height: clamp(24rem, 42svw, 34rem);
     /* Tags are lifted above siblings while dragged; keep that local. */
     isolation: isolate;
     /* The label sizes to this box, not the viewport (--type-graphic-s). */

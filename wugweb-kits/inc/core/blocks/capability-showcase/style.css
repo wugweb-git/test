@@ -28,7 +28,7 @@
     top: 0;
     bottom: 0;
     left: 50%;
-    width: 100vw;
+    width: 100svw;
     transform: translateX(-50%);
     z-index: var(--layer-background);
     overflow: hidden;

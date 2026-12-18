@@ -71,7 +71,7 @@
   .cta-ball {
     position: absolute;
     top: 0; left: 0;
-    width: clamp(3.5rem, 7vw, 6.5rem);
+    width: clamp(3.5rem, 7svw, 6.5rem);
     aspect-ratio: 1;
     display: grid;
     place-items: center;

@@ -469,7 +469,7 @@
 .wugweb-article-post .article-byline:is(.is-hero,.is-rail) .byline-author .meta-avatar{width:36px;height:36px}
 
 /* In this article: scrollable list inside a clip mask, so the sidebar keeps the newsletter in view (owner, 8 Dec 2026) */
-.wugweb-article-post .article-toc ol{max-height:min(280px,36vh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-bottom:var(--gap-4);-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - var(--gap-8)),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - var(--gap-8)),transparent)}
+.wugweb-article-post .article-toc ol{max-height:min(280px,36svh);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-bottom:var(--gap-4);-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - var(--gap-8)),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - var(--gap-8)),transparent)}
 
 /* One meta row under the intro (owner, 8 Dec 2026): date, read time, Get summary on and Markdown together; the bylines keep the author only. */
 .wugweb-article-post .article-byline .byline-date{display:none}
@@ -497,7 +497,7 @@
 /* Sidebar fits the screen (owner, 8 Dec 2026): the In this article list is clipped under the mask to the height left over, and the blocks sit closer together, so Share and the newsletter stay visible. */
 @media (min-width:1200px){
   .wugweb-article-post .post-rail{gap:var(--gap-4)}
-  .wugweb-article-post .post-rail .article-toc ol{max-height:clamp(120px,calc(100vh - 594px),240px)}
+  .wugweb-article-post .post-rail .article-toc ol{max-height:clamp(120px,calc(100svh - 594px),240px)}
 }
 /* Share: the one Share button only (native share sheet, or copies the link); the X, LinkedIn, Facebook, WhatsApp and copy icons are hidden (owner, 8 Dec 2026). */
 .wugweb-article-post .rail-share .share-link{display:none}
@@ -542,7 +542,7 @@ body.single-post .published-at:not(.is-inline){display:none}
 .wugweb-article-post .article-prevnext .pn-item{text-align:start}
 .wugweb-article-post .article-prevnext .pn-item > .wugweb-bc{margin-inline:0}
 /* Sidebar fit (owner, 9 Dec 2026): Share in the sidebar has no below-article spacing or line; the contents list may shrink to 96px so the newsletter stays on screen at 1200x700. */
-@media (min-width:1200px){.wugweb-article-post .post-rail .article-share.rail-share{margin:0;padding:0;border:0}.wugweb-article-post .post-rail .article-toc ol{max-height:clamp(96px,calc(100vh - 594px),240px)}}
+@media (min-width:1200px){.wugweb-article-post .post-rail .article-share.rail-share{margin:0;padding:0;border:0}.wugweb-article-post .post-rail .article-toc ol{max-height:clamp(96px,calc(100svh - 594px),240px)}}
 
 
 /* Timeleft measures (blog-post.md section 2; owner, 9 Dec 2026). Replaces the wider 1104 hero, 300 rail and 720 column

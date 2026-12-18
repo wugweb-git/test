@@ -58,7 +58,7 @@
 .is-style-card-testimonial .card-quote-name{font-size:var(--fluid-body-sm);font-weight:var(--font-weight-semibold)}
 .is-style-card-testimonial .card-quote-role{font-size:var(--fluid-caption);color:var(--fg-muted)}
 
-.is-style-card-media .card-media-image{ /* Media */ flex:0 0 auto;width:clamp(88px,12vw,136px);aspect-ratio:1;border-radius:var(--radius-md);overflow:hidden}
+.is-style-card-media .card-media-image{ /* Media */ flex:0 0 auto;width:clamp(88px,12svw,136px);aspect-ratio:1;border-radius:var(--radius-md);overflow:hidden}
 .is-style-card-media .card-media-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform var(--duration-xslow) var(--easing-smooth)}
 .is-style-card-media:hover .card-media-image img{transform:var(--hover-image)}
 .is-style-card-media .card-media-eyebrow{font-size:var(--t-sm);opacity:var(--opacity-70)}
