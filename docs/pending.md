@@ -8,7 +8,7 @@ Updated 18 Dec 2026. Open items first; parked items are in their sections at the
 - Theme auto-deploy is off: the deploy workflow skips itself because the repository secrets (SSH key, host, port, user, theme path) are not set, so a push does not reach test; AGENTS.md says it does. Theme files reach test only when copied by hand. Add the secrets or correct AGENTS.md: owner.
 - DMARC (checked 18 Dec): the record is still p=none; p=quarantine waits for clean reports (11 to 17 Dec: 2 pass, 8 fail; most from an unknown sender, 1 from Tech Futures Interactive). MTA-STS: the TXT record exists but mta-sts.wugweb.com does not answer, so there is no policy page.
 - Media for the 16 case studies with none (drafted 8 Dec: 443, 445, 447, 448, 449, 450, 452, 453, 454, 455, 461, 464, 465, 466, 468, 469); Claude then fills Cover image URL, Thumbnail video URL and Thumbnail poster URL. To bring one back: `wp post update <ID> --post_status=publish` (old status in `~/wugweb-test-backups/cs-unpublish-20261208.txt`).
-- Cloudflare cache purge for test.wugweb.com (Custom Purge by hostname) not done after the contact form change; the Cloudflare connector is not signed in. The page already serves the new markup.
+- Cloudflare cache purge for test.wugweb.com (Custom Purge by hostname) not done after the contact form change and the 18 Dec Year change on case studies 481, 482, 484 and 486; the Cloudflare connector is not signed in. The site cache is purged and the pages already serve the new markup.
 
 ## Open: owner (decisions and things only the owner can do)
 
@@ -73,7 +73,6 @@ Deferred
 - Services tree audit, offline page font (`system-ui`), admin bar font, contact form mail setup beyond Fluent Forms, work-block GSAP animation, social disc positions (code defaults), PWA offline page.
 
 Parked (content and numbers)
-- Case studies: 32 project types, tool source on most (`taxonomy-move-list-4_case_studies.csv`, `taxonomy-move-list-2_platform.csv`).
 - Posts: missing taxonomy assignments (`taxonomy-move-list-3_posts.csv`).
 - Cookie policy: lists only Google Tag Manager, Google Analytics and Razorpay; update after all integrations are in (owner, 6 Dec).
 - Skipped 3 Dec: Growth thin industries strip and work grid; unrelated related posts on Operations and Engineering; blog section B merges and 410s.
