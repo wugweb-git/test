@@ -2,6 +2,8 @@
 
 Replaces the 9 Dec summary (`kits-audit-2026-12-09.md`), which did not cover all 37 docs.
 
+**Status, checked 19 Dec 2026 on test (rendered Home, keyboard focus; nothing changed).** Only the biggest group was spot-checked, and only on two element types. Focus rings (group 1, T1 to T9 and C1 to C3): a nav link and a button both render a yellow solid 2px ring with a 3px offset, so for those two the grey-ring finding no longer holds. The other T and C items were not re-measured and stay as listed. `theme.json` and Styles are locked (`governance.md`), so every T item waits for the owner to name the exact change.
+
 **How this was done:** all 39 files in `docs/kits_design_system/` were read (37 owner docs plus `README.md` and `icons-plan.md`, flagged as not from the owner), with `theme.json`, all 34 files in `styles/`, and the theme CSS. Nothing was changed.
 
 **Limits:**
