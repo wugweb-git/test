@@ -45,6 +45,37 @@
       "type": "string",
       "default": "Send an enquiry"
     },
+    "fieldText": {
+      "type": "object",
+      "default": {
+        "name": {
+          "label": "Your name",
+          "placeholder": "Jane Doe"
+        },
+        "company": {
+          "label": "Company / organisation",
+          "placeholder": "e.g. Acme Corp"
+        },
+        "email": {
+          "label": "Work email",
+          "placeholder": "name@company.com"
+        },
+        "phone": {
+          "label": "Phone number",
+          "placeholder": "+91 98765 43210"
+        },
+        "topic": {
+          "label": "Scope & objectives",
+          "placeholder": "Briefly describe your goals, challenge or vision"
+        },
+        "budget": {
+          "label": "Estimated budget"
+        },
+        "timeline": {
+          "label": "Target timeline"
+        }
+      }
+    },
     "sectionTitles": {
       "type": "array",
       "default": [
@@ -83,6 +114,10 @@
     "optinLinkLabel": {
       "type": "string",
       "default": "Privacy Policy"
+    },
+    "privacySlug": {
+      "type": "string",
+      "default": "privacy-policy"
     },
     "submitLabel": {
       "type": "string",
@@ -147,9 +182,30 @@
       ],
       "default": "sections"
     },
+    "sentenceText": {
+      "type": "object",
+      "default": {
+        "name": "Hi, my name is",
+        "namePlaceholder": "Your name",
+        "company": "and I'm from",
+        "companyPlaceholder": "Company",
+        "interests": "I'm interested in",
+        "topic": "on the topic",
+        "topicPlaceholder": "Tell us what you're building",
+        "budget": "My budget for this project is",
+        "email": "I can contact via",
+        "emailPlaceholder": "you@company.com",
+        "phone": "or call on",
+        "phonePlaceholder": "Phone number"
+      }
+    },
     "contactEmail": {
       "type": "string",
       "default": "hello@wugweb.com"
+    },
+    "honeypotLabel": {
+      "type": "string",
+      "default": "Leave this empty"
     },
     "messages": {
       "type": "object",

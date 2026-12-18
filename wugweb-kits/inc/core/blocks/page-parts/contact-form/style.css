@@ -97,7 +97,7 @@
 }
 .form-card .ff-el-form-control:focus-visible {
   outline: var(--focus-input);
-  outline-offset: 2px;
+  outline-offset:var(--focus-offset);
 }
 .form-card .ff-el-form-check label,
 .form-card .ff_t_c {
@@ -158,7 +158,7 @@
 .pillar-selector input,.radio-chip input{position:absolute;opacity:var(--opacity-0);inset:0;width:100%;height:100%;margin:0;cursor:pointer}
 .selector-content{display:flex;flex-direction:column;gap:var(--gap-1);padding:var(--gap-3) var(--gap-4);border-radius:var(--radius-sm);background:var(--surface-2);border:0;transition:var(--transition-fast);height:100%}
 .pillar-selector input:checked+.selector-content{background:var(--surface-hover);border-color:var(--accent-warm);box-shadow:var(--shadow-md)}
-.pillar-selector input:focus-visible+.selector-content,.radio-chip input:focus-visible+span{outline:var(--focus-input);outline-offset:2px}
+.pillar-selector input:focus-visible+.selector-content,.radio-chip input:focus-visible+span{outline:var(--focus-input);outline-offset:var(--focus-offset)}
 .pillar-name{font-weight:var(--wp--custom--font-weight--semibold);color:var(--fg)}
 .pillar-name,.collab-steps .collab-step-title{display:flex;align-items:center;gap:var(--gap-2)} /* Lucide icon before the pillar name and the step title (owner, 18 Dec 2026) */
 .cf-icon{flex:none}
@@ -167,14 +167,14 @@
 @media (min-width:640px){.inputs-row{grid-template-columns:1fr 1fr}}
 .field-group{display:flex;flex-direction:column;gap:var(--gap-2)}
 .field-group label,.group-label{font-family:var(--font-body);font-size:var(--ts-body-sm-size);color:var(--fg-muted);margin:0}
-.field-group input,.field-group textarea{background:var(--surface-2);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-sm);padding:var(--gap-3) var(--gap-4);color:var(--fg);font-family:var(--font-body);font-size:var(--fluid-body-md);min-height:44px;width:100%}
-.field-group input:focus-visible,.field-group textarea:focus-visible{outline:var(--focus-input);outline-offset:2px;border-color:var(--color-yellow);background:var(--surface-hover)}
+.field-group input,.field-group textarea{background:var(--surface-2);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-sm);padding:var(--gap-3) var(--gap-4);color:var(--fg);font-family:var(--font-body);font-size:var(--fluid-body-md);min-height:var(--control-size);width:100%}
+.field-group input:focus-visible,.field-group textarea:focus-visible{outline:var(--focus-input);outline-offset:var(--focus-offset);border-color:var(--color-yellow);background:var(--surface-hover)}
 .field-group [aria-invalid=true]{border-color:var(--color-feedback-error)}
 .field-error{color:var(--color-feedback-error);font-size:var(--t-sm);margin:0}
 .form-alert{border:var(--stroke-thin) solid var(--color-feedback-error);border-radius:var(--radius-xs);padding:var(--gap-3) var(--gap-4);margin-bottom:var(--gap-6);color:var(--fg)}
 .form-alert p{margin:0}
 .chips-row{display:flex;flex-wrap:wrap;gap:var(--gap-2)}
-.radio-chip span{display:inline-flex;align-items:center;min-height:44px;padding:var(--gap-2) var(--gap-4);border-radius:var(--radius-sm);background:var(--surface-2);border:0;font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);transition:var(--transition-fast)}
+.radio-chip span{display:inline-flex;align-items:center;min-height:var(--control-size);padding:var(--gap-2) var(--gap-4);border-radius:var(--radius-sm);background:var(--surface-2);border:0;font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);transition:var(--transition-fast)}
 .radio-chip input:checked+span{border-color:var(--accent-warm);color:var(--accent-warm);background:var(--surface-hover)}
 .range-group+.range-group{margin-top:var(--gap-6)}
 .form-footer{display:flex;flex-direction:column;gap:var(--gap-4);margin-top:var(--gap-4)}
@@ -234,4 +234,4 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
 @media (max-width:767.98px){.contact-v2-body:not(.is-sentence) .form-card{padding:var(--gap-6)}}
 @media (max-width:639.98px){.contact-v2-body:not(.is-sentence) .chips-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.contact-v2-body:not(.is-sentence) .radio-chip span{justify-content:center;text-align:center;inline-size:100%;block-size:100%}}
 /* Newsletter opt-in: the whole label is the tap target, at least 44px tall (owner, 18 Dec 2026). */
-.contact-form-v2 .checkbox-optin{min-block-size:44px;cursor:pointer}
+.contact-form-v2 .checkbox-optin{min-block-size:var(--control-size);cursor:pointer}
