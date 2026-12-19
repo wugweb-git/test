@@ -9,7 +9,7 @@ on:
     paths: ['ops/kits/**', '.github/workflows/kits-deploy.yml']
 
 env:
-  MODE: compare
+  MODE: deploy
   KITS_REF: main
   PLUGINS: "insightweb mailweb rankweb"
   SITES: "test.wugweb.com wugweb.com ikanhealth.in"
