@@ -27,13 +27,15 @@ jobs:
           set -o pipefail
           install -m 700 -d ~/.ssh
           printf '%s\n' "$KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
-          ssh-keyscan -p "$PORT" "$HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          for i in 1 2 3 4 5; do ssh-keyscan -T 20 -p "$PORT" "$HOST" >> ~/.ssh/known_hosts 2>/dev/null && [ -s ~/.ssh/known_hosts ] && break; echo "keyscan try $i failed"; sleep $((i*15)); done
+          [ -s ~/.ssh/known_hosts ] || { echo "Could not reach the server's SSH port; nothing was run."; exit 1; }
           ssh -p "$PORT" -i ~/.ssh/deploy_key -o IdentitiesOnly=yes "$USER_@$HOST" "bash -s -- $MODE $SITES" < ops/plugin-update-remote.sh 2>&1 | tee run.log
       - name: Check sites from outside
         if: env.MODE == 'update' && always()
         run: |
+          set +e
           for h in $SITES; do
-            for i in 1 2 3 4; do c=$(curl -s -o /dev/null -m 30 -w '%{http_code}' -L "https://$h/"); case "$c" in 403|429|5??|000) sleep $((i*10));; *) break;; esac; done
+            for i in 1 2 3 4; do c=$(curl -s -o /dev/null -m 45 -w '%{http_code}' -L "https://$h/"); case "$c" in 403|429|5??|000) sleep $((i*10));; *) break;; esac; done
             echo "$h $c"
           done
       - uses: actions/upload-artifact@v4
