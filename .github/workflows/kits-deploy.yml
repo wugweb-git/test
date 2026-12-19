@@ -1,0 +1,53 @@
+name: Kits plugins to servers over SSH (one-off, owner 19 Dec 2026)
+
+# Runs only on pushes to ops/plugin-updates that touch ops/kits. Builds the Kits plugins from wugweb-git/Kits (KITS_REF)
+# with its own build script, copies the zips to the Hostinger server, then compares (MODE compare) or installs them
+# over the copies each site already has (MODE deploy), in SITES order. animalwrites.in production is never touched.
+on:
+  push:
+    branches: [ops/plugin-updates]
+    paths: ['ops/kits/**', '.github/workflows/kits-deploy.yml']
+
+env:
+  MODE: compare
+  KITS_REF: main
+  PLUGINS: "insightweb mailweb rankweb"
+  SITES: "test.wugweb.com wugweb.com ikanhealth.in"
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: wugweb-git/Kits, ref: '${{ env.KITS_REF }}', path: kits }
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: '8.3', tools: composer }
+      - name: Build plugin zips
+        run: |
+          cd kits && echo "Kits commit: $(git rev-parse --short HEAD) $(git log -1 --format=%s)"
+          for p in $PLUGINS; do python3 tools/build/build-dist.py --target "$p" --track commercial --out ../dist || exit 1; done
+          cd .. && ls -la dist && mkdir -p dist/unpacked && for p in $PLUGINS; do unzip -q "dist/$p.zip" -d dist/unpacked/; done && ls dist/unpacked
+      - name: Run on server
+        env:
+          HOST: ${{ secrets.HOSTINGER_HOST }}
+          PORT: ${{ secrets.HOSTINGER_PORT }}
+          USER_: ${{ secrets.HOSTINGER_USER }}
+          KEY: ${{ secrets.HOSTINGER_SSH_KEY }}
+        run: |
+          set -o pipefail
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          for i in 1 2 3 4 5; do ssh-keyscan -T 20 -p "$PORT" "$HOST" >> ~/.ssh/known_hosts 2>/dev/null && [ -s ~/.ssh/known_hosts ] && break; sleep $((i*15)); done
+          SSH="ssh -p $PORT -i $HOME/.ssh/deploy_key -o IdentitiesOnly=yes"
+          $SSH "$USER_@$HOST" 'rm -rf ~/tmp/kits-zips && mkdir -p ~/tmp/kits-zips'
+          rsync -rc -e "$SSH" dist/ "$USER_@$HOST:tmp/kits-zips/"
+          $SSH "$USER_@$HOST" "bash -s -- $MODE $SITES" < ops/kits/kits-remote.sh 2>&1 | tee run.log
+      - name: Check sites from outside
+        if: env.MODE == 'deploy' && always()
+        run: |
+          set +e
+          for h in $SITES; do
+            for i in 1 2 3 4; do c=$(curl -s -o /dev/null -m 45 -w '%{http_code}' -L "https://$h/"); case "$c" in 403|429|5??|000) sleep $((i*10));; *) break;; esac; done
+            echo "$h $c"
+          done
