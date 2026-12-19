@@ -9,8 +9,8 @@ on:
     paths: ['ops/**', '.github/workflows/plugin-update.yml']
 
 env:
-  MODE: inventory
-  SITES: ""
+  MODE: update
+  SITES: "test.wugweb.com staging.animalwrites.in ikanhealth.in musiclinkd.com wugweb.com"
 
 jobs:
   run:
