@@ -10,7 +10,7 @@ on:
 
 env:
   MODE: update
-  SITES: "test.wugweb.com staging.animalwrites.in ikanhealth.in musiclinkd.com wugweb.com"
+  SITES: "staging.animalwrites.in"
 
 jobs:
   run:

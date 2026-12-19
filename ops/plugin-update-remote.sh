@@ -56,8 +56,10 @@ for dom in $SITES; do
       while IFS=, read -r n v; do
         case " $WPORG_ALLOW " in *" $n "*) ;; *) continue;; esac
         read -r nv link <<<"$(wporg_ver "$n")"
+        echo "check $n: installed $v, wordpress.org ${nv:-unknown}"
         [ -n "${nv:-}" ] && php -r 'exit(version_compare($argv[1],$argv[2],">")?0:1);' "$nv" "$v" && direct="$direct $n|$v|$nv|$link"
-      done < <(wp plugin list --fields=name,version --format=csv 2>/dev/null | tail -n +2)
+      done < <(wp plugin list --fields=name,version --format=csv 2>&1 | grep -v '^Warning' | tail -n +2 | tr -d '\r')
+      echo "direct updates found:${direct:- none}"
     fi
     if [ -z "${todo// /}" ] && [ -z "$direct" ]; then echo "RESULT $dom up-to-date (nothing to update)"; continue; fi
     b=$(site_code "$url"); bc=$(critical)
