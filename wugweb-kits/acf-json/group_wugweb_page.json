@@ -39,11 +39,11 @@
     "label_placement": "top",
     "instruction_placement": "label",
     "hide_on_screen": "",
-    "active": false,
+    "active": true,
     "description": "Page-level display options.",
     "show_in_rest": 1,
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1796287270
+    "modified": 1798094403
 }

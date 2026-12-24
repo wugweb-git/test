@@ -1,6 +1,6 @@
 {
     "key": "group_wugweb_case_study_data",
-    "title": "Case study data",
+    "title": "Portfolio data",
     "fields": [
         {
             "key": "field_wugweb_cs_tab_hero",
@@ -18,7 +18,8 @@
             },
             "placement": "top",
             "endpoint": 0,
-            "selected": 0
+            "selected": 0,
+            "allow_in_bindings": false
         },
         {
             "key": "field_wugweb_cs_subtitle",
@@ -98,7 +99,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "https://",
+            "placeholder": "https:\/\/",
             "allow_in_bindings": 1
         },
         {
@@ -107,7 +108,7 @@
             "name": "wugweb_cs_country",
             "aria-label": "",
             "type": "text",
-            "instructions": "Where the client is based, for example India or USA / Canada.",
+            "instructions": "Where the client is based, for example India or USA \/ Canada.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -317,7 +318,7 @@
             "name": "wugweb_cs_live_url",
             "aria-label": "",
             "type": "text",
-            "instructions": "Live site address, with https://.",
+            "instructions": "Live site address, with https:\/\/.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -338,7 +339,7 @@
             "name": "wugweb_cs_prototype_url",
             "aria-label": "",
             "type": "text",
-            "instructions": "Prototype address, with https://.",
+            "instructions": "Prototype address, with https:\/\/.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -390,7 +391,8 @@
             },
             "placement": "top",
             "endpoint": 0,
-            "selected": 0
+            "selected": 0,
+            "allow_in_bindings": false
         },
         {
             "key": "field_wugweb_cs_seo_title",
@@ -479,7 +481,9 @@
             "ui": 0,
             "ajax": 0,
             "placeholder": "",
-            "allow_in_bindings": 1
+            "allow_in_bindings": 1,
+            "create_options": 0,
+            "save_options": 0
         },
         {
             "key": "field_wugweb_cs_canonical_url",
@@ -487,7 +491,7 @@
             "name": "wugweb_cs_canonical_url",
             "aria-label": "",
             "type": "text",
-            "instructions": "Path on wugweb.com, for example /work/slug/.",
+            "instructions": "Path on wugweb.com, for example \/work\/slug\/.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -517,7 +521,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "https://",
+            "placeholder": "https:\/\/",
             "allow_in_bindings": 1
         },
         {
@@ -536,7 +540,8 @@
             },
             "placement": "top",
             "endpoint": 0,
-            "selected": 0
+            "selected": 0,
+            "allow_in_bindings": false
         },
         {
             "key": "field_wugweb_cs_ai_summary",
@@ -659,7 +664,8 @@
             },
             "placement": "top",
             "endpoint": 0,
-            "selected": 0
+            "selected": 0,
+            "allow_in_bindings": false
         },
         {
             "key": "field_wugweb_cs_case_study_id",
@@ -771,27 +777,6 @@
             "step": "",
             "prepend": "",
             "append": ""
-        },
-        {
-            "key": "field_wugweb_cs_date_last_updated_start",
-            "label": "Last updated",
-            "name": "wugweb_cs_date_last_updated_start",
-            "aria-label": "",
-            "type": "text",
-            "instructions": "YYYY-MM-DD, set by the sync.",
-            "required": 0,
-            "conditional_logic": 0,
-            "wrapper": {
-                "width": "33",
-                "class": "",
-                "id": ""
-            },
-            "default_value": "",
-            "placeholder": "",
-            "allow_in_bindings": 1,
-            "maxlength": "",
-            "prepend": "",
-            "append": ""
         }
     ],
     "location": [
@@ -804,16 +789,19 @@
         ]
     ],
     "menu_order": 10,
-    "position": "normal",
+    "position": "side",
     "style": "default",
     "label_placement": "top",
     "instruction_placement": "label",
-    "hide_on_screen": "",
+    "hide_on_screen": [
+        "discussion",
+        "comments"
+    ],
     "active": true,
-    "description": "Every Notion column synced to a case study that the Case study group does not show. Names match the Notion columns, so do not rename them.",
+    "description": "Every Notion column synced to a portfolio item that the Portfolio group does not show. Names match the Notion columns, so do not rename them.",
     "show_in_rest": 1,
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1796669864
+    "modified": 1798094403
 }

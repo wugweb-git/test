@@ -89,10 +89,10 @@
     "instruction_placement": "label",
     "hide_on_screen": "",
     "active": false,
-    "description": "One icon or logo per term. Stored as an R2 path or full URL.",
+    "description": "Inactive: icon or logo fields live inside each taxonomy field group. Kept inactive to avoid duplicate inputs.",
     "show_in_rest": 1,
     "display_title": "",
     "enable_acf_abilities": true,
     "ai_description": "",
-    "modified": 1796175288
+    "modified": 1798094403
 }
