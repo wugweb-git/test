@@ -35,7 +35,7 @@
     ],
     "menu_order": 1,
     "position": "side",
-    "style": "seamless",
+    "style": "default",
     "label_placement": "top",
     "instruction_placement": "label",
     "hide_on_screen": "",
@@ -45,5 +45,5 @@
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1798096466
+    "modified": 1798371252
 }
