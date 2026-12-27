@@ -91,6 +91,34 @@
       "postTypes": [
         "page"
       ]
+    },
+    {
+      "name": "single-case_study",
+      "title": "Portfolio item (automatic)",
+      "postTypes": [
+        "case_study"
+      ]
+    },
+    {
+      "name": "archive-case_study",
+      "title": "Portfolio archive (automatic)",
+      "postTypes": [
+        "case_study"
+      ]
+    },
+    {
+      "name": "taxonomy-industry",
+      "title": "Industry taxonomy archive (automatic)",
+      "postTypes": [
+        "page"
+      ]
+    },
+    {
+      "name": "taxonomy-discipline",
+      "title": "Discipline taxonomy archive (automatic)",
+      "postTypes": [
+        "page"
+      ]
     }
   ],
   "settings": {
