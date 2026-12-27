@@ -32,7 +32,7 @@ function wugweb_cs_fallback_run($dir, $dry = false) {
         foreach ($ids as $id) {
             $id = (int) $id;
             $tpl = (string) get_post_meta($id, '_wp_page_template', true);
-            $use = strpos($tpl, 'case-study-') === 0 ? $tpl : 'case-study-split';
+            $use = strpos($tpl, 'portfolio-') === 0 ? $tpl : 'portfolio-split';
             $out[] = 'to post ' . $id . ' ' . get_post_field('post_name', $id) . ' template ' . $use;
             if ($dry) { continue; }
             $wpdb->update($wpdb->posts, array('post_type' => 'post'), array('ID' => $id));
@@ -141,3 +141,29 @@ add_action('template_redirect', function () {
     $found = get_posts(array('name' => sanitize_title($m[1]), 'post_type' => 'post', 'post_status' => 'publish', 'numberposts' => 1, 'meta_key' => WUGWEB_CS_MARK, 'fields' => 'ids'));
     if ($found) { wp_safe_redirect(get_permalink($found[0]), 301); exit; }
 });
+
+// Automatic hierarchy templates are never manual template presets in the editor dropdown.
+add_filter('theme_templates', function ($templates, $theme, $post, $post_type) {
+    foreach (array('single-case_study', 'archive-case_study', 'taxonomy-industry', 'taxonomy-discipline') as $hierarchy_slug) {
+        unset($templates[$hierarchy_slug]);
+    }
+    return $templates;
+}, 20, 4);
+
+// Block editor renders normal/advanced meta boxes below the canvas; keep every box on the side.
+add_filter('filter_block_editor_meta_boxes', function ($wp_meta_boxes) {
+    global $current_screen;
+    if (!$current_screen || $current_screen->base !== 'post') { return $wp_meta_boxes; }
+    $id = $current_screen->id;
+    if (empty($wp_meta_boxes[$id])) { return $wp_meta_boxes; }
+    foreach (array('normal', 'advanced') as $area) {
+        if (empty($wp_meta_boxes[$id][$area]) || !is_array($wp_meta_boxes[$id][$area])) { continue; }
+        foreach ($wp_meta_boxes[$id][$area] as $priority => $boxes) {
+            foreach ($boxes as $box_id => $box) {
+                if ($box) { $wp_meta_boxes[$id]['side'][$priority][$box_id] = $box; }
+            }
+            unset($wp_meta_boxes[$id][$area][$priority]);
+        }
+    }
+    return $wp_meta_boxes;
+}, 20);

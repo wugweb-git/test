@@ -9,64 +9,64 @@
       ]
     },
     {
-      "name": "case-study-split",
-      "title": "Portfolio 1: Default",
+      "name": "portfolio-split",
+      "title": "Portfolio: Default",
       "postTypes": [
         "case_study"
       ]
     },
     {
-      "name": "case-study-stacked",
-      "title": "Portfolio 2: Panels",
+      "name": "portfolio-stacked",
+      "title": "Portfolio: Panels",
       "postTypes": [
         "case_study"
       ]
     },
     {
-      "name": "case-study-cover-first",
-      "title": "Portfolio 3: Bento",
+      "name": "portfolio-cover-first",
+      "title": "Portfolio: Bento",
       "postTypes": [
         "case_study"
       ]
     },
     {
-      "name": "case-study-centred",
-      "title": "Portfolio 4: Editorial",
+      "name": "portfolio-centred",
+      "title": "Portfolio: Editorial",
       "postTypes": [
         "case_study"
       ]
     },
     {
-      "name": "case-study-reverse",
-      "title": "Portfolio 5: Showcase",
+      "name": "portfolio-reverse",
+      "title": "Portfolio: Showcase",
       "postTypes": [
         "case_study"
       ]
     },
     {
-      "name": "single-resources",
-      "title": "Blog 2: Resources",
+      "name": "blog-resources",
+      "title": "Blog: Resources",
       "postTypes": [
         "post"
       ]
     },
     {
-      "name": "single-research",
-      "title": "Blog 3: Research",
+      "name": "blog-research",
+      "title": "Blog: Research",
       "postTypes": [
         "post"
       ]
     },
     {
-      "name": "single-blog-4",
-      "title": "Blog 4: Standard",
+      "name": "blog-4",
+      "title": "Blog: Layout 4",
       "postTypes": [
         "post"
       ]
     },
     {
-      "name": "single-blog-5",
-      "title": "Blog 5: Standard",
+      "name": "blog-5",
+      "title": "Blog: Layout 5",
       "postTypes": [
         "post"
       ]
