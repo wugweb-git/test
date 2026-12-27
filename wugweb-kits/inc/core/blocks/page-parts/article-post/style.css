@@ -568,3 +568,12 @@ body.single-post .published-at:not(.is-inline){display:none}
 .byline-updated{color:var(--fg-muted)}
 /* A rail taller than the screen sticks by its foot (view.js sets --rail-top), so the newsletter and promo stay reachable. */
 @media (min-width:1200px){.wugweb-article-post .post-rail{top:var(--rail-top,calc(var(--header-height) + var(--gap-6)))}}
+
+/* Hero meta row (core Author and Date blocks in hero-post pattern): author link and date inline, no empty wrappers. */
+.wugweb-article-post .article-meta-row .byline-author,
+.wugweb-article-post .article-meta-row .byline-date{margin:0;padding:0}
+.wugweb-article-post .article-meta-row .byline-author .wp-block-post-author__content{margin:0}
+.wugweb-article-post .article-meta-row .byline-author .wp-block-post-author__name{margin:0;font-size:var(--fluid-body-sm);font-weight:var(--font-weight-medium);color:var(--fg)}
+.wugweb-article-post .article-meta-row .byline-author a{color:inherit;text-decoration:none}
+.wugweb-article-post .article-meta-row .byline-author a:hover{color:var(--color-accent-primary)}
+.wugweb-article-post .article-meta-row .byline-date{font-size:var(--fluid-body-sm);color:var(--fg-muted)}

@@ -10,42 +10,37 @@
     },
     {
       "name": "case-study-split",
-      "title": "Case study 1: Default",
+      "title": "Portfolio 1: Default",
       "postTypes": [
-        "case_study",
-        "post"
+        "case_study"
       ]
     },
     {
       "name": "case-study-stacked",
-      "title": "Case study 2: Panels",
+      "title": "Portfolio 2: Panels",
       "postTypes": [
-        "case_study",
-        "post"
+        "case_study"
       ]
     },
     {
       "name": "case-study-cover-first",
-      "title": "Case study 3: Bento",
+      "title": "Portfolio 3: Bento",
       "postTypes": [
-        "case_study",
-        "post"
+        "case_study"
       ]
     },
     {
       "name": "case-study-centred",
-      "title": "Case study 4: Editorial",
+      "title": "Portfolio 4: Editorial",
       "postTypes": [
-        "case_study",
-        "post"
+        "case_study"
       ]
     },
     {
       "name": "case-study-reverse",
-      "title": "Case study 5: Showcase",
+      "title": "Portfolio 5: Showcase",
       "postTypes": [
-        "case_study",
-        "post"
+        "case_study"
       ]
     },
     {
@@ -64,16 +59,37 @@
     },
     {
       "name": "single-blog-4",
-      "title": "Blog 4",
+      "title": "Blog 4: Standard",
       "postTypes": [
         "post"
       ]
     },
     {
       "name": "single-blog-5",
-      "title": "Blog 5",
+      "title": "Blog 5: Standard",
       "postTypes": [
         "post"
+      ]
+    },
+    {
+      "name": "page-about",
+      "title": "About (no page title)",
+      "postTypes": [
+        "page"
+      ]
+    },
+    {
+      "name": "page-service",
+      "title": "Service Detail",
+      "postTypes": [
+        "page"
+      ]
+    },
+    {
+      "name": "page-legal",
+      "title": "Legal & Policies",
+      "postTypes": [
+        "page"
       ]
     }
   ],
