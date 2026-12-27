@@ -70,7 +70,7 @@ add_action( 'enqueue_block_editor_assets', function () {
 	$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
 	if ( ! $screen || 'post' !== $screen->base || ! in_array( $screen->post_type, array( 'post', 'page', 'case_study' ), true ) ) { return; }
 	wp_enqueue_media();
-	wp_register_script( 'wugweb-social-share-panel', '', array( 'wp-plugins', 'wp-editor', 'wp-element', 'wp-components', 'wp-data', 'wp-i18n' ), '1.0.0', true );
+	wp_register_script( 'wugweb-social-share-panel', '', array( 'wp-plugins', 'wp-editor', 'wp-edit-post', 'wp-element', 'wp-components', 'wp-data', 'wp-i18n' ), '1.0.0', true );
 	wp_enqueue_script( 'wugweb-social-share-panel' );
 	$js = <<<'JS'
 (function () {
