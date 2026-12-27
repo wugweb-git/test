@@ -271,27 +271,6 @@
             "allow_in_bindings": 1
         },
         {
-            "key": "field_wugweb_cs_live_url",
-            "label": "Live URL",
-            "name": "wugweb_cs_live_url",
-            "aria-label": "",
-            "type": "text",
-            "instructions": "Live site address, with https://.",
-            "required": 0,
-            "conditional_logic": 0,
-            "wrapper": {
-                "width": "50",
-                "class": "",
-                "id": ""
-            },
-            "default_value": "",
-            "placeholder": "",
-            "allow_in_bindings": 1,
-            "maxlength": "",
-            "prepend": "",
-            "append": ""
-        },
-        {
             "key": "field_wugweb_cs_prototype_url",
             "label": "Prototype URL",
             "name": "wugweb_cs_prototype_url",
@@ -358,5 +337,5 @@
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1798412065
+    "modified": 1798412607
 }
