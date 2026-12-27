@@ -16,6 +16,19 @@ add_action( 'updated_post_meta', function ( $meta_id, $object_id, $meta_key, $me
 	$GLOBALS['wugweb_og_syncing'] = false;
 }, 10, 4 );
 
+add_action( 'updated_post_meta', function ( $meta_id, $object_id, $meta_key, $meta_value ) {
+	if ( ! empty( $GLOBALS['wugweb_project_url_syncing'] ) ) { return; }
+	if ( $meta_key !== 'wugweb_cs_project_url' && $meta_key !== 'wugweb_cs_live_url' ) { return; }
+	$object_id = (int) $object_id;
+	if ( get_post_type( $object_id ) !== 'case_study' ) { return; }
+	$other = $meta_key === 'wugweb_cs_project_url' ? 'wugweb_cs_live_url' : 'wugweb_cs_project_url';
+	$val = (string) $meta_value;
+	if ( (string) get_post_meta( $object_id, $other, true ) === $val ) { return; }
+	$GLOBALS['wugweb_project_url_syncing'] = true;
+	update_post_meta( $object_id, $other, $val );
+	$GLOBALS['wugweb_project_url_syncing'] = false;
+}, 20, 4 );
+
 add_action( 'init', function () {
 	$registered = get_registered_meta_keys( 'post' );
 	foreach ( array( 'post', 'page', 'case_study' ) as $pt ) {
