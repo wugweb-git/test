@@ -25,7 +25,7 @@
   // Contents: collapsed on small screens, open on desktop; highlight the section in view.
   var det = document.querySelector('.toc-details');
   if (det) {
-    var mq = window.matchMedia('(min-width: 1200px)');
+    var mq = window.matchMedia('(min-width: 1024px)');
     var sync = function () { det.open = mq.matches; };
     sync(); (mq.addEventListener ? mq.addEventListener('change', sync) : mq.addListener(sync));
     var links = [].slice.call(det.querySelectorAll('a[href^="#"]'));
@@ -73,7 +73,7 @@
   // (newsletter, promo) stay reachable; a rail that fits keeps the usual top under the header (style.css).
   var rail = document.querySelector('.wugweb-article-post .post-rail');
   if (!rail || !window.matchMedia) return;
-  var mq = window.matchMedia('(min-width: 1200px)');
+  var mq = window.matchMedia('(min-width: 1024px)');
   var fit = function () {
     rail.style.removeProperty('--rail-top');
     if (!mq.matches) return;

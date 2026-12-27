@@ -3,7 +3,7 @@
   "customTemplates": [
     {
       "name": "page-landing",
-      "title": "Landing (no page title)",
+      "title": "Landing",
       "postTypes": [
         "page"
       ]
@@ -73,7 +73,7 @@
     },
     {
       "name": "page-about",
-      "title": "About (no page title)",
+      "title": "About (constrained)",
       "postTypes": [
         "page"
       ]

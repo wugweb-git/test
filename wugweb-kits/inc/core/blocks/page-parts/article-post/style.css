@@ -577,3 +577,17 @@ body.single-post .published-at:not(.is-inline){display:none}
 .wugweb-article-post .article-meta-row .byline-author a{color:inherit;text-decoration:none}
 .wugweb-article-post .article-meta-row .byline-author a:hover{color:var(--color-accent-primary)}
 .wugweb-article-post .article-meta-row .byline-date{font-size:var(--fluid-body-sm);color:var(--fg-muted)}
+/* Sidebar from 1024px (owner, 28 Dec 2026): show the sticky contents/Share rail on smaller laptop windows too, not only at 1200px+.
+   Below 1024px the existing tablet/phone rules still apply (contents list hidden, meta row in the hero). */
+@media (min-width:1024px){
+  .wugweb-article-post .post-grid{display:grid;grid-template-columns:230px minmax(0,680px);column-gap:var(--gap-10);row-gap:var(--gap-8);justify-content:center;align-items:start;max-width:calc(230px + var(--gap-10) + 680px);margin-inline:auto}
+  .wugweb-article-post .post-grid .post-body{order:initial}
+  .wugweb-article-post .post-rail{display:flex;flex-direction:column;gap:var(--gap-4);position:sticky;top:var(--rail-top,calc(var(--header-height) + var(--gap-6)))}
+  .wugweb-article-post .post-rail .article-toc{display:block;order:initial;margin:0}
+  .wugweb-article-post .post-rail .toc-details{border:0;border-radius:var(--radius-lg);padding:0}
+  .wugweb-article-post .post-rail .toc-title{pointer-events:none;font-size:var(--t-sm);margin-bottom:var(--gap-3)}
+  .wugweb-article-post .post-rail .toc-title::after{content:none}
+  .wugweb-article-post .post-rail .article-toc ol{max-height:clamp(120px,calc(100svh - 594px),240px)}
+  .wugweb-article-post .post-rail .rail-share{display:flex;flex-direction:column;align-items:flex-start;gap:var(--gap-3);order:2;margin:0;padding:0;border:0}
+  .wugweb-article-post .post-rail .rail-promo{order:3}
+}
