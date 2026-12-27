@@ -31,7 +31,7 @@ add_action( 'admin_init', function () {
 		return $url;
 	};
 
-	foreach ( array( 'page', 'case_study' ) as $pt ) {
+	foreach ( array( 'post', 'page', 'case_study' ) as $pt ) {
 		add_filter( "manage_{$pt}_posts_columns", function ( $cols ) {
 			$out = array();
 			foreach ( $cols as $key => $label ) {
