@@ -346,7 +346,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 
 | 28 Dec | test only: 12 temporary synthetic terms (one per `wugweb_term_columns_taxonomies()` taxonomy) inserted via `wp_insert_term` and immediately deleted via `wp_delete_term` to verify Add New; net 0 terms remaining and every taxonomy's term count identical before/after | Functional Add New verification only; 0 pre-existing terms or meta changed. wugweb.com untouched. | `~/wugweb-test-backups/term-add-toggle-and-test-20261228-021010/term-counts-before-after.json` |
 
-90 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+| 28 Dec | test only: option `rank-math-options-titles` updated via `update_option` — set `tax_<taxonomy>_add_meta_box = 'on'` and `tax_<taxonomy>_bulk_editing = 'editing'` on 12 taxonomies (`category`, `post_tag`, `services`, `atomic_service`, `discipline`, `tool`, `platform`, `client`, `industry`, `sector`, `country`, `project_type`) | Enable Rank Math's native SEO metabox and native inline-editable `SEO Title` / `SEO Desc` columns on the SCF taxonomy lists instead of theme or drop-in column copies. wugweb.com untouched. | `~/wugweb-test-backups/rm-allowed-tax-20261228-023234/rank-math-options-titles-before.json` |
+
+91 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
