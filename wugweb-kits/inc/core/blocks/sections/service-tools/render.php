@@ -2,8 +2,8 @@
 /**
  * Service Tool Stack: the tools a service is executed with, grouped by each tool's own capability.
  * Tools come from the tool taxonomy: ticked on the page (Tools box in the page editor) win; none ticked, the tools tagged on the service's case studies.
- * A tool's group is its own Notion "Capability Area" (term meta wugweb_notion_data); services hold no tool data.
- * Tools with no Notion record go last under "Other tools". Groups are ordered by size, then A to Z.
+ * A tool's group is its SCF Capability area field (wugweb_capability_area term meta in DB); services hold no tool data.
+ * Tools with no Capability area go last under "Other tools". Groups are ordered by size, then A to Z.
  * Markup matches the page-built stacks (is-style-service-tools).
  */
 defined('ABSPATH') || exit;
@@ -15,10 +15,7 @@ $groups = array(); $labels = array();
 foreach (array_keys(wugweb_core_service_terms($pillar, 'tool')) as $tid) {
   $t = get_term($tid, 'tool');
   if (!$t || is_wp_error($t)) { continue; }
-  $nd = get_term_meta($t->term_id, 'wugweb_notion_data', true);
-  $nd = is_array($nd) ? $nd : (array) json_decode((string) $nd, true);
-  $cap = trim((string) get_term_meta($t->term_id, 'wugweb_capability_area', true));
-  $label = html_entity_decode($cap !== '' ? $cap : (string) ($nd['Capability Area'] ?? ''), ENT_QUOTES);
+  $label = html_entity_decode(trim((string) get_term_meta($t->term_id, 'wugweb_capability_area', true)), ENT_QUOTES);
   $label = trim($label) ?: $other;
   // "UX/UI & Design Systems" and "UX, UI & Design Systems" are one area spelt two ways in Notion: group on letters only.
   $key = strtolower(preg_replace('/[^a-z]/i', '', $label));

@@ -336,7 +336,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 
 | 28 Dec | test only: SCF `wugweb_icon_path` term meta updated on 7 `platform` terms (7 blank platforms filled, 0 broken Brandfetch `/fallback/404` URLs switched to verified `/w/200/h/200` image URLs) via `update_field` | Owner approved Brandfetch logos for the website-backed blank platforms; also fixed existing platform Brandfetch URLs returning 404 to browser user-agents. wugweb.com untouched. | `~/wugweb-test-backups/platform-brandfetch-20261228-013134/platform-icon-meta-before.json` |
 
-85 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+| 28 Dec | test only: SCF field-key reference meta updated on existing fields via `update_metadata`: `_wugweb_icon_path` on 45 `client`, 294 `tool` and 85 `platform` terms and `_wugweb_capability_area` on 243 `tool` terms; temporary `acf-field` post 4440 created during an attempt was backed up and permanently deleted (0 net SCF field/group schema rows kept) | Link existing `wugweb_icon_path` and `wugweb_capability_area` meta values to their taxonomy's SCF field keys so SCF/DB owns them; no new SCF columns added and 0 non-empty values changed. wugweb.com untouched. | `~/wugweb-test-backups/tool-notes-icon-scf-import-*/termmeta-before.json` and `removed-field-post-4440-backup.json` |
+
+86 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 

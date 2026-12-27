@@ -114,45 +114,6 @@
             "ajax": 0,
             "create_options": 0,
             "save_options": 0
-        },
-        {
-            "key": "field_wugweb_tool_wugweb_notes",
-            "label": "Notes",
-            "name": "wugweb_notes",
-            "aria-label": "",
-            "type": "textarea",
-            "instructions": "",
-            "required": false,
-            "conditional_logic": false,
-            "wrapper": {
-                "width": "",
-                "class": "",
-                "id": ""
-            },
-            "rows": 3,
-            "allow_in_bindings": false,
-            "default_value": "",
-            "new_lines": "",
-            "maxlength": "",
-            "placeholder": ""
-        },
-        {
-            "key": "field_wugweb_tool_wugweb_notion_url",
-            "label": "Notion page",
-            "name": "wugweb_notion_url",
-            "aria-label": "",
-            "type": "url",
-            "instructions": "",
-            "required": false,
-            "conditional_logic": false,
-            "wrapper": {
-                "width": "",
-                "class": "",
-                "id": ""
-            },
-            "allow_in_bindings": false,
-            "default_value": "",
-            "placeholder": ""
         }
     ],
     "location": [
@@ -169,12 +130,12 @@
     "style": "default",
     "label_placement": "top",
     "instruction_placement": "label",
-    "hide_on_screen": [],
+    "hide_on_screen": "",
     "active": true,
     "description": "",
-    "show_in_rest": false,
+    "show_in_rest": 0,
     "display_title": "",
-    "enable_acf_abilities": true,
+    "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1798096466
+    "modified": 1798384082
 }
