@@ -60,6 +60,10 @@ function wugweb_term_columns_value( $f, $term_id ) {
 	}
 	if ( is_array( $v ) ) { $v = implode( ', ', $v ); }
 	$s = (string) $v;
+	if ( $f['name'] === 'wugweb_icon_path' ) {
+		$u = function_exists( 'wugweb_icon_url' ) ? wugweb_icon_url( 'term', $term_id ) : $s;
+		return '<img src="' . esc_url( $u ) . '" alt="" loading="lazy" style="display:block;max-width:64px;max-height:28px;width:auto;height:auto;background:#fff;padding:2px;border-radius:4px" />';
+	}
 	if ( preg_match( '#^https?://#', $s ) ) {
 		$short = strlen( $s ) > 40 ? '…' . substr( $s, -38 ) : $s;
 		return '<a href="' . esc_url( $s ) . '" target="_blank" rel="noopener">' . esc_html( $short ) . '</a>';

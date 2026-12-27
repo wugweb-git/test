@@ -33,25 +33,8 @@ add_filter( 'rankweb_sidebar_post_types', function ( $types ) {
 	return array_values( array_unique( array_merge( (array) $types, array( 'case_study' ) ) ) );
 } );
 
-/* Client logo and tool icon previews on the term list and term edit screens (display only; meta values unchanged). */
-foreach ( array( 'client' => 'Logo', 'tool' => 'Icon', 'platform' => 'Icon' ) as $wugweb_icon_tax => $wugweb_icon_label ) {
-	add_filter( "manage_edit-{$wugweb_icon_tax}_columns", function ( $columns ) use ( $wugweb_icon_label ) {
-		$out = array();
-		foreach ( $columns as $key => $label ) {
-			$out[ $key ] = $label;
-			if ( $key === 'name' ) { $out['wugweb_logo'] = $wugweb_icon_label; }
-		}
-		if ( ! isset( $out['wugweb_logo'] ) ) { $out['wugweb_logo'] = $wugweb_icon_label; }
-		return $out;
-	} );
-	add_filter( "manage_{$wugweb_icon_tax}_custom_column", function ( $content, $column_name, $term_id ) {
-		if ( $column_name !== 'wugweb_logo' ) { return $content; }
-		$url = function_exists( 'wugweb_icon_url' ) ? wugweb_icon_url( 'term', (int) $term_id ) : '';
-		if ( $url === '' ) { return '&mdash;'; }
-		return '<img src="' . esc_url( $url ) . '" alt="" loading="lazy" style="display:block;max-width:72px;max-height:32px;width:auto;height:auto;background:#fff;padding:3px;border-radius:4px" />';
-	}, 10, 3 );
-}
-
+/* Live image preview under the SCF `wugweb_icon_path` text input on client/tool/platform term edit screens.
+   The list-table thumbnail itself is rendered by term-columns.php (wugweb_term_columns_value), so no duplicate column here. */
 add_action( 'admin_footer', function () {
 	global $taxnow;
 	if ( ! in_array( $taxnow, array( 'client', 'tool', 'platform' ), true ) ) { return; }

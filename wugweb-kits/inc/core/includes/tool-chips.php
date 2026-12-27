@@ -84,3 +84,18 @@ function wugweb_tool_name_chips_html( $names, $limit = 0 ) {
 	}
 	return $o . '</ul>';
 }
+
+/* Keep SCF `Capability area` and legacy Notion JSON `Capability Area` in step for the service tool stack. */
+function wugweb_tool_capability_meta_sync( $meta_id, $term_id, $meta_key, $value ) {
+	if ( $meta_key !== 'wugweb_capability_area' || ! is_string( $value ) ) { return; }
+	$t = get_term( (int) $term_id );
+	if ( ! $t || is_wp_error( $t ) || $t->taxonomy !== 'tool' ) { return; }
+	$nd = get_term_meta( (int) $term_id, 'wugweb_notion_data', true );
+	$arr = is_array( $nd ) ? $nd : (array) json_decode( (string) $nd, true );
+	$val = trim( $value );
+	if ( (string) ( $arr['Capability Area'] ?? '' ) === $val ) { return; }
+	if ( $val === '' ) { unset( $arr['Capability Area'] ); } else { $arr['Capability Area'] = $val; }
+	update_term_meta( (int) $term_id, 'wugweb_notion_data', wp_json_encode( $arr ) );
+}
+add_action( 'added_term_meta', 'wugweb_tool_capability_meta_sync', 20, 4 );
+add_action( 'updated_term_meta', 'wugweb_tool_capability_meta_sync', 20, 4 );

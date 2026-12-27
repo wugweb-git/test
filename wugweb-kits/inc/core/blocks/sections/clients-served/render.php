@@ -8,7 +8,7 @@ $sq = wugweb_sq_section_terms($attributes, 'client'); // Content panel (section-
 if ($sq) { $keep = $sq; }
 foreach ((array) get_terms(array('taxonomy' => 'client', 'hide_empty' => false, 'meta_key' => 'wugweb_wall_order', 'orderby' => 'meta_value_num', 'order' => 'ASC')) as $t) {
   if (is_wp_error($t)) { continue; }
-  $u = (string) get_term_meta($t->term_id, 'wugweb_wall_logo', true); if ($u === '') { continue; }
+  $u = function_exists('wugweb_icon_url') ? wugweb_icon_url('term', $t->term_id) : ''; if ($u === '') { $u = (string) get_term_meta($t->term_id, 'wugweb_wall_logo', true); } if ($u === '') { continue; }
   $alt = trim(sanitize_text_field((string) get_term_meta($t->term_id, 'wugweb_wall_logo_alt', true))); // Client details > Logo alt text; empty: "Name logo"
   $l = array('url' => $u, 'name' => html_entity_decode($t->name, ENT_QUOTES), 'alt' => $alt);
   if ($keep !== null && !isset($keep[$t->term_id])) { $fill[] = $l; continue; }

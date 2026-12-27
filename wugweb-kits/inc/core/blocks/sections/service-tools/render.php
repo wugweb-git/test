@@ -17,7 +17,9 @@ foreach (array_keys(wugweb_core_service_terms($pillar, 'tool')) as $tid) {
   if (!$t || is_wp_error($t)) { continue; }
   $nd = get_term_meta($t->term_id, 'wugweb_notion_data', true);
   $nd = is_array($nd) ? $nd : (array) json_decode((string) $nd, true);
-  $label = trim(html_entity_decode((string) ($nd['Capability Area'] ?? ''), ENT_QUOTES)) ?: $other;
+  $cap = trim((string) get_term_meta($t->term_id, 'wugweb_capability_area', true));
+  $label = html_entity_decode($cap !== '' ? $cap : (string) ($nd['Capability Area'] ?? ''), ENT_QUOTES);
+  $label = trim($label) ?: $other;
   // "UX/UI & Design Systems" and "UX, UI & Design Systems" are one area spelt two ways in Notion: group on letters only.
   $key = strtolower(preg_replace('/[^a-z]/i', '', $label));
   $labels[$key] = $labels[$key] ?? $label;

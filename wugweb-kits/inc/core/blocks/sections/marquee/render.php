@@ -24,7 +24,8 @@ if (!function_exists('wugweb_logo_tile_html')) { return; }
 $logos = array();
 foreach ((array) get_terms(array('taxonomy' => 'client', 'hide_empty' => false, 'meta_key' => 'wugweb_wall_order', 'orderby' => 'meta_value_num', 'order' => 'ASC')) as $t) {
 	if (!$t instanceof WP_Term) { continue; }
-	$u = (string) get_term_meta($t->term_id, 'wugweb_wall_logo', true);
+	$u = function_exists('wugweb_icon_url') ? wugweb_icon_url('term', $t->term_id) : '';
+	if ($u === '') { $u = (string) get_term_meta($t->term_id, 'wugweb_wall_logo', true); }
 	if ($u === '') { continue; }
 	$logos[] = array('url' => $u, 'name' => html_entity_decode($t->name, ENT_QUOTES), 'alt' => trim(sanitize_text_field((string) get_term_meta($t->term_id, 'wugweb_wall_logo_alt', true))));
 }

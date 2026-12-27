@@ -36,3 +36,23 @@ function wugweb_client_count() {
 	$ids = get_terms( array( 'taxonomy' => 'client', 'hide_empty' => false, 'parent' => 0, 'fields' => 'ids' ) );
 	return is_wp_error( $ids ) ? 0 : count( $ids );
 }
+
+/* Single Client logo: SCF field `Logo` (`wugweb_icon_path`) is the master; keep legacy `wugweb_wall_logo` mirrored. */
+function wugweb_client_logo_meta_sync( $meta_id, $term_id, $meta_key, $value ) {
+	static $busy = false;
+	if ( $busy || ! in_array( $meta_key, array( 'wugweb_icon_path', 'wugweb_wall_logo' ), true ) ) { return; }
+	$t = get_term( (int) $term_id );
+	if ( ! $t || is_wp_error( $t ) || $t->taxonomy !== 'client' ) { return; }
+	$busy = true;
+	$value = trim( (string) $value );
+	if ( $meta_key === 'wugweb_icon_path' && $value !== '' ) {
+		if ( (string) get_term_meta( $term_id, 'wugweb_wall_logo', true ) !== $value ) {
+			update_term_meta( (int) $term_id, 'wugweb_wall_logo', $value );
+		}
+	} elseif ( $meta_key === 'wugweb_wall_logo' && $value !== '' && trim( (string) get_term_meta( (int) $term_id, 'wugweb_icon_path', true ) ) === '' ) {
+		update_term_meta( (int) $term_id, 'wugweb_icon_path', $value );
+	}
+	$busy = false;
+}
+add_action( 'added_term_meta', 'wugweb_client_logo_meta_sync', 20, 4 );
+add_action( 'updated_term_meta', 'wugweb_client_logo_meta_sync', 20, 4 );
