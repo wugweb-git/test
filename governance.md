@@ -334,7 +334,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 
 | 28 Dec | test only: term meta `wugweb_wall_logo` updated on 6 `client` terms to match `wugweb_icon_path` (Aditya Birla Capital, Cartier, IndusInd Bank, Inkompass, NTUC, Philip Morris International) | Merge Client logo onto the single SCF Client `Logo` (`wugweb_icon_path`) so logo wall and marquee read and mirror the same value; 19 client icons had already been synced from wall logos. wugweb.com untouched. | `~/wugweb-test-backups/client-tool-logo-merge-20261228-012634/client-logo-meta-before.json` |
 
-84 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+| 28 Dec | test only: SCF `wugweb_icon_path` term meta updated on 7 `platform` terms (7 blank platforms filled, 0 broken Brandfetch `/fallback/404` URLs switched to verified `/w/200/h/200` image URLs) via `update_field` | Owner approved Brandfetch logos for the website-backed blank platforms; also fixed existing platform Brandfetch URLs returning 404 to browser user-agents. wugweb.com untouched. | `~/wugweb-test-backups/platform-brandfetch-20261228-013134/platform-icon-meta-before.json` |
+
+85 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
