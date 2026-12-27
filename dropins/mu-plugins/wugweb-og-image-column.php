@@ -52,3 +52,70 @@ add_action( 'admin_init', function () {
 		}, 20, 2 );
 	}
 }, 20 );
+
+add_action( 'init', function () {
+	$registered = get_registered_meta_keys( 'post' );
+	foreach ( array( 'post', 'page', 'case_study' ) as $pt ) {
+		foreach ( array( 'rank_math_facebook_image', '_rankweb_og_image' ) as $key ) {
+			$args = isset( $registered[ $key ] ) && is_array( $registered[ $key ] ) ? $registered[ $key ] : array();
+			$args = array_merge( array( 'type' => 'string', 'single' => true, 'sanitize_callback' => 'esc_url_raw' ), $args );
+			$args['show_in_rest'] = true;
+			$args['auth_callback'] = function () { return current_user_can( 'edit_posts' ); };
+			register_post_meta( $pt, $key, $args );
+		}
+	}
+}, 999 );
+
+add_action( 'enqueue_block_editor_assets', function () {
+	$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+	if ( ! $screen || 'post' !== $screen->base || ! in_array( $screen->post_type, array( 'post', 'page', 'case_study' ), true ) ) { return; }
+	wp_enqueue_media();
+	wp_register_script( 'wugweb-social-share-panel', '', array( 'wp-plugins', 'wp-editor', 'wp-element', 'wp-components', 'wp-data', 'wp-i18n' ), '1.0.0', true );
+	wp_enqueue_script( 'wugweb-social-share-panel' );
+	$js = <<<'JS'
+(function () {
+	var el = wp.element.createElement;
+	var P = (wp.editor && wp.editor.PluginDocumentSettingPanel) || (wp.editPost && wp.editPost.PluginDocumentSettingPanel);
+	if (!P || !wp.plugins || !wp.data) { return; }
+	var useSelect = wp.data.useSelect;
+	var useDispatch = wp.data.useDispatch;
+
+	function renderPanel() {
+		var meta = useSelect(function (s) { return s('core/editor').getEditedPostAttribute('meta'); }, []);
+		var dispatch = useDispatch('core/editor');
+		var og = (meta && (meta.rank_math_facebook_image || meta._rankweb_og_image)) || '';
+		function setOg(v) {
+			dispatch.editPost({ meta: { rank_math_facebook_image: v, _rankweb_og_image: v } });
+		}
+		function pickImage() {
+			var frame = wp.media({ title: 'Select image', library: { type: 'image' }, multiple: false });
+			frame.on('select', function () {
+				var m = frame.state().get('selection').first().toJSON();
+				if (m && m.url) { setOg(m.url); }
+			});
+			frame.open();
+		}
+		var children = [];
+		if (og) {
+			children.push(el('img', { key: 'preview', src: og, alt: '', style: { width: '100%', maxHeight: '140px', objectFit: 'cover', borderRadius: '4px', marginBottom: '8px' } }));
+		}
+		children.push(el(wp.components.TextControl, {
+			key: 'url',
+			label: 'Image URL',
+			type: 'url',
+			value: og,
+			onChange: setOg
+		}));
+		children.push(el('div', { key: 'actions', style: { display: 'flex', gap: '8px', marginTop: '8px' } },
+			el(wp.components.Button, { variant: 'secondary', onClick: pickImage }, og ? 'Replace image' : 'Select image'),
+			og ? el(wp.components.Button, { variant: 'tertiary', isDestructive: true, onClick: function () { setOg(''); } }, 'Clear') : null
+		));
+		children.push(el('p', { key: 'hint', className: 'description', style: { fontSize: '12px' } }, 'Social share image (og:image). Leave blank on posts to use the media thumbnail automatically.'));
+		return el(P, { name: 'wugweb-social-share-image', title: 'Featured image', initialOpen: true }, children);
+	}
+
+	wp.plugins.registerPlugin('wugweb-social-share-panel', { icon: 'format-image', render: renderPanel });
+})();
+JS;
+	wp_add_inline_script( 'wugweb-social-share-panel', $js );
+} );
