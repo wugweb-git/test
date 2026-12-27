@@ -119,3 +119,13 @@ add_action( 'enqueue_block_editor_assets', function () {
 JS;
 	wp_add_inline_script( 'wugweb-social-share-panel', $js );
 } );
+
+foreach ( array( 'post', 'page', 'case_study' ) as $wugweb_label_pt ) {
+	add_filter( "post_type_labels_{$wugweb_label_pt}", function ( $labels ) {
+		$labels->featured_image = 'Thumbnail image';
+		$labels->set_featured_image = 'Set thumbnail image';
+		$labels->remove_featured_image = 'Remove thumbnail image';
+		$labels->use_featured_image = 'Use as thumbnail image';
+		return $labels;
+	} );
+}
