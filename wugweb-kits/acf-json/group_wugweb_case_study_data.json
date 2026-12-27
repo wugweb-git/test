@@ -355,24 +355,6 @@
             "ui_off_text": "No"
         },
         {
-            "key": "field_wugweb_cs_og_image",
-            "label": "Social image URL",
-            "name": "wugweb_cs_og_image",
-            "aria-label": "",
-            "type": "url",
-            "instructions": "Image shared on social. Falls back to the cover.",
-            "required": 0,
-            "conditional_logic": 0,
-            "wrapper": {
-                "width": "",
-                "class": "",
-                "id": ""
-            },
-            "default_value": "",
-            "placeholder": "https://",
-            "allow_in_bindings": 1
-        },
-        {
             "key": "field_wugweb_cs_tab_ai",
             "label": "AI and related",
             "name": "",
@@ -548,5 +530,5 @@
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1798384369
+    "modified": 1798410947
 }
