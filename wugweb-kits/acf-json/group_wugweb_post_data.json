@@ -24,69 +24,6 @@
             "append": ""
         },
         {
-            "key": "field_wugweb_postdata_seo_title",
-            "label": "SEO title",
-            "name": "wugweb_seo_title",
-            "aria-label": "",
-            "type": "text",
-            "instructions": "60 characters or fewer.",
-            "required": 0,
-            "conditional_logic": 0,
-            "wrapper": {
-                "width": "",
-                "class": "",
-                "id": ""
-            },
-            "default_value": "",
-            "placeholder": "",
-            "allow_in_bindings": 1,
-            "maxlength": "",
-            "prepend": "",
-            "append": ""
-        },
-        {
-            "key": "field_wugweb_postdata_seo_description",
-            "label": "SEO description",
-            "name": "wugweb_seo_description",
-            "aria-label": "",
-            "type": "textarea",
-            "instructions": "140 to 160 characters.",
-            "required": 0,
-            "conditional_logic": 0,
-            "wrapper": {
-                "width": "",
-                "class": "",
-                "id": ""
-            },
-            "default_value": "",
-            "maxlength": "",
-            "rows": 3,
-            "placeholder": "",
-            "new_lines": "",
-            "allow_in_bindings": 1
-        },
-        {
-            "key": "field_wugweb_postdata_canonical_url",
-            "label": "Canonical path",
-            "name": "wugweb_canonical_url",
-            "aria-label": "",
-            "type": "text",
-            "instructions": "Path on wugweb.com, for example /blog/slug.",
-            "required": 0,
-            "conditional_logic": 0,
-            "wrapper": {
-                "width": "",
-                "class": "",
-                "id": ""
-            },
-            "default_value": "",
-            "placeholder": "",
-            "allow_in_bindings": 1,
-            "maxlength": "",
-            "prepend": "",
-            "append": ""
-        },
-        {
             "key": "field_wugweb_postdata_ai_summary",
             "label": "AI summary",
             "name": "wugweb_ai_summary",
@@ -219,5 +156,5 @@
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1798410947
+    "modified": 1798411742
 }
