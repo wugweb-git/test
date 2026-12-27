@@ -34,7 +34,7 @@ add_filter( 'rankweb_sidebar_post_types', function ( $types ) {
 } );
 
 /* Client logo and tool icon previews on the term list and term edit screens (display only; meta values unchanged). */
-foreach ( array( 'client' => 'Logo', 'tool' => 'Icon' ) as $wugweb_icon_tax => $wugweb_icon_label ) {
+foreach ( array( 'client' => 'Logo', 'tool' => 'Icon', 'platform' => 'Icon' ) as $wugweb_icon_tax => $wugweb_icon_label ) {
 	add_filter( "manage_edit-{$wugweb_icon_tax}_columns", function ( $columns ) use ( $wugweb_icon_label ) {
 		$out = array();
 		foreach ( $columns as $key => $label ) {
@@ -54,8 +54,13 @@ foreach ( array( 'client' => 'Logo', 'tool' => 'Icon' ) as $wugweb_icon_tax => $
 
 add_action( 'admin_footer', function () {
 	global $taxnow;
-	if ( ! in_array( $taxnow, array( 'client', 'tool' ), true ) ) { return; }
-	$field_key = $taxnow === 'client' ? 'field_wugweb_client_wugweb_icon_path' : 'field_wugweb_tool_wugweb_icon_path';
+	if ( ! in_array( $taxnow, array( 'client', 'tool', 'platform' ), true ) ) { return; }
+	$field_keys = array(
+		'client'   => 'field_wugweb_client_wugweb_icon_path',
+		'tool'     => 'field_wugweb_tool_wugweb_icon_path',
+		'platform' => 'field_wugweb_platform_wugweb_icon_path',
+	);
+	$field_key = $field_keys[ $taxnow ];
 	$base = rtrim( (string) apply_filters( 'wugweb_r2_base_url', defined( 'WUGWEB_R2_BASE_URL' ) ? WUGWEB_R2_BASE_URL : 'https://cdn.wugweb.com' ), '/' );
 	?>
 	<script>
