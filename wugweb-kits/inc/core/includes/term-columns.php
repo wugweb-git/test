@@ -1,6 +1,6 @@
 <?php
 /**
- * Admin list columns for the content taxonomies (categories, tags and the Notion taxonomies).
+ * Admin list columns for the 12 content taxonomies.
  * Dynamic columns from each taxonomy's active SCF field groups (labels and values read from SCF and term meta).
  * No theme-hardcoded SEO or category columns: Rank Math and RankWeb supply their own native columns via their own settings.
  * Each column can be shown or hidden in native WordPress Screen Options. Display only; writes nothing.
@@ -24,7 +24,7 @@ function wugweb_term_columns_fields( $tax ) {
 			foreach ( (array) acf_get_fields( $group ) as $f ) {
 				if ( empty( $f['name'] ) || in_array( $f['type'], array( 'tab', 'message', 'accordion' ), true ) ) { continue; }
 				// Alt text belongs to the image in the Media Library, not the term (owner, 18 Dec).
-				if ( in_array( $f['name'], array( 'wugweb_wall_logo_alt' ), true ) ) { continue; }
+				if ( in_array( $f['name'], array( 'wugweb_wall_logo_alt', 'wugweb_notion_url' ), true ) ) { continue; }
 				$out[ $f['name'] ] = $f;
 			}
 		}
