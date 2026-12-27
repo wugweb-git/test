@@ -356,7 +356,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 
 | 28 Dec | test only: 103 posts' SCF `wugweb_focus_keyword` values written into Rank Math's `rank_math_focus_keyword` via `update_post_meta` (all 103 verified byte-identical read-back; old Rank Math values backed up too, and 78 of 103 differed from SCF so SCF values were used per sync-before-removing instruction). Then the 103 `wugweb_focus_keyword` post meta rows were deleted via SQL after SCF field `field_wugweb_postdata_focus_keyword` was removed from `acf-json/group_wugweb_post_data.json` (0 `_wugweb_focus_keyword` rows existed). | Unify duplicate Focus keyword into one plugin-owned field (`rank_math_focus_keyword`) and remove the SCF duplicate field. wugweb.com untouched. | `~/wugweb-test-backups/kw-scf-merge-20261227-213658/focus-keyword-meta-before.json` |
 
-95 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+| 28 Dec | test only: post meta `_rankweb_og_image` synced to match master `rank_math_facebook_image` on 167 posts/pages/case_studies via `update_post_meta` (167 `_rankweb_og_image` values created from existing `rank_math_facebook_image`, 0 overwritten, 0 master changes; all `rank_math_facebook_image_id` values were already empty). Full backup of pre-existing values of `rank_math_facebook_image`, `_rankweb_og_image` and `rank_math_facebook_image_id` taken first (167 posts had at least one non-empty). | Owner confirmed RankWeb share image, Rank Math social image and OG image are one and the same; unify into one master field. wugweb.com untouched. | `~/wugweb-test-backups/og-canonical-sync-20261227-215916/og-meta-before.json` |
+
+96 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
