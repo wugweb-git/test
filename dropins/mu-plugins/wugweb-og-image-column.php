@@ -1,6 +1,21 @@
 <?php
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
+add_action( 'updated_post_meta', function ( $meta_id, $object_id, $meta_key, $meta_value ) {
+	if ( 'wugweb_cs_cover_image' !== $meta_key || ! empty( $GLOBALS['wugweb_og_syncing'] ) ) { return; }
+	if ( get_post_type( (int) $object_id ) !== 'case_study' ) { return; }
+	$url = trim( (string) $meta_value );
+	if ( $url === '' || preg_match( '/\.(mp4|webm|mov|m4v)(\?|#|$)/i', $url ) ) { return; }
+	$GLOBALS['wugweb_og_syncing'] = true;
+	if ( (string) get_post_meta( (int) $object_id, 'rank_math_facebook_image', true ) !== $url ) {
+		update_post_meta( (int) $object_id, 'rank_math_facebook_image', $url );
+	}
+	if ( (string) get_post_meta( (int) $object_id, '_rankweb_og_image', true ) !== $url ) {
+		update_post_meta( (int) $object_id, '_rankweb_og_image', $url );
+	}
+	$GLOBALS['wugweb_og_syncing'] = false;
+}, 10, 4 );
+
 add_action( 'admin_init', function () {
 	$og_url = function ( $id ) {
 		$id = (int) $id;
