@@ -17,7 +17,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "https://",
+            "placeholder": "https:\/\/",
             "allow_in_bindings": 1
         },
         {
@@ -65,7 +65,7 @@
             "append": "",
             "choices": {
                 "Active": "Active",
-                "Legacy / Completed": "Legacy / Completed",
+                "Legacy \/ Completed": "Legacy \/ Completed",
                 "Prospect": "Prospect"
             },
             "allow_null": 1,
@@ -146,7 +146,7 @@
                 "id": ""
             },
             "default_value": "",
-            "placeholder": "https://",
+            "placeholder": "https:\/\/",
             "allow_in_bindings": 1
         },
         {
@@ -377,7 +377,7 @@
                 "class": "",
                 "id": ""
             },
-            "display_format": "d/m/Y",
+            "display_format": "d\/m\/Y",
             "return_format": "Y-m-d",
             "first_day": 1,
             "allow_in_bindings": false,
@@ -415,7 +415,7 @@
         ]
     ],
     "menu_order": 0,
-    "position": "normal",
+    "position": "side",
     "style": "seamless",
     "label_placement": "top",
     "instruction_placement": "label",
@@ -426,5 +426,5 @@
     "display_title": "",
     "enable_acf_abilities": true,
     "ai_description": "",
-    "modified": 1797549720
+    "modified": 1798096466
 }

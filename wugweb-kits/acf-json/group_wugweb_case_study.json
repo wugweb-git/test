@@ -168,24 +168,6 @@
             "append": ""
         },
         {
-            "key": "field_wugweb_cs_thumb_video",
-            "label": "Thumbnail video URL",
-            "name": "wugweb_cs_thumb_video",
-            "aria-label": "",
-            "type": "url",
-            "instructions": "R2 URL of the short clip that plays on the case study card. The cover image stays in the hero.",
-            "required": false,
-            "conditional_logic": false,
-            "wrapper": {
-                "width": "",
-                "class": "",
-                "id": ""
-            },
-            "allow_in_bindings": false,
-            "default_value": "",
-            "placeholder": ""
-        },
-        {
             "key": "field_wugweb_cs_cover_image",
             "label": "Cover image URL",
             "name": "wugweb_cs_cover_image",
@@ -202,6 +184,24 @@
             "default_value": "",
             "placeholder": "https:\/\/",
             "allow_in_bindings": 1
+        },
+        {
+            "key": "field_wugweb_cs_thumb_video",
+            "label": "Thumbnail video URL",
+            "name": "wugweb_cs_thumb_video",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "R2 URL of the short clip that plays on the case study card. The cover image stays in the hero.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "allow_in_bindings": false,
+            "default_value": "",
+            "placeholder": ""
         },
         {
             "key": "field_wugweb_cs_thumb_poster",
@@ -245,5 +245,5 @@
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1798094403
+    "modified": 1798096466
 }

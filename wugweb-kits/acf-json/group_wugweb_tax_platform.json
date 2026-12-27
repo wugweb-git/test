@@ -567,7 +567,7 @@
         ]
     ],
     "menu_order": 0,
-    "position": "normal",
+    "position": "side",
     "style": "seamless",
     "label_placement": "top",
     "instruction_placement": "label",
@@ -578,5 +578,5 @@
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1798065914
+    "modified": 1798096466
 }
