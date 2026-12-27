@@ -11,6 +11,7 @@ function wugweb_icon_url( $kind, $id ) {
 	if ( '' === $p && 'post' === $kind ) { $p = trim( (string) get_post_meta( (int) $id, 'wugweb_client_logo', true ) ); }
 	if ( '' === $p ) { return ''; }
 	if ( preg_match( '#^https?://#i', $p ) ) { return $p; }
+	if ( preg_match( '/^[a-z0-9-]+$/', $p ) && file_exists( get_theme_file_path( 'assets/icons/' . $p . '.svg' ) ) ) { return get_theme_file_uri( 'assets/icons/' . $p . '.svg' ); }
 	return function_exists( 'wugweb_r2_key_url' ) ? wugweb_r2_key_url( $p ) : $p;
 }
 

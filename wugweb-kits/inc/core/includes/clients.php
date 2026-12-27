@@ -56,3 +56,20 @@ function wugweb_client_logo_meta_sync( $meta_id, $term_id, $meta_key, $value ) {
 }
 add_action( 'added_term_meta', 'wugweb_client_logo_meta_sync', 20, 4 );
 add_action( 'updated_term_meta', 'wugweb_client_logo_meta_sync', 20, 4 );
+
+/* Keep Industry `wugweb_icon_path` (SCF Icon or logo) in step with its sector's icon SVG when a sector icon is edited. */
+add_action( 'updated_term_meta', function ( $meta_id, $term_id, $meta_key, $value ) {
+	static $busy = false;
+	if ( $busy || $meta_key !== 'wugweb_sector_icon' || ! is_string( $value ) || $value === '' ) { return; }
+	$st = get_term( (int) $term_id );
+	if ( ! $st || is_wp_error( $st ) || $st->taxonomy !== 'sector' ) { return; }
+	if ( ! file_exists( get_theme_file_path( 'assets/icons/' . $value . '.svg' ) ) ) { return; }
+	$busy = true;
+	$icon_name = sanitize_key( $value );
+	foreach ( get_terms( array( 'taxonomy' => 'industry', 'hide_empty' => false ) ) as $in ) {
+		if ( (int) get_term_meta( $in->term_id, 'wugweb_sector', true ) === (int) $term_id ) {
+			update_field( 'field_wugweb_industry_wugweb_icon_path', $icon_name, 'term_' . $in->term_id );
+		}
+	}
+	$busy = false;
+}, 25, 4 );

@@ -27,8 +27,12 @@ if ( ! function_exists( 'wugweb_admin_icon_field_map' ) ) {
     		}
     		if ( ! $taxes ) { continue; }
     		foreach ( (array) acf_get_fields( $group ) as $f ) {
-    			if ( ( $f['name'] ?? '' ) !== 'wugweb_icon_path' || empty( $f['key'] ) ) { continue; }
-    			foreach ( $taxes as $tax ) { $map[ $tax ] = $f['key']; }
+    			if ( ! in_array( $f['name'] ?? '', array( 'wugweb_icon_path', 'wugweb_sector_icon' ), true ) || empty( $f['key'] ) ) { continue; }
+    			$mode = ( ( $f['name'] ?? '' ) === 'wugweb_sector_icon' ) ? 'icon' : 'path';
+    			foreach ( $taxes as $tax ) {
+    				if ( isset( $map[ $tax ] ) && $map[ $tax ]['mode'] === 'path' ) { continue; }
+    				$map[ $tax ] = array( 'key' => $f['key'], 'mode' => $mode );
+    			}
     		}
     	}
     	return $map;
@@ -40,17 +44,26 @@ if ( ! function_exists( 'wugweb_admin_icon_field_map' ) ) {
     	global $taxnow;
     	$map = wugweb_admin_icon_field_map();
     	if ( ! $taxnow || ! isset( $map[ $taxnow ] ) ) { return; }
-    	$field_key = $map[ $taxnow ];
+    	$field_key = $map[ $taxnow ]['key'];
+    	$mode = $map[ $taxnow ]['mode'];
+    	$icon_names = array();
+    	foreach ( (array) glob( get_theme_file_path( 'assets/icons/*.svg' ) ) as $svg_file ) {
+    		$icon_names[] = basename( $svg_file, '.svg' );
+    	}
     	$base = rtrim( (string) apply_filters( 'wugweb_r2_base_url', defined( 'WUGWEB_R2_BASE_URL' ) ? WUGWEB_R2_BASE_URL : 'https://cdn.wugweb.com' ), '/' );
     	?>
     	<script>
     	(function () {
     		var name = <?php echo wp_json_encode( 'acf[' . $field_key . ']' ); ?>;
     		var base = <?php echo wp_json_encode( $base ); ?>;
+    		var iconBase = <?php echo wp_json_encode( get_theme_file_uri( 'assets/icons' ) ); ?>;
+    		var icons = <?php echo wp_json_encode( array_values( array_diff( $icon_names, array( 'sprite' ) ) ) ); ?>;
     		function resolve(v) {
     			v = (v || '').trim();
     			if (!v) return '';
-    			return /^https?:\/\//i.test(v) ? v : base + '/' + v.replace(/^\/+/, '');
+    			if (/^https?:\/\//i.test(v)) return v;
+    			if (icons.indexOf(v) !== -1) return iconBase + '/' + encodeURIComponent(v) + '.svg';
+    			return base + '/' + v.replace(/^\/+/, '');
     		}
     		function attach() {
     			var input = document.querySelector('input[name="' + name + '"]');

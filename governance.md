@@ -342,7 +342,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 
 | 28 Dec | test only: SCF field-key reference term meta (`_<field_name>` meta keys pointing to group field keys) inserted/updated via `update_metadata` on existing non-empty values across `industry`, `sector`, `country`, `atomic_service`, `category` and `post_tag` (0 value meta rows changed) | Link raw-imported taxonomy term meta values to their own SCF field keys in DB so SCF `get_field` and editor map them to the right group field; dry-run confirmed 0 blank SCF fields had fillable external JSON values. wugweb.com untouched. | `~/wugweb-test-backups/scf-refs-10tax-20261228-015717/ref-meta-before.json` |
 
-88 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+| 28 Dec | test only: SCF `wugweb_icon_path` term meta filled on 44 `industry` terms (Lucide icon name copied from their linked sector's `wugweb_sector_icon`, plus `_wugweb_icon_path` field key reference) via `update_field` | Sync visible sector/industry Lucide icon values into SCF Icon fields in DB; all 44 previously empty, 0 sector `wugweb_sector_icon` values changed. wugweb.com untouched. | `~/wugweb-test-backups/industry-lucide-icon-sync-20261228-020044/industry-icon-meta-before.json` |
+
+89 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
