@@ -22,17 +22,24 @@ add_action( 'init', function () {
 
 add_action( 'admin_head', function () {
 	$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
-	if ( $screen && in_array( $screen->id, array( 'edit-post', 'edit-page', 'edit-case_study' ), true ) ) {
+	if ( $screen && ( in_array( $screen->id, array( 'edit-post', 'edit-page', 'edit-case_study' ), true ) || $screen->base === 'edit-tags' || ( isset( $screen->taxonomy ) && taxonomy_exists( $screen->taxonomy ) ) || in_array( $screen->id, array_map( function( $t ) { return 'edit-' . $t; }, array( 'category', 'post_tag', 'services', 'atomic_service', 'discipline', 'tool', 'platform', 'client', 'industry', 'sector', 'country', 'project_type' ) ), true ) ) ) {
 		echo '<style id="wugweb-list-autowidth">table.fixed.wp-list-table{table-layout:auto}#posts-filter .inline-edit-private{display:none}</style>' . "\n";
 	}
 }, 100 );
 
 foreach ( array( 'edit-post', 'edit-page', 'edit-case_study' ) as $wugweb_views_screen ) {
-	add_filter( 'views_' . $wugweb_views_screen, function ( $views ) {
+	add_filter( 'views_' . $wugweb_views_screen, function ( $views ) use ( $wugweb_views_screen ) {
 		unset( $views['private'] );
+		if ( $wugweb_views_screen !== 'edit-page' ) { unset( $views['mine'] ); }
 		return $views;
 	} );
 }
+add_filter( 'default_hidden_columns', function ( $hidden, $screen ) {
+	if ( $screen && ( $screen->base === 'edit-tags' || ( isset( $screen->taxonomy ) && taxonomy_exists( $screen->taxonomy ) ) ) ) {
+		$hidden = array_values( array_diff( (array) $hidden, array( 'wtc_wugweb_icon_path', 'wtc_wugweb_sector_icon' ) ) );
+	}
+	return $hidden;
+}, 20, 2 );
 add_filter( 'quick_edit_statuses', function ( $statuses, $post_type ) {
 	if ( in_array( $post_type, array( 'post', 'page', 'case_study' ), true ) ) { unset( $statuses['private'] ); }
 	return $statuses;
