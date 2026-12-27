@@ -23,6 +23,17 @@ add_action( 'init', function () {
 add_action( 'admin_head', function () {
 	$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
 	if ( $screen && in_array( $screen->id, array( 'edit-post', 'edit-page', 'edit-case_study' ), true ) ) {
-		echo '<style id="wugweb-list-autowidth">table.fixed.wp-list-table{table-layout:auto}</style>' . "\n";
+		echo '<style id="wugweb-list-autowidth">table.fixed.wp-list-table{table-layout:auto}#posts-filter .inline-edit-private{display:none}</style>' . "\n";
 	}
 }, 100 );
+
+foreach ( array( 'edit-post', 'edit-page', 'edit-case_study' ) as $wugweb_views_screen ) {
+	add_filter( 'views_' . $wugweb_views_screen, function ( $views ) {
+		unset( $views['private'] );
+		return $views;
+	} );
+}
+add_filter( 'quick_edit_statuses', function ( $statuses, $post_type ) {
+	if ( in_array( $post_type, array( 'post', 'page', 'case_study' ), true ) ) { unset( $statuses['private'] ); }
+	return $statuses;
+}, 10, 4 );
