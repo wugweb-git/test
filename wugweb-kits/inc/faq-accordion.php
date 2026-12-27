@@ -82,9 +82,9 @@ add_filter('render_block_core/accordion-item', function ($html, $block) {
     return $html;
 }, 10, 2);
 
-/* A FAQ with no rows at all on this page prints nothing. */
 add_filter('render_block_core/accordion', function ($html, $block) {
     if (!wugweb_is_faq_accordion($block)) return $html;
+    if (!is_admin() && is_singular() && function_exists('rankweb_faq_print_once')) { return rankweb_faq_print_once(); }
     return wugweb_faq_rows(get_the_ID()) ? $html : '';
 }, 10, 2);
 

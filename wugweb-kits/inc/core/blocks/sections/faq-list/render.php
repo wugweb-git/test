@@ -1,4 +1,5 @@
 <?php
+if (!is_admin() && is_singular() && function_exists('rankweb_faq_print_once')) { echo rankweb_faq_print_once(); return; }
 $items = !empty($attributes['items']) ? (array) $attributes['items'] : array(); // No built-in sample questions (owner, 18 Dec 2026): what the page shows is what its FAQ schema carries.
 // One place to edit (6 Dec 2026): on a page, the first FAQ List shows the page's RankWeb → FAQ rows; saved items are the fallback.
 static $wugweb_faq_rw_used = array(); $pid = (int) get_the_ID();

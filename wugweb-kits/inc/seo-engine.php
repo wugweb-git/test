@@ -227,12 +227,6 @@ function wugweb_seo_faq_items($post) {
     return $o;
 }
 
-/*
- * FAQs (owner, 6 Dec 2026): RankWeb's FAQ box keeps every page's questions, Rank Math's graph carries the FAQPage
- * (through rank_math/json_ld above), and the page shows only the theme's own FAQ section. RankWeb's own accordion stays
- * off; it has no "keep the questions, print nothing" mode, so this filter is how a theme turns it off.
- */
-add_filter('rankweb_faq_show_here', '__return_false');
 /** Main image as ImageObject with Wugweb credit (no license URLs). */
 function wugweb_seo_image($url) { return array('@type' => 'ImageObject', 'url' => $url, 'creator' => array('@type' => 'Organization', 'name' => 'Wugweb'), 'creditText' => 'Wugweb', 'copyrightNotice' => '© Wugweb'); }
 /** R2 mp4 videos in a case study body. VideoObject needs a thumbnail: only videos with a real poster file (post meta wugweb_cs_video_poster, one per video in order) qualify. */
@@ -328,11 +322,6 @@ function wugweb_seo_entities() {
             if ($desc !== '') $s['description'] = $desc;
             $ent['Service'] = $s;
         }
-        $faq = wugweb_seo_faq_items($q);
-        if ($faq) {
-            $qs = array(); foreach ($faq as $f) { $qs[] = array('@type' => 'Question', 'name' => $f[0], 'acceptedAnswer' => array('@type' => 'Answer', 'text' => $f[1])); }
-            $ent['FAQPage'] = array('@type' => 'FAQPage', '@id' => $url . '#faq', 'mainEntity' => $qs);
-        }
     }
     return $ent;
 }
@@ -363,120 +352,27 @@ function wugweb_seo_merge(array $graph, array $ours) {
 }
 add_filter('rank_math/json_ld', function ($data) {
     if (is_admin() || !is_array($data)) return $data;
-    $data = wugweb_seo_clean(wugweb_seo_merge($data, wugweb_seo_entities()));
-    return wugweb_seo_origin() !== '' ? wugweb_seo_deep($data) : $data;
-}, 99);
-// RankWeb (priority 999) rebuilds a post's main node as Article with the organisation as author. Blog posts carry
-// BlogPosting with a Person author (wugweb-seo rule), so set both after it, on posts only.
-add_filter('rank_math/json_ld', function ($data) {
-    if (is_admin() || !is_array($data) || !is_singular('post')) return $data;
-    $id = get_queried_object_id(); $url = get_permalink($id);
-    $o = wugweb_seo_origin(); $ids = array($url . '#article'); if ($o !== '') $ids[] = wugweb_seo_url($url) . '#article';
-    $name = get_the_author_meta('display_name', get_post_field('post_author', $id));
+    $out = array(); $by_id = array(); $page_key = null;
     foreach ($data as $k => $n) {
-        if (!is_array($n) || !in_array($n['@id'] ?? '', $ids, true)) continue;
-        $data[$k]['@type'] = 'BlogPosting';
-        if ($name) $data[$k]['author'] = array('@type' => 'Person', 'name' => $name, 'url' => $o !== '' ? $o . '/about/' : home_url('/about/'));
-    }
-    return $data;
-}, 1001);
-// Last pass over the finished graph (after RankWeb, 999, and the BlogPosting fix, 1001), 8 Dec 2026:
-// 1. one node per @id: Rank Math, RankWeb and this file each emitted the page (#webpage) and the organisation, so the
-//    copies are merged (types joined, the first value of each property kept); a page schema an editor added in Rank Math
-//    (#schema-NNNN, a second WebPage) is folded into the page's #webpage node;
-// 2. the list pages (Services, Blog, Work) are a CollectionPage whose mainEntity is an ItemList of what the page lists;
-// 3. the breadcrumb of a page that is not a single post (the Work archive) gets that page's own #breadcrumb id;
-// 4. a blog post names its categories (articleSection) and its tags beside its focus keyword (keywords).
-function wugweb_seo_page_url() {
-    if (is_singular()) { return get_permalink(get_queried_object_id()); }
-    if (is_post_type_archive('case_study')) { return get_post_type_archive_link('case_study'); }
-    global $wp; return home_url(user_trailingslashit('/' . ltrim((string) ($wp->request ?? ''), '/')));
-}
-/** The list a collection page shows: array of [url, name], and whether its order is the page's order. Null when not a list page. */
-function wugweb_seo_collection_items() {
-    $id = is_singular('page') ? get_queried_object_id() : 0;
-    $slug = $id ? get_post_field('post_name', $id) : '';
-    if ($id && $slug === 'services' && !wp_get_post_parent_id($id)) {
-        $out = array();
-        foreach (wugweb_core_pillars() as $pillar) { $p = get_page_by_path('services/' . $pillar); if ($p && $p->post_status === 'publish') { $out[] = array(get_permalink($p), wp_strip_all_tags(get_the_title($p))); } }
-        return array($out, true);
-    }
-    $type = ($id && $slug === 'blog') ? 'post' : ((($id && $slug === 'our-work') || is_post_type_archive('case_study')) ? 'case_study' : '');
-    if ($type === '') { return null; }
-    $out = array();
-    foreach (get_posts(array('post_type' => $type, 'post_status' => 'publish', 'numberposts' => 200, 'orderby' => 'date', 'order' => 'DESC', 'suppress_filters' => false)) as $p) { $out[] = array(get_permalink($p), wp_strip_all_tags(get_the_title($p))); }
-    return array($out, false);
-}
-add_filter('rank_math/json_ld', function ($data) {
-    if (is_admin() || !is_array($data) || !$data || is_404()) return $data;
-    $norm = function ($u) { return wugweb_seo_url((string) $u); };
-    $url = $norm(wugweb_seo_page_url());
-    // 1. One node per @id.
-    $page_types = array('WebPage', 'AboutPage', 'ContactPage', 'CollectionPage', 'ItemPage', 'FAQPage');
-    $by_id = array(); $schema_pages = array();
-    foreach ($data as $k => $n) {
-        if (!is_array($n) || empty($n['@id'])) continue;
-        $nid = $norm($n['@id']);
-        if (preg_match('/#schema-\d+$/', $nid) && array_intersect((array) ($n['@type'] ?? array()), $page_types)) { $schema_pages[] = $k; continue; }
-        if (!isset($by_id[$nid])) { $by_id[$nid] = $k; continue; }
-        $first = $by_id[$nid];
-        $types = array_values(array_unique(array_merge((array) ($data[$first]['@type'] ?? array()), (array) ($n['@type'] ?? array()))));
-        $data[$first] = $data[$first] + $n;
-        $data[$first]['@type'] = count($types) === 1 ? $types[0] : $types;
-        unset($data[$k]);
-    }
-    $page_key = $by_id[$url . '#webpage'] ?? null;
-    foreach ($schema_pages as $k) {
-        if ($page_key === null) continue;
-        $extra = $data[$k]; $types = array_merge((array) ($data[$page_key]['@type'] ?? array()), (array) ($extra['@type'] ?? array()));
-        unset($extra['@id'], $extra['@type']);
-        $data[$page_key] = $data[$page_key] + $extra; $data[$page_key]['@type'] = array_values(array_unique($types)); unset($data[$k]);
-    }
-    // 2. List pages.
-    $list = wugweb_seo_collection_items();
-    if ($list && $list[0] && $page_key !== null) {
-        $types = array_values(array_diff((array) $data[$page_key]['@type'], array('WebPage')));
-        array_unshift($types, 'CollectionPage');
-        // A list page that also shows an FAQ (Services hub): its questions move to their own FAQPage node, part of this page,
-        // so the list stays the page's main entity and the questions are kept.
-        $me = $data[$page_key]['mainEntity'] ?? null;
-        if (is_array($me) && isset($me[0]['@type']) && $me[0]['@type'] === 'Question') {
-            $types = array_values(array_diff($types, array('FAQPage')));
-            $data['wugweb_faq'] = array('@type' => 'FAQPage', '@id' => $url . '#faq', 'isPartOf' => array('@id' => $url . '#webpage'), 'mainEntity' => $me);
-            $data[$page_key]['hasPart'] = array('@id' => $url . '#faq');
+        if (!is_array($n)) { $out[$k] = $n; continue; }
+        $id = (string) ($n['@id'] ?? '');
+        $t = (array) ($n['@type'] ?? array());
+        $is_page = (bool) array_intersect($t, array('WebPage', 'CollectionPage', 'AboutPage', 'ContactPage', 'ItemPage', 'SearchResultsPage'));
+        if ($id !== '' && isset($by_id[$id])) {
+            $o = array_merge($out[$by_id[$id]], $n);
+            if ($id === ($out[$by_id[$id]]['@id'] ?? '')) $o['@id'] = $id;
+            $out[$by_id[$id]] = $o;
+            continue;
         }
-        $data[$page_key]['@type'] = count($types) === 1 ? $types[0] : array_values(array_unique($types));
-        $data[$page_key]['mainEntity'] = array('@id' => $url . '#list');
-        $items = array(); foreach ($list[0] as $i => $it) { $items[] = array('@type' => 'ListItem', 'position' => $i + 1, 'url' => $it[0], 'name' => $it[1]); }
-        $data['wugweb_list'] = array('@type' => 'ItemList', '@id' => $url . '#list', 'numberOfItems' => count($items), 'itemListOrder' => $list[1] ? 'https://schema.org/ItemListOrderAscending' : 'https://schema.org/ItemListUnordered', 'itemListElement' => $items);
-    }
-    // A page node keeps WebPage only when it has no more specific page type; one type is written as a string.
-    if ($page_key !== null) {
-        $t = array_values(array_unique((array) $data[$page_key]['@type']));
-        if (count(array_intersect($t, array('AboutPage', 'ContactPage', 'CollectionPage', 'ItemPage'))) > 0) { $t = array_values(array_diff($t, array('WebPage'))); }
-        $data[$page_key]['@type'] = count($t) === 1 ? $t[0] : $t;
-    }
-    // 3. Breadcrumb id of a page that is not a single post.
-    foreach ($data as $k => $n) {
-        if (!is_array($n) || ($n['@type'] ?? '') !== 'BreadcrumbList') continue;
-        $data[$k]['@id'] = $url . '#breadcrumb';
-        if ($page_key !== null) { $data[$page_key]['breadcrumb'] = array('@id' => $url . '#breadcrumb'); }
-    }
-    // 4. A blog post's categories and tags.
-    if (is_singular('post')) {
-        $id = get_queried_object_id();
-        $names = function ($tax) use ($id) { $t = get_the_terms($id, $tax); return ($t && !is_wp_error($t)) ? array_map(function ($x) { return html_entity_decode($x->name, ENT_QUOTES); }, $t) : array(); };
-        $cats = $names('category'); $tags = $names('post_tag');
-        foreach ($data as $k => $n) {
-            if (!is_array($n) || $norm($n['@id'] ?? '') !== $url . '#article') continue;
-            if ($cats) { $data[$k]['articleSection'] = count($cats) === 1 ? $cats[0] : $cats; }
-            $kw = array_filter(array_map('trim', explode(',', (string) ($n['keywords'] ?? ''))));
-            $kw = array_values(array_unique(array_merge($kw, $tags)));
-            if ($kw) { $data[$k]['keywords'] = implode(', ', $kw); }
+        if ($is_page) {
+            if ($page_key === null) { $page_key = count($out); }
+            else { $out[$page_key] = array_merge($out[$page_key], $n); if ($id !== '') $by_id[$id] = $page_key; continue; }
         }
+        if ($id !== '') $by_id[$id] = count($out);
+        $out[count($out)] = $n;
     }
-    return wugweb_seo_origin() !== '' ? wugweb_seo_deep($data) : $data;
-}, 5000);
+    return wugweb_seo_origin() !== '' ? wugweb_seo_deep($out) : $out;
+}, 9999);
 // Rank Math inactive: the same entities as one @graph (never alongside Rank Math's).
 add_action('wp_head', function () {
     if (is_admin() || wugweb_rank_math_active()) return;

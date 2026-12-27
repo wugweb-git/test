@@ -3,50 +3,6 @@
     "title": "Sector",
     "fields": [
         {
-            "key": "field_wugweb_sector_show",
-            "label": "Show on the home page and Industries page",
-            "name": "wugweb_sector_show",
-            "aria-label": "",
-            "type": "true_false",
-            "instructions": "Turn on to show this sector as a card.",
-            "required": 0,
-            "conditional_logic": 0,
-            "wrapper": {
-                "width": "",
-                "class": "",
-                "id": ""
-            },
-            "message": "",
-            "default_value": 0,
-            "allow_in_bindings": 0,
-            "ui": 1,
-            "ui_on_text": "Yes",
-            "ui_off_text": "No"
-        },
-        {
-            "key": "field_wugweb_sector_order",
-            "label": "Order",
-            "name": "wugweb_sector_order",
-            "aria-label": "",
-            "type": "number",
-            "instructions": "Card position, lowest first. Empty goes last.",
-            "required": 0,
-            "conditional_logic": 0,
-            "wrapper": {
-                "width": "",
-                "class": "",
-                "id": ""
-            },
-            "default_value": "",
-            "placeholder": "",
-            "min": 1,
-            "max": "",
-            "step": 1,
-            "prepend": "",
-            "append": "",
-            "allow_in_bindings": 1
-        },
-        {
             "key": "field_wugweb_sector_icon",
             "label": "Icon name",
             "name": "wugweb_sector_icon",
@@ -133,5 +89,5 @@
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1798371252
+    "modified": 1798404461
 }

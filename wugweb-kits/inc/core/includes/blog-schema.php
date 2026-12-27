@@ -11,7 +11,6 @@ function wugweb_core_blog_fields() {
         'wugweb_seo_score'           => array('string', 'SEO score'),
         'wugweb_seo_title'           => array('string', 'SEO title'),
         'wugweb_seo_description'     => array('string', 'SEO description'),
-        'wugweb_focus_keyword'       => array('string', 'Focus keyword'),
         'wugweb_cover_url'           => array('string', 'Cover image URL (R2)'),
         'wugweb_og_image'            => array('string', 'Open Graph image URL'),
         'wugweb_canonical_url'       => array('string', 'Canonical path or URL'),
@@ -75,7 +74,7 @@ add_action('wp_head', function () {
     $img = $m('wugweb_og_image') ?: $m('wugweb_cover_url');
     $out = array();
     if ($desc) { $out[] = '<meta name="description" content="' . esc_attr($desc) . '" />'; }
-    if ($m('wugweb_focus_keyword')) { $out[] = '<meta name="keywords" content="' . esc_attr($m('wugweb_focus_keyword')) . '" />'; }
+    if ($m('rank_math_focus_keyword')) { $out[] = '<meta name="keywords" content="' . esc_attr($m('rank_math_focus_keyword')) . '" />'; }
     $out[] = '<link rel="canonical" href="' . esc_url($canon) . '" />';
     $out[] = '<meta property="og:type" content="article" />';
     $out[] = '<meta property="og:title" content="' . esc_attr($title) . '" />';
