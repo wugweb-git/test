@@ -108,29 +108,6 @@
             "step": "",
             "prepend": "",
             "append": ""
-        },
-        {
-            "key": "field_wugweb_postdata_word_count",
-            "label": "Word count",
-            "name": "wugweb_word_count",
-            "aria-label": "",
-            "type": "number",
-            "instructions": "Set by the sync.",
-            "required": 0,
-            "conditional_logic": 0,
-            "wrapper": {
-                "width": "33",
-                "class": "",
-                "id": ""
-            },
-            "default_value": "",
-            "placeholder": "",
-            "allow_in_bindings": 1,
-            "min": "",
-            "max": "",
-            "step": "",
-            "prepend": "",
-            "append": ""
         }
     ],
     "location": [
@@ -156,5 +133,5 @@
     "display_title": "",
     "enable_acf_abilities": 1,
     "ai_description": "",
-    "modified": 1798411742
+    "modified": 1798413065
 }

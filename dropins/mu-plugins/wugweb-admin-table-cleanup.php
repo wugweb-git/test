@@ -19,3 +19,10 @@ add_action( 'init', function () {
 		unregister_taxonomy_for_object_type( $tax, 'page' );
 	}
 }, 100 );
+
+add_action( 'admin_head', function () {
+	$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
+	if ( $screen && in_array( $screen->id, array( 'edit-post', 'edit-page', 'edit-case_study' ), true ) ) {
+		echo '<style id="wugweb-list-autowidth">table.fixed.wp-list-table{table-layout:auto}</style>' . "\n";
+	}
+}, 100 );
