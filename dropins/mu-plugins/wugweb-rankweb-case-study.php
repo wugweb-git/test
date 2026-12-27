@@ -1,37 +1,31 @@
 <?php
 /**
- * Plugin Name: Wugweb RankWeb Portfolio FAQ subject column (test)
- * Description: Test-only configuration alongside RankWeb: adds RankWeb's native `FAQ subject` column on the Portfolio (`case_study`) list using RankWeb's own `rankweb_faq_context()` and `rankweb_faq_index()`. RankWeb's own FAQ metabox on case_study is already enabled in the `side` context by RankWeb's `faq.php`; this drop-in adds no metaboxes and no markup of its own. Not deployed by the theme workflow.
+ * Plugin Name: Wugweb RankWeb Portfolio FAQ subject and schema config (test)
+ * Description: Reuses RankWeb's own FAQ subject column callbacks on Portfolio (`case_study`) so label and cell rendering come from RankWeb itself, and adds case_study to rankweb_generic_schema_post_types. Not deployed by the theme workflow.
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 add_action( 'admin_init', function () {
-	add_filter( 'manage_case_study_posts_columns', function ( $cols ) {
-		$cols['rankweb_faq_subject'] = __( 'FAQ subject', 'rankweb' );
-		return $cols;
-	} );
-	add_action( 'manage_case_study_posts_custom_column', function ( $col, $post_id ) {
-		if ( 'rankweb_faq_subject' !== $col ) {
-			return;
-		}
-		static $shown = null;
-		if ( null === $shown ) {
-			$shown = array();
-			foreach ( function_exists( 'rankweb_faq_index' ) ? rankweb_faq_index()['rows'] : array() as $row ) {
-				if ( 'post' === $row['store'] && $row['shown'] ) {
-					$shown[ (int) $row['id'] ] = true;
+	$find_cb = function ( $hook ) {
+		if ( empty( $GLOBALS['wp_filter'][ $hook ] ) || ! is_object( $GLOBALS['wp_filter'][ $hook ] ) ) { return null; }
+		foreach ( $GLOBALS['wp_filter'][ $hook ]->callbacks as $cbs ) {
+			foreach ( $cbs as $entry ) {
+				$fn = $entry['function'] ?? null;
+				if ( $fn instanceof \Closure ) {
+					try {
+						$r = new \ReflectionFunction( $fn );
+						if ( substr( $r->getFileName(), -strlen( 'modules/faq/faq.php' ) ) === 'modules/faq/faq.php' ) { return $fn; }
+					} catch ( \Throwable $e ) {}
 				}
 			}
 		}
-		$post = isset( $shown[ (int) $post_id ] ) ? get_post( (int) $post_id ) : null;
-		$ctx  = ( $post && function_exists( 'rankweb_faq_context' ) ) ? rankweb_faq_context( $post ) : null;
-		if ( ! $ctx ) {
-			echo esc_html( '—' );
-			return;
-		}
-		echo esc_html( ! empty( $ctx['subject_missing'] ) ? __( 'Missing: uses the title', 'rankweb' ) : (string) $ctx['subject'] );
-	}, 10, 2 );
-}, 25 );
+		return null;
+	};
+	$col_cb = $find_cb( 'manage_post_posts_columns' );
+	$cell_cb = $find_cb( 'manage_post_posts_custom_column' );
+	if ( $col_cb ) { add_filter( 'manage_case_study_posts_columns', $col_cb, 10 ); }
+	if ( $cell_cb ) { add_action( 'manage_case_study_posts_custom_column', $cell_cb, 10, 2 ); }
+}, 20 );
 
 add_filter( 'rankweb_generic_schema_post_types', function ( $types ) {
 	return array_values( array_unique( array_merge( (array) $types, array( 'case_study' ) ) ) );
