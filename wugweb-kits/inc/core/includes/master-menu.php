@@ -35,10 +35,10 @@ function wugweb_master_post_type( $tax ) {
 	return ( $t && in_array( 'case_study', (array) $t->object_type, true ) ) ? 'case_study' : 'post';
 }
 
-// Core taxonomies cannot live in SCF: attach them to case studies and pages (custom taxonomies are attached by their acf-json object_type).
+// Core taxonomies cannot live in SCF: attach them to case studies only (custom taxonomies are attached by their acf-json object_type).
 add_action( 'init', function () {
 	foreach ( array( 'category', 'post_tag' ) as $tax ) {
-		foreach ( array( 'case_study', 'page' ) as $type ) { register_taxonomy_for_object_type( $tax, $type ); }
+		register_taxonomy_for_object_type( $tax, 'case_study' );
 	}
 }, 99 );
 

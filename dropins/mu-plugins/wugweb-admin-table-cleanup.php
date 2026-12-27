@@ -13,3 +13,9 @@ foreach ( array( 'init', 'admin_init' ) as $hook ) {
 		}
 	}, 999 );
 }
+
+add_action( 'init', function () {
+	foreach ( array( 'category', 'post_tag', 'atomic_service', 'client', 'country', 'discipline', 'industry', 'platform', 'project_type', 'sector' ) as $tax ) {
+		unregister_taxonomy_for_object_type( $tax, 'page' );
+	}
+}, 100 );

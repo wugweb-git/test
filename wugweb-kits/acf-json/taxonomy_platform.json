@@ -6,8 +6,7 @@
     "taxonomy": "platform",
     "object_type": [
         "post",
-        "case_study",
-        "page"
+        "case_study"
     ],
     "advanced_configuration": true,
     "import_source": "",
@@ -53,7 +52,7 @@
     "show_in_nav_menus": false,
     "show_in_rest": true,
     "rest_base": "platform",
-    "rest_namespace": "wp\/v2",
+    "rest_namespace": "wp/v2",
     "rest_controller_class": "WP_REST_Terms_Controller",
     "show_tagcloud": false,
     "show_in_quick_edit": true,
@@ -72,5 +71,5 @@
     "meta_box_sanitize_cb": "",
     "enable_acf_abilities": true,
     "ai_description": "",
-    "modified": 1797547922
+    "modified": 1798411488
 }
