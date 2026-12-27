@@ -348,7 +348,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 
 | 28 Dec | test only: option `rank-math-options-titles` updated via `update_option` — set `tax_<taxonomy>_add_meta_box = 'on'` and `tax_<taxonomy>_bulk_editing = 'editing'` on 12 taxonomies (`category`, `post_tag`, `services`, `atomic_service`, `discipline`, `tool`, `platform`, `client`, `industry`, `sector`, `country`, `project_type`) | Enable Rank Math's native SEO metabox and native inline-editable `SEO Title` / `SEO Desc` columns on the SCF taxonomy lists instead of theme or drop-in column copies. wugweb.com untouched. | `~/wugweb-test-backups/rm-allowed-tax-20261228-023234/rank-math-options-titles-before.json` |
 
-91 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+| 28 Dec | test only: option `rankweb_seo_settings` updated via `update_option` — changed ONLY `bulk.RANKWEB_BULK_TYPES` from `['post','page','portfolio']` to `['post','page','case_study']` (diff confirmed all other module settings byte-identical) | `portfolio` is not a registered post type key on test (the CPT key is `case_study`, labelled Portfolio), so RankWeb's list-screen SEO tools were filtering it out. Owner asked to fix this setting. wugweb.com untouched. | `~/wugweb-test-backups/rw-bulk-types-20261227-211812/rankweb-settings-before.json` |
+
+92 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
