@@ -344,7 +344,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 
 | 28 Dec | test only: SCF `wugweb_icon_path` term meta filled on 44 `industry` terms (Lucide icon name copied from their linked sector's `wugweb_sector_icon`, plus `_wugweb_icon_path` field key reference) via `update_field` | Sync visible sector/industry Lucide icon values into SCF Icon fields in DB; all 44 previously empty, 0 sector `wugweb_sector_icon` values changed. wugweb.com untouched. | `~/wugweb-test-backups/industry-lucide-icon-sync-20261228-020044/industry-icon-meta-before.json` |
 
-89 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+| 28 Dec | test only: 12 temporary synthetic terms (one per `wugweb_term_columns_taxonomies()` taxonomy) inserted via `wp_insert_term` and immediately deleted via `wp_delete_term` to verify Add New; net 0 terms remaining and every taxonomy's term count identical before/after | Functional Add New verification only; 0 pre-existing terms or meta changed. wugweb.com untouched. | `~/wugweb-test-backups/term-add-toggle-and-test-20261228-021010/term-counts-before-after.json` |
+
+90 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 

@@ -133,15 +133,18 @@ function wugweb_term_list_is_ours() {
 }
 add_action( 'admin_head-edit-tags.php', function () {
 	if ( ! wugweb_term_list_is_ours() ) { return; }
-	echo '<style>#col-container{display:block}#col-left,#col-right{float:none;width:100%}#col-left{display:none}#col-left:target{display:block}#col-left .col-wrap{max-width:760px;margin:12px 0 20px;padding:4px 20px 12px;background:#fff;border:1px solid #c3c4c7}</style>';
+	echo '<style>#col-container{display:block}#col-left,#col-right{float:none;width:100%}#col-left{display:none}#col-left:target,body.wugweb-add-open #col-left{display:block}#col-left .col-wrap{max-width:760px;margin:12px 0 20px;padding:4px 20px 12px;background:#fff;border:1px solid #c3c4c7}</style>';
 } );
 add_action( 'admin_footer-edit-tags.php', function () {
 	$s = wugweb_term_list_is_ours();
 	if ( ! $s ) { return; }
 	$tax   = get_taxonomy( $s->taxonomy );
 	$label = $tax && ! empty( $tax->labels->add_new_item ) ? $tax->labels->add_new_item : __( 'Add New' );
+	$btn   = '<a href="#col-left" id="wugweb-term-add-toggle" class="page-title-action" aria-controls="col-left" aria-expanded="false" data-label-open="' . esc_attr( $label ) . '" data-label-close="' . esc_attr( 'Close form' ) . '">' . esc_html( $label ) . '</a>';
+	$js    = "(function(){var btn=document.getElementById('wugweb-term-add-toggle');var box=document.getElementById('col-left');if(!btn||!box){return;}function setOpen(open){document.body.classList.toggle('wugweb-add-open',open);btn.setAttribute('aria-expanded',open?'true':'false');btn.textContent=open?btn.getAttribute('data-label-close'):btn.getAttribute('data-label-open');}btn.addEventListener('click',function(e){e.preventDefault();var open=!document.body.classList.contains('wugweb-add-open');setOpen(open);if(open){box.scrollIntoView({behavior:'smooth',block:'start'});}else{btn.blur();}});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('wugweb-add-open')){setOpen(false);}});})();";
 	printf(
-		'<script>(function(){var h=document.querySelector(".wrap h1.wp-heading-inline")||document.querySelector(".wrap h1");if(h){h.insertAdjacentHTML("afterend",%s);}})();</script>',
-		wp_json_encode( '<a href="#col-left" class="page-title-action">' . esc_html( $label ) . '</a>' )
+		'<script>(function(){var h=document.querySelector(".wrap h1.wp-heading-inline")||document.querySelector(".wrap h1");if(h){h.insertAdjacentHTML("afterend",%s);}%s})();</script>',
+		wp_json_encode( $btn ),
+		$js
 	);
 } );
