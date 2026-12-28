@@ -30,11 +30,9 @@ add_filter('render_block', function ($html, $block) {
     $rows = wugweb_faq_rows($id);
     if (!$rows) return $html; // no FAQ content yet: layout stays clean, no empty section
 
-    $h2Inner = function_exists('wugweb_cs_section_heading_inner') ? wugweb_cs_section_heading_inner('other', 'Frequently asked questions') : esc_html('Frequently asked questions');
-    $section = '<section class="cs-faq-section" id="case-study-faq" aria-labelledby="cs-faq-title">'
-        . '<div class="cs-faq-head"><h2 class="wp-block-heading" id="cs-faq-title">' . $h2Inner . '</h2></div>'
-        . '<div class="wugweb-page-faq-accordion">' . do_blocks(wugweb_faq_markup()) . '</div>'
-        . '</section>';
+    // Exact same native core Heading + core Accordion markup as Pages' FAQ bridge (faq-accordion.php), inside existing cs-shell wrapper.
+    $h2 = do_blocks('<!-- wp:heading {"level":2,"anchor":"cs-faq-title"} --><h2 class="wp-block-heading" id="cs-faq-title">Frequently asked questions</h2><!-- /wp:heading -->');
+    $section = '<section class="cs-shell wugweb-page-faq-accordion" id="case-study-faq" aria-labelledby="cs-faq-title">' . $h2 . do_blocks(wugweb_faq_markup()) . '</section>';
     return $html . $section;
 }, 25, 2);
 

@@ -54,11 +54,10 @@ function wugweb_cs_section_icon_name($kind, $title) {
     return '';
 }
 
-/** Inner HTML of a section <h2>: icon chip + title span, or plain escaped title when no icon matches. */
+/** Inner HTML of a section <h2>: inline Lucide icon (inherits h2 colour) + title, or plain escaped title when none matches. */
 function wugweb_cs_section_heading_inner($kind, $title) {
-    $svg = wugweb_cs_icon_svg(wugweb_cs_section_icon_name($kind, $title), 19);
-    if ($svg === '') return esc_html($title);
-    return '<span class="cs-h2-flex"><span class="cs-sec-icon" aria-hidden="true">' . $svg . '</span><span class="cs-sec-title">' . esc_html($title) . '</span></span>';
+    $svg = wugweb_cs_icon_svg(wugweb_cs_section_icon_name($kind, $title), 22, 'cs-h2-ico');
+    return $svg !== '' ? $svg . ' ' . esc_html($title) : esc_html($title);
 }
 
 /** Lucide icon for a case study's industry / sector, using the term's Lucide icon name where it exists in the sprite. */
@@ -90,7 +89,7 @@ function wugweb_cs_meta_label_icon($label, $post_id) {
     if ($l === 'client') {
         $logo = function_exists('wugweb_cs_client_logo') ? wugweb_cs_client_logo($post_id) : '';
         $img = wugweb_cs_brand_img($logo, 22);
-        if ($img !== '') return '<img class="cs-meta-logo" src="' . esc_url($logo) . '" alt="" loading="lazy" decoding="async">';
+        if ($img !== '') return '<img class="work-client-logo cs-meta-logo" src="' . esc_url($logo) . '" alt="" loading="lazy" decoding="async">';
         return $wrap(wugweb_cs_icon_svg('briefcase', 18));
     }
     $byLabel = array(
@@ -118,9 +117,10 @@ function wugweb_cs_external_arrows($html) {
     }, $html);
 }
 
-/** One meta row matching the hero pattern's group/paragraph structure. */
-function wugweb_cs_meta_row_html($label, $value_html) {
-    return '<div class="wp-block-group hide-if-empty is-layout-flow wp-block-group-is-layout-flow"><p class="meta-label wp-block-paragraph">' . esc_html($label) . '</p><p class="meta-value wp-block-paragraph">' . $value_html . '</p></div>';
+/** One meta row matching the hero pattern's group structure; value in <p> for text or <div> for a chip list. */
+function wugweb_cs_meta_row_html($label, $value_html, $as_div = false) {
+    $tag = $as_div ? 'div' : 'p';
+    return '<div class="wp-block-group hide-if-empty is-layout-flow wp-block-group-is-layout-flow"><p class="meta-label wp-block-paragraph">' . esc_html($label) . '</p><' . $tag . ' class="meta-value">' . $value_html . '</' . $tag . '></div>';
 }
 
 add_action('wp_enqueue_scripts', function () {
@@ -176,25 +176,18 @@ add_filter('render_block', function ($html, $block, $instance = null) {
             $chips = ''; $n = 0;
             foreach ($platforms as $nm) {
                 if (++$n > 4) break;
-                $img = function_exists('wugweb_tool_icon_by_name') ? wugweb_cs_brand_img(wugweb_tool_icon_by_name($nm), 18) : '';
-                $lead = $img !== '' ? $img : wugweb_cs_icon_svg('layout-dashboard', 16);
-                $chips .= '<span class="cs-plat-chip">' . $lead . '<span>' . esc_html(html_entity_decode($nm, ENT_QUOTES)) . '</span></span>';
+                $u = function_exists('wugweb_tool_icon_by_name') ? (string) wugweb_tool_icon_by_name($nm) : '';
+                $img = wugweb_cs_brand_img($u, 16);
+                $chips .= '<li class="wugweb-chip">' . ($img !== '' ? $img : '') . '<span>' . esc_html(html_entity_decode($nm, ENT_QUOTES)) . '</span></li>';
             }
-            $rows .= wugweb_cs_meta_row_html('Platform', '<span class="cs-plat-wrap">' . $chips . '</span>');
+            $rows .= wugweb_cs_meta_row_html('Platform', '<ul class="wugweb-chip-list" role="list">' . $chips . '</ul>', true);
         }
 
         // Tool stack brand chips from the tool taxonomy
         $tt = get_the_terms($pid, 'tool');
-        if (is_array($tt) && $tt) {
-            $tChips = ''; $tn = 0;
-            foreach ($tt as $term) {
-                if (++$tn > 5) break;
-                $u = function_exists('wugweb_icon_url') ? wugweb_icon_url('term', $term->term_id) : '';
-                $img = wugweb_cs_brand_img($u, 18);
-                $lead = $img !== '' ? $img : wugweb_cs_icon_svg('code', 16);
-                $tChips .= '<span class="cs-plat-chip">' . $lead . '<span>' . esc_html(html_entity_decode($term->name, ENT_QUOTES)) . '</span></span>';
-            }
-            $rows .= wugweb_cs_meta_row_html('Tools', '<span class="cs-plat-wrap">' . $tChips . '</span>');
+        if (is_array($tt) && $tt && function_exists('wugweb_tool_chips_html')) {
+            $tList = wugweb_tool_chips_html($pid, 'tool');
+            if ($tList !== '') $rows .= wugweb_cs_meta_row_html('Tools', $tList, true);
         }
 
         // Live website row when a real URL exists (placeholders like "—" skipped)
