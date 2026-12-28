@@ -147,10 +147,11 @@ add_filter('render_block_core/group', function ($html, $block) {
  *  its own flat block canvas (like Framer/Webflow), including its own header/footer template-part blocks when wanted.
  *  Keeps proper HTML landmarks either way: wraps the middle in <main id="main"> when header+footer blocks are in content,
  *  or supplies the standard header/main/footer shell for a plain Default page that has no header/footer blocks inside. */
-add_filter('render_block_core/post_content', function ($html) {
+add_filter('the_content', function ($html) {
     static $done = false;
-    if ($done || is_admin() || wp_is_json_request() || !is_singular('page') || !is_main_query()) return $html;
-    if (get_page_template_slug() && get_page_template_slug() !== 'default') return $html;
+    if ($done || is_admin() || wp_is_json_request() || !is_singular('page')) return $html;
+    $slug_tpl = get_page_template_slug(get_the_ID());
+    if ($slug_tpl && $slug_tpl !== 'default') return $html;
     $done = true;
     $header_end = strpos($html, '</header>');
     $footer_pos = strpos($html, '<footer');
