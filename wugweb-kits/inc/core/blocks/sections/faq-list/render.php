@@ -1,17 +1,17 @@
 <?php
-if (!is_admin() && is_singular() && function_exists('wugweb_faq_rows') && function_exists('wugweb_faq_markup')) {
-    $rows = wugweb_faq_rows((int) get_the_ID());
+if (function_exists('wugweb_faq_rows') && function_exists('wugweb_faq_markup')) {
+    $wugweb_faq_pid = ($block instanceof WP_Block && !empty($block->context['postId'])) ? (int) $block->context['postId'] : (int) get_the_ID();
+    $rows = $wugweb_faq_pid ? wugweb_faq_rows($wugweb_faq_pid) : array();
     if ($rows) {
         $heading = trim((string) ($attributes['heading'] ?? ''));
         $lede = trim((string) ($attributes['lede'] ?? ''));
-        $out = '';
-        if ($heading !== '' || $lede !== '') {
-            $out .= '<div class="wrap faq-head">' . ($heading !== '' ? '<h2>' . esc_html($heading) . '</h2>' : '') . ($lede !== '' ? '<p class="faq-lede">' . esc_html($lede) . '</p>' : '') . '</div>';
-        } else {
-            $out .= '<h2 class="sr-only">Frequently asked questions</h2>';
+        $framed = $heading !== '' || $lede !== '';
+        echo '<div ' . get_block_wrapper_attributes(array('class' => $framed ? 'wrap faq-block' : '')) . '>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+        if ($framed) {
+            echo '<div class="faq-head">' . ($heading !== '' ? '<h2>' . esc_html($heading) . '</h2>' : '') . ($lede !== '' ? '<p class="faq-lede">' . esc_html($lede) . '</p>' : '') . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
         }
-        $out .= do_blocks(wugweb_faq_markup());
-        echo $out; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- native block output
+        echo do_blocks(wugweb_faq_markup()); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+        echo '</div>';
         return;
     }
 }
