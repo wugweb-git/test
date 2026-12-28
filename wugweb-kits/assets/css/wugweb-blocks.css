@@ -81,7 +81,7 @@ main>.wp-block-group.alignwide+.wp-block-group.alignwide,.wugweb-canvas>.wp-bloc
 .wp-block-columns+.wp-block-spacer{ /* Spacers between rows follow the grid gap */ height:var(--grid-gap)!important}
 .wp-block-group.has-border-color{ /* Cards: any bordered group is a card */ ;background-color:var(--wp--preset--color--ash);padding:var(--grid-gap);transition:background var(--duration-normal) var(--wugweb-out)}
 .wp-block-group.has-border-color:hover{background-color:var(--wp--preset--color--neutral-7)}
-h1.wp-block-heading{ /* Headings: display marketing axis */ max-width:16ch;letter-spacing:normal;margin-inline:0!important;line-height:var(--wp--custom--line-height--tight)!important}
+h1.wp-block-heading{ /* Layout width only; typography follows Styles > Blocks > Heading (owner, 28 Dec 2026). */ max-width:16ch;margin-inline:0}
 .wp-block-heading,h1,h2,h3,h4,h5,h6{letter-spacing:normal}
 .wp-block-buttons .wp-block-button__link[href]:not(.wugweb-desktop-cta *):not(.site-header *)::after{ /* Links that leave the block get the uat trailing arrow */ content:"\2192";margin-left:var(--wp--preset--spacing--g-2);display:inline-block;transition:transform var(--duration-fast) var(--wugweb-out)}
 .wp-block-buttons .wp-block-button__link[href]:hover::after{transform:translateX(3px)}
@@ -127,7 +127,7 @@ body.wugweb-tenant-wugweb{ /* global.css base: body line-height 1.5 (a plugin se
 .wp-site-blocks>*{ /* Section rhythm (global.css ”Section rhythm”): every top-level section takes --section-y, one enforcement point. */ margin-block:0}
 section:not(section section):not(.global-final-cta){padding-block:var(--section-y)!important;margin-block:0!important;width:100%;isolation:isolate;scroll-margin-top:var(--header-height)}
 section:not(section section)>.wrap{padding-block:0!important}
-.wp-site-blocks h1.page-title:not(.wp-block-wugweb-page-hero h1){font-size:var(--t-display);letter-spacing:var(--wp--custom--tracking--tighter);text-wrap:balance}
+.page-title{text-wrap:balance}
 
 body p{ /* Base text (global.css): paragraphs carry no margin and the muted colour; links inherit. */ margin:0;color:var(--fg-muted);font-size:var(--fluid-body-md);font-weight:var(--font-weight-regular);line-height:var(--core-line-height-normal)}
 body a{color:inherit}

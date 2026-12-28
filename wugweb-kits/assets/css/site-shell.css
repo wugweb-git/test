@@ -937,7 +937,7 @@ header.wp-block-template-part{ /* WordPress wraps template parts: stick the wrap
 :is(.wp-site-blocks,.editor-styles-wrapper) .is-style-hero-service{ /* Same side gutter as .wrap: 16px on phones, centred 1200px column on desktop. */ padding-inline:max(var(--shell-gutter),calc((100% - 1200px) / 2))}
 .is-style-hero-service::before{content:"";position:absolute;top:-10%;left:50%;transform:translateX(-50%);width:80svw;height:80svh;background:radial-gradient(closest-side,color-mix(in srgb,var(--color-accent-primary) 15%,transparent) 0%,transparent 100%);z-index:var(--layer-behind);pointer-events:none}
 .is-style-hero-service > *{margin-block:0}
-:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-hero-service > h1.wp-block-heading{max-width:16ch;color:inherit;line-height:var(--core-line-height-tight)!important;letter-spacing:var(--wp--custom--tracking--tighter)}
+:is(.wp-site-blocks,.editor-styles-wrapper) .is-style-hero-service > h1.wp-block-heading{max-width:16ch;color:inherit}
 :is(.wp-site-blocks,.editor-styles-wrapper) .is-style-hero-service > h1.wp-block-heading:not(:first-child){margin-top:var(--gap-4)}
 .is-style-hero-service .hero-sub{margin-top:var(--gap-2);font-size:var(--t-xl);line-height:var(--lh-xl);font-weight:var(--font-weight-semibold);color:inherit}
 .is-style-hero-service .hero-text{margin-top:var(--gap-6);max-width:55ch;font-size:var(--t-l);line-height:var(--lh-l);color:color-mix(in srgb,currentColor 80%,transparent)}

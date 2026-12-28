@@ -177,7 +177,7 @@
 .article-crumbs li{gap:var(--gap-2)}
 .article-crumbs li:not(:last-child)::after{margin:0;opacity:1}
 .post-hero .article-crumbs{margin-bottom:var(--gap-6)}
-.post-hero .wp-block-post-title{font-weight:var(--font-weight-bold)}
+/* Post hero title font-weight comes from Styles > Blocks > Post Title (owner, 28 Dec 2026). */
 .post-cover .wp-post-image{background:none}
 
 /* Case study hero "Get summary on" icons (core text cannot carry an svg; same shapes as ai-summary.php). */
