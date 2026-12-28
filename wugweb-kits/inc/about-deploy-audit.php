@@ -40,6 +40,12 @@ foreach (get_plugins() as $basename => $plugin) {
     $rank_math[] = array('name' => $plugin['Name'], 'version' => $plugin['Version'], 'active' => in_array($basename, $active_plugins, true));
 }
 
+$template_parts = array();
+foreach (get_posts(array('post_type' => 'wp_template_part', 'post_status' => 'any', 'numberposts' => -1)) as $post) {
+    if (!in_array($post->post_name, array('global-sections', 'footer'), true)) { continue; }
+    $template_parts[] = array('id' => (int) $post->ID, 'slug' => $post->post_name, 'status' => $post->post_status, 'content' => $post->post_content);
+}
+
 $faq_patterns = array();
 foreach (get_posts(array('post_type' => 'wp_block', 'post_status' => 'any', 'numberposts' => -1)) as $post) {
     $haystack = $post->post_title . ' ' . $post->post_name . ' ' . $post->post_content;
@@ -50,11 +56,12 @@ foreach (get_posts(array('post_type' => 'wp_block', 'post_status' => 'any', 'num
 nocache_headers();
 header('Content-Type: application/json; charset=utf-8');
 echo wp_json_encode(array(
-    'audit' => 'about-content-before-deploy-v2',
+    'audit' => 'about-content-before-deploy-v3',
     'page' => $page ? array('id' => (int) $page->ID, 'type' => $page->post_type, 'status' => $page->post_status, 'slug' => $page->post_name, 'content' => $page->post_content) : null,
     'reusable_blocks' => $reusable_blocks,
     'page_faq_row_count' => function_exists('wugweb_faq_rows') ? count(wugweb_faq_rows(18)) : null,
     'faq_patterns' => $faq_patterns,
+    'template_parts' => $template_parts,
     'rank_math' => $rank_math,
     'theme' => array(
         'stylesheet' => $stylesheet,
