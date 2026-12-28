@@ -3,6 +3,12 @@
 if (!defined('ABSPATH')) { exit; }
 
 $page = get_post(18);
+$home = get_post(17);
+$template_assignments = array();
+foreach (get_posts(array('post_type' => array('page', 'post'), 'post_status' => 'any', 'numberposts' => -1)) as $item) {
+    $template = get_post_meta($item->ID, '_wp_page_template', true);
+    $template_assignments[] = array('id' => (int) $item->ID, 'type' => $item->post_type, 'status' => $item->post_status, 'slug' => $item->post_name, 'template' => $template ?: '');
+}
 $published = get_posts(array('post_type' => array('page', 'post', 'portfolio'), 'post_status' => 'publish', 'numberposts' => -1, 'fields' => 'ids'));
 $reusable_blocks = array();
 foreach (array(4102, 642, 665, 3920, 3013, 2885, 535, 510, 646, 533, 534, 4346) as $ref) {
@@ -56,8 +62,10 @@ foreach (get_posts(array('post_type' => 'wp_block', 'post_status' => 'any', 'num
 nocache_headers();
 header('Content-Type: application/json; charset=utf-8');
 echo wp_json_encode(array(
-    'audit' => 'about-content-before-deploy-v4',
-    'page' => $page ? array('id' => (int) $page->ID, 'type' => $page->post_type, 'status' => $page->post_status, 'slug' => $page->post_name, 'content' => $page->post_content) : null,
+    'audit' => 'about-home-content-before-deploy-v5',
+    'page' => $page ? array('id' => (int) $page->ID, 'type' => $page->post_type, 'status' => $page->post_status, 'slug' => $page->post_name, 'template' => get_post_meta(18, '_wp_page_template', true), 'content' => $page->post_content) : null,
+    'home' => $home ? array('id' => (int) $home->ID, 'type' => $home->post_type, 'status' => $home->post_status, 'slug' => $home->post_name, 'template' => get_post_meta(17, '_wp_page_template', true), 'content' => $home->post_content) : null,
+    'template_assignments' => $template_assignments,
     'reusable_blocks' => $reusable_blocks,
     'page_faq_row_count' => function_exists('wugweb_faq_rows') ? count(wugweb_faq_rows(18)) : null,
     'faq_patterns' => $faq_patterns,
