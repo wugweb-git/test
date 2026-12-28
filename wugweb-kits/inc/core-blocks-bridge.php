@@ -38,9 +38,9 @@ add_action('enqueue_block_assets', function () {
     wp_enqueue_style('wugweb-core-sections', get_theme_file_uri('assets/css/core-sections.css'), array(), (string) filemtime(get_theme_file_path('assets/css/core-sections.css')));
 });
 
-/* Temporary read-only deployment preflight; removed immediately after the About audit. */
+/* One-time, backup-first Page 18 migration; removed immediately after deployment. */
 add_action('wp', function () {
     $host = strtolower((string) ($_SERVER['HTTP_HOST'] ?? ''));
-    if ($host !== 'test.wugweb.com' || !isset($_GET['wugweb_about_deploy_audit'])) { return; }
-    require_once __DIR__ . '/about-deploy-audit.php';
+    if ($host !== 'test.wugweb.com' || !isset($_GET['wugweb_about_deploy_20261229'])) { return; }
+    require_once __DIR__ . '/about-deploy-20261229.php';
 }, 1);
