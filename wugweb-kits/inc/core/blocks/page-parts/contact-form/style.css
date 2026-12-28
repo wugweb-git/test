@@ -244,3 +244,58 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
 .cf-more[open] .cf-more-icon{transform:rotate(180deg)}
 .cf-more-body{display:flex;flex-direction:column;gap:var(--gap-8);padding-block-start:var(--gap-6)}
 @media (prefers-reduced-motion:reduce){.cf-more-icon{transition:none}}
+
+/* Mobile-only form UX (owner, 29 Dec 2026): expanded fields, greyish card, Wugweb yellow brand accents, thumb-friendly controls. Desktop rules above untouched. */
+@media (max-width: 767.98px) {
+  .contact-v2-body:not(.is-sentence) .contact-v2-grid { gap: var(--gap-8); }
+  .contact-v2-body:not(.is-sentence) .form-card {
+    background: var(--surface-2);
+    border-radius: var(--radius-lg, 14px);
+    padding: var(--gap-5);
+    border-top: 3px solid var(--accent-warm, var(--color-yellow, #FFBE1A));
+  }
+  .contact-v2-body:not(.is-sentence) .contact-form-v2 { gap: var(--gap-8); }
+  .contact-v2-body:not(.is-sentence) .form-section { gap: var(--gap-4); }
+  .contact-v2-body:not(.is-sentence) .section-title {
+    font-size: 1.0625rem;
+    line-height: 1.35;
+    margin-bottom: var(--gap-2);
+    padding-left: 10px;
+    border-left: 3px solid var(--accent-warm, var(--color-yellow, #FFBE1A));
+  }
+  .contact-v2-body:not(.is-sentence) .inputs-row { grid-template-columns: minmax(0, 1fr); gap: var(--gap-4); }
+  .contact-v2-body:not(.is-sentence) .field-group input,
+  .contact-v2-body:not(.is-sentence) .field-group textarea {
+    font-size: 16px;
+    min-height: 48px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    line-height: 1.45;
+  }
+  .contact-v2-body:not(.is-sentence) .field-group textarea { min-height: 144px; resize: vertical; }
+  .contact-v2-body:not(.is-sentence) .pillar-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .contact-v2-body:not(.is-sentence) .selector-content {
+    padding: 12px 14px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+  }
+  .contact-v2-body:not(.is-sentence) .pillar-name { font-size: 16px; }
+  .contact-v2-body:not(.is-sentence) .pillar-desc { font-size: 13px; line-height: 1.4; }
+  .contact-v2-body:not(.is-sentence) .pillar-selector input:checked + .selector-content {
+    background: color-mix(in srgb, var(--accent-warm, #FFBE1A) 12%, var(--surface-2));
+    border-color: var(--accent-warm, var(--color-yellow, #FFBE1A));
+    box-shadow: none;
+  }
+  .contact-v2-body:not(.is-sentence) .chips-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .contact-v2-body:not(.is-sentence) .radio-chip span { min-height: 44px; font-size: 15px; padding: 10px 10px; border: 1px solid transparent; }
+  .contact-v2-body:not(.is-sentence) .radio-chip input:checked + span {
+    background: color-mix(in srgb, var(--accent-warm, #FFBE1A) 14%, var(--surface-2));
+    border-color: var(--accent-warm, var(--color-yellow, #FFBE1A));
+    color: var(--fg);
+  }
+  .contact-v2-body:not(.is-sentence) .range-group + .range-group { margin-top: 20px; }
+  .contact-v2-body:not(.is-sentence) .form-footer { gap: 16px; margin-top: 0; }
+  .contact-v2-body:not(.is-sentence) .checkbox-optin { font-size: 13px; line-height: 1.45; max-width: none; }
+  .contact-v2-body:not(.is-sentence) .checkbox-optin input[type=checkbox] { width: 22px; height: 22px; margin-top: 1px; }
+  .contact-v2-body:not(.is-sentence) .submit-btn { width: 100%; min-height: 52px; font-size: 16px; border-radius: 10px; }
+}
