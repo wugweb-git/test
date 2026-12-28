@@ -72,13 +72,6 @@
       ]
     },
     {
-      "name": "page-about",
-      "title": "About (constrained)",
-      "postTypes": [
-        "page"
-      ]
-    },
-    {
       "name": "page-service",
       "title": "Service Detail",
       "postTypes": [
