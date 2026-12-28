@@ -117,29 +117,36 @@ add_action('wp_enqueue_scripts', function () {
     if (is_singular('case_study')) {
         $f = 'assets/css/case-study-icons.css';
         wp_enqueue_style('wugweb-cs-icons', get_theme_file_uri($f), array(), (string) filemtime(get_theme_file_path($f)));
+        if (function_exists('generate_block_asset_handle')) {
+            $bh = generate_block_asset_handle('wugweb/service-impact-bento', 'style');
+            if (wp_style_is($bh, 'registered')) wp_enqueue_style($bh);
+        }
     }
 });
 
 add_filter('render_block', function ($html, $block, $instance = null) {
     if (is_admin() || wp_is_json_request() || !is_singular('case_study')) return $html;
     $name = (string) ($block['blockName'] ?? '');
-    if ($name === 'wugweb/case-study-post' && function_exists('generate_block_asset_handle')) {
-        $bh = generate_block_asset_handle('wugweb/service-impact-bento', 'style');
-        if (wp_style_is($bh, 'registered')) wp_enqueue_style($bh);
-    }
-
-    $pid = ($instance instanceof WP_Block && !empty($instance->context['postId'])) ? (int) $instance->context['postId'] : (int) get_queried_object_id();
     $class = ' ' . (string) ($block['attrs']['className'] ?? '') . ' ';
 
     if ($name === 'core/paragraph' && strpos($class, ' meta-value ') !== false) {
-        // Never put an icon into an empty value paragraph (avoids orphan icons in hidden-empty grid cells).
-        if (trim(wp_strip_all_tags(html_entity_decode($html, ENT_QUOTES))) === '') return $html;
-        $pidSafe = $pid > 0 ? $pid : (int) get_the_ID();
         $label = (string) ($block['attrs']['metadata']['bindings']['content']['args']['label'] ?? '');
-        $pre = wugweb_cs_meta_label_icon($label, $pidSafe);
-        if ($pre !== '') {
-            $html = preg_replace_callback('#^(<p\b[^>]*>)#', function ($m) use ($pre) { return $m[1] . $pre; }, $html, 1);
+        $id = ($instance instanceof WP_Block && !empty($instance->context['postId'])) ? (int) $instance->context['postId'] : (int) get_queried_object_id();
+        if ($id <= 0) $id = (int) get_the_ID();
+        // Client: logo card block (slightly larger card) when a logo exists; otherwise keep clean text + small icon.
+        if (strtolower($label) === 'client' && function_exists('wugweb_cs_client_logo')) {
+            $logo = (string) wugweb_cs_client_logo($id);
+            if ($logo !== '' && preg_match('#^https?://#i', $logo) && trim(wp_strip_all_tags(html_entity_decode($html, ENT_QUOTES))) !== '') {
+                $cname = html_entity_decode(wp_strip_all_tags($html), ENT_QUOTES);
+                $attrs = wp_json_encode(array('title' => $cname, 'imageUrl' => $logo, 'url' => '', 'alt' => '', 'imageAlt' => $cname . ' logo'));
+                $card = do_blocks('<!-- wp:wugweb/client-card ' . $attrs . ' /-->');
+                $blockAttrs = trim((string) ($block['attrs']['className'] ?? ''));
+                return '<div class="' . esc_attr(trim('meta-value ' . $blockAttrs)) . '">' . $card . '</div>';
+            }
         }
+        if (trim(wp_strip_all_tags(html_entity_decode($html, ENT_QUOTES))) === '') return $html;
+        $pre = wugweb_cs_meta_label_icon($label, $id);
+        if ($pre !== '') $html = preg_replace_callback('#^(<p\b[^>]*>)#', function ($m) use ($pre) { return $m[1] . $pre; }, $html, 1);
         return wugweb_cs_external_arrows($html);
     }
 
@@ -147,30 +154,28 @@ add_filter('render_block', function ($html, $block, $instance = null) {
         return wugweb_cs_external_arrows($html);
     }
 
-    if ($name === 'core/group' && strpos($class, ' work-meta ') !== false && get_queried_object_id() > 0) {
+    if ($name === 'core/group' && strpos($class, ' work-meta ') !== false) {
         static $extras_done = false;
         if ($extras_done) return $html;
         $extras_done = true;
         $id = (int) get_queried_object_id();
+        if ($id <= 0) return $html;
         $rows = '';
 
         $rows .= wugweb_cs_meta_row_html('Published', '<span class="cs-meta-ico" aria-hidden="true">' . wugweb_cs_icon_svg('calendar', 16) . '</span>' . esc_html(get_the_date('j M Y', $id)));
 
-        // Platform chips (brand icon where matched, text chip otherwise — existing wugweb-chip-list markup)
+        // Tool stack and Platform: ONE shared chip-list builder -> identical size and style, Platform directly below Tool stack.
+        $toolNames = array();
+        $tt = get_the_terms($id, 'tool');
+        if (is_array($tt)) foreach ($tt as $t) $toolNames[] = html_entity_decode($t->name, ENT_QUOTES);
+        if ($toolNames) $rows .= wugweb_cs_meta_row_html('Tool stack', wugweb_cs_chip_list_html($toolNames, true), true);
+
         $platforms = array();
         foreach (preg_split('/\s*,\s*/', (string) get_post_meta($id, 'wugweb_cs_platform', true), -1, PREG_SPLIT_NO_EMPTY) as $nm) {
             $nm = trim($nm);
             if ($nm !== '' && $nm !== '—' && $nm !== '–' && $nm !== '-') $platforms[] = $nm;
         }
-        if ($platforms) {
-            $chips = ''; $n = 0;
-            foreach ($platforms as $nm) {
-                if (++$n > 4) break;
-                $u = function_exists('wugweb_tool_icon_by_name') ? (string) wugweb_tool_icon_by_name($nm) : '';
-                $chips .= '<li class="wugweb-chip">' . wugweb_cs_brand_img($u, 16) . '<span>' . esc_html(html_entity_decode($nm, ENT_QUOTES)) . '</span></li>';
-            }
-            $rows .= wugweb_cs_meta_row_html('Platform', '<ul class="wugweb-chip-list" role="list">' . $chips . '</ul>', true);
-        }
+        if ($platforms) $rows .= wugweb_cs_meta_row_html('Platform', wugweb_cs_chip_list_html($platforms, false), true);
 
         $live = trim((string) get_post_meta($id, 'wugweb_cs_live_url', true));
         if (preg_match('#^https?://#i', $live)) {
@@ -179,7 +184,80 @@ add_filter('render_block', function ($html, $block, $instance = null) {
             $val = '<span class="cs-meta-ico" aria-hidden="true">' . wugweb_cs_icon_svg('globe', 16) . '</span>' . $link . '<span class="cs-ext-arrow" aria-hidden="true">' . wugweb_cs_icon_svg('arrow-up-right', 12) . '</span>';
             $rows .= wugweb_cs_meta_row_html('Live website', $val);
         }
+        $pos = strrpos($html, '</div>');
+        if ($pos !== false) return substr($html, 0, $pos) . $rows . substr($html, $pos);
         return $html . $rows;
     }
     return $html;
 }, 20, 3);
+
+/** Shared chip list for Tool stack and Platform — identical classes, 16px brand icons and pill sizing. */
+function wugweb_cs_chip_list_html(array $names, $withLogos = true) {
+    $chips = ''; $n = 0;
+    foreach ($names as $nm) {
+        $nm = trim((string) $nm);
+        if ($nm === '') continue;
+        if (++$n > 5) break;
+        $img = ($withLogos && function_exists('wugweb_tool_icon_by_name')) ? wugweb_cs_brand_img((string) wugweb_tool_icon_by_name($nm), 16) : '';
+        $chips .= '<li class="wugweb-chip">' . $img . '<span>' . esc_html(html_entity_decode($nm, ENT_QUOTES)) . '</span></li>';
+    }
+    return '<ul class="wugweb-chip-list" role="list">' . $chips . '</ul>';
+}
+
+/**
+ * True asymmetric Bento mosaic for a case study section's cards (Impact Bento block's bento / bento-col / bento-tile
+ * weights, icon tag pills and an optional cover-image media tile using the section's own first image via $alt_img).
+ * Each tile is rendered through GenerateBlocks' container block. Returns [bento_html, remaining_section_images].
+ */
+function wugweb_cs_section_bento_html(array $s, callable $alt_img, $label) {
+    $items = array();
+    $imgs = is_array($s['imgs'] ?? null) ? array_values($s['imgs']) : array();
+    $restImgs = $imgs;
+    if ($imgs) {
+        $m = array_shift($imgs);
+        $restImgs = $imgs;
+        $items[] = array('type' => 'media', 'item' => $m);
+    }
+    foreach ((array) ($s['tiles'] ?? array()) as $t) {
+        $items[] = array('type' => 'text', 'title' => (string) ($t[0] ?? ''), 'body' => (string) ($t[1] ?? ''));
+    }
+    if (!$items) return array('', $restImgs);
+
+    foreach ($items as $idx => $it) { $items[$idx]['num'] = $idx + 1; }
+    $colCount = min(3, count($items));
+    $cols = array_fill(0, $colCount, array());
+    foreach ($items as $i => $it) { $cols[$i % $colCount][] = $it; }
+
+    $cycles = array(
+        array('tall', 'short', 'mid'),
+        array('mid', 'tall', 'short'),
+        array('short', 'mid', 'tall'),
+    );
+    $tagLabel = wugweb_cs_bento_tag_label($s['kind']);
+    $iconName = wugweb_cs_section_icon_name($s['kind'], $s['title']) ?: 'feather';
+    $iconSvg = wugweb_cs_icon_svg($iconName, 14);
+
+    $out = '';
+    foreach ($cols as $ci => $colItems) {
+        $colHtml = '';
+        $pos = 0;
+        foreach ($colItems as $it) {
+            $weight = $it['type'] === 'media' ? 'mid' : $cycles[$ci % 3][$pos % 3];
+            $pos++;
+            if ($it['type'] === 'media') {
+                $imgTag = (string) $alt_img($it['item'], $label . ' case study image');
+                $mediaHtml = '<article class="bento-tile is-' . $weight . ' media-cover kind-media"><span class="wp-block-image is-style-fill bento-media is-cover">' . $imgTag . '</span></article>';
+                $colHtml .= do_blocks('<!-- wp:generateblocks/container {"tagName":"article"} -->' . $mediaHtml . '<!-- /wp:generateblocks/container -->');
+                continue;
+            }
+            $card = '<article class="bento-tile is-' . $weight . ' kind-reason">'
+                . '<span class="bento-top"><span class="bento-tag">' . $iconSvg . esc_html($tagLabel) . '</span><span class="bento-top-n" aria-hidden="true">' . sprintf('%02d', (int) $it['num']) . '</span></span>'
+                . '<div class="bento-body">'
+                . ($it['title'] !== '' ? '<h3>' . esc_html($it['title']) . '</h3>' : '')
+                . '<p>' . esc_html($it['body']) . '</p></div></article>';
+            $colHtml .= do_blocks('<!-- wp:generateblocks/container {"tagName":"article"} -->' . $card . '<!-- /wp:generateblocks/container -->');
+        }
+        $out .= '<div class="bento-col">' . $colHtml . '</div>';
+    }
+    return array('<div class="bento cs-case-bento cs-bento-cols-' . (int) $colCount . '">' . $out . '</div>', $restImgs);
+}
