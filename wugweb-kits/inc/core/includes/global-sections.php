@@ -149,7 +149,7 @@ add_filter('render_block_core/group', function ($html, $block) {
  *  or supplies the standard header/main/footer shell for a plain Default page that has no header/footer blocks inside. */
 add_filter('the_content', function ($html) {
     static $done = false;
-    if ($done || is_admin() || wp_is_json_request() || !is_singular('page')) return $html;
+    if ($done || is_admin() || wp_is_json_request() || !is_singular('page') || is_front_page()) return $html;
     $slug_tpl = get_page_template_slug(get_the_ID());
     if ($slug_tpl && $slug_tpl !== 'default') return $html;
     $done = true;
