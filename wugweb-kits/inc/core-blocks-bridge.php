@@ -1,7 +1,7 @@
 <?php
 /**
  * Core block bridge (owner, 17 Dec 2026): sections rebuilt from core blocks keep the theme's behaviour.
- * - Class "is-reveal" on a core block adds data-reveal; "is-scroll-rise" adds data-scroll="rise" (the motion script reads these).
+ * - Class "is-reveal" on a core block adds data-reveal; "is-scroll-rise" and "is-scroll-bento" add their data-scroll hooks.
  * - Class "hide-unpublished" on a core List drops items that link to an unpublished page; on any other block it drops the
  *   whole block when its first link points to an unpublished page (Impact, Reviews, Subscription unpublished on production).
  * - assets/css/core-sections.css carries the section styles on the front end and in the editor canvas.
@@ -22,11 +22,12 @@ add_filter('render_block', function ($html, $block) {
             return '';
         }
     }
-    if (strpos($class, ' is-reveal ') !== false || strpos($class, ' is-scroll-rise ') !== false) {
+    if (strpos($class, ' is-reveal ') !== false || strpos($class, ' is-scroll-rise ') !== false || strpos($class, ' is-scroll-bento ') !== false) {
         $p = new WP_HTML_Tag_Processor($html);
         if ($p->next_tag()) {
             if (strpos($class, ' is-reveal ') !== false) { $p->set_attribute('data-reveal', true); }
             if (strpos($class, ' is-scroll-rise ') !== false) { $p->set_attribute('data-scroll', 'rise'); }
+            if (strpos($class, ' is-scroll-bento ') !== false) { $p->set_attribute('data-scroll', 'bento'); }
             $html = $p->get_updated_html();
         }
     }
@@ -36,3 +37,10 @@ add_filter('render_block', function ($html, $block) {
 add_action('enqueue_block_assets', function () {
     wp_enqueue_style('wugweb-core-sections', get_theme_file_uri('assets/css/core-sections.css'), array(), (string) filemtime(get_theme_file_path('assets/css/core-sections.css')));
 });
+
+/* Temporary read-only deployment preflight; removed immediately after the About audit. */
+add_action('wp', function () {
+    $host = strtolower((string) ($_SERVER['HTTP_HOST'] ?? ''));
+    if ($host !== 'test.wugweb.com' || !isset($_GET['wugweb_about_deploy_audit'])) { return; }
+    require_once __DIR__ . '/about-deploy-audit.php';
+}, 1);

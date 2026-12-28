@@ -7,10 +7,10 @@
  * Keywords: faq,accordion,questions,answers
  */
 ?>
-<!-- wp:group {"tagName":"section","className":"wrap faq-block","layout":{"type":"default"}} -->
-<section class="wp-block-group wrap faq-block"><!-- wp:group {"className":"faq-head","layout":{"type":"default"}} -->
-<div class="wp-block-group faq-head"><!-- wp:heading {"level":2,"fontSize":"h2"} -->
-<h2 class="wp-block-heading has-h-2-font-size">Frequently asked questions.</h2>
+<!-- wp:group {"tagName":"section","metadata":{"name":"FAQ"},"anchor":"faq","className":"wrap faq-block is-labelledby-heading","layout":{"type":"default"}} -->
+<section id="faq" class="wp-block-group wrap faq-block is-labelledby-heading"><!-- wp:group {"className":"faq-head","layout":{"type":"default"}} -->
+<div class="wp-block-group faq-head"><!-- wp:heading {"level":2,"anchor":"faq-title","fontSize":"h2"} -->
+<h2 class="wp-block-heading has-h-2-font-size" id="faq-title">Frequently asked questions.</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"faq-lede","fontSize":"body-md"} -->
