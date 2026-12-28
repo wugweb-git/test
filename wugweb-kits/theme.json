@@ -9,6 +9,13 @@
       ]
     },
     {
+      "name": "page-home-standalone",
+      "title": "Home (standalone)",
+      "postTypes": [
+        "page"
+      ]
+    },
+    {
       "name": "portfolio-split",
       "title": "Portfolio: Default",
       "postTypes": [
