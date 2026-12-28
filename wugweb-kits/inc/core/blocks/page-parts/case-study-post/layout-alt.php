@@ -189,7 +189,7 @@ if ($alt_secs && ($part === 'all' || $part === 'body')) :
   <?php if ($nt) : $csTag = function_exists('wugweb_cs_bento_tag_label') ? wugweb_cs_bento_tag_label($s['kind']) : $s['title']; $csTagIco = function_exists('wugweb_cs_section_icon_name') ? (wugweb_cs_section_icon_name($s['kind'], $s['title']) ?: 'feather') : 'feather'; ?>
   <ul class="bento-values-grid" role="list"><?php foreach ($s['tiles'] as $ti => $t) : ?>
     <li class="bento-tile">
-      <span class="bento-top"><span class="bento-tag"><?php if (function_exists('wugweb_cs_icon_svg')) { echo wugweb_cs_icon_svg($csTagIco, 14); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed inline svg } ?><?php echo esc_html($csTag); ?></span><span class="bento-top-n" aria-hidden="true"><?php echo esc_html(sprintf('%02d', $ti + 1)); ?></span></span>
+      <span class="bento-top"><span class="bento-tag"><?php if (function_exists('wugweb_cs_icon_svg')) { echo wugweb_cs_icon_svg($csTagIco, 14); } ?><?php echo esc_html($csTag); ?></span><span class="bento-top-n" aria-hidden="true"><?php echo esc_html(sprintf('%02d', $ti + 1)); ?></span></span>
       <div class="bento-body"><?php if ($t[0] !== '') : ?><h3><?php echo esc_html($t[0]); ?></h3><?php endif; ?><p><?php echo esc_html($t[1]); ?></p></div>
     </li>
   <?php endforeach; ?></ul><?php endif; ?>
