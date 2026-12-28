@@ -143,6 +143,32 @@ add_filter('render_block_core/group', function ($html, $block) {
     return preg_replace('#^\s*<main\b[^>]*>#', addcslashes($new, '\\$'), $html, 1);
 }, 10, 2);
 
+/** Bare Default page canvas (owner, 28 Dec 2026): templates/page.html outputs only post-content so a Page can hold
+ *  its own flat block canvas (like Framer/Webflow), including its own header/footer template-part blocks when wanted.
+ *  Keeps proper HTML landmarks either way: wraps the middle in <main id="main"> when header+footer blocks are in content,
+ *  or supplies the standard header/main/footer shell for a plain Default page that has no header/footer blocks inside. */
+add_filter('render_block_core/post_content', function ($html) {
+    static $done = false;
+    if ($done || is_admin() || wp_is_json_request() || !is_singular('page') || !is_main_query()) return $html;
+    if (get_page_template_slug() && get_page_template_slug() !== 'default') return $html;
+    $done = true;
+    $header_end = strpos($html, '</header>');
+    $footer_pos = strpos($html, '<footer');
+    if ($header_end !== false && $footer_pos !== false && $footer_pos > $header_end) {
+        $header_end += strlen('</header>');
+        $wrap = strrpos(substr($html, 0, $footer_pos), '<div class="wp-block-template-part">');
+        $close_at = ($wrap !== false && $wrap > $header_end) ? $wrap : $footer_pos;
+        return substr($html, 0, $header_end)
+            . '<main id="main" tabindex="-1">'
+            . substr($html, $header_end, $close_at - $header_end)
+            . '</main>'
+            . substr($html, $close_at);
+    }
+    return do_blocks('<!-- wp:template-part {"slug":"header","tagName":"header","theme":"wugweb-kits"} /-->')
+        . '<main id="main" tabindex="-1">' . $html . '</main>'
+        . do_blocks('<!-- wp:template-part {"slug":"footer","tagName":"div","theme":"wugweb-kits"} /--> ');
+}, 12);
+
 /** Site ownership tags read from the raw HTML by crawlers (they do not run GTM). Pinterest domain claim. */
 add_action('wp_head', function () {
     if (is_admin() || is_feed() || is_embed()) return;
