@@ -2,7 +2,7 @@
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
   "name": "wugweb/service-impact-bento",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "title": "Impact bento",
   "category": "wugweb-sections",
   "supports": {
@@ -52,6 +52,10 @@
       "default": "strategy"
     },
     "mediaImage": {
+      "type": "string",
+      "default": ""
+    },
+    "mediaVideo": {
       "type": "string",
       "default": ""
     },
