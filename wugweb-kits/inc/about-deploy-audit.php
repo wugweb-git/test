@@ -5,7 +5,7 @@ if (!defined('ABSPATH')) { exit; }
 $page = get_post(18);
 $published = get_posts(array('post_type' => array('page', 'post', 'portfolio'), 'post_status' => 'publish', 'numberposts' => -1, 'fields' => 'ids'));
 $reusable_blocks = array();
-foreach (array(4102, 642, 665, 3920, 3013, 2885, 535, 510, 646) as $ref) {
+foreach (array(4102, 642, 665, 3920, 3013, 2885, 535, 510, 646, 533, 534, 4346) as $ref) {
     $post = get_post($ref);
     if (!$post) { continue; }
     $usage = array();
@@ -56,7 +56,7 @@ foreach (get_posts(array('post_type' => 'wp_block', 'post_status' => 'any', 'num
 nocache_headers();
 header('Content-Type: application/json; charset=utf-8');
 echo wp_json_encode(array(
-    'audit' => 'about-content-before-deploy-v3',
+    'audit' => 'about-content-before-deploy-v4',
     'page' => $page ? array('id' => (int) $page->ID, 'type' => $page->post_type, 'status' => $page->post_status, 'slug' => $page->post_name, 'content' => $page->post_content) : null,
     'reusable_blocks' => $reusable_blocks,
     'page_faq_row_count' => function_exists('wugweb_faq_rows') ? count(wugweb_faq_rows(18)) : null,
