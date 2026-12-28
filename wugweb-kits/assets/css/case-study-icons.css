@@ -1,11 +1,10 @@
-/* Minimal alignment helpers for case study icons — visual styling comes from existing theme blocks and classes
-   (.work-client-logo, .wugweb-chip-list / .wugweb-chip, .cs-shell, native core Heading/Accordion Lines styles and .article-ai). */
-
-.cs-h2-ico { display: inline-block; vertical-align: -4px; margin-right: 10px; }
-.work-meta .meta-value .cs-meta-ico { display: inline-block; vertical-align: -4px; margin-right: 8px; }
+/* Minimal alignment only — card and chip styling comes from existing theme blocks (service-impact-bento bento-tile / bento-values-grid, wugweb-chip-list, .work-meta). */
+.cs-h2-ico { display: inline-block; vertical-align: -3px; margin-right: 10px; flex: none; }
+.work-meta .meta-value .cs-meta-ico { display: inline-block; vertical-align: -3px; margin-right: 6px; }
 .work-meta .meta-value .cs-meta-ico svg { display: inline; vertical-align: middle; }
-.work-meta .meta-value .cs-meta-logo { margin-right: 10px; vertical-align: middle; }
 .work-meta .meta-value > .wugweb-chip-list { margin: 0; padding: 0; }
 .cs-ext-arrow { display: inline-block; width: 12px; margin-left: 4px; vertical-align: -1px; }
 .cs-ext-arrow svg { display: inline; vertical-align: middle; }
 #case-study-faq { margin-block: var(--section-y); display: grid; gap: var(--gap-6); }
+/* Keep bento card body paragraphs inside case study sections from inheriting panel .meta-value rules. */
+.cs-panels .bento-values-grid { margin: 0; }

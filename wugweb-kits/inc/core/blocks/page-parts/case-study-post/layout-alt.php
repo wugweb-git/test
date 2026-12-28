@@ -186,7 +186,13 @@ if ($alt_secs && ($part === 'all' || $part === 'body')) :
 <section class="cp-sec" data-kind="<?php echo esc_attr($s['kind']); ?>" id="cp-s-<?php echo $n; ?>" aria-labelledby="cp-h-<?php echo $n; ?>">
   <div class="cp-head"><h2 id="cp-h-<?php echo $n; ?>"><?php echo function_exists('wugweb_cs_section_heading_inner') ? wugweb_cs_section_heading_inner($s['kind'], $s['title']) : esc_html($s['title']); ?></h2><?php if ($s['paras']) : ?><div class="cp-copy"><?php foreach ($s['paras'] as $p) : ?><p><?php echo esc_html($p); ?></p><?php endforeach; ?></div><?php endif; ?></div>
   <?php if ($s['styles']) : ?><div class="cp-pair cp-styles"><?php foreach ($s['styles'] as $md) { echo '<figure class="cp-media">' . $alt_img($md, $label . ' style') . '</figure>'; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in $alt_img ?></div><?php endif; ?>
-  <?php if ($nt) : ?><ul class="cp-cells" style="--cp-cols:<?php echo (int) $cols; ?>"><?php foreach ($s['tiles'] as $t) : ?><li class="cp-cell"><?php if ($t[0] !== '') : ?><h3><?php echo esc_html($t[0]); ?></h3><?php endif; ?><p><?php echo esc_html($t[1]); ?></p></li><?php endforeach; ?></ul><?php endif; ?>
+  <?php if ($nt) : $csTag = function_exists('wugweb_cs_bento_tag_label') ? wugweb_cs_bento_tag_label($s['kind']) : $s['title']; $csTagIco = function_exists('wugweb_cs_section_icon_name') ? (wugweb_cs_section_icon_name($s['kind'], $s['title']) ?: 'feather') : 'feather'; ?>
+  <ul class="bento-values-grid" role="list"><?php foreach ($s['tiles'] as $ti => $t) : ?>
+    <li class="bento-tile">
+      <span class="bento-top"><span class="bento-tag"><?php if (function_exists('wugweb_cs_icon_svg')) { echo wugweb_cs_icon_svg($csTagIco, 14); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed inline svg } ?><?php echo esc_html($csTag); ?></span><span class="bento-top-n" aria-hidden="true"><?php echo esc_html(sprintf('%02d', $ti + 1)); ?></span></span>
+      <div class="bento-body"><?php if ($t[0] !== '') : ?><h3><?php echo esc_html($t[0]); ?></h3><?php endif; ?><p><?php echo esc_html($t[1]); ?></p></div>
+    </li>
+  <?php endforeach; ?></ul><?php endif; ?>
   <?php echo $media_rows($s['imgs'], $s['kind']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in $alt_img
   foreach ($s['vids'] as $v) { echo '<figure class="cp-media cp-media--wide cp-video">' . $alt_img($v, '') . '</figure>'; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in $alt_img ?>
 </section>
