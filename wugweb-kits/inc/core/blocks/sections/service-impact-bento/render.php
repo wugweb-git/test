@@ -48,21 +48,31 @@ if (!function_exists('wugweb_bento_why_layout')) {
 $variant = in_array(($attributes['variant'] ?? 'pillar'), array('why', 'about', 'values', 'services', 'brand-why', 'experience-why', 'engineering-why', 'growth-why', 'operations-why'), true) ? $attributes['variant'] : 'pillar';
 $lede = '';
 $media_image = isset($attributes['mediaImage']) ? esc_url($attributes['mediaImage']) : '';
+$media_video = isset($attributes['mediaVideo']) ? esc_url($attributes['mediaVideo']) : '';
 // Natural size of mediaImage, so the browser reserves its box before it loads.
 $media_w = absint($attributes['mediaWidth'] ?? 0);
 $media_h = absint($attributes['mediaHeight'] ?? 0);
 if ($variant === 'about') {
-  // about.astro "Why Wugweb?" bento: tall light media tile + CTA, short + inset media, toolkit stack + tall media.
+  // About Section 3: merged values and Why Wugweb copy on the existing lower bento arrangement.
   $heading = 'Why Wugweb?';
   $lede = 'Most digital problems cross more than one discipline. Strategy, brand, experience, engineering, growth and operations sit under one roof, so nothing is handed across a gap between agencies.';
-  $tools = array('Figma', 'Notion', 'Slack', 'Webflow', 'Framer', 'Shopify', 'Zapier', 'HubSpot');
+  $r = is_array($attributes['reasons'] ?? null) ? $attributes['reasons'] : array();
+  $defaults = array(
+    array('t' => 'Direction and a brand that lasts', 'p' => 'We turn vision into direction, then build a distinct brand system around it: positioning, identity, messaging and guidelines your team can keep using.'),
+    array('t' => 'Experiences people return to', 'p' => 'We balance distinctive expression with research, accessibility and clear journeys, creating experiences people can understand, enjoy and return to.'),
+    array('t' => 'Adaptive products built to scale', 'p' => 'We build flexible systems that perform and evolve, then hand over the documentation and tools your team needs to run them.'),
+    array('t' => 'Start smart, with care after launch', 'p' => 'We prove the smallest useful version first, scale what works and keep the product secure, reliable and improving as it grows.'),
+  );
+  for ($i = 0; $i < 4; $i++) { if (empty($r[$i]['t'])) { $r[$i] = $defaults[$i]; } }
+  if (!$media_image) { $media_image = wugweb_r2_url('assets/site/about/about-section.jpg'); }
+  if (!$media_video) { $media_video = wugweb_r2_url('assets/site/about/about-7.mp4'); }
   $tiles = array(
-    array('col'=>0,'span'=>'tall','title'=>'Direction and a brand that lasts','body'=>'We turn vision into direction, then build the brand that carries it: positioning, identity, messaging and the guidelines your team keeps.','tone'=>'light','image'=>wugweb_r2_url('assets/site/services/service_benefit_6.webp'),'fit'=>'cover'),
+    array('col'=>0,'span'=>'tall','title'=>$r[0]['t'],'body'=>$r[0]['p'] ?? '','tone'=>'light'),
     array('col'=>0,'span'=>'strip','kind'=>'cta','href'=>'/contact-us/','linkLabel'=>"Let's talk"),
-    array('col'=>1,'span'=>'short','title'=>'Experiences people return to','body'=>'We design experiences people choose, enjoy and return to: grounded in research, clear to use and accessible.'),
-    array('col'=>1,'span'=>'mid','title'=>'Products built to scale','body'=>'We build digital products designed to perform, scale and evolve, and hand over systems your team can run.','video'=>wugweb_r2_url('assets/site/home/web-app-development.mp4'),'fit'=>'inset'),
-    array('col'=>2,'span'=>'slim','kind'=>'stack','items'=>array_map(function ($n) { return array('name' => $n); }, $tools)),
-    array('col'=>2,'span'=>'tall','title'=>'Growth and care after launch','body'=>'We turn attention into customers, then keep the product secure, reliable and improving long after it ships.','image'=>wugweb_r2_url('assets/site/about/about_5.webp'),'fit'=>'cover'),
+    array('col'=>1,'span'=>'short','title'=>$r[1]['t'],'body'=>$r[1]['p'] ?? ''),
+    array('col'=>1,'span'=>'mid','title'=>$r[2]['t'],'body'=>$r[2]['p'] ?? ''),
+    array('col'=>2,'span'=>'slim','kind'=>'media','image'=>$media_image,'w'=>$media_w,'h'=>$media_h,'fit'=>'cover'),
+    array('col'=>2,'span'=>'tall','title'=>$r[3]['t'],'body'=>$r[3]['p'] ?? '','video'=>$media_video,'fit'=>'cover'),
   );
 } elseif ($variant === 'brand-why') {
   // Brand "Why us?" (owner, 8 Dec 2026: the wugweb.com Framer Brand & Strategy bento, its copy, media and arrangement, on
@@ -109,7 +119,7 @@ if ($variant === 'about') {
       'cards' => array(
         array('Integrated innovation', 'Experience the synergy of MarTech and AI integration, delivering bespoke strategies that unlock intelligent targeting and redefine leadership.', 'Innovation'),
         array('Strategic growth partnership', 'We go beyond execution with managed MarTech services and growth-led marketing strategies focused on long-term impact.', 'Partnership'),
-        array('Ethical AI leadership', 'We implement transparent automation built on trust, ensuring every AI-driven solution upholds responsible AI principles.', 'Ethics'),
+        array('Optimised journey mapping', 'Boundaries are pushed through journey mapping to create unique, memorable experiences that set industry standards.', 'Journeys'),
         array('Data-driven mastery', 'Harness the full potential of marketing analytics, predictive insights, and conversion optimisation to drive measurable success.', 'Data'),
       ),
       'media' => array('Bento visual: revenue chart', 'Bento visual: 3D Google mark', 'Bento visual: AI site generator clip', 'Bento visual: neon portal'),
@@ -270,10 +280,10 @@ if (empty($tiles)) { return; }
 $columns = 3;
 $show_numbers = false;
 $anchor = !empty($attributes['anchor']);
-$wrap_args = array('class' => 'wrap bento-block');
-$title_id = $variant === 'values' ? 'values-title' : 'bento-block-title';
+$wrap_args = array('class' => 'wrap bento-block' . ($variant === 'about' ? ' bento-about' : ''));
+$title_id = 'bento-block-title';
 if ($heading !== '') { $wrap_args['aria-labelledby'] = $title_id; } else { $wrap_args['aria-label'] = 'Why us'; }
-if (!$anchor) { $wrap_args['id'] = $variant === 'values' ? 'values' : 'bento-block'; }
+if (!$anchor) { $wrap_args['id'] = 'bento-block'; }
 $wrap = get_block_wrapper_attributes($wrap_args);
 ?>
 <section <?php echo $wrap; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
@@ -312,7 +322,7 @@ $wrap = get_block_wrapper_attributes($wrap_args);
         <?php if (!empty($t['note'])) : ?>
           <span class="bento-note" aria-hidden="true">
             <span class="bento-note-back"><?php echo esc_html($t['note'][0]); ?></span>
-            <span class="bento-note-card"><span class="bento-note-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('zap'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg></span><span class="bento-note-text"><em><?php echo esc_html($t['note'][1]); ?></em><strong><?php echo esc_html($t['note'][2]); ?></strong><small><?php echo esc_html($t['note'][3]); ?></small></span></span>
+            <span class="bento-note-card"><span class="bento-note-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><?php echo wugweb_icon_use('zap'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></svg></span><span class="bento-note-text"><em><?php echo esc_html($t['note'][1]); ?></em><strong><?php echo esc_html($t['note'][2]); ?></strong><small><?php echo esc_html($t['note'][3]); ?></small></span></span></span>
           </span>
         <?php endif; ?>
         <?php if (!empty($t['eyebrow'])) : ?><span class="bento-eyebrow"><?php echo esc_html($t['eyebrow']); ?></span><?php endif; ?>
