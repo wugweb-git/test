@@ -245,57 +245,91 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
 .cf-more-body{display:flex;flex-direction:column;gap:var(--gap-8);padding-block-start:var(--gap-6)}
 @media (prefers-reduced-motion:reduce){.cf-more-icon{transition:none}}
 
-/* Mobile-only form UX (owner, 29 Dec 2026): expanded fields, greyish card, Wugweb yellow brand accents, thumb-friendly controls. Desktop rules above untouched. */
+/* Mobile-only form UX (owner, 29 Dec 2026): expanded fields, contrast-checked grey card, Wugweb yellow brand accents, 44px+ touch targets. Desktop rules above untouched. */
 @media (max-width: 767.98px) {
-  .contact-v2-body:not(.is-sentence) .contact-v2-grid { gap: var(--gap-8); }
+  .contact-v2-body:not(.is-sentence) .contact-v2-grid { gap: 32px; }
   .contact-v2-body:not(.is-sentence) .form-card {
-    background: var(--surface-2);
-    border-radius: var(--radius-lg, 14px);
-    padding: var(--gap-5);
+    background: var(--surface-elevated);
+    border-radius: 14px;
+    padding: 20px;
     border-top: 3px solid var(--accent-warm, var(--color-yellow, #FFBE1A));
+    max-width: 100%;
+    box-sizing: border-box;
   }
-  .contact-v2-body:not(.is-sentence) .contact-form-v2 { gap: var(--gap-8); }
-  .contact-v2-body:not(.is-sentence) .form-section { gap: var(--gap-4); }
+  .contact-v2-body:not(.is-sentence) .contact-form-v2 { gap: 28px; max-width: 100%; }
+  .contact-v2-body:not(.is-sentence) .form-section { gap: 14px; min-width: 0; }
   .contact-v2-body:not(.is-sentence) .section-title {
-    font-size: 1.0625rem;
+    font-size: 16px;
     line-height: 1.35;
-    margin-bottom: var(--gap-2);
-    padding-left: 10px;
+    margin: 0 0 4px;
+    padding: 0 0 0 10px;
     border-left: 3px solid var(--accent-warm, var(--color-yellow, #FFBE1A));
   }
-  .contact-v2-body:not(.is-sentence) .inputs-row { grid-template-columns: minmax(0, 1fr); gap: var(--gap-4); }
+  .contact-v2-body:not(.is-sentence) .inputs-row { grid-template-columns: minmax(0, 1fr); gap: 16px; min-width: 0; }
+  .contact-v2-body:not(.is-sentence) .field-group { gap: 8px; min-width: 0; }
+  .contact-v2-body:not(.is-sentence) .field-group label,
+  .contact-v2-body:not(.is-sentence) .group-label { font-size: 15px; line-height: 1.35; margin: 0; color: var(--fg); }
   .contact-v2-body:not(.is-sentence) .field-group input,
   .contact-v2-body:not(.is-sentence) .field-group textarea {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
     font-size: 16px;
     min-height: 48px;
     padding: 12px 14px;
-    border-radius: 10px;
     line-height: 1.45;
+    background: var(--surface-2);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
   }
-  .contact-v2-body:not(.is-sentence) .field-group textarea { min-height: 144px; resize: vertical; }
-  .contact-v2-body:not(.is-sentence) .pillar-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .contact-v2-body:not(.is-sentence) .field-group textarea { min-height: 132px; resize: vertical; }
+  .contact-v2-body:not(.is-sentence) .field-group input:focus-visible,
+  .contact-v2-body:not(.is-sentence) .field-group textarea:focus-visible {
+    outline: 2px solid var(--accent-warm, var(--color-yellow, #FFBE1A));
+    outline-offset: 2px;
+    border-color: var(--accent-warm, var(--color-yellow, #FFBE1A));
+  }
+  .contact-v2-body:not(.is-sentence) .cf-count { margin: 0; font-size: 13px; }
+  .contact-v2-body:not(.is-sentence) .pillar-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; min-width: 0; }
   .contact-v2-body:not(.is-sentence) .selector-content {
     padding: 12px 14px;
-    border: 1px solid transparent;
+    background: var(--surface-2);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     border-radius: 10px;
   }
-  .contact-v2-body:not(.is-sentence) .pillar-name { font-size: 16px; }
-  .contact-v2-body:not(.is-sentence) .pillar-desc { font-size: 13px; line-height: 1.4; }
+  .contact-v2-body:not(.is-sentence) .pillar-name { font-size: 16px; line-height: 1.35; }
+  .contact-v2-body:not(.is-sentence) .pillar-desc { font-size: 14px; line-height: 1.4; }
   .contact-v2-body:not(.is-sentence) .pillar-selector input:checked + .selector-content {
-    background: color-mix(in srgb, var(--accent-warm, #FFBE1A) 12%, var(--surface-2));
+    background: color-mix(in srgb, var(--accent-warm, #FFBE1A) 10%, var(--surface-2));
     border-color: var(--accent-warm, var(--color-yellow, #FFBE1A));
     box-shadow: none;
   }
-  .contact-v2-body:not(.is-sentence) .chips-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .contact-v2-body:not(.is-sentence) .radio-chip span { min-height: 44px; font-size: 15px; padding: 10px 10px; border: 1px solid transparent; }
-  .contact-v2-body:not(.is-sentence) .radio-chip input:checked + span {
-    background: color-mix(in srgb, var(--accent-warm, #FFBE1A) 14%, var(--surface-2));
-    border-color: var(--accent-warm, var(--color-yellow, #FFBE1A));
-    color: var(--fg);
+  .contact-v2-body:not(.is-sentence) .chips-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .contact-v2-body:not(.is-sentence) .radio-chip { min-width: 0; }
+  .contact-v2-body:not(.is-sentence) .radio-chip span {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 48px;
+    padding: 8px 10px;
+    font-size: 14px;
+    line-height: 1.3;
+    justify-content: center;
+    text-align: center;
+    white-space: normal;
+    background: var(--surface-2);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
   }
-  .contact-v2-body:not(.is-sentence) .range-group + .range-group { margin-top: 20px; }
-  .contact-v2-body:not(.is-sentence) .form-footer { gap: 16px; margin-top: 0; }
-  .contact-v2-body:not(.is-sentence) .checkbox-optin { font-size: 13px; line-height: 1.45; max-width: none; }
-  .contact-v2-body:not(.is-sentence) .checkbox-optin input[type=checkbox] { width: 22px; height: 22px; margin-top: 1px; }
-  .contact-v2-body:not(.is-sentence) .submit-btn { width: 100%; min-height: 52px; font-size: 16px; border-radius: 10px; }
+  .contact-v2-body:not(.is-sentence) .radio-chip input:checked + span {
+    background: var(--accent-warm, var(--color-yellow, #FFBE1A));
+    border-color: var(--accent-warm, var(--color-yellow, #FFBE1A));
+    color: var(--neutral-9, #050505);
+    font-weight: 600;
+  }
+  .contact-v2-body:not(.is-sentence) .range-group + .range-group { margin-top: 18px; }
+  .contact-v2-body:not(.is-sentence) .form-footer { gap: 18px; margin-top: 0; }
+  .contact-v2-body:not(.is-sentence) .checkbox-optin { font-size: 14px; line-height: 1.45; max-width: none; }
+  .contact-v2-body:not(.is-sentence) .checkbox-optin input[type=checkbox] { width: 22px; height: 22px; margin-top: 1px; flex: none; }
+  .contact-v2-body:not(.is-sentence) .submit-btn { width: 100%; min-height: 52px; font-size: 16px; border-radius: 10px; margin: 0; box-sizing: border-box; }
 }
