@@ -156,7 +156,7 @@ if ($alt_secs && ($part === 'all' || $part === 'body')) :
     while ($mi < count($s['imgs'])) { $items[] = array('media', $s['imgs'][$mi++]); }
     $lead = $s['paras'][0] ?? ''; $rest = array_slice($s['paras'], 1); $n = (int) $s['i']; ?>
 <section class="bento" id="b-s-<?php echo $n; ?>" aria-labelledby="b-h-<?php echo $n; ?>">
-  <div class="b-head<?php echo $items ? '' : ' b-head--solo'; ?>"><h2 id="b-h-<?php echo $n; ?>"><?php echo esc_html($s['title']); ?></h2><?php if ($lead !== '') : ?><p><?php echo esc_html($lead); ?></p><?php endif; foreach ($rest as $p) : ?><p><?php echo esc_html($p); ?></p><?php endforeach; ?></div>
+  <div class="b-head<?php echo $items ? '' : ' b-head--solo'; ?>"><h2 id="b-h-<?php echo $n; ?>"><?php echo function_exists('wugweb_cs_section_heading_inner') ? wugweb_cs_section_heading_inner($s['kind'], $s['title']) : esc_html($s['title']); ?></h2><?php if ($lead !== '') : ?><p><?php echo esc_html($lead); ?></p><?php endif; foreach ($rest as $p) : ?><p><?php echo esc_html($p); ?></p><?php endforeach; ?></div>
   <?php if ($s['styles']) : ?><div class="b-styles"><?php foreach ($s['styles'] as $md) { echo '<figure>' . $alt_img($md, $label . ' style') . '</figure>'; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in $alt_img ?></div><?php endif; ?>
   <?php foreach ($items as $it) {
       if ($it[0] === 'media') { echo '<figure class="b-media" data-shape="landscape">' . $alt_img($it[1], $label . ' case study image') . '</figure>'; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in $alt_img
@@ -184,7 +184,7 @@ if ($alt_secs && ($part === 'all' || $part === 'body')) :
 <?php foreach ($alt_secs as $s) : $n = (int) $s['i']; $nt = count($s['tiles']);
     $cols = $nt === 4 ? 4 : ($nt === 2 ? 2 : ($nt === 1 ? 1 : 3)); ?>
 <section class="cp-sec" data-kind="<?php echo esc_attr($s['kind']); ?>" id="cp-s-<?php echo $n; ?>" aria-labelledby="cp-h-<?php echo $n; ?>">
-  <div class="cp-head"><h2 id="cp-h-<?php echo $n; ?>"><?php echo esc_html($s['title']); ?></h2><?php if ($s['paras']) : ?><div class="cp-copy"><?php foreach ($s['paras'] as $p) : ?><p><?php echo esc_html($p); ?></p><?php endforeach; ?></div><?php endif; ?></div>
+  <div class="cp-head"><h2 id="cp-h-<?php echo $n; ?>"><?php echo function_exists('wugweb_cs_section_heading_inner') ? wugweb_cs_section_heading_inner($s['kind'], $s['title']) : esc_html($s['title']); ?></h2><?php if ($s['paras']) : ?><div class="cp-copy"><?php foreach ($s['paras'] as $p) : ?><p><?php echo esc_html($p); ?></p><?php endforeach; ?></div><?php endif; ?></div>
   <?php if ($s['styles']) : ?><div class="cp-pair cp-styles"><?php foreach ($s['styles'] as $md) { echo '<figure class="cp-media">' . $alt_img($md, $label . ' style') . '</figure>'; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in $alt_img ?></div><?php endif; ?>
   <?php if ($nt) : ?><ul class="cp-cells" style="--cp-cols:<?php echo (int) $cols; ?>"><?php foreach ($s['tiles'] as $t) : ?><li class="cp-cell"><?php if ($t[0] !== '') : ?><h3><?php echo esc_html($t[0]); ?></h3><?php endif; ?><p><?php echo esc_html($t[1]); ?></p></li><?php endforeach; ?></ul><?php endif; ?>
   <?php echo $media_rows($s['imgs'], $s['kind']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in $alt_img
@@ -209,7 +209,7 @@ if ($alt_secs && ($part === 'all' || $part === 'body')) :
 <?php foreach ($alt_secs as $s) : $n = (int) $s['i']; ?>
   <section class="cx-sec" id="cx-s-<?php echo $n; ?>" aria-labelledby="cx-h-<?php echo $n; ?>">
     <div class="cx-text">
-      <h2 id="cx-h-<?php echo $n; ?>"><?php echo esc_html($s['title']); ?></h2>
+      <h2 id="cx-h-<?php echo $n; ?>"><?php echo function_exists('wugweb_cs_section_heading_inner') ? wugweb_cs_section_heading_inner($s['kind'], $s['title']) : esc_html($s['title']); ?></h2>
       <?php foreach ($s['paras'] as $p) : ?><p><?php echo esc_html($p); ?></p><?php endforeach; ?>
       <?php if ($s['tiles']) : ?><ul class="cx-points"><?php foreach ($s['tiles'] as $t) : ?><li><?php if ($t[0] !== '') : ?><h3><?php echo esc_html($t[0]); ?></h3><?php endif; ?><p><?php echo esc_html($t[1]); ?></p></li><?php endforeach; ?></ul><?php endif; ?>
     </div>
@@ -228,7 +228,7 @@ if ($alt_secs && ($part === 'all' || $part === 'body')) :
   <div class="ce-main">
   <?php foreach ($alt_secs as $k => $s) : $n = (int) $s['i']; $lead = $s['paras'][0] ?? ''; $rest = array_slice($s['paras'], 1); ?>
   <section class="ce-sec" id="ce-s-<?php echo $n; ?>" data-kind="<?php echo esc_attr($s['kind']); ?>" aria-labelledby="ce-h-<?php echo $n; ?>">
-    <header class="ce-sec-head"><span class="ce-num" aria-hidden="true"><?php echo esc_html(str_pad((string) ($k + 1), 2, '0', STR_PAD_LEFT)); ?></span><h2 id="ce-h-<?php echo $n; ?>"><?php echo esc_html($s['title']); ?></h2></header>
+    <header class="ce-sec-head"><span class="ce-num" aria-hidden="true"><?php echo esc_html(str_pad((string) ($k + 1), 2, '0', STR_PAD_LEFT)); ?></span><h2 id="ce-h-<?php echo $n; ?>"><?php echo function_exists('wugweb_cs_section_heading_inner') ? wugweb_cs_section_heading_inner($s['kind'], $s['title']) : esc_html($s['title']); ?></h2></header>
     <?php if ($lead !== '') : ?><p class="ce-sec-lede"><?php echo esc_html($lead); ?></p><?php endif; ?>
     <?php foreach ($rest as $p) : ?><p class="ce-sec-para"><?php echo esc_html($p); ?></p><?php endforeach; ?>
     <?php if ($s['styles']) : ?><div class="ce-grid"><?php foreach ($s['styles'] as $md) { echo '<figure class="ce-media">' . $alt_img($md, $label . ' style') . '</figure>'; } // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in $alt_img ?></div><?php endif; ?>

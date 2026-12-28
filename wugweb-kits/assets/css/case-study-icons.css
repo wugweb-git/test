@@ -1,0 +1,41 @@
+/* Case study section, meta, card and AI link icon styles (owner, 28 Dec 2026). Uses existing theme tokens. */
+
+/* Main section headings: accent icon chip + title, inside the existing h2 grid cell. */
+.cs-h2-flex { display: inline-flex; align-items: center; gap: 14px; flex-wrap: wrap; max-width: 100%; }
+.cs-sec-icon {
+  width: 36px; height: 36px; flex: none; display: inline-flex; align-items: center; justify-content: center;
+  border-radius: var(--radius-md, 10px);
+  background: color-mix(in srgb, var(--color-yellow, #FFBE1A) 14%, var(--color-surface-elevated, #1A1A1A));
+  border: 1px solid color-mix(in srgb, var(--color-yellow, #FFBE1A) 32%, transparent);
+  color: var(--color-yellow, #FFBE1A);
+}
+.cs-sec-icon .cs-svg-ico { width: 19px; height: 19px; display: block; }
+
+/* Hero meta rows: inline system icon or client logo beside value text. */
+.work-meta .meta-value .cs-meta-ico { display: inline-flex; vertical-align: -4px; margin-right: 8px; color: var(--color-yellow, #FFBE1A); }
+.work-meta .meta-value .cs-meta-ico svg { display: block; }
+.work-meta .meta-value .cs-meta-logo { display: inline-block; height: 22px; width: auto; max-width: 76px; object-fit: contain; vertical-align: -6px; margin-right: 10px; filter: grayscale(1) brightness(1.85); }
+.cs-plat-wrap { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.cs-plat-chip { display: inline-flex; align-items: center; gap: 6px; }
+.cs-plat-chip .cs-brand-ico { width: 18px; height: 18px; object-fit: contain; border-radius: 4px; display: block; }
+.cs-plat-chip .cs-svg-ico { color: var(--color-yellow, #FFBE1A); flex: none; }
+.work-meta .meta-value a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* External link arrow (external text links only). */
+.cs-ext-arrow { display: inline-flex; width: 12px; height: 12px; margin-left: 4px; vertical-align: -1px; color: var(--color-yellow, #FFBE1A); }
+.cs-ext-arrow svg { width: 12px; height: 12px; display: block; }
+
+/* Subsection cards: subtle accent tick and gentle hover lift without altering the panel grid. */
+.cs-panels .cp-cell:has(> h3)::before { content: ""; width: 24px; height: 3px; border-radius: 999px; background: var(--color-yellow, #FFBE1A); opacity: .55; }
+.cs-panels .cp-cell:has(> h3) { transition: background-color var(--duration-fast, .2s) ease; }
+.cs-panels .cp-cell:has(> h3):hover { background: color-mix(in srgb, var(--color-surface-elevated, #1A1A1A) 88%, #ffffff 12%); }
+
+/* Case study FAQ section wrapper (rendered only when FAQ rows exist). */
+.cs-faq-section { display: grid; gap: var(--gap-6, 24px); max-width: 1200px; width: 100%; margin: var(--section-y, 4rem) auto; padding-inline: var(--wp--preset--spacing--s-m, 24px); scroll-margin-top: calc(var(--header-height, 80px) + 24px); }
+.cs-faq-head h2 { margin: 0; font-size: var(--fluid-h2, var(--fluid-h3)); letter-spacing: normal; }
+
+/* AI summary row (ChatGPT, Perplexity, Claude, Gemini + Markdown): clear brand buttons and pill Markdown link. */
+.article-ai .ai-link.ai-icon { border: 1px solid var(--line-strong, rgba(255,255,255,.14)); background: color-mix(in srgb, var(--color-surface-elevated, #1A1A1A) 65%, transparent); }
+.article-ai .ai-link.ai-icon:hover { border-color: color-mix(in srgb, var(--color-yellow, #FFBE1A) 55%, transparent); background: var(--color-surface-elevated, #1A1A1A); }
+.article-ai .ai-link.ai-md { border: 1px solid var(--line-strong, rgba(255,255,255,.14)); background: var(--color-surface-elevated, #1A1A1A); padding-inline: 14px; font-weight: var(--font-weight-medium, 500); }
+.article-ai .ai-link.ai-md::before { width: 17px; height: 17px; }

@@ -180,7 +180,7 @@ add_filter('rank_math/frontend/robots', function ($r) {
  */
 function wugweb_faq_rankweb_pairs($post_id) {
     $post_id = (int) $post_id;
-    if (!$post_id || !function_exists('rankweb_faq_items') || get_post_type($post_id) !== 'page') return array();
+    if (!$post_id || !function_exists('rankweb_faq_items') || !in_array(get_post_type($post_id), array('page', 'case_study'), true)) return array();
     $o = array();
     foreach (rankweb_faq_items('post', $post_id) as $r) {
         if (($r['auto'] ?? '') !== '' || ($r['status'] ?? '') !== 'approved') continue;
