@@ -36,6 +36,7 @@ add_filter('render_block', function ($html, $block) {
 
 add_action('enqueue_block_assets', function () {
     wp_enqueue_style('wugweb-core-sections', get_theme_file_uri('assets/css/core-sections.css'), array(), (string) filemtime(get_theme_file_path('assets/css/core-sections.css')));
+    wp_enqueue_style('wugweb-about-sections', get_theme_file_uri('assets/css/about-sections.css'), array('wugweb-core-sections'), (string) filemtime(get_theme_file_path('assets/css/about-sections.css')));
 });
 
 /* One-time, backup-first Page 18 migration; removed immediately after deployment. */
