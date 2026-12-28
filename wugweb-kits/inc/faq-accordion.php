@@ -84,7 +84,6 @@ add_filter('render_block_core/accordion-item', function ($html, $block) {
 
 add_filter('render_block_core/accordion', function ($html, $block) {
     if (!wugweb_is_faq_accordion($block)) return $html;
-    if (!is_admin() && is_singular() && function_exists('rankweb_faq_print_once')) { return rankweb_faq_print_once(); }
     return wugweb_faq_rows(get_the_ID()) ? $html : '';
 }, 10, 2);
 
@@ -160,3 +159,86 @@ add_action('enqueue_block_editor_assets', function () {
     wp_enqueue_script('wugweb-faq-binding', get_theme_file_uri($f), array('wp-blocks', 'wp-element', 'wp-hooks', 'wp-compose', 'wp-data'), (string) filemtime(get_theme_file_path($f)), true);
     wp_add_inline_script('wugweb-faq-binding', 'window.wugwebFaqRows = ' . wp_json_encode(array_values(array_map(function ($r) { return array('q' => (string) $r['q'], 'a' => (string) $r['a']); }, $rows))) . ';', 'before');
 });
+
+
+/* -------------------------------------------------------------------------
+ * Option A (owner, 28 Dec 2026): every Page FAQ renders as the native core Accordion block
+ * (wugweb-faq, Lines style) so Stylebook's Styles > Blocks > Accordion settings apply sitewide.
+ * RankWeb's custom HTML FAQ auto-append and auto-schema are switched off on Pages; the FAQPage
+ * JSON-LD is built from the exact same wugweb_faq_rows() items the accordion bindings render.
+ * ------------------------------------------------------------------------- */
+function wugweb_page_content_has_faq_block($post_id) {
+    static $cache = array();
+    $post_id = (int) $post_id;
+    if (isset($cache[$post_id])) return $cache[$post_id];
+    $content = (string) get_post_field('post_content', $post_id);
+    $found = false;
+    $walk = function ($blocks) use (&$walk, &$found) {
+        foreach ($blocks as $b) {
+            $name = $b['blockName'] ?? '';
+            if ($name === 'wugweb/faq-list' || ($name === 'core/accordion' && function_exists('wugweb_is_faq_accordion') && wugweb_is_faq_accordion($b))) { $found = true; return; }
+            if ($name === 'core/block' && !empty($b['attrs']['ref'])) {
+                $sub = get_post((int) $b['attrs']['ref']);
+                if ($sub && $sub->post_type === 'wp_block') $walk(parse_blocks((string) $sub->post_content));
+            }
+            if (!empty($b['innerBlocks'])) $walk($b['innerBlocks']);
+            if ($found) return;
+        }
+    };
+    $walk(parse_blocks($content));
+    $cache[$post_id] = $found;
+    return $found;
+}
+
+// 1. Keep RankWeb's own custom-HTML FAQ renderer and after-content FAQ append off on Pages (and its schema node null).
+add_filter('rankweb_faq_show_here', function ($show) {
+    if (!is_admin() && is_page()) return false;
+    return $show;
+}, 20);
+
+// 2. Pages without an FAQ block of their own (e.g. Home) still get their FAQ after content, as a native core Accordion.
+add_filter('render_block_core/post-content', function ($html, $block, $instance = null) {
+    static $appended = array();
+    if (is_admin() || !is_singular('page')) return $html;
+    $id = (int) get_queried_object_id();
+    if (!$id || isset($appended[$id])) return $html;
+    if ($instance instanceof WP_Block && isset($instance->context['postId']) && (int) $instance->context['postId'] !== $id) return $html;
+    if (!function_exists('wugweb_faq_markup') || !function_exists('wugweb_faq_rows')) return $html;
+    $appended[$id] = true;
+    if (wugweb_page_content_has_faq_block($id)) return $html; // its own block renders the accordion where placed
+    if (!wugweb_faq_rows($id)) return $html;
+    $h2 = do_blocks('<!-- wp:heading {"level":2} --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->');
+    return $html . '<div class="wugweb-page-faq-accordion">' . $h2 . do_blocks(wugweb_faq_markup()) . '</div>';
+}, 20, 3);
+
+// 3. One FAQPage JSON-LD node per Page, built from the exact rows the visible accordion shows.
+add_filter('rank_math/json_ld', function ($data, $jsonld = null) {
+    if (is_admin() || !is_singular('page')) return $data;
+    $id = (int) get_queried_object_id();
+    if (!$id) return $data;
+    $rows = function_exists('wugweb_faq_rows') ? wugweb_faq_rows($id) : array();
+    if (!$rows) return $data;
+    if (!is_array($data)) $data = (array) $data;
+    foreach ($data as $k => $node) {
+        if (is_array($node) && ($node['@type'] ?? '') === 'FAQPage') unset($data[$k]);
+    }
+    if (isset($data['@graph']) && is_array($data['@graph'])) {
+        $data['@graph'] = array_values(array_filter($data['@graph'], function ($n) { return !is_array($n) || ($n['@type'] ?? '') !== 'FAQPage'; }));
+    }
+    $ctx = function_exists('rankweb_faq_context') ? rankweb_faq_context(get_post($id)) : null;
+    $url = (string) ($ctx['url'] ?? get_permalink($id));
+    $main = array();
+    foreach ($rows as $r) {
+        $main[] = array('@type' => 'Question', 'name' => $r['q'], 'acceptedAnswer' => array('@type' => 'Answer', 'text' => $r['a']));
+    }
+    $data['wugweb_core_faq'] = array(
+        '@type'       => 'FAQPage',
+        '@id'         => untrailingslashit($url) . '#faq',
+        'url'         => $url,
+        'name'        => (string) ($ctx['head'] ?? 'Frequently asked questions'),
+        'inLanguage'  => 'en-GB',
+        'isPartOf'    => array('@id' => (string) ($ctx['page_id'] ?? untrailingslashit($url))),
+        'mainEntity'  => $main,
+    );
+    return $data;
+}, 1000, 2);

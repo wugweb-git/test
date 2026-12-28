@@ -1,5 +1,20 @@
 <?php
-if (!is_admin() && is_singular() && function_exists('rankweb_faq_print_once')) { echo rankweb_faq_print_once(); return; }
+if (!is_admin() && is_singular() && function_exists('wugweb_faq_rows') && function_exists('wugweb_faq_markup')) {
+    $rows = wugweb_faq_rows((int) get_the_ID());
+    if ($rows) {
+        $heading = trim((string) ($attributes['heading'] ?? ''));
+        $lede = trim((string) ($attributes['lede'] ?? ''));
+        $out = '';
+        if ($heading !== '' || $lede !== '') {
+            $out .= '<div class="wrap faq-head">' . ($heading !== '' ? '<h2>' . esc_html($heading) . '</h2>' : '') . ($lede !== '' ? '<p class="faq-lede">' . esc_html($lede) . '</p>' : '') . '</div>';
+        } else {
+            $out .= '<h2 class="sr-only">Frequently asked questions</h2>';
+        }
+        $out .= do_blocks(wugweb_faq_markup());
+        echo $out; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- native block output
+        return;
+    }
+}
 $items = !empty($attributes['items']) ? (array) $attributes['items'] : array(); // No built-in sample questions (owner, 18 Dec 2026): what the page shows is what its FAQ schema carries.
 // One place to edit (6 Dec 2026): on a page, the first FAQ List shows the page's RankWeb → FAQ rows; saved items are the fallback.
 static $wugweb_faq_rw_used = array(); $pid = (int) get_the_ID();
