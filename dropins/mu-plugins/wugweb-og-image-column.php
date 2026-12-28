@@ -59,6 +59,13 @@ add_action( 'enqueue_block_editor_assets', function () {
 	function renderPanel() {
 		var meta = useSelect(function (s) { return s('core/editor').getEditedPostAttribute('meta'); }, []);
 		var dispatch = useDispatch('core/editor');
+		// WP 7.2 ignores initialOpen on PluginDocumentSettingPanel; open our panel once when it mounts if currently closed.
+		wp.element.useEffect(function () {
+			var panelId = 'wugweb-social-share-panel/wugweb-social-share-image';
+			if (wp.data.select('core/editor').isEditorPanelOpened(panelId) === false) {
+				wp.data.dispatch('core/editor').toggleEditorPanelOpened(panelId);
+			}
+		}, []);
 		var og = (meta && (meta.rank_math_facebook_image || meta._rankweb_og_image)) || '';
 		function setOg(v) {
 			dispatch.editPost({ meta: { rank_math_facebook_image: v, _rankweb_og_image: v } });
