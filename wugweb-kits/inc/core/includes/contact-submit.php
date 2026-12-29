@@ -176,7 +176,7 @@ function wugweb_contact_handle() {
 		'name' => $f['name'], 'company' => $f['company'], 'email' => $f['email'], 'phone' => $f['phone'], 'topic' => $f['topic'],
 		'budget' => $f['budget'], 'timeline' => $f['timeline'], 'interests' => $f['interests'], 'newsletter' => $f['newsletter'] ? array( 'yes' ) : array(),
 	) );
-	if ( ! $ok ) { $done( 'error', add_query_arg( 'cf', 'failed', $back ) . '#enquiry' ); }
+	if ( ! $ok ) { $ftoken = wp_generate_password( 12, false ); set_transient( 'wg_cfv_' . $ftoken, $f, 15 * MINUTE_IN_SECONDS ); $done( 'error', add_query_arg( array( 'cf' => 'failed', 'cft' => $ftoken ), $back ) . '#enquiry' ); }
 	do_action( 'wugweb_contact_submitted', $f, 0 );
 	$done( 'success', $sent );
 }
