@@ -130,6 +130,7 @@ if (!in_array('wugweb-core/wugweb-core.php', (array) get_option('active_plugins'
 }
 require_once __DIR__ . '/inc/case-study-fallback.php';
 require_once __DIR__ . '/inc/seo-engine.php';
+require_once __DIR__ . '/inc/faq-field.php';
 require_once __DIR__ . '/inc/faq-accordion.php';
 if (is_admin()) { require_once __DIR__ . '/inc/editor-metaboxes.php'; require_once __DIR__ . '/inc/scf-field-types.php'; }
 require_once __DIR__ . '/inc/a11y-names.php';
