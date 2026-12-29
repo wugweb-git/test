@@ -349,3 +349,13 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
   .field-error,.form-alert,.form-status.is-inline .form-status-card,.contact-form-v2.is-returning,.submit-btn[disabled]{animation:none}
   .radio-chip:active span,.pillar-selector:active .selector-content,.pillar-selector:hover .selector-content,.submit-btn:hover svg{transform:none}
 }
+
+/* Final specificity wins over global button/input focus and hover rules (owner, 29 Dec 2026): brand CTA yellow and visible error borders on all desktop/mobile states. */
+.contact-form-v2 .submit-btn{background:var(--color-yellow);color:var(--neutral-9)}
+.contact-form-v2 .submit-btn:hover:not([disabled]){background:var(--color-yellow);box-shadow:var(--shadow-sm);transform:var(--hover-button-transform)}
+.contact-form-v2 .field-group input[aria-invalid="true"],
+.contact-form-v2 .field-group input[aria-invalid="true"]:hover,
+.contact-form-v2 .field-group textarea[aria-invalid="true"],
+.contact-form-v2 .field-group textarea[aria-invalid="true"]:hover{border-color:var(--color-feedback-error);background:color-mix(in srgb,var(--color-feedback-error) 7%,var(--surface-2))}
+.contact-form-v2 .field-group input[aria-invalid="true"]:focus-visible,
+.contact-form-v2 .field-group textarea[aria-invalid="true"]:focus-visible{outline:var(--stroke-regular) solid var(--color-feedback-error);outline-offset:var(--focus-offset);border-color:var(--color-feedback-error)}
