@@ -74,6 +74,8 @@ jobs:
           open('acf-skip.txt', 'w').write(''.join(s + '\n' for s in skip))
           PY
           rsync -rci --exclude-from=acf-skip.txt -e "$SSH" wugweb-kits/acf-json/ "$USER_@$HOST:$DEST/acf-json/"
+          # Keep the owner-synced theme settings read-only after every deployment.
+          $SSH "$USER_@$HOST" "chmod 444 '$DEST/theme.json'"
 
       - name: Smoke test
         if: steps.chk.outputs.have == 'true'

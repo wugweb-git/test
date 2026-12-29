@@ -12,7 +12,8 @@ Test only. Production is untouched.
 - Changed only the About hero eyebrow from yellow to the theme neutral 3 colour, with theme label size and semibold weight.
 - Kept the existing Accordion "Lines" block style. Reduced its gap from `--gap-3` to `--gap-2` and prevented underlines on the toggle, title and hover title. Retained its existing subtle surface and icon hover.
 - Backup: `~/backups/about-title-accordion-test-20261229T003131Z/`.
-- Deployment verification and test-only cache purge: pending.
+- Deployment verified at 1440 px and 390 px: H1 Inter Tight weight 800 (48/66 desktop, 32/44 mobile), one native Accordion with four items and 8 px gaps, no underlines normally or on hover, neutral 3 eyebrow, and no horizontal overflow. About returns HTTP 200. WordPress, LiteSpeed and Cloudflare caches purged for test only.
+- Locked the owner-approved theme settings after that sync: server `theme.json` is mode 444 and the deployment workflow restores that mode after every theme deployment. Added `dropins/mu-plugins/wugweb-global-styles-lock.php`, copied to test only, to preserve saved Styles record 26 against admin, REST, CLI and direct-database drift. Its new `wugweb_global_styles_lock` option holds the exact approved snapshot; intentional future edits require the documented temporary allow flag and a snapshot update. PHP lint, the save filter and deliberate drift restoration all passed. Production untouched.
 
 ## Open: owner
 
