@@ -127,7 +127,7 @@
         },
         "whatsappUrl": {
             "type": "string",
-            "default": "https://wa.me/919205996219"
+            "default": "https://wa.me/919205996219?text=Hi%20Wugweb%2C%20I%20tried%20sending%20an%20enquiry%20on%20the%20site"
         },
         "confirmHtml": {
             "type": "string",

@@ -131,6 +131,7 @@ $privacy_url = $privacy_page ? get_permalink( $privacy_page ) : home_url( '/' . 
 <div class="form-footer">
 <label class="checkbox-optin"><input type="checkbox" name="newsletter" value="yes"<?php checked( $v['newsletter'] ); ?>><span><?php echo esc_html( $a['optinText'] ?? '' ); ?> <a href="<?php echo esc_url( $privacy_url ); ?>"><?php echo esc_html( $a['optinLinkLabel'] ?? '' ); ?></a>.</span></label>
 <button type="submit" class="submit-btn"><span><?php echo esc_html( $submit_text ); ?></span><?php echo wugweb_icon_svg( 'arrow-right', 18 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed SVG markup, icon name escaped in wugweb_icon_use() ?></button>
+<p class="cf-reassure"><?php echo esc_html__( 'We reply within one business day. No sales pressure.', 'wugweb-kits' ); ?></p>
 </div>
 </form>
 <div data-cf-result="success"<?php echo 'success' === $shown ? '' : ' hidden'; ?>><?php $init_summary = array_filter( array( 'replyTo' => trim( (string) $v['email'] ), 'budget' => (string) $v['budget'], 'timeline' => (string) $v['timeline'], 'interests' => implode( ', ', (array) $v['interests'] ) ), function ( $s ) { return '' !== (string) $s; } ); echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'success', 'inline' => true, 'email' => $cmail, 'confirmHtml' => $conf_msg, 'summary' => $init_summary ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
