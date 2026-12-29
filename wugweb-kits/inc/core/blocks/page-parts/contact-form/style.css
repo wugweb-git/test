@@ -359,3 +359,10 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
 .contact-form-v2 .field-group textarea[aria-invalid="true"]:hover{border-color:var(--color-feedback-error);background:color-mix(in srgb,var(--color-feedback-error) 7%,var(--surface-2))}
 .contact-form-v2 .field-group input[aria-invalid="true"]:focus-visible,
 .contact-form-v2 .field-group textarea[aria-invalid="true"]:focus-visible{outline:var(--stroke-regular) solid var(--color-feedback-error);outline-offset:var(--focus-offset);border-color:var(--color-feedback-error)}
+
+/* Fluent Forms labelPlacement sync (formSettings.layout): inline labels on wide screens when set to left/right; mobile stays stacked. */
+@media (min-width: 768px) {
+  .contact-form-v2.is-label-inline .field-group { display: grid; grid-template-columns: minmax(10rem, 34%) minmax(0, 1fr); column-gap: var(--gap-4); row-gap: var(--gap-2); align-items: center; }
+  .contact-form-v2.is-label-inline .field-group .cf-count,
+  .contact-form-v2.is-label-inline .field-group .field-error { grid-column: 2; }
+}

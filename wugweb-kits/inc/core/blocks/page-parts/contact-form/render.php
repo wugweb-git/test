@@ -11,11 +11,29 @@ $ft = $cf_obj( 'fieldText' ); // fallback labels and placeholders when Fluent Fo
 $st = $cf_obj( 'sentenceText' ); // the words of the sentence layout
 // Fluent Forms wording first; the block's fieldText setting when Fluent Forms has none.
 $fl  = function ( $name, $key ) use ( $ff, $ft ) { $x = $ff[ $name ][ $key ] ?? ''; return '' !== $x ? $x : (string) ( $ft[ $name ][ $key ] ?? '' ); };
-$req = function ( $name ) use ( $ff ) { return in_array( $name, array( 'name', 'email', 'topic' ), true ) || ! empty( $ff[ $name ]['required'] ); };
+$req = function ( $name ) use ( $ff ) { return isset( $ff[ $name ]['required'] ) ? ! empty( $ff[ $name ]['required'] ) : in_array( $name, array( 'name', 'email', 'topic' ), true ); }; // Required flags sync from Fluent Forms editor.
 $star = '<span class="cf-req" aria-hidden="true">*</span>';
 $optlabel = function ( $name, $value ) use ( $ff ) { return $ff[ $name ]['options'][ $value ] ?? $value; };
 $layout = 'sentence' === ( $a['layout'] ?? '' ) ? 'sentence' : 'sections';
 $titles = array_values( (array) ( $a['sectionTitles'] ?? array() ) ) + array( '', '', '', '' );
+// Synced from Fluent Forms form settings and editor (Confirmation message, label/asterisk placement, submit button label).
+$ffs = function_exists( 'wugweb_ff_form_settings' ) ? wugweb_ff_form_settings( wugweb_ff_form_id( 'contact' ) ) : array();
+$ff_ui = function_exists( 'wugweb_ff_submit_ui' ) ? wugweb_ff_submit_ui( wugweb_ff_form_id( 'contact' ) ) : array();
+$conf = (array) ( $ffs['confirmation'] ?? array() );
+$conf_msg = trim( (string) ( $conf['messageToShow'] ?? '' ) );
+$ff_lay = (array) ( $ffs['layout'] ?? array() );
+$label_place = (string) ( $ff_lay['labelPlacement'] ?? 'top' );
+$ast_place = (string) ( $ff_lay['asteriskPlacement'] ?? 'asterisk-right' );
+$ff_btn_text = (string) ( $ff_ui['buttonText'] ?? '' );
+// Fluent Forms' untouched factory default is 'Submit Form'; keep the block's label until the owner sets a custom one in FF.
+$submit_text = ( '' !== $ff_btn_text && 0 !== strcasecmp( 'Submit Form', $ff_btn_text ) ) ? $ff_btn_text : (string) ( $a['submitLabel'] ?? '' );
+$slabel = function ( $name, $for ) use ( $fl, $req, $star, $ast_place ) {
+	$txt = esc_html( $fl( $name, 'label' ) );
+	$st  = $req( $name ) ? $star : '';
+	$inner = ( 'asterisk-left' === $ast_place ) ? ( $st ? $st . ' ' . $txt : $txt ) : ( $txt . ( $st ? ' ' . $st : '' ) );
+	return '<label for="' . esc_attr( $for ) . '">' . $inner . '</label>';
+};
+
 $pillar_text = (array) ( $a['pillarText'] ?? array() );
 $pillar_icons = (array) ( $a['pillarIcons'] ?? array() ); // slug => Lucide icon name, set in this block's settings
 $picon = array(); // pillar name => icon name
@@ -65,7 +83,7 @@ $privacy_url = $privacy_page ? get_permalink( $privacy_page ) : home_url( '/' . 
 <div class="form-card">
 <h2 class="sr-only" id="enquiry-heading"><?php echo esc_html( $a['formHeading'] ?? '' ); ?></h2>
 <?php if ( $errs || $rate ) : ?><div class="form-alert" role="alert" tabindex="-1" data-form-alert><p><strong><?php echo esc_html( $rate ? $m['rateTitle'] : $m['alertTitle'] ); ?></strong> <?php echo esc_html( $rate ? $rate_msg : $m['alertText'] ); ?></p></div><?php endif; ?>
-<form aria-labelledby="enquiry-heading" class="contact-form-v2" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate<?php echo $shown ? ' hidden' : ''; ?> data-contact-form data-min="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" data-messages="<?php echo esc_attr( wp_json_encode( array_merge( array_map( function ( $m ) { return $m[1]; }, $msgs ), array( 'required' => $m['required'], 'rate' => $m['rateTitle'] . ' ' . $rate_msg, 'sending' => $m['sending'], 'countBelow' => $m['countBelow'], 'countMet' => $m['countMet'], 'offline' => $m['offline'], 'timeout' => $m['timeout'], 'online' => $m['online'] ) ) ) ); ?>">
+<form aria-labelledby="enquiry-heading" class="contact-form-v2<?php echo in_array( $label_place, array( 'left', 'right' ), true ) ? ' is-label-inline' : ''; ?>" data-ff-style="<?php echo esc_attr( (string) ( $ff_ui['selectedStyle'] ?? '' ) ); ?>" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" novalidate<?php echo $shown ? ' hidden' : ''; ?> data-contact-form data-min="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" data-messages="<?php echo esc_attr( wp_json_encode( array_merge( array_map( function ( $m ) { return $m[1]; }, $msgs ), array( 'required' => $m['required'], 'rate' => $m['rateTitle'] . ' ' . $rate_msg, 'sending' => $m['sending'], 'countBelow' => $m['countBelow'], 'countMet' => $m['countMet'], 'offline' => $m['offline'], 'timeout' => $m['timeout'], 'online' => $m['online'] ) ) ) ); ?>">
 <input type="hidden" name="action" value="wugweb_contact"><input type="hidden" name="wg_ts" value="" data-ts>
 <label class="hp-field" aria-hidden="true"><?php echo esc_html( $a['honeypotLabel'] ?? '' ); ?><input type="text" name="website" tabindex="-1" autocomplete="off"></label>
 
@@ -85,16 +103,16 @@ $privacy_url = $privacy_page ? get_permalink( $privacy_page ) : home_url( '/' . 
 
 <fieldset class="form-section"><legend class="section-title"><?php echo esc_html( $titles[0] ); ?></legend>
 <div class="inputs-row">
-<div class="field-group"><label for="cf-name"><?php echo esc_html( $fl( 'name', 'label' ) ); ?> <?php echo $star; ?></label><input type="text" id="cf-name" name="name" required autocomplete="name" placeholder="<?php echo esc_attr( $fl( 'name', 'placeholder' ) ); ?>" value="<?php echo esc_attr( $v['name'] ); ?>"<?php echo $e( 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo $err( 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-<div class="field-group"><label for="cf-email"><?php echo esc_html( $fl( 'email', 'label' ) ); ?> <?php echo $star; ?></label><input type="email" id="cf-email" name="email" required autocomplete="email" placeholder="<?php echo esc_attr( $fl( 'email', 'placeholder' ) ); ?>" value="<?php echo esc_attr( $v['email'] ); ?>"<?php echo $e( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo $err( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
+<div class="field-group"><?php echo $slabel( 'name', 'cf-name' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><input type="text" id="cf-name" name="name" required autocomplete="name" placeholder="<?php echo esc_attr( $fl( 'name', 'placeholder' ) ); ?>" value="<?php echo esc_attr( $v['name'] ); ?>"<?php echo $e( 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo $err( 'name' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
+<div class="field-group"><?php echo $slabel( 'email', 'cf-email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><input type="email" id="cf-email" name="email" required autocomplete="email" placeholder="<?php echo esc_attr( $fl( 'email', 'placeholder' ) ); ?>" value="<?php echo esc_attr( $v['email'] ); ?>"<?php echo $e( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo $err( 'email' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
 </div>
 <div class="inputs-row">
-<div class="field-group"><label for="cf-company"><?php echo esc_html( $fl( 'company', 'label' ) ); ?><?php echo $req( 'company' ) ? ' ' . $star : ''; ?></label><input type="text" id="cf-company" name="company"<?php echo $req( 'company' ) ? ' required' : ''; ?> autocomplete="organization" placeholder="<?php echo esc_attr( $fl( 'company', 'placeholder' ) ); ?>" value="<?php echo esc_attr( $v['company'] ); ?>"><?php echo $err( 'company' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-<div class="field-group"><label for="cf-phone"><?php echo esc_html( $fl( 'phone', 'label' ) ); ?><?php echo $req( 'phone' ) ? ' ' . $star : ''; ?></label><input type="tel" id="cf-phone" name="phone"<?php echo $req( 'phone' ) ? ' required' : ''; ?> autocomplete="tel" placeholder="<?php echo esc_attr( $fl( 'phone', 'placeholder' ) ); ?>" value="<?php echo esc_attr( $v['phone'] ); ?>"><?php echo $err( 'phone' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
+<div class="field-group"><?php echo $slabel( 'company', 'cf-company' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><input type="text" id="cf-company" name="company"<?php echo $req( 'company' ) ? ' required' : ''; ?> autocomplete="organization" placeholder="<?php echo esc_attr( $fl( 'company', 'placeholder' ) ); ?>" value="<?php echo esc_attr( $v['company'] ); ?>"><?php echo $err( 'company' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
+<div class="field-group"><?php echo $slabel( 'phone', 'cf-phone' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><input type="tel" id="cf-phone" name="phone"<?php echo $req( 'phone' ) ? ' required' : ''; ?> autocomplete="tel" placeholder="<?php echo esc_attr( $fl( 'phone', 'placeholder' ) ); ?>" value="<?php echo esc_attr( $v['phone'] ); ?>"><?php echo $err( 'phone' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
 </div></fieldset>
 
 <fieldset class="form-section"><legend class="section-title"><?php echo esc_html( $titles[1] ); ?></legend>
-<div class="field-group"><label for="cf-topic"><?php echo esc_html( $fl( 'topic', 'label' ) ); ?> <?php echo $star; ?></label><textarea id="cf-topic" name="topic" rows="5" required minlength="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" data-min="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" placeholder="<?php echo esc_attr( $fl( 'topic', 'placeholder' ) ); ?>"<?php echo $e( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_textarea( $v['topic'] ); ?></textarea><p class="cf-count" data-cf-count><?php echo esc_html( $count_text ); ?></p><span class="sr-only" aria-live="polite" data-cf-count-live></span><?php echo $err( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div></fieldset>
+<div class="field-group"><?php echo $slabel( 'topic', 'cf-topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><textarea id="cf-topic" name="topic" rows="5" required minlength="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" data-min="<?php echo (int) WUGWEB_CONTACT_MIN_MESSAGE; ?>" placeholder="<?php echo esc_attr( $fl( 'topic', 'placeholder' ) ); ?>"<?php echo $e( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>><?php echo esc_textarea( $v['topic'] ); ?></textarea><p class="cf-count" data-cf-count><?php echo esc_html( $count_text ); ?></p><span class="sr-only" aria-live="polite" data-cf-count-live></span><?php echo $err( 'topic' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div></fieldset>
 
 <fieldset class="form-section"><legend class="section-title"><?php echo esc_html( $titles[2] ); ?></legend>
 <div class="pillar-grid">
@@ -112,10 +130,10 @@ $privacy_url = $privacy_page ? get_permalink( $privacy_page ) : home_url( '/' . 
 <?php endif; ?>
 <div class="form-footer">
 <label class="checkbox-optin"><input type="checkbox" name="newsletter" value="yes"<?php checked( $v['newsletter'] ); ?>><span><?php echo esc_html( $a['optinText'] ?? '' ); ?> <a href="<?php echo esc_url( $privacy_url ); ?>"><?php echo esc_html( $a['optinLinkLabel'] ?? '' ); ?></a>.</span></label>
-<button type="submit" class="submit-btn"><span><?php echo esc_html( $a['submitLabel'] ?? '' ); ?></span><?php echo wugweb_icon_svg( 'arrow-right', 18 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed SVG markup, icon name escaped in wugweb_icon_use() ?></button>
+<button type="submit" class="submit-btn"><span><?php echo esc_html( $submit_text ); ?></span><?php echo wugweb_icon_svg( 'arrow-right', 18 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed SVG markup, icon name escaped in wugweb_icon_use() ?></button>
 </div>
 </form>
-<div data-cf-result="success"<?php echo 'success' === $shown ? '' : ' hidden'; ?>><?php echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'success', 'inline' => true, 'email' => $cmail ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
+<div data-cf-result="success"<?php echo 'success' === $shown ? '' : ' hidden'; ?>><?php $init_summary = array_filter( array( 'replyTo' => trim( (string) $v['email'] ), 'budget' => (string) $v['budget'], 'timeline' => (string) $v['timeline'], 'interests' => implode( ', ', (array) $v['interests'] ) ), function ( $s ) { return '' !== (string) $s; } ); echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'success', 'inline' => true, 'email' => $cmail, 'confirmHtml' => $conf_msg, 'summary' => $init_summary ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
 <div data-cf-result="error"<?php echo 'error' === $shown ? '' : ' hidden'; ?>><?php echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'error', 'inline' => true, 'email' => $cmail, 'errorRetryUrl' => '/contact-us/' . ( $token ? '?cft=' . rawurlencode( $token ) : '' ) . '#enquiry' ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div></div>
 
 <?php if ( 'sentence' !== $layout ) : ?><aside class="sidebar-cards" aria-label="Offices and how we work">

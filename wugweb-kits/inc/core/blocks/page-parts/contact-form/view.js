@@ -67,6 +67,7 @@
   function busy(on) { f.setAttribute('aria-busy', on ? 'true' : 'false'); if (!btn) return; btn.disabled = on; if (btnLabel) btnLabel.textContent = on ? (M.sending || 'Sending…') : btnText; }
   function result(state) {
     var panel = panels[state]; if (!panel) return false;
+    if (state === 'success') { fillSummary(panel); }
     busy(false); f.hidden = true; panel.hidden = false;
     var c = panel.querySelector('[data-form-result]'); if (c) c.focus({ preventScroll: true });
     panel.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
@@ -80,6 +81,21 @@
     note.firstChild.textContent = msg; note.hidden = false; note.focus();
   }
   window.addEventListener('online', function () { if (note && !note.hidden) { note.firstChild.textContent = M.online || ''; } });
+  /* Receipt summary on the thank-you panel: real values the visitor just entered (label text, not raw option values). */
+  function fillSummary(panel) {
+    var box = panel.querySelector('[data-cf-summary]'); if (!box) return;
+    var chipLabel = function (name) { var x = f.querySelector('input[name="' + name + '"]:checked'); if (!x || !x.parentNode) return ''; var sp = x.parentNode.querySelector('span'); return sp ? sp.textContent.trim() : x.value; };
+    var ints = Array.prototype.map.call(f.querySelectorAll('input[name="interests[]"]:checked'), function (x) { var n = x.parentNode ? x.parentNode.querySelector('.pillar-name') : null; return (n ? n.textContent : x.value).trim(); });
+    var emailEl = document.getElementById('cf-email');
+    var vals = { replyTo: emailEl ? emailEl.value.trim() : '', budget: chipLabel('budget'), timeline: chipLabel('timeline'), interests: ints.join(', ') };
+    var any = false;
+    Array.prototype.forEach.call(box.querySelectorAll('[data-cf-summary-key]'), function (row) {
+      var v = vals[row.getAttribute('data-cf-summary-key')] || '';
+      var slot = row.querySelector('.summary-val'); if (slot) slot.textContent = v;
+      row.hidden = !v; if (v) any = true;
+    });
+    box.hidden = !any;
+  }
   function lead() {
     /* Lead event: once, after a real send (GTM sends it to GA4 as generate_lead). No personal data: pillars, budget, timeline. */
     var pick = function (n) { var x = f.querySelector('input[name="' + n + '"]:checked'); return x ? x.value : ''; };

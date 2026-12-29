@@ -222,3 +222,31 @@ function wugweb_subscribe_status() {
 	if ( 'fail' === $v ) { return '<p class="nl-status" role="alert">That did not go through. Check the address and try again.</p>'; }
 	return '';
 }
+
+/** Fluent Forms formSettings (confirmation, layout, restrictions) from Fluent Forms' own meta store via its Helper. Cached per form. */
+function wugweb_ff_form_settings( $form_id ) {
+    static $cache = array();
+    $form_id = (int) $form_id;
+    if ( isset( $cache[ $form_id ] ) ) { return $cache[ $form_id ]; }
+    $val = class_exists( '\FluentForm\App\Helpers\Helper' ) ? \FluentForm\App\Helpers\Helper::getFormMeta( $form_id, 'formSettings', array() ) : array();
+    if ( is_string( $val ) ) { $d = json_decode( $val, true ); $val = is_array( $d ) ? $d : array(); }
+    return $cache[ $form_id ] = is_array( $val ) ? $val : array();
+}
+
+/** Fluent Forms editor submit-button settings and appearance settings, cached per form. */
+function wugweb_ff_submit_ui( $form_id ) {
+    static $cache = array();
+    $form_id = (int) $form_id;
+    if ( isset( $cache[ $form_id ] ) ) { return $cache[ $form_id ]; }
+    $row = function_exists( 'wpFluent' ) ? wpFluent()->table( 'fluentform_forms' )->where( 'id', $form_id )->first() : null;
+    $ff  = $row && ! empty( $row->form_fields ) ? json_decode( $row->form_fields, true ) : array();
+    $btn = is_array( $ff ) ? (array) ( $ff['submitButton']['settings'] ?? array() ) : array();
+    $ap  = $row && ! empty( $row->appearance_settings ) ? json_decode( $row->appearance_settings, true ) : array();
+    $style = class_exists( '\FluentForm\App\Helpers\Helper' ) ? \FluentForm\App\Helpers\Helper::getFormMeta( $form_id, '_ff_selected_style', '' ) : '';
+    return $cache[ $form_id ] = array(
+        'buttonText'    => (string) ( $btn['button_ui']['text'] ?? '' ),
+        'helpMessage'   => (string) ( $btn['help_message'] ?? '' ),
+        'appearance'    => is_array( $ap ) ? $ap : array(),
+        'selectedStyle' => is_string( $style ) ? $style : '',
+    );
+}

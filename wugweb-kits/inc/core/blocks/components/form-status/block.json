@@ -1,183 +1,211 @@
 {
-  "$schema": "https://schemas.wp.org/trunk/block.json",
-  "apiVersion": 3,
-  "name": "wugweb/form-status",
-  "version": "1.0.0",
-  "title": "Contact form_Status",
-  "category": "wugweb-components",
-  "supports": {
-    "html": false,
-    "autoRegister": true,
-    "anchor": true,
-    "align": [
-      "wide",
-      "full"
-    ],
-    "spacing": {
-      "margin": true,
-      "padding": true,
-      "blockGap": true
-    },
-    "color": {
-      "background": true,
-      "text": true,
-      "link": true
-    },
-    "typography": {
-      "fontSize": true,
-      "lineHeight": true,
-      "fontFamily": true,
-      "letterSpacing": true,
-      "textTransform": true
-    },
-    "__experimentalBorder": {
-      "color": true,
-      "radius": true,
-      "style": true,
-      "width": true
-    },
-    "shadow": true
-  },
-  "render": "file:./render.php",
-  "style": "file:./style.css",
-  "attributes": {
-    "state": {
-      "type": "string",
-      "default": "success"
-    },
-    "inline": {
-      "type": "boolean",
-      "default": false
-    },
-    "email": {
-      "type": "string",
-      "default": "hello@wugweb.com"
-    },
-    "successTitle": {
-      "type": "string",
-      "default": "Your enquiry is in."
-    },
-    "successLede": {
-      "type": "string",
-      "default": "We have it and our team has been notified. Here is what happens next."
-    },
-    "successSteps": {
-      "type": "array",
-      "default": [
-        {
-          "title": "We review it",
-          "text": "Within one business day, someone reads your enquiry and the pillars you picked."
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "wugweb/form-status",
+    "version": "1.0.0",
+    "title": "Contact form_Status",
+    "category": "wugweb-components",
+    "supports": {
+        "html": false,
+        "autoRegister": true,
+        "anchor": true,
+        "align": [
+            "wide",
+            "full"
+        ],
+        "spacing": {
+            "margin": true,
+            "padding": true,
+            "blockGap": true
         },
-        {
-          "title": "We reply by email",
-          "text": "You will hear from us at the address you gave, with a time for a 30-minute strategy call."
+        "color": {
+            "background": true,
+            "text": true,
+            "link": true
         },
-        {
-          "title": "You get a proposal",
-          "text": "Scope, deliverables, timeline and pricing, after we have talked."
+        "typography": {
+            "fontSize": true,
+            "lineHeight": true,
+            "fontFamily": true,
+            "letterSpacing": true,
+            "textTransform": true
+        },
+        "__experimentalBorder": {
+            "color": true,
+            "radius": true,
+            "style": true,
+            "width": true
+        },
+        "shadow": true
+    },
+    "render": "file:./render.php",
+    "style": "file:./style.css",
+    "attributes": {
+        "state": {
+            "type": "string",
+            "default": "success"
+        },
+        "inline": {
+            "type": "boolean",
+            "default": false
+        },
+        "email": {
+            "type": "string",
+            "default": "hello@wugweb.com"
+        },
+        "successTitle": {
+            "type": "string",
+            "default": "Your enquiry is in."
+        },
+        "successLede": {
+            "type": "string",
+            "default": "Here is what happens next."
+        },
+        "successSteps": {
+            "type": "array",
+            "default": [
+                {
+                    "title": "We review it",
+                    "text": "Within one business day, someone reads your enquiry and the pillars you picked.",
+                    "icon": "search"
+                },
+                {
+                    "title": "We reply by email",
+                    "text": "You will hear from us at the address you gave, with a time for a 30-minute strategy call.",
+                    "icon": "mail"
+                },
+                {
+                    "title": "You get a proposal",
+                    "text": "Scope, deliverables, timeline and pricing, after we have talked.",
+                    "icon": "briefcase"
+                }
+            ]
+        },
+        "successNote": {
+            "type": "string",
+            "default": "Nothing in your inbox after a day? Check spam, or write to"
+        },
+        "successPrimaryLabel": {
+            "type": "string",
+            "default": "See our work"
+        },
+        "successPrimaryUrl": {
+            "type": "string",
+            "default": "/work/"
+        },
+        "successSecondaryLabel": {
+            "type": "string",
+            "default": "Read the blog"
+        },
+        "successSecondaryUrl": {
+            "type": "string",
+            "default": "/blog/"
+        },
+        "errorTitle": {
+            "type": "string",
+            "default": "We could not save your enquiry."
+        },
+        "errorLede": {
+            "type": "string",
+            "default": "This was a problem on our side, not with what you entered. Nothing was sent. Try again, or reach us directly and we will pick it up from there."
+        },
+        "errorRetryLabel": {
+            "type": "string",
+            "default": "Try again"
+        },
+        "errorRetryUrl": {
+            "type": "string",
+            "default": "/contact-us/#enquiry"
+        },
+        "errorEmailLabel": {
+            "type": "string",
+            "default": "Email"
+        },
+        "whatsappLabel": {
+            "type": "string",
+            "default": "WhatsApp us"
+        },
+        "whatsappUrl": {
+            "type": "string",
+            "default": "https://wa.me/919205996219"
+        },
+        "confirmHtml": {
+            "type": "string",
+            "default": ""
+        },
+        "successEyebrow": {
+            "type": "string",
+            "default": "Message sent"
+        },
+        "errorEyebrow": {
+            "type": "string",
+            "default": "Not sent yet"
+        },
+        "summary": {
+            "type": "object",
+            "default": {}
+        },
+        "summaryLabels": {
+            "type": "object",
+            "default": {
+                "replyTo": "Reply to",
+                "budget": "Budget",
+                "timeline": "Timeline",
+                "interests": "Pillars"
+            }
         }
-      ]
     },
-    "successNote": {
-      "type": "string",
-      "default": "Nothing in your inbox after a day? Check spam, or write to"
-    },
-    "successPrimaryLabel": {
-      "type": "string",
-      "default": "See our work"
-    },
-    "successPrimaryUrl": {
-      "type": "string",
-      "default": "/work/"
-    },
-    "successSecondaryLabel": {
-      "type": "string",
-      "default": "Read the blog"
-    },
-    "successSecondaryUrl": {
-      "type": "string",
-      "default": "/blog/"
-    },
-    "errorTitle": {
-      "type": "string",
-      "default": "We could not save your enquiry."
-    },
-    "errorLede": {
-      "type": "string",
-      "default": "This was a problem on our side, not with what you entered. Nothing was sent. Try again, or reach us directly and we will pick it up from there."
-    },
-    "errorRetryLabel": {
-      "type": "string",
-      "default": "Try again"
-    },
-    "errorRetryUrl": {
-      "type": "string",
-      "default": "/contact-us/#enquiry"
-    },
-    "errorEmailLabel": {
-      "type": "string",
-      "default": "Email"
-    },
-    "whatsappLabel": {
-      "type": "string",
-      "default": "WhatsApp us"
-    },
-    "whatsappUrl": {
-      "type": "string",
-      "default": "https://wa.me/919205996219"
-    }
-  },
-  "icon": "yes-alt",
-  "description": "Success or failure panel shown after the contact form is sent.",
-  "textdomain": "wugweb-kits",
-  "keywords": [
-    "thank you",
-    "success",
-    "error",
-    "status"
-  ],
-  "viewScript": "file:./view.js",
-  "variations": [
-    {
-      "name": "success",
-      "title": "Form status: success",
-      "description": "Shown when the enquiry was sent.",
-      "attributes": {
-        "state": "success"
-      },
-      "isDefault": true,
-      "scope": [
-        "inserter",
-        "transform"
-      ],
-      "isActive": [
-        "state"
-      ],
-      "icon": "yes-alt",
-      "keywords": [
+    "icon": "yes-alt",
+    "description": "Success or failure panel shown after the contact form is sent.",
+    "textdomain": "wugweb-kits",
+    "keywords": [
         "thank you",
-        "sent"
-      ]
-    },
-    {
-      "name": "error",
-      "title": "Form status: failure",
-      "description": "Shown when the enquiry could not be saved.",
-      "attributes": {
-        "state": "error"
-      },
-      "scope": [
-        "inserter",
-        "transform"
-      ],
-      "isActive": [
-        "state"
-      ],
-      "icon": "warning",
-      "keywords": [
+        "success",
         "error",
-        "failed"
-      ]
-    }
-  ]
+        "status"
+    ],
+    "viewScript": "file:./view.js",
+    "variations": [
+        {
+            "name": "success",
+            "title": "Form status: success",
+            "description": "Shown when the enquiry was sent.",
+            "attributes": {
+                "state": "success"
+            },
+            "isDefault": true,
+            "scope": [
+                "inserter",
+                "transform"
+            ],
+            "isActive": [
+                "state"
+            ],
+            "icon": "yes-alt",
+            "keywords": [
+                "thank you",
+                "sent"
+            ]
+        },
+        {
+            "name": "error",
+            "title": "Form status: failure",
+            "description": "Shown when the enquiry could not be saved.",
+            "attributes": {
+                "state": "error"
+            },
+            "scope": [
+                "inserter",
+                "transform"
+            ],
+            "isActive": [
+                "state"
+            ],
+            "icon": "warning",
+            "keywords": [
+                "error",
+                "failed"
+            ]
+        }
+    ]
 }
