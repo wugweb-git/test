@@ -1,0 +1,27 @@
+version: "3"
+title: Wugweb Contact Status and H1 Type Enhancement
+size: [1600, 1080]
+customFonts:
+  - family: "Inter Tight"
+    src: "https://fonts.googleapis.com/css2?family=Inter+Tight"
+theme:
+  colors:
+    bg: "#050505"
+    card: "#191919"
+    surface2: "#2B2B2B"
+    line: "#333333"
+    text: "#F4F4F4"
+    muted: "#BABABA"
+    yellow: "#FFBE1A"
+    success: "#3ED219"
+    error: "#E54F30"
+    offwhite: "#DFDFDF"
+    dark: "#050505"
+  textStyles:
+    body:
+      fontFamily: "Inter Tight"
+      fontSize: 14
+      color: "$text"
+      lineHeight: 1.4
+pages:
+  - pages/1_status_type.page

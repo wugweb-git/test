@@ -1,0 +1,550 @@
+background:
+  type: solid
+  color: "$bg"
+elements:
+  - elementId: brand-bar
+    elementType: shape
+    bounds: [48, 42, 6, 30]
+    shapeName: rect
+    fill: {type: solid, color: "$yellow"}
+  - elementId: board-title
+    elementType: text
+    bounds: [68, 38, 900, 38]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 28
+      bold: true
+      color: "$text"
+      wrap: false
+      align: [left, middle]
+      text: "Wugweb: form status states and H1 type hierarchy"
+  - elementId: board-sub
+    elementType: text
+    bounds: [1000, 44, 552, 26]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 14
+      color: "$muted"
+      wrap: false
+      align: [right, middle]
+      text: "test.wugweb.com · Fluent Forms synced · Wugweb tokens"
+  - elementId: top-rule
+    elementType: shape
+    bounds: [48, 98, 1504, 1]
+    shapeName: rect
+    fill: {type: solid, color: "$surface2"}
+
+  # ===== LEFT: SUCCESS PANEL =====
+  - elementId: s-card
+    elementType: shape
+    bounds: [48, 130, 620, 904]
+    shapeName: roundRect
+    adjustments: [5000]
+    fill: {type: solid, color: "$card"}
+    border: {style: solid, width: 1, color: "$surface2"}
+  - elementId: s-tag
+    elementType: text
+    bounds: [80, 154, 540, 20]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 11
+      color: "$muted"
+      letterSpacing: 1.5
+      wrap: false
+      text: "STATE 01 · THANK YOU (SYNCED WITH FLUENT FORMS)"
+  - elementId: s-ring
+    elementType: shape
+    bounds: [80, 190, 54, 54]
+    shapeName: ellipse
+    fill: {type: solid, color: "#3ED2191A"}
+    border: {style: solid, width: 1, color: "#3ED21966"}
+  - elementId: s-check
+    elementType: icon
+    bounds: [95, 205, 24, 24]
+    iconName: "fas:check"
+    fill: {type: solid, color: "$success"}
+  - elementId: s-dot
+    elementType: shape
+    bounds: [152, 196, 8, 8]
+    shapeName: ellipse
+    fill: {type: solid, color: "$success"}
+  - elementId: s-kicker
+    elementType: text
+    bounds: [168, 191, 400, 18]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 12
+      bold: true
+      color: "$muted"
+      letterSpacing: 1.2
+      wrap: false
+      text: "MESSAGE SENT"
+  - elementId: s-title
+    elementType: text
+    bounds: [152, 212, 480, 32]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 23
+      bold: true
+      color: "$text"
+      wrap: false
+      text: "Your enquiry is in."
+  - elementId: s-conf-bar
+    elementType: shape
+    bounds: [80, 268, 3, 48]
+    shapeName: rect
+    fill: {type: solid, color: "$yellow"}
+  - elementId: s-conf-text
+    elementType: text
+    bounds: [96, 266, 530, 52]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 16
+      bold: true
+      color: "$text"
+      lineHeight: 1.45
+      align: [left, middle]
+      text: "Thank you for your message. We will get in touch with you shortly"
+  - elementId: s-lede
+    elementType: text
+    bounds: [80, 330, 500, 22]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 14
+      color: "$muted"
+      wrap: false
+      text: "Here is what happens next."
+
+  - elementId: s-sum-top
+    elementType: shape
+    bounds: [80, 364, 556, 1]
+    shapeName: rect
+    fill: {type: solid, color: "$line"}
+  - elementId: s-r1-ico
+    elementType: icon
+    bounds: [80, 380, 15, 15]
+    iconName: "fas:envelope"
+    fill: {type: solid, color: "$yellow"}
+  - elementId: s-r1-l
+    elementType: text
+    bounds: [104, 377, 180, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 14, color: "$muted", wrap: false, text: "Reply to"}
+  - elementId: s-r1-v
+    elementType: text
+    bounds: [380, 377, 256, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 14, bold: true, color: "$text", align: [right, top], wrap: false, text: "asha@example.com"}
+  - elementId: s-r2-ico
+    elementType: icon
+    bounds: [80, 414, 15, 15]
+    iconName: "fas:wallet"
+    fill: {type: solid, color: "$yellow"}
+  - elementId: s-r2-l
+    elementType: text
+    bounds: [104, 411, 180, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 14, color: "$muted", wrap: false, text: "Budget"}
+  - elementId: s-r2-v
+    elementType: text
+    bounds: [380, 411, 256, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 14, bold: true, color: "$text", align: [right, top], wrap: false, text: "$5K to $15K"}
+  - elementId: s-r3-ico
+    elementType: icon
+    bounds: [80, 448, 15, 15]
+    iconName: "fas:compass"
+    fill: {type: solid, color: "$yellow"}
+  - elementId: s-r3-l
+    elementType: text
+    bounds: [104, 445, 180, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 14, color: "$muted", wrap: false, text: "Pillars"}
+  - elementId: s-r3-v
+    elementType: text
+    bounds: [380, 445, 256, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 14, bold: true, color: "$text", align: [right, top], wrap: false, text: "Brand, Experience"}
+  - elementId: s-sum-bot
+    elementType: shape
+    bounds: [80, 482, 556, 1]
+    shapeName: rect
+    fill: {type: solid, color: "$line"}
+
+  - elementId: st1-n
+    elementType: text
+    bounds: [80, 510, 30, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 14, bold: true, color: "$yellow", wrap: false, text: "01"}
+  - elementId: st1-ico
+    elementType: icon
+    bounds: [114, 513, 15, 15]
+    iconName: "fas:magnifying-glass"
+    fill: {type: solid, color: "$yellow"}
+  - elementId: st1-t
+    elementType: text
+    bounds: [138, 508, 480, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 16, bold: true, color: "$text", wrap: false, text: "We review it"}
+  - elementId: st1-p
+    elementType: text
+    bounds: [114, 534, 522, 40]
+    content: {fontFamily: "Inter Tight", fontSize: 13, color: "$muted", lineHeight: 1.4, text: "Within one business day, someone reads your enquiry and the pillars you picked."}
+
+  - elementId: st2-n
+    elementType: text
+    bounds: [80, 588, 30, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 14, bold: true, color: "$yellow", wrap: false, text: "02"}
+  - elementId: st2-ico
+    elementType: icon
+    bounds: [114, 591, 15, 15]
+    iconName: "fas:envelope"
+    fill: {type: solid, color: "$yellow"}
+  - elementId: st2-t
+    elementType: text
+    bounds: [138, 586, 480, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 16, bold: true, color: "$text", wrap: false, text: "We reply by email"}
+  - elementId: st2-p
+    elementType: text
+    bounds: [114, 612, 522, 40]
+    content: {fontFamily: "Inter Tight", fontSize: 13, color: "$muted", lineHeight: 1.4, text: "You will hear from us at the address you gave, with a time for a 30-minute strategy call."}
+
+  - elementId: st3-n
+    elementType: text
+    bounds: [80, 666, 30, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 14, bold: true, color: "$yellow", wrap: false, text: "03"}
+  - elementId: st3-ico
+    elementType: icon
+    bounds: [114, 669, 15, 15]
+    iconName: "fas:briefcase"
+    fill: {type: solid, color: "$yellow"}
+  - elementId: st3-t
+    elementType: text
+    bounds: [138, 664, 480, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 16, bold: true, color: "$text", wrap: false, text: "You get a proposal"}
+  - elementId: st3-p
+    elementType: text
+    bounds: [114, 690, 522, 40]
+    content: {fontFamily: "Inter Tight", fontSize: 13, color: "$muted", lineHeight: 1.4, text: "Scope, deliverables, timeline and pricing, after we have talked."}
+
+  - elementId: s-note
+    elementType: text
+    bounds: [80, 756, 556, 44]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 13
+      color: "$muted"
+      lineHeight: 1.45
+      text: '<p>Nothing in your inbox after a day? Check spam, or write to <span style="color:$yellow;">hello@wugweb.com</span>.</p>'
+  - elementId: s-btn1
+    elementType: shape
+    bounds: [80, 824, 270, 52]
+    shapeName: roundRect
+    adjustments: [14000]
+    fill: {type: solid, color: "$offwhite"}
+  - elementId: s-btn1-t
+    elementType: text
+    bounds: [80, 824, 236, 52]
+    content: {fontFamily: "Inter Tight", fontSize: 15, bold: true, color: "$dark", align: [center, middle], wrap: false, text: "See our work"}
+  - elementId: s-btn1-i
+    elementType: icon
+    bounds: [322, 843, 15, 15]
+    iconName: "fas:arrow-right"
+    fill: {type: solid, color: "$dark"}
+  - elementId: s-btn2
+    elementType: shape
+    bounds: [366, 824, 270, 52]
+    shapeName: roundRect
+    adjustments: [14000]
+    fill: {type: solid, color: "$surface2"}
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: s-btn2-t
+    elementType: text
+    bounds: [366, 824, 236, 52]
+    content: {fontFamily: "Inter Tight", fontSize: 15, bold: true, color: "$text", align: [center, middle], wrap: false, text: "Read the blog"}
+  - elementId: s-btn2-i
+    elementType: icon
+    bounds: [608, 843, 15, 15]
+    iconName: "fas:arrow-right"
+    fill: {type: solid, color: "$text"}
+  - elementId: s-footnote
+    elementType: text
+    bounds: [80, 900, 556, 100]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 12
+      color: "$muted"
+      lineHeight: 1.5
+      text: "Choreography: panel fades up (300ms token); step rows cascade at 0 / 80 / 160ms via --index; reduced-motion respected. Copy fields remain editable block attributes; confirmation text comes from Fluent Forms."
+
+  # ===== MIDDLE: FAILURE PANEL =====
+  - elementId: f-card
+    elementType: shape
+    bounds: [700, 130, 520, 904]
+    shapeName: roundRect
+    adjustments: [6000]
+    fill: {type: solid, color: "$card"}
+    border: {style: solid, width: 1, color: "$surface2"}
+  - elementId: f-tag
+    elementType: text
+    bounds: [732, 154, 456, 20]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 11
+      color: "$muted"
+      letterSpacing: 1.5
+      wrap: false
+      text: "STATE 02 · FAILURE RECOVERY"
+  - elementId: f-ring
+    elementType: shape
+    bounds: [732, 190, 54, 54]
+    shapeName: ellipse
+    fill: {type: solid, color: "#E54F301A"}
+    border: {style: solid, width: 1, color: "#E54F3066"}
+  - elementId: f-ico
+    elementType: icon
+    bounds: [748, 206, 22, 22]
+    iconName: "fas:circle-exclamation"
+    fill: {type: solid, color: "$error"}
+  - elementId: f-dot
+    elementType: shape
+    bounds: [804, 196, 8, 8]
+    shapeName: ellipse
+    fill: {type: solid, color: "$error"}
+  - elementId: f-kicker
+    elementType: text
+    bounds: [820, 191, 340, 18]
+    content: {fontFamily: "Inter Tight", fontSize: 12, bold: true, color: "$muted", letterSpacing: 1.2, wrap: false, text: "NOT SENT YET"}
+  - elementId: f-title
+    elementType: text
+    bounds: [804, 212, 380, 34]
+    content: {fontFamily: "Inter Tight", fontSize: 23, bold: true, color: "$text", wrap: false, text: "We could not save your enquiry."}
+  - elementId: f-lede
+    elementType: text
+    bounds: [732, 264, 456, 96]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 14
+      color: "$muted"
+      lineHeight: 1.55
+      text: "This was a problem on our side, not with what you entered. Nothing was sent. Try again, or reach us directly and we will pick it up from there."
+  - elementId: f-keep-ico
+    elementType: icon
+    bounds: [732, 372, 15, 15]
+    iconName: "fas:shield-halved"
+    fill: {type: solid, color: "$yellow"}
+  - elementId: f-keep-t
+    elementType: text
+    bounds: [756, 368, 432, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 13, color: "$text", wrap: false, text: "Your typed answers stay in the form when you retry"}
+
+  - elementId: f-btn-retry
+    elementType: shape
+    bounds: [732, 412, 456, 54]
+    shapeName: roundRect
+    adjustments: [14000]
+    fill: {type: solid, color: "$yellow"}
+  - elementId: f-btn-retry-t
+    elementType: text
+    bounds: [732, 412, 420, 54]
+    content: {fontFamily: "Inter Tight", fontSize: 16, bold: true, color: "$dark", align: [center, middle], wrap: false, text: "Try again"}
+  - elementId: f-btn-retry-i
+    elementType: icon
+    bounds: [1138, 431, 16, 16]
+    iconName: "fas:arrow-right"
+    fill: {type: solid, color: "$dark"}
+  - elementId: f-btn-mail
+    elementType: shape
+    bounds: [732, 480, 456, 52]
+    shapeName: roundRect
+    adjustments: [14000]
+    fill: {type: solid, color: "$surface2"}
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: f-btn-mail-i
+    elementType: icon
+    bounds: [860, 498, 16, 16]
+    iconName: "fas:envelope"
+    fill: {type: solid, color: "$text"}
+  - elementId: f-btn-mail-t
+    elementType: text
+    bounds: [886, 480, 240, 52]
+    content: {fontFamily: "Inter Tight", fontSize: 15, bold: true, color: "$text", align: [left, middle], wrap: false, text: "Email hello@wugweb.com"}
+  - elementId: f-btn-wa
+    elementType: shape
+    bounds: [732, 546, 456, 52]
+    shapeName: roundRect
+    adjustments: [14000]
+    fill: {type: solid, color: "$surface2"}
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: f-btn-wa-i
+    elementType: icon
+    bounds: [902, 564, 18, 18]
+    iconName: "fab:whatsapp"
+    fill: {type: solid, color: "$yellow"}
+  - elementId: f-btn-wa-t
+    elementType: text
+    bounds: [930, 546, 140, 52]
+    content: {fontFamily: "Inter Tight", fontSize: 15, bold: true, color: "$text", align: [left, middle], wrap: false, text: "WhatsApp us"}
+
+  - elementId: f-div
+    elementType: shape
+    bounds: [732, 632, 456, 1]
+    shapeName: rect
+    fill: {type: solid, color: "$line"}
+  - elementId: v-kicker
+    elementType: text
+    bounds: [732, 654, 456, 20]
+    content: {fontFamily: "Inter Tight", fontSize: 11, color: "$muted", letterSpacing: 1.4, wrap: false, text: "INLINE FIELD VALIDATION STATE"}
+  - elementId: v-label
+    elementType: text
+    bounds: [732, 684, 300, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 14, bold: true, color: "$muted", wrap: false, text: "Work email *"}
+  - elementId: v-input
+    elementType: shape
+    bounds: [732, 712, 456, 50]
+    shapeName: roundRect
+    adjustments: [14000]
+    fill: {type: solid, color: "#2B2B2B"}
+    border: {style: solid, width: 2, color: "$error"}
+  - elementId: v-val
+    elementType: text
+    bounds: [750, 712, 420, 50]
+    content: {fontFamily: "Inter Tight", fontSize: 16, color: "$text", align: [left, middle], wrap: false, text: "asha@"}
+  - elementId: v-err-ico
+    elementType: icon
+    bounds: [732, 776, 15, 15]
+    iconName: "fas:circle-exclamation"
+    fill: {type: solid, color: "$error"}
+  - elementId: v-err-t
+    elementType: text
+    bounds: [755, 772, 430, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 13, bold: true, color: "$error", wrap: false, text: "Enter a work email, like name@company.com."}
+  - elementId: v-note
+    elementType: text
+    bounds: [732, 816, 456, 140]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 12
+      color: "$muted"
+      lineHeight: 1.5
+      text: "Validation rules: checked on blur and on submit; error clears live as you fix it. Submit keeps focus on first invalid field and blocks network send until valid. Offline or timeout keeps all entries and shows an inline notice."
+
+  # ===== RIGHT RAIL: H1 TYPOGRAPHY & TOKENS =====
+  - elementId: rail-line
+    elementType: shape
+    bounds: [1252, 130, 1, 904]
+    shapeName: rect
+    fill: {type: solid, color: "$surface2"}
+  - elementId: r-kicker
+    elementType: text
+    bounds: [1278, 154, 274, 20]
+    content: {fontFamily: "Inter Tight", fontSize: 11, color: "$yellow", bold: true, letterSpacing: 1.4, wrap: false, text: "TYPOGRAPHY SPEC"}
+  - elementId: r-title
+    elementType: text
+    bounds: [1278, 182, 274, 32]
+    content: {fontFamily: "Inter Tight", fontSize: 24, bold: true, color: "$text", wrap: false, text: "Page title = H1"}
+  - elementId: r-note-box
+    elementType: shape
+    bounds: [1278, 230, 274, 88]
+    shapeName: roundRect
+    adjustments: [8000]
+    fill: {type: solid, color: "$card"}
+    border: {style: solid, width: 1, color: "$yellow"}
+  - elementId: r-note-text
+    elementType: text
+    bounds: [1292, 238, 246, 74]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 12
+      color: "$text"
+      lineHeight: 1.45
+      text: "Two separate presets: Font family is Inter Tight and size preset is Display. They are not one font name."
+
+  - elementId: t1-name
+    elementType: text
+    bounds: [1278, 344, 274, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 13, color: "$muted", wrap: false, text: "H1 page title"}
+  - elementId: t1-val
+    elementType: text
+    bounds: [1278, 368, 274, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 16, bold: true, color: "$yellow", wrap: false, text: "Display · 80 / 64 / 40px · 800"}
+  - elementId: t2-name
+    elementType: text
+    bounds: [1278, 416, 274, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 13, color: "$muted", wrap: false, text: "H2 section heading"}
+  - elementId: t2-val
+    elementType: text
+    bounds: [1278, 440, 274, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 15, bold: true, color: "$text", wrap: false, text: "36px desktop · 24px mobile"}
+  - elementId: t3-name
+    elementType: text
+    bounds: [1278, 488, 274, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 13, color: "$muted", wrap: false, text: "Form section title"}
+  - elementId: t3-val
+    elementType: text
+    bounds: [1278, 512, 274, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 15, bold: true, color: "$text", wrap: false, text: "22px desktop · 20px mobile · 600"}
+  - elementId: t4-name
+    elementType: text
+    bounds: [1278, 560, 274, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 13, color: "$muted", wrap: false, text: "Field label"}
+  - elementId: t4-val
+    elementType: text
+    bounds: [1278, 584, 274, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 15, bold: true, color: "$text", wrap: false, text: "14px · medium 500 · muted grey"}
+  - elementId: t5-name
+    elementType: text
+    bounds: [1278, 632, 274, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 13, color: "$muted", wrap: false, text: "Input & body text"}
+  - elementId: t5-val
+    elementType: text
+    bounds: [1278, 656, 274, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 15, bold: true, color: "$text", wrap: false, text: "16px floor · off-white #F4F4F4"}
+  - elementId: t6-name
+    elementType: text
+    bounds: [1278, 704, 274, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 13, color: "$muted", wrap: false, text: "Counter digits (section 2 stats)"}
+  - elementId: t6-val
+    elementType: text
+    bounds: [1278, 728, 274, 24]
+    content: {fontFamily: "Inter Tight", fontSize: 15, bold: true, color: "$yellow", wrap: false, text: "Inter Tight · 48px · tabular"}
+
+  - elementId: pal-title
+    elementType: text
+    bounds: [1278, 792, 274, 22]
+    content: {fontFamily: "Inter Tight", fontSize: 12, color: "$muted", letterSpacing: 1, wrap: false, text: "COLOUR TOKENS"}
+  - elementId: sw1
+    elementType: shape
+    bounds: [1278, 824, 50, 40]
+    shapeName: roundRect
+    adjustments: [12000]
+    fill: {type: solid, color: "$card"}
+    border: {style: solid, width: 1, color: "$line"}
+  - elementId: sw2
+    elementType: shape
+    bounds: [1334, 824, 50, 40]
+    shapeName: roundRect
+    adjustments: [12000]
+    fill: {type: solid, color: "$surface2"}
+  - elementId: sw3
+    elementType: shape
+    bounds: [1390, 824, 50, 40]
+    shapeName: roundRect
+    adjustments: [12000]
+    fill: {type: solid, color: "$yellow"}
+  - elementId: sw4
+    elementType: shape
+    bounds: [1446, 824, 50, 40]
+    shapeName: roundRect
+    adjustments: [12000]
+    fill: {type: solid, color: "$success"}
+  - elementId: sw5
+    elementType: shape
+    bounds: [1502, 824, 50, 40]
+    shapeName: roundRect
+    adjustments: [12000]
+    fill: {type: solid, color: "$error"}
+  - elementId: pal-labels
+    elementType: text
+    bounds: [1278, 874, 274, 120]
+    content:
+      fontFamily: "Inter Tight"
+      fontSize: 11
+      color: "$muted"
+      lineHeight: 1.55
+      text: |
+        <p>#191919 card · #2B2B2B inputs</p>
+        <p><span style="color:$yellow;">#FFBE1A yellow</span> · <span style="color:$success;">#3ED219 success</span> · <span style="color:$error;">#E54F30 error</span></p>
+        <p>Icons: Lucide line SVGs, 14 to 22px, brand yellow or semantic colour.</p>
