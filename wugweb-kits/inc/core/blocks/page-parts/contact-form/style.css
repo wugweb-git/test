@@ -249,8 +249,8 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
   .contact-v2-body:not(.is-sentence) .contact-form-v2 { gap: var(--gap-6); max-width: 100%; }
   .contact-v2-body:not(.is-sentence) .form-section { gap: var(--gap-3); min-width: 0; }
   .contact-v2-body:not(.is-sentence) .section-title {
-    font-size: var(--t-h5);
-    line-height: var(--lh-h5);
+    font-size: var(--t-h3);
+    line-height: var(--lh-h3);
     margin: 0 0 var(--gap-1);
     padding: 0 0 0 var(--gap-3);
     border-left: var(--stroke-medium) solid var(--color-yellow);
@@ -258,7 +258,7 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
   .contact-v2-body:not(.is-sentence) .inputs-row { grid-template-columns: minmax(0, 1fr); gap: var(--gap-4); min-width: 0; }
   .contact-v2-body:not(.is-sentence) .field-group { gap: var(--gap-2); min-width: 0; }
   .contact-v2-body:not(.is-sentence) .field-group label,
-  .contact-v2-body:not(.is-sentence) .group-label { font-size: var(--ts-body-sm-size); line-height: var(--lh-s); margin: 0; color: var(--fg); }
+  .contact-v2-body:not(.is-sentence) .group-label { font-size: var(--ts-body-sm-size); line-height: var(--lh-s); margin: 0; color: var(--fg-muted); }
   .contact-v2-body:not(.is-sentence) .field-group input,
   .contact-v2-body:not(.is-sentence) .field-group textarea {
     box-sizing: border-box;
@@ -289,7 +289,7 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
     border: var(--stroke-thin) solid var(--wp--custom--input--border);
     border-radius: var(--radius-sm);
   }
-  .contact-v2-body:not(.is-sentence) .pillar-name { font-size: max(var(--input-text-min), var(--fluid-body-md)); line-height: var(--lh-snug); }
+  .contact-v2-body:not(.is-sentence) .pillar-name { font-size: var(--ts-body-sm-size); line-height: var(--lh-snug); }
   .contact-v2-body:not(.is-sentence) .pillar-desc { font-size: var(--t-sm); line-height: var(--lh-s); }
   .contact-v2-body:not(.is-sentence) .pillar-selector input:checked + .selector-content {
     background: color-mix(in srgb, var(--color-yellow) 12%, var(--surface-2));
