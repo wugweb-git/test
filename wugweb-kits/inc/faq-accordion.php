@@ -88,6 +88,11 @@ add_filter('render_block_core/accordion-item', function ($html, $block) {
 add_filter('render_block_core/accordion', function ($html, $block) {
     if (!wugweb_is_faq_accordion($block)) return $html;
     if (!wugweb_faq_rows(get_the_ID())) return '';
+    $processor = new WP_HTML_Tag_Processor($html);
+    if ($processor->next_tag(array('class_name' => 'wp-block-accordion'))) {
+        $processor->set_attribute('data-wp-context', '{ "autoclose": true, "accordionItems": [] }');
+        $html = $processor->get_updated_html();
+    }
     if (!is_admin() && !wp_is_json_request()) {
         $file = 'assets/js/faq-accordion.js';
         wp_enqueue_script('wugweb-faq-accordion', get_theme_file_uri($file), array(), (string) filemtime(get_theme_file_path($file)), true);

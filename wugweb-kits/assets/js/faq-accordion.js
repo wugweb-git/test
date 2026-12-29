@@ -54,7 +54,7 @@
         }];
       }));
 
-      queueMicrotask(() => {
+      requestAnimationFrame(() => {
         items.forEach((item) => {
           const panel = item.querySelector('.wp-block-accordion-panel');
           const prior = before.get(item);
