@@ -162,11 +162,18 @@ add_action('enqueue_block_editor_assets', function () {
 
 
 /* -------------------------------------------------------------------------
- * Option A (owner, 28 Dec 2026): every Page FAQ renders as the native core Accordion block
- * (wugweb-faq, Lines style) so Stylebook's Styles > Blocks > Accordion settings apply sitewide.
- * RankWeb's custom HTML FAQ auto-append and auto-schema are switched off on Pages; the FAQPage
- * JSON-LD is built from the exact same wugweb_faq_rows() items the accordion bindings render.
+ * Unified FAQ bridge (owner, 28 Dec 2026; extended to ALL public single content 29 Dec 2026):
+ * every FAQ on Pages, Posts and Portfolio (and any viewable singular content) renders as the native
+ * core Accordion block (wugweb-faq, Lines style) so Stylebook's Styles > Blocks > Accordion settings
+ * apply everywhere. RankWeb's custom HTML FAQ auto-append and auto-schema are switched off on single
+ * content; the FAQPage JSON-LD is built once from the exact wugweb_faq_rows() items the accordion shows.
  * ------------------------------------------------------------------------- */
+function wugweb_faq_singular_context_ok() {
+    if (is_admin() || wp_is_json_request() || !is_singular() || is_attachment()) return false;
+    $id = (int) get_queried_object_id();
+    return $id && is_post_type_viewable(get_post_type($id));
+}
+
 function wugweb_page_content_has_faq_block($post_id) {
     static $cache = array();
     $post_id = (int) $post_id;
@@ -190,33 +197,50 @@ function wugweb_page_content_has_faq_block($post_id) {
     return $found;
 }
 
-// 1. Keep RankWeb's own custom-HTML FAQ renderer and after-content FAQ append off on Pages (and its schema node null).
+// 1. RankWeb's custom HTML FAQ auto-append and its own FAQ schema off on every single content view (our bridge owns both).
 add_filter('rankweb_faq_show_here', function ($show) {
-    if (!is_admin() && is_page()) return false;
+    if (wugweb_faq_singular_context_ok()) return false;
     return $show;
 }, 20);
 
-// 2. Pages without an FAQ block of their own (e.g. Home) still get their FAQ after content, as a native core Accordion.
-add_filter('render_block_core/post-content', function ($html, $block, $instance = null) {
-    static $appended = array();
-    if (is_admin() || !is_singular('page')) return $html;
+/** Shared native H2 + core Accordion markup for the auto-appended FAQ section. */
+function wugweb_faq_auto_section_html($id, $is_case_study = false) {
+    $h2 = $is_case_study
+        ? do_blocks('<!-- wp:heading {"level":2,"anchor":"cs-faq-title"} --><h2 class="wp-block-heading" id="cs-faq-title">Frequently asked questions</h2><!-- /wp:heading -->')
+        : do_blocks('<!-- wp:heading {"level":2} --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->');
+    if ($is_case_study) {
+        return '<section class="cs-shell wugweb-page-faq-accordion" id="case-study-faq" aria-labelledby="cs-faq-title">' . $h2 . do_blocks(wugweb_faq_markup()) . '</section>';
+    }
+    return '<div class="wugweb-page-faq-accordion">' . $h2 . do_blocks(wugweb_faq_markup()) . '</div>';
+}
+
+// 2. Append the FAQ after the main body block of whatever template the content type uses (never twice per item).
+add_filter('render_block', function ($html, $block, $instance = null) {
+    $name = $block['blockName'] ?? '';
+    $part_ok = true;
+    if ($name === 'wugweb/article-post' || $name === 'wugweb/case-study-post') {
+        $part = (string) ($block['attrs']['part'] ?? 'all');
+        $part_ok = in_array($part, array('body', 'all'), true);
+    } elseif ($name !== 'core/post-content') {
+        return $html;
+    }
+    if (!$part_ok || !wugweb_faq_singular_context_ok()) return $html;
     $id = (int) get_queried_object_id();
-    if (!$id || isset($appended[$id])) return $html;
-    if ($instance instanceof WP_Block && isset($instance->context['postId']) && (int) $instance->context['postId'] !== $id) return $html;
-    if (!function_exists('wugweb_faq_markup') || !function_exists('wugweb_faq_rows')) return $html;
+    if ($instance instanceof WP_Block && isset($instance->context['postId']) && $name === 'core/post-content' && (int) $instance->context['postId'] !== $id) return $html;
+    static $appended = array();
+    if (isset($appended[$id])) return $html;
     $appended[$id] = true;
-    if (wugweb_page_content_has_faq_block($id)) return $html; // its own block renders the accordion where placed
+    if (!function_exists('wugweb_faq_markup') || !function_exists('wugweb_faq_rows')) return $html;
+    if (wugweb_page_content_has_faq_block($id)) return $html; // its own FAQ block renders the accordion where placed
     if (!wugweb_faq_rows($id)) return $html;
-    $h2 = do_blocks('<!-- wp:heading {"level":2} --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->');
-    return $html . '<div class="wugweb-page-faq-accordion">' . $h2 . do_blocks(wugweb_faq_markup()) . '</div>';
+    return $html . wugweb_faq_auto_section_html($id, $name === 'wugweb/case-study-post');
 }, 20, 3);
 
-// 3. One FAQPage JSON-LD node per Page, built from the exact rows the visible accordion shows.
+// 3. One FAQPage JSON-LD node per single item, built from the exact rows the visible accordion shows.
 add_filter('rank_math/json_ld', function ($data, $jsonld = null) {
-    if (is_admin() || !is_singular('page')) return $data;
+    if (!wugweb_faq_singular_context_ok() || !function_exists('wugweb_faq_rows')) return $data;
     $id = (int) get_queried_object_id();
-    if (!$id) return $data;
-    $rows = function_exists('wugweb_faq_rows') ? wugweb_faq_rows($id) : array();
+    $rows = wugweb_faq_rows($id);
     if (!$rows) return $data;
     if (!is_array($data)) $data = (array) $data;
     foreach ($data as $k => $node) {
@@ -229,7 +253,7 @@ add_filter('rank_math/json_ld', function ($data, $jsonld = null) {
     $url = (string) ($ctx['url'] ?? get_permalink($id));
     $main = array();
     foreach ($rows as $r) {
-        $main[] = array('@type' => 'Question', 'name' => $r['q'], 'acceptedAnswer' => array('@type' => 'Answer', 'text' => $r['a']));
+        $main[] = array('@type' => 'Question', 'name' => (string) $r['q'], 'acceptedAnswer' => array('@type' => 'Answer', 'text' => (string) $r['a']));
     }
     $data['wugweb_core_faq'] = array(
         '@type'       => 'FAQPage',
@@ -237,7 +261,7 @@ add_filter('rank_math/json_ld', function ($data, $jsonld = null) {
         'url'         => $url,
         'name'        => (string) ($ctx['head'] ?? 'Frequently asked questions'),
         'inLanguage'  => 'en-GB',
-        'isPartOf'    => array('@id' => (string) ($ctx['page_id'] ?? untrailingslashit($url))),
+        'isPartOf'    => array('@id' => untrailingslashit($url)),
         'mainEntity'  => $main,
     );
     return $data;

@@ -19,28 +19,4 @@ function wugweb_faq_field_items( $post_id ) {
 	return $out;
 }
 
-/** Show the accordion after the content of a post or case study, unless the content already carries an FAQ block. */
-add_filter( 'the_content', function ( $content ) {
-	if ( is_admin() || ! is_singular( array( 'post', 'case_study' ) ) || ! in_the_loop() || ! is_main_query() ) {
-		return $content;
-	}
-	if ( false !== strpos( $content, 'faq-list' ) ) {
-		return $content;
-	}
-	$rows = wugweb_faq_field_items( get_the_ID() );
-	if ( ! $rows || ! function_exists( 'render_block' ) ) {
-		return $content;
-	}
-	$items = array();
-	foreach ( $rows as $r ) {
-		$items[] = array( 'q' => $r[0], 'a' => $r[1] );
-	}
-	$html = render_block( array(
-		'blockName'    => 'wugweb/faq-list',
-		'attrs'        => array( 'items' => $items, 'heading' => 'Frequently asked questions' ),
-		'innerBlocks'  => array(),
-		'innerHTML'    => '',
-		'innerContent' => array(),
-	) );
-	return $content . $html;
-}, 20 );
+/* Rendering and FAQPage schema for wugweb_faq rows (plus RankWeb rows) are unified in inc/faq-accordion.php for all singular content. */
