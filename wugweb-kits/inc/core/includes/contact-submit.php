@@ -215,12 +215,36 @@ add_filter( 'rank_math/json_ld', function ( $data ) {
 	return $data;
 }, 1000 );
 
-/** Status line for the nl-form forms after the redirect. */
+/** Status line for the nl-form forms after the redirect. Success copy comes from Fluent Forms Confirmation settings (Form 2 by default). */
 function wugweb_subscribe_status() {
 	$v = isset( $_GET['nl'] ) ? sanitize_key( wp_unslash( $_GET['nl'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
-	if ( 'ok' === $v ) { return '<p class="nl-status" role="status">Thanks, you are subscribed.</p>'; }
-	if ( 'fail' === $v ) { return '<p class="nl-status" role="alert">That did not go through. Check the address and try again.</p>'; }
+	if ( 'ok' === $v ) {
+		$s = function_exists( 'wugweb_ff_form_settings' ) ? wugweb_ff_form_settings( wugweb_ff_form_id( 'newsletter' ) ) : array();
+		$msg = trim( wp_strip_all_tags( (string) ( $s['confirmation']['messageToShow'] ?? '' ) ) );
+		if ( '' === $msg ) { $msg = 'Thanks, you are subscribed.'; }
+		return '<p class="nl-status" role="status">' . esc_html( $msg ) . '</p>';
+	}
+	if ( 'fail' === $v ) { return '<p class="nl-status" role="alert">' . esc_html( 'That did not go through. Check the address and try again.' ) . '</p>'; }
 	return '';
+}
+
+/** The newsletter signup form shared by blog-cards and article-share-newsletter: field placeholder/required and button label sync from Fluent Forms newsletter form. */
+function wugweb_nl_form_html( $form_class = 'nl-form' ) {
+	$fid = wugweb_ff_form_id( 'newsletter' );
+	$ff  = function_exists( 'wugweb_ff_fields' ) ? wugweb_ff_fields( $fid ) : array();
+	$f   = (array) ( $ff['email'] ?? array() );
+	$raw_ph = (string) ( $f['placeholder'] ?? '' );
+	$ph = ( '' !== $raw_ph && 0 !== strcasecmp( 'Your Email Address', $raw_ph ) ) ? $raw_ph : 'you@company.com'; // FF's factory placeholder falls back to site wording
+	$req_attr = ! isset( $f['required'] ) || ! empty( $f['required'] ) ? ' required' : '';
+	$aria = ! empty( $f['label'] ) ? (string) $f['label'] : 'Email address';
+	$ui = function_exists( 'wugweb_ff_submit_ui' ) ? wugweb_ff_submit_ui( $fid ) : array();
+	$btn = (string) ( $ui['buttonText'] ?? '' );
+	if ( '' === $btn || 0 === strcasecmp( 'Submit Form', $btn ) ) { $btn = 'Subscribe'; }
+	$h = '<form class="' . esc_attr( $form_class ) . '" method="POST" action="' . esc_url( admin_url( 'admin-post.php' ) ) . '">'
+		. '<input type="hidden" name="action" value="wugweb_subscribe">'
+		. '<input type="email" name="email" aria-label="' . esc_attr( $aria ) . '" placeholder="' . esc_attr( $ph ) . '"' . $req_attr . ' autocomplete="email" class="nl-input">'
+		. '<button type="submit" class="btn btn-solid">' . esc_html( $btn ) . '</button></form>';
+	return $h . wugweb_subscribe_status();
 }
 
 /** Fluent Forms formSettings (confirmation, layout, restrictions) from Fluent Forms' own meta store via its Helper. Cached per form. */
