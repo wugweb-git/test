@@ -69,6 +69,9 @@ add_filter('render_block_core/accordion-heading', function ($html, $block) {
     if (!$bind) return $html;
     $row = wugweb_faq_row((int) ($bind['args']['index'] ?? 0));
     if (!$row) return $html;
+    if (function_exists('wugweb_icon_svg')) {
+        $html = preg_replace('#(<span class="wp-block-accordion-heading__toggle-icon"[^>]*>).*?(</span>)#s', '$1' . wugweb_icon_svg('plus', 16) . '$2', $html, 1);
+    }
     return preg_replace('#(<span class="wp-block-accordion-heading__toggle-title">).*?(</span>)#s', '$1' . esc_html($row['q']) . '$2', $html, 1);
 }, 10, 2);
 
@@ -84,7 +87,12 @@ add_filter('render_block_core/accordion-item', function ($html, $block) {
 
 add_filter('render_block_core/accordion', function ($html, $block) {
     if (!wugweb_is_faq_accordion($block)) return $html;
-    return wugweb_faq_rows(get_the_ID()) ? $html : '';
+    if (!wugweb_faq_rows(get_the_ID())) return '';
+    if (!is_admin() && !wp_is_json_request()) {
+        $file = 'assets/js/faq-accordion.js';
+        wp_enqueue_script('wugweb-faq-accordion', get_theme_file_uri($file), array(), (string) filemtime(get_theme_file_path($file)), true);
+    }
+    return $html;
 }, 10, 2);
 
 /** Inner blocks for one FAQ item bound to row $i. */
@@ -109,7 +117,7 @@ add_filter('get_block_type_variations', function ($variations, $block_type) {
         'icon'        => 'editor-help',
         'keywords'    => array('faq', 'questions', 'answers'),
         'scope'       => array('inserter', 'transform'),
-        'attributes'  => array('className' => 'wugweb-faq is-style-lines', 'headingLevel' => 3),
+        'attributes'  => array('className' => 'wugweb-faq is-style-lines', 'headingLevel' => 3, 'autoclose' => true),
         'innerBlocks' => $items,
         'isActive'    => array('className'),
     );
@@ -123,13 +131,13 @@ function wugweb_faq_item_markup($i) {
         $hb = wp_json_encode(array('title' => "Question $n", 'level' => 3, 'metadata' => array('bindings' => array('title' => array('source' => 'wugweb/faq', 'args' => array('index' => $i, 'part' => 'q'))))));
         $pb = wp_json_encode(array('metadata' => array('bindings' => array('content' => array('source' => 'wugweb/faq', 'args' => array('index' => $i, 'part' => 'a'))))));
         return '<!-- wp:accordion-item --><div class="wp-block-accordion-item">'
-            . '<!-- wp:accordion-heading ' . $hb . ' --><h3 class="wp-block-accordion-heading"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Question ' . $n . '</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">+</span></button></h3><!-- /wp:accordion-heading -->'
+            . '<!-- wp:accordion-heading ' . $hb . ' --><h3 class="wp-block-accordion-heading"><button type="button" class="wp-block-accordion-heading__toggle"><span class="wp-block-accordion-heading__toggle-title">Question ' . $n . '</span><span class="wp-block-accordion-heading__toggle-icon" aria-hidden="true">' . (function_exists('wugweb_icon_svg') ? wugweb_icon_svg('plus', 16) : '+') . '</span></button></h3><!-- /wp:accordion-heading -->'
             . '<!-- wp:accordion-panel --><div role="region" class="wp-block-accordion-panel"><!-- wp:paragraph ' . $pb . ' --><p>Answer ' . $n . '</p><!-- /wp:paragraph --></div><!-- /wp:accordion-panel -->'
             . '</div><!-- /wp:accordion-item -->';
 }
 
 function wugweb_faq_markup() {
-    $o = '<!-- wp:accordion {"headingLevel":3,"className":"wugweb-faq is-style-lines"} --><div role="group" class="wp-block-accordion wugweb-faq is-style-lines">';
+    $o = '<!-- wp:accordion {"headingLevel":3,"autoclose":true,"className":"wugweb-faq is-style-lines"} --><div role="group" class="wp-block-accordion wugweb-faq is-style-lines">';
     for ($i = 0; $i < WUGWEB_FAQ_MAX; $i++) { $o .= wugweb_faq_item_markup($i); }
     return $o . '</div><!-- /wp:accordion -->';
 }
@@ -137,6 +145,7 @@ function wugweb_faq_markup() {
 /* No maximum (owner, 18 Dec 2026): a page with more FAQ rows than the block has slots gets the extra items when it renders. */
 add_filter('render_block_data', function ($parsed) {
     if (!wugweb_is_faq_accordion($parsed)) return $parsed;
+    $parsed['attrs']['autoclose'] = true;
     $have = count((array) ($parsed['innerBlocks'] ?? array()));
     $need = count(wugweb_faq_rows(get_the_ID()));
     if ($need <= $have || !is_array($parsed['innerContent'] ?? null)) return $parsed;
