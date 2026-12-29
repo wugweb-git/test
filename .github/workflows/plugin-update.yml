@@ -1,0 +1,43 @@
+name: Plugin updates over SSH (one-off, owner 19 Dec 2026)
+
+# Runs only on pushes to the ops/plugin-updates branch; main is not affected.
+# MODE inventory lists plugins with updates on every site on the Hostinger account; MODE update updates SITES in order.
+# animalwrites.in production is never touched (ops/plugin-update-remote.sh refuses it).
+on:
+  push:
+    branches: [ops/plugin-updates]
+    paths: ['ops/plugin-update-remote.sh', '.github/workflows/plugin-update.yml']
+
+env:
+  MODE: update
+  SITES: "staging.animalwrites.in"
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run on server
+        env:
+          HOST: ${{ secrets.HOSTINGER_HOST }}
+          PORT: ${{ secrets.HOSTINGER_PORT }}
+          USER_: ${{ secrets.HOSTINGER_USER }}
+          KEY: ${{ secrets.HOSTINGER_SSH_KEY }}
+        run: |
+          set -o pipefail
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          for i in 1 2 3 4 5; do ssh-keyscan -T 20 -p "$PORT" "$HOST" >> ~/.ssh/known_hosts 2>/dev/null && [ -s ~/.ssh/known_hosts ] && break; echo "keyscan try $i failed"; sleep $((i*15)); done
+          [ -s ~/.ssh/known_hosts ] || { echo "Could not reach the server's SSH port; nothing was run."; exit 1; }
+          ssh -p "$PORT" -i ~/.ssh/deploy_key -o IdentitiesOnly=yes "$USER_@$HOST" "bash -s -- $MODE $SITES" < ops/plugin-update-remote.sh 2>&1 | tee run.log
+      - name: Check sites from outside
+        if: env.MODE == 'update' && always()
+        run: |
+          set +e
+          for h in $SITES; do
+            for i in 1 2 3 4; do c=$(curl -s -o /dev/null -m 45 -w '%{http_code}' -L "https://$h/"); case "$c" in 403|429|5??|000) sleep $((i*10));; *) break;; esac; done
+            echo "$h $c"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: plugin-update-log, path: run.log, if-no-files-found: ignore }
