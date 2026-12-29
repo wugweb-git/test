@@ -79,9 +79,9 @@ function wugweb_contact_settings() {
 /** Read and validate the POST. Returns array( fields, problems ). */
 function wugweb_contact_read( array $src ) {
 	$opt = wugweb_contact_options();
-	$pick = function ( $v, $allowed ) { $v = sanitize_text_field( (string) $v ); return in_array( $v, $allowed, true ) ? $v : ''; };
+	$pick = function ( $v, $allowed ) { $raw = trim( (string) $v ); return in_array( $raw, $allowed, true ) ? $raw : ''; }; // Whitelist on raw value: sanitize_text_field() turns '<$5K' into '&lt;$5K' and breaks exact match.
 	$interests = array();
-	foreach ( (array) ( $src['interests'] ?? array() ) as $i ) { $i = $pick( $i, $opt['interests'] ); if ( $i ) { $interests[] = $i; } }
+	foreach ( (array) ( $src['interests'] ?? array() ) as $i ) { $i = $pick( wp_unslash( (string) $i ), $opt['interests'] ); if ( $i ) { $interests[] = $i; } }
 	$f = array(
 		'name'       => trim( sanitize_text_field( wp_unslash( $src['name'] ?? '' ) ) ),
 		'company'    => sanitize_text_field( wp_unslash( $src['company'] ?? '' ) ),

@@ -424,7 +424,9 @@ What has been changed without going through wp-admin, and how WordPress and its 
 
 | 29 Dec | test only: saved Styles record ID 26 (`wp_global_styles`) updated by direct `$wpdb->update` after backing up its prior content; added only `styles.blocks.core/post-title.typography.fontWeight = var(--wp--custom--font-weight--extrabold)` to match the owner-requested page-title H1 weight 800 in `theme.json`. No other Styles values changed. Production untouched. | Owner: 'page title = h1 - 800' and sync page-title typography from the Site Editor. | `~/backups/about-title-accordion-test-20261229T003131Z/global-styles-26-before.json` |
 
-133 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+| 29 Dec | test only: deleted the single automated QA test enquiry (Fluent Forms submission ID 8, `form_id` 3, `name` `Wugweb QA Test`) after an approved end-to-end contact form test — verified real Chrome form fill + `.submit-btn` click returned the in-place success panel (`Your enquiry is in.`, form hidden, 0 errors) and created Fluent Forms row ID 8 (entry count 1→2). Removed it with Fluent Forms' own `Submission::find(8)->delete()` model plus 0 remaining rows in `wp_fluentform_submission_meta` for submission 8 — count back to baseline **1**, `test_left: 0`, `meta_left: 0`. The QA run surfaced a real mapping bug (budget stored empty) fixed in theme v0.9.304. | Owner approved running one real test submission to confirm Fluent Forms sync and then deleting that test entry. wugweb.com untouched. | `~/wugweb-test-backups/contact-ff-e2e-test-20261229/test-submission-before-delete.json` |
+
+134 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
