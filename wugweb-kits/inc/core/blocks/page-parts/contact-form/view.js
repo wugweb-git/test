@@ -19,6 +19,12 @@
     ['cf-email', 'invalid-email', function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); }],
     ['cf-topic', 'message-too-short', function (v) { return v.trim().length >= MIN; }]
   ];
+  /* Any other field marked required in Fluent Forms (company, phone, etc.) also gets a native pre-send check. */
+  Array.prototype.forEach.call(f.querySelectorAll('input[required], textarea[required]'), function (el) {
+    if (!el.id) return;
+    var covered = rules.some(function (r) { return r[0] === el.id; });
+    if (!covered) rules.push([el.id, 'required', function (v) { return !!v.trim(); }]);
+  });
   var byProblem = { 'missing-name': 'cf-name', 'invalid-email': 'cf-email', 'message-too-short': 'cf-topic' };
   function show(el, msg) {
     var id = 'err-' + el.name, old = document.getElementById(id);
@@ -46,6 +52,7 @@
     var count = function () {
       var n = topic.value.trim().length, met = n >= cmin;
       counter.textContent = countLine(n);
+      counter.classList.toggle('is-met', met);
       if (live && wasMet !== null && met !== wasMet) live.textContent = countLine(n);
       wasMet = met;
     };
@@ -57,10 +64,10 @@
     el.focus({ preventScroll: true });
     target.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' });
   }
-  function busy(on) { if (!btn) return; btn.disabled = on; if (btnLabel) btnLabel.textContent = on ? (M.sending || 'Sending…') : btnText; }
+  function busy(on) { f.setAttribute('aria-busy', on ? 'true' : 'false'); if (!btn) return; btn.disabled = on; if (btnLabel) btnLabel.textContent = on ? (M.sending || 'Sending…') : btnText; }
   function result(state) {
     var panel = panels[state]; if (!panel) return false;
-    f.hidden = true; panel.hidden = false;
+    busy(false); f.hidden = true; panel.hidden = false;
     var c = panel.querySelector('[data-form-result]'); if (c) c.focus({ preventScroll: true });
     panel.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     return true;
@@ -82,7 +89,7 @@
   }
   if (panels.error) {
     var retry = panels.error.querySelector('[data-form-retry]');
-    if (retry) retry.addEventListener('click', function (e) { e.preventDefault(); panels.error.hidden = true; f.hidden = false; busy(false); var n = document.getElementById('cf-name'); if (n) n.focus(); });
+    if (retry) retry.addEventListener('click', function (e) { e.preventDefault(); panels.error.hidden = true; f.hidden = false; busy(false); f.classList.remove('is-returning'); void f.offsetWidth; f.classList.add('is-returning'); var n = document.getElementById('cf-name'); if (n) n.focus({ preventScroll: true }); });
   }
   f.addEventListener('submit', function (e) {
     var first = null;

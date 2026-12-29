@@ -12,7 +12,7 @@ $st = $cf_obj( 'sentenceText' ); // the words of the sentence layout
 // Fluent Forms wording first; the block's fieldText setting when Fluent Forms has none.
 $fl  = function ( $name, $key ) use ( $ff, $ft ) { $x = $ff[ $name ][ $key ] ?? ''; return '' !== $x ? $x : (string) ( $ft[ $name ][ $key ] ?? '' ); };
 $req = function ( $name ) use ( $ff ) { return in_array( $name, array( 'name', 'email', 'topic' ), true ) || ! empty( $ff[ $name ]['required'] ); };
-$star = '<span aria-hidden="true">*</span>';
+$star = '<span class="cf-req" aria-hidden="true">*</span>';
 $optlabel = function ( $name, $value ) use ( $ff ) { return $ff[ $name ]['options'][ $value ] ?? $value; };
 $layout = 'sentence' === ( $a['layout'] ?? '' ) ? 'sentence' : 'sections';
 $titles = array_values( (array) ( $a['sectionTitles'] ?? array() ) ) + array( '', '', '', '' );
@@ -115,8 +115,8 @@ $privacy_url = $privacy_page ? get_permalink( $privacy_page ) : home_url( '/' . 
 <button type="submit" class="submit-btn"><span><?php echo esc_html( $a['submitLabel'] ?? '' ); ?></span><?php echo wugweb_icon_svg( 'arrow-right', 18 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- fixed SVG markup, icon name escaped in wugweb_icon_use() ?></button>
 </div>
 </form>
-<div data-cf-result="success"<?php echo 'success' === $shown ? '' : ' hidden'; ?>><?php echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'success', 'inline' => true ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-<div data-cf-result="error"<?php echo 'error' === $shown ? '' : ' hidden'; ?>><?php echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'error', 'inline' => true ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div></div>
+<div data-cf-result="success"<?php echo 'success' === $shown ? '' : ' hidden'; ?>><?php echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'success', 'inline' => true, 'email' => $cmail ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
+<div data-cf-result="error"<?php echo 'error' === $shown ? '' : ' hidden'; ?>><?php echo render_block( array( 'blockName' => 'wugweb/form-status', 'attrs' => array( 'state' => 'error', 'inline' => true, 'email' => $cmail, 'errorRetryUrl' => '/contact-us/' . ( $token ? '?cft=' . rawurlencode( $token ) : '' ) . '#enquiry' ), 'innerBlocks' => array() ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div></div>
 
 <?php if ( 'sentence' !== $layout ) : ?><aside class="sidebar-cards" aria-label="Offices and how we work">
 <?php if ( ! empty( $a['offices'] ) ) : ?><div class="info-card glass-panel"><h2 class="card-title"><?php echo esc_html( $a['officesHeading'] ?? '' ); ?></h2><div class="info-list"><div class="info-addresses">

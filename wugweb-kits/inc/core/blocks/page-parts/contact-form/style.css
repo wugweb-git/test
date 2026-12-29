@@ -152,12 +152,15 @@
 .contact-form-v2[hidden]{display:none} /* the result panel replaces the whole form after a send (owner, 8 Dec 2026) */
 .contact-form-v2 fieldset{border:0;margin:0;padding:0;min-width:0}
 .form-section{display:flex;flex-direction:column;gap:var(--gap-4)}
-.section-title{font-family:var(--core-font-family-base);font-size:var(--t-h5);font-weight:var(--font-weight-semibold);color:var(--fg);padding:0;margin-bottom:var(--gap-4)}
+.section-title{font-family:var(--core-font-family-base);font-size:var(--t-h4);font-weight:var(--font-weight-semibold);line-height:var(--lh-h4);color:var(--fg);padding:0;margin-bottom:0}
 .pillar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--pillar-min),1fr));gap:var(--gap-3)}
 .pillar-selector,.radio-chip{position:relative;cursor:pointer}
 .pillar-selector input,.radio-chip input{position:absolute;opacity:var(--opacity-0);inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.selector-content{display:flex;flex-direction:column;gap:var(--gap-1);padding:var(--gap-3) var(--gap-4);border-radius:var(--radius-sm);background:var(--surface-2);border:0;transition:var(--transition-fast);height:100%}
-.pillar-selector input:checked+.selector-content{background:var(--surface-hover);border-color:var(--accent-warm);box-shadow:var(--shadow-md)}
+.selector-content{display:flex;flex-direction:column;gap:var(--gap-1);padding:var(--gap-3) var(--gap-4);border-radius:var(--radius-sm);background:var(--surface-2);border:var(--stroke-thin) solid var(--color-border-subtle);transition:var(--transition-fast);height:100%;box-sizing:border-box}
+.pillar-selector:hover .selector-content{border-color:var(--fg-subtle)}
+.pillar-selector input:checked+.selector-content{background:color-mix(in srgb,var(--color-yellow) 8%,var(--surface-2));border-color:var(--color-yellow);box-shadow:var(--shadow-sm)}
+.pillar-selector input:checked+.selector-content .cf-icon{color:var(--color-yellow)}
+.pillar-selector .cf-icon,.radio-chip span{transition:var(--transition-fast)}
 .pillar-selector input:focus-visible+.selector-content,.radio-chip input:focus-visible+span{outline:var(--focus-input);outline-offset:var(--focus-offset)}
 .pillar-name{font-weight:var(--wp--custom--font-weight--semibold);color:var(--fg)}
 .pillar-name,.collab-steps .collab-step-title{display:flex;align-items:center;gap:var(--gap-2)} /* Lucide icon before the pillar name and the step title (owner, 18 Dec 2026) */
@@ -166,23 +169,30 @@
 .inputs-row{display:grid;gap:var(--gap-4)}
 @media (min-width:768px){.inputs-row{grid-template-columns:1fr 1fr}}
 .field-group{display:flex;flex-direction:column;gap:var(--gap-2)}
-.field-group label,.group-label{font-family:var(--font-body);font-size:var(--ts-body-sm-size);color:var(--fg-muted);margin:0}
-.field-group input,.field-group textarea{background:var(--surface-2);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-sm);padding:var(--gap-3) var(--gap-4);color:var(--fg);font-family:var(--font-body);font-size:var(--fluid-body-md);min-height:var(--control-size);width:100%}
+.field-group label,.group-label{font-family:var(--font-body);font-size:var(--ts-body-sm-size);font-weight:var(--font-weight-medium);line-height:var(--lh-s);color:var(--fg-muted);margin:0}
+.field-group input,.field-group textarea{box-sizing:border-box;background:var(--surface-2);border:var(--stroke-thin) solid var(--color-border-subtle);border-radius:var(--radius-sm);padding:var(--gap-3) var(--gap-4);color:var(--fg);font-family:var(--font-body);font-size:max(var(--input-text-min),var(--fluid-body-md));min-height:var(--control-size);width:100%;transition:var(--transition-fast)}
+.field-group input::placeholder,.field-group textarea::placeholder{color:var(--fg-subtle)}
+.field-group input:hover:not(:focus-visible):not([aria-invalid=true]),.field-group textarea:hover:not(:focus-visible):not([aria-invalid=true]){border-color:var(--fg-subtle)}
 .field-group input:focus-visible,.field-group textarea:focus-visible{outline:var(--focus-input);outline-offset:var(--focus-offset);border-color:var(--color-yellow);background:var(--surface-hover)}
-.field-group [aria-invalid=true]{border-color:var(--color-feedback-error)}
-.field-error{color:var(--color-feedback-error);font-size:var(--t-sm);margin:0}
+.field-group [aria-invalid=true]{border-color:var(--color-feedback-error);background:color-mix(in srgb,var(--color-feedback-error) 7%,var(--surface-2))}
+.field-error{display:flex;align-items:flex-start;gap:var(--gap-1);color:var(--color-feedback-error);font-size:var(--t-sm);line-height:var(--lh-s);margin:0}
+.field-error.wb-icon-before::before{margin-inline-end:0;margin-top:.2em;flex:none}
 .form-alert{border:var(--stroke-thin) solid var(--color-feedback-error);border-radius:var(--radius-xs);padding:var(--gap-3) var(--gap-4);margin-bottom:var(--gap-6);color:var(--fg)}
 .form-alert p{margin:0}
 .chips-row{display:flex;flex-wrap:wrap;gap:var(--gap-2)}
-.radio-chip span{display:inline-flex;align-items:center;min-height:var(--control-size);padding:var(--gap-2) var(--gap-4);border-radius:var(--radius-sm);background:var(--surface-2);border:0;font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);transition:var(--transition-fast)}
-.radio-chip input:checked+span{border-color:var(--accent-warm);color:var(--accent-warm);background:var(--surface-hover)}
+.radio-chip span{box-sizing:border-box;display:inline-flex;align-items:center;min-height:var(--control-size);padding:var(--gap-2) var(--gap-4);border-radius:var(--radius-sm);background:var(--surface-2);border:var(--stroke-thin) solid var(--color-border-subtle);font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);transition:var(--transition-fast)}
+.radio-chip:hover span{color:var(--fg);border-color:var(--fg-subtle)}
+.radio-chip input:checked+span{border-color:var(--color-yellow);color:var(--fg);background:var(--surface-hover)}
 .range-group+.range-group{margin-top:var(--gap-6)}
 .form-footer{display:flex;flex-direction:column;gap:var(--gap-4);margin-top:var(--gap-4)}
 @media (min-width:768px){.form-footer{flex-direction:row;align-items:center;justify-content:space-between}}
 .checkbox-optin{display:flex;align-items:flex-start;gap:var(--gap-2);font-size:var(--t-sm);color:var(--fg-muted);max-width:45ch}
 .checkbox-optin input[type=checkbox]{margin-top:0;width:var(--control-check);height:var(--control-check);flex:none}
-.checkbox-optin a{color:var(--accent-warm)}
-.submit-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--gap-2);padding:var(--gap-3) var(--gap-6);min-height:var(--control-size-lg);border-radius:var(--radius-sm);background:var(--accent-warm);color:var(--neutral-9);font-weight:var(--wp--custom--font-weight--semibold);border:0;cursor:pointer;transition:var(--transition-fast)}
+.checkbox-optin a{color:var(--fg);text-decoration:underline;text-underline-offset:.2em}
+.checkbox-optin a:hover{color:var(--color-yellow)}
+.submit-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--gap-2);padding:var(--gap-3) var(--gap-6);min-height:var(--control-size-lg);border-radius:var(--radius-sm);background:var(--color-yellow);color:var(--neutral-9);font-weight:var(--wp--custom--font-weight--semibold);border:0;cursor:pointer;transition:var(--transition-fast)}
+.submit-btn svg{transition:var(--transition-fast)}
+.submit-btn:hover:not([disabled]) svg{transform:translateX(var(--gap-1))}
 .submit-btn:hover{transform:var(--hover-button-transform);box-shadow:var(--shadow-sm)}
 .submit-btn:focus-visible{outline:var(--focus-input);outline-offset:var(--focus-offset-button)}
 .submit-btn[disabled]{opacity:var(--opacity-60);cursor:progress;transform:none}
@@ -191,7 +201,7 @@
 .hp-field input{border-radius:var(--radius-sm)} /* Same corners as the visible fields (8px), though it is never shown. */
 .sidebar-cards{display:flex;flex-direction:column;gap:var(--gap-6)}
 .glass-panel{background:var(--surface-elevated);box-shadow:var(--shadow-sm);border:0;border-radius:var(--radius-lg);padding:var(--gap-6)}
-.card-title{font-family:var(--font-body);font-size:var(--fluid-label);color:var(--fg-muted);text-transform:uppercase;letter-spacing:var(--wp--custom--tracking--label);margin:0 0 var(--gap-4);}
+.card-title{font-family:var(--font-body);font-size:var(--fluid-label);font-weight:var(--font-weight-semibold);color:var(--fg-muted);text-transform:uppercase;letter-spacing:var(--wp--custom--tracking--label);margin:0 0 var(--gap-4);}
 .info-list,.info-addresses{display:flex;flex-direction:column;gap:var(--gap-4)}
 @media (min-width:768px){.info-addresses{flex-direction:row;gap:var(--gap-6)}.info-addresses .info-item{flex:1;min-width:0}}
 .info-item{display:flex;flex-direction:column;gap:var(--gap-1)}
@@ -323,4 +333,19 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
   .contact-v2-body:not(.is-sentence) .checkbox-optin { font-size: var(--t-sm); line-height: var(--lh-body); max-width: none; }
   .contact-v2-body:not(.is-sentence) .checkbox-optin input[type=checkbox] { width: var(--control-check); height: var(--control-check); margin-top: var(--gap-1); flex: none; }
   .contact-v2-body:not(.is-sentence) .submit-btn { width: 100%; min-height: var(--control-size-lg); font-size: max(var(--input-text-min), var(--fluid-body-md)); border-radius: var(--radius-sm); margin: 0; box-sizing: border-box; background: var(--color-yellow); color: var(--neutral-9); }
+}
+
+/* Motion, live feedback and state polish (29 Dec 2026, owner: interactive, animated form with clear validation and fallback states). Theme motion tokens only. */
+@keyframes cf-fade-up{from{opacity:0;transform:translateY(var(--gap-1))}to{opacity:1;transform:translateY(0)}}
+@keyframes cf-busy-pulse{0%,100%{opacity:1}50%{opacity:var(--opacity-60)}}
+.field-error,.form-alert{animation:cf-fade-up var(--duration-fast) var(--easing-out)}
+.form-status.is-inline .form-status-card,.contact-form-v2.is-returning{animation:cf-fade-up var(--duration-normal) var(--easing-out)}
+.pillar-selector:hover .selector-content{transform:translateY(calc(-1 * var(--gap-1)))}
+.radio-chip:active span,.pillar-selector:active .selector-content{transform:scale(.98)}
+.cf-count.is-met{color:var(--color-feedback-success)}
+.cf-req{color:var(--color-yellow)}
+.submit-btn[disabled]{animation:cf-busy-pulse var(--duration-slow) ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){
+  .field-error,.form-alert,.form-status.is-inline .form-status-card,.contact-form-v2.is-returning,.submit-btn[disabled]{animation:none}
+  .radio-chip:active span,.pillar-selector:active .selector-content,.pillar-selector:hover .selector-content,.submit-btn:hover svg{transform:none}
 }
