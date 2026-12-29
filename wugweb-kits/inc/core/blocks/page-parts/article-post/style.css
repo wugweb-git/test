@@ -591,3 +591,12 @@ body.single-post .published-at:not(.is-inline){display:none}
   .wugweb-article-post .post-rail .rail-share{display:flex;flex-direction:column;align-items:flex-start;gap:var(--gap-3);order:2;margin:0;padding:0;border:0}
   .wugweb-article-post .post-rail .rail-promo{order:3}
 }
+
+/* Reading measure: use the available article column instead of leaving an extra 64px unused. */
+.wugweb-article-post .post-hero h1{max-width:860px}
+.wugweb-article-post .article-body > :is(p,ul,ol,h2,h3,h4,blockquote){max-width:680px}
+@media (min-width:1200px){
+  .wugweb-article-post :is(.post-body,.article-body,.article-author,.article-newsletter,.article-prevnext,.article-share-newsletter,.article-tags),
+  .wugweb-article-post .post-layout:not(.has-cover) .post-body{max-width:720px}
+  .wugweb-article-post .post-grid{grid-template-columns:230px minmax(0,720px);max-width:calc(230px + var(--gap-10) + 720px)}
+}

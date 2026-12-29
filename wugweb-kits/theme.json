@@ -2,13 +2,6 @@
   "version": 3,
   "customTemplates": [
     {
-      "name": "page-landing",
-      "title": "Landing",
-      "postTypes": [
-        "page"
-      ]
-    },
-    {
       "name": "portfolio-split",
       "title": "Portfolio: Default",
       "postTypes": [
@@ -41,34 +34,6 @@
       "title": "Portfolio: Showcase",
       "postTypes": [
         "case_study"
-      ]
-    },
-    {
-      "name": "blog-resources",
-      "title": "Blog: Resources",
-      "postTypes": [
-        "post"
-      ]
-    },
-    {
-      "name": "blog-research",
-      "title": "Blog: Research",
-      "postTypes": [
-        "post"
-      ]
-    },
-    {
-      "name": "blog-4",
-      "title": "Blog: Layout 4",
-      "postTypes": [
-        "post"
-      ]
-    },
-    {
-      "name": "blog-5",
-      "title": "Blog: Layout 5",
-      "postTypes": [
-        "post"
       ]
     },
     {
