@@ -1,53 +1,58 @@
 .form-status{padding-block:0 var(--section-y)}
-.form-status-card{max-width:720px;margin-inline:auto;background:var(--surface-elevated);border:0;border-radius:var(--radius-sm);padding:var(--gap-8);display:flex;flex-direction:column;align-items:center;text-align:center;gap:var(--gap-4)}
+.form-status-card{max-width:46rem;margin-inline:auto;background:var(--surface-elevated);border:0;border-radius:var(--radius-lg);padding:var(--gap-8);display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:var(--gap-4)}
 .form-status-card:focus{outline:none}
 .form-status-card:focus-visible{outline:var(--focus-input);outline-offset:var(--focus-offset)}
-.form-status-icon{display:inline-flex;align-items:center;justify-content:center;width:calc(var(--control-size-lg) + var(--gap-2));height:calc(var(--control-size-lg) + var(--gap-2));border-radius:50%}
-.form-status-icon svg{width:var(--glyph-xl);height:var(--glyph-xl)}
-.is-success .form-status-icon{background:color-mix(in srgb,var(--color-feedback-success) 18%,transparent);color:var(--color-feedback-success)}
-.is-error .form-status-icon{background:color-mix(in srgb,var(--color-feedback-error) 18%,transparent);color:var(--color-feedback-error)}
-.form-status-title{font-size:var(--t-h4,var(--t-h5));font-weight:var(--font-weight-semibold);line-height:var(--lh-h4);margin:0;color:var(--fg)}
-.form-status-lede,.form-status-note{margin:0;max-width:52ch;color:var(--fg-muted)}
-.form-status-note{font-size:var(--t-sm)}
+.status-head{display:flex;align-items:center;gap:var(--gap-4)}
+.status-head-txt{min-width:0;display:flex;flex-direction:column;gap:var(--gap-1)}
+.form-status-icon{flex:none;display:inline-flex;align-items:center;justify-content:center;width:var(--control-size-lg);height:var(--control-size-lg);border-radius:50%;border:var(--stroke-thin) solid transparent}
+.form-status-icon svg{width:var(--glyph-lg);height:var(--glyph-lg)}
+.is-success .form-status-icon{background:color-mix(in srgb,var(--color-feedback-success) 10%,transparent);border-color:color-mix(in srgb,var(--color-feedback-success) 38%,transparent);color:var(--color-feedback-success)}
+.is-error .form-status-icon{background:color-mix(in srgb,var(--color-feedback-error) 10%,transparent);border-color:color-mix(in srgb,var(--color-feedback-error) 38%,transparent);color:var(--color-feedback-error)}
+.form-status-eyebrow{display:flex;align-items:center;gap:var(--gap-2);margin:0;font-size:var(--fluid-label);line-height:var(--lh-s);text-transform:uppercase;letter-spacing:var(--wp--custom--tracking--label);color:var(--fg-muted);font-weight:var(--font-weight-medium)}
+.status-dot{width:var(--dot-size);height:var(--dot-size);border-radius:50%;flex:none;background:var(--color-status-live);box-shadow:var(--shadow-glow-live)}
+.is-error .status-dot{background:var(--color-feedback-error);box-shadow:none}
+.form-status-title{font-size:var(--t-h4);font-weight:var(--font-weight-semibold);line-height:var(--lh-h4);margin:0;color:var(--fg)}
+.form-status-confirm{border-left:var(--stroke-medium) solid var(--color-yellow);padding-block:var(--gap-1);padding-inline-start:var(--gap-4);font-size:var(--t-body);line-height:var(--lh-body);color:var(--fg);font-weight:var(--font-weight-medium)}
+.form-status-confirm p{margin:0}
+.form-status-lede,.form-status-note{margin:0;color:var(--fg-muted);font-size:var(--t-sm);line-height:var(--lh-body)}
 .form-status-note a{color:var(--color-yellow)}
-.form-status-steps{list-style:none;margin:var(--gap-4) 0 0;padding:0;display:grid;gap:var(--gap-4);text-align:left;width:100%}
-@media (min-width:768px){.form-status-steps{grid-template-columns:repeat(3,1fr)}}
-.form-status-steps li{display:flex;flex-direction:column;gap:var(--gap-2)}
-.form-status-steps .step-num{font-family:var(--font-body);font-weight:var(--wp--custom--font-weight--bold);color:var(--accent-warm)}
-.form-status-steps strong{display:block;color:var(--fg)}
-.form-status-steps p{margin:var(--gap-1) 0 0;font-size:var(--t-sm);color:var(--fg-muted)}
-.form-status-actions{display:flex;flex-wrap:wrap;gap:var(--gap-3);justify-content:center;margin-top:var(--gap-4)}
-/* Phone: the whole success or failure message fits one screen (owner, 6 Dec 2026). Nothing is removed; spacing tightens,
-   step numbers sit beside their titles, actions sit side by side. */
+.form-status [hidden]{display:none}
+/* Receipt-style summary rows: hairline dividers, label icon on left, submitted value on right; no nested card surface. */
+.form-status-summary{border-top:var(--stroke-thin) solid var(--line-strong);border-bottom:var(--stroke-thin) solid var(--line-strong);padding-block:var(--gap-1);display:flex;flex-direction:column;gap:0}
+.summary-row{display:flex;align-items:center;justify-content:space-between;gap:var(--gap-3);padding-block:var(--gap-2);min-width:0}
+.summary-label{display:inline-flex;align-items:center;gap:var(--gap-2);color:var(--fg-muted);font-size:var(--t-sm);flex:none}
+.sum-ico{color:var(--color-yellow);flex:none}
+.summary-val{color:var(--fg);font-size:var(--t-sm);font-weight:var(--font-weight-medium);text-align:right;min-width:0;overflow-wrap:anywhere}
+.form-status-steps{list-style:none;margin:var(--gap-2) 0 0;padding:0;display:grid;gap:var(--gap-5)}
+@media (min-width:768px){.form-status-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap-4)}}
+.form-status-steps li{display:flex;flex-direction:column;gap:var(--gap-2);min-width:0}
+.form-status-steps .step-num{font-family:var(--font-body);font-size:var(--t-sm);font-weight:var(--wp--custom--font-weight--bold);color:var(--color-yellow)}
+.form-status-steps strong{display:flex;align-items:center;gap:var(--gap-2);color:var(--fg);font-weight:var(--font-weight-semibold);line-height:var(--lh-snug)}
+.step-ico{color:var(--color-yellow);flex:none}
+.form-status-steps p{margin:0;font-size:var(--t-sm);color:var(--fg-muted);line-height:var(--lh-body)}
+.form-status-actions{display:flex;flex-wrap:wrap;gap:var(--gap-3);margin-top:var(--gap-2)}
+.form-status-actions .btn{display:inline-flex;align-items:center;gap:var(--gap-2);min-height:var(--control-size)}
+.btn-ico{flex:none}
+.form-status.is-inline{padding:0}
+.form-status.is-inline .form-status-card{max-width:none;border:0;background:transparent;border-radius:0;padding:0;margin-inline:0}
+/* Staggered step reveal (borrowed per-index delay choreography): index * 80ms theme token, restarts naturally when hidden panel is shown. */
+@keyframes fs-row-in{from{opacity:0;transform:translateY(var(--gap-2))}to{opacity:1;transform:translateY(0)}}
+.form-status .form-status-steps li{animation:fs-row-in var(--duration-slow) var(--easing-out) both;animation-delay:calc(var(--index, 0) * var(--duration-ms-80))}
+/* Inline phone layout: fits one screen, side-by-side action pairs where space allows. */
 @media (max-width:767.98px){
-  .form-status{padding-block:0 var(--gap-8)}
-  .form-status-card{padding:var(--gap-5) var(--gap-4);gap:var(--gap-3)}
-  .form-status-icon{width:calc(var(--control-size) - var(--gap-1));height:calc(var(--control-size) - var(--gap-1))}
-  .form-status-icon svg{width:var(--glyph-lg);height:var(--glyph-lg)}
-  .form-status-lede,.form-status-note{font-size:var(--t-sm)}
+  .form-status.is-inline .form-status-card{gap:var(--gap-3)}
+  .status-head{gap:var(--gap-3)}
+  .form-status-icon{width:var(--control-size);height:var(--control-size)}
+  .form-status-title{font-size:var(--t-h3);line-height:var(--lh-h3)}
+  .form-status-confirm{font-size:var(--ts-body-sm-size);padding-inline-start:var(--gap-3)}
   .form-status-steps{margin-top:0;gap:var(--gap-3)}
-  .form-status-steps li{display:grid;grid-template-columns:auto 1fr;column-gap:var(--gap-3);align-items:baseline}
-  .form-status-steps p{margin-top:0;line-height:var(--core-line-height-snug,1.4)}
+  .form-status-steps li{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:var(--gap-3);row-gap:var(--gap-1);align-items:start}
+  .form-status-steps li>div{display:flex;flex-direction:column;gap:var(--gap-1)}
+  .summary-row{padding-block:var(--gap-2)}
   .form-status-actions{margin-top:var(--gap-1);gap:var(--gap-2);width:100%}
   .form-status-actions .btn{flex:1 1 0;justify-content:center;padding-inline:var(--gap-3);font-size:var(--t-sm);white-space:nowrap}
-  .is-error .form-status-actions .btn:first-child{flex-basis:100%}
+  .is-error .form-status-actions .status-retry{flex-basis:100%}
 }
-.form-status.is-inline{padding:0}
-.form-status.is-inline .form-status-card{max-width:none;border:0;background:transparent;padding:var(--gap-6) 0}
-/* Inside the contact form (owner, 18 Dec 2026): the panel takes the form's place in the form card and reads like the form,
-   left aligned. Icon beside the title, the next steps as a numbered row with a rule above each step, actions at the start. */
-.form-status.is-inline .form-status-card{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:var(--gap-4);row-gap:var(--gap-4);text-align:left;padding:0}
-.form-status.is-inline .form-status-card>*{grid-column:1 / -1}
-.form-status.is-inline .form-status-icon{grid-column:1}
-.form-status.is-inline .form-status-title{grid-column:2;font-size:var(--t-h4);line-height:var(--lh-h4);font-weight:var(--font-weight-semibold)}
-.form-status.is-inline .form-status-lede{max-width:60ch}
-.form-status.is-inline .form-status-steps{margin-top:var(--gap-2);gap:var(--gap-6)}
-.form-status.is-inline .form-status-steps li{padding-top:var(--gap-4);border-top:var(--stroke-thin) solid var(--line-strong)}
-.form-status.is-inline .form-status-note{max-width:none}
-.form-status.is-inline .form-status-actions{justify-content:flex-start;margin-top:var(--gap-2)}
-@media (max-width:767.98px){
-  .form-status.is-inline .form-status-card{column-gap:var(--gap-3);row-gap:var(--gap-3)}
-  .form-status.is-inline .form-status-title{font-size:var(--t-h3);line-height:var(--lh-h3);font-weight:var(--font-weight-semibold)}
-  .form-status.is-inline .form-status-steps{gap:var(--gap-3)}
-  .form-status.is-inline .form-status-steps li{padding-top:var(--gap-3)}
-}
+/* Brand yellow primary recovery action on failure (matches the form submit CTA). */
+.form-status.is-error .form-status-actions .status-retry,.form-status.is-error .form-status-actions .status-retry:hover{background:var(--color-yellow);color:var(--neutral-9)}
+@media (prefers-reduced-motion:reduce){.form-status .form-status-steps li{animation:none;transform:none}}
