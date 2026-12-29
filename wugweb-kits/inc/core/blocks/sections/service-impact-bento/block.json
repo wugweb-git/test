@@ -79,6 +79,14 @@
       "type": "array",
       "default": []
     },
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "lede": {
+      "type": "string",
+      "default": ""
+    },
     "mediaWidth": {
       "type": "integer",
       "default": 0

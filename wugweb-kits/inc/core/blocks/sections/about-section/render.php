@@ -7,11 +7,12 @@ if ($section === 'stats') :
   // Numbers are counted live; the labels and lines under them are the block's settings (statsItems, owner 18 Dec 2026).
   $nums = array($years . '+', ($cases ?: '—') . ($cases ? '+' : ''), ($inds ?: '—') . ($inds ? '+' : ''), ($clients ?: '—') . ($clients ? '+' : ''));
   $stats = array(); foreach (array_values((array) ($attributes['statsItems'] ?? array())) as $i => $it) { if (!isset($nums[$i])) { break; } $stats[] = array($nums[$i], (string) ($it['label'] ?? ''), (string) ($it['text'] ?? '')); } ?>
-<section <?php echo get_block_wrapper_attributes(array('class' => 'wrap stats', 'id' => 'stats', 'data-scroll' => 'rise', 'aria-label' => 'Stats')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>
+<?php $stats_tag = !empty($attributes['unsectioned']) ? 'div' : 'section'; ?>
+<<?php echo $stats_tag; ?> <?php echo get_block_wrapper_attributes(array('class' => 'wrap stats', 'id' => 'stats', 'data-scroll' => 'rise', 'aria-label' => 'Stats')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>
   <ul data-counters><?php foreach ($stats as $i => $s) : // each card is the Card · Stat block; the third is the inverse card, as on wugweb.com About
     echo '<li>' . render_block(array('blockName' => 'wugweb/stat-card', 'attrs' => array('eyebrow' => $s[0], 'title' => $s[1], 'text' => $s[2], 'index' => sprintf('%02d', $i + 1), 'className' => $i === 2 ? 'is-style-inverse' : 'is-style-dark'), 'innerBlocks' => array(), 'innerHTML' => '', 'innerContent' => array())) . '</li>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- block output
   endforeach; ?></ul>
-</section>
+</<?php echo $stats_tag; ?>>
 <?php elseif ($section === 'values') :
   $values = array(); foreach ((array) ($attributes['valuesItems'] ?? array()) as $it) { $values[] = array((string) ($it['number'] ?? ''), (string) ($it['title'] ?? ''), (string) ($it['text'] ?? '')); } // block settings (owner, 18 Dec 2026) ?>
 <section <?php echo get_block_wrapper_attributes(array('class' => 'wrap values', 'id' => 'values', 'data-scroll' => 'rise', 'aria-labelledby' => 'values-title')); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?>>

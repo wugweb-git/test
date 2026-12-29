@@ -199,7 +199,8 @@ if ($variant === 'about') {
   return;
 } elseif ($variant === 'why') {
   // services/index.astro "Why Wugweb?" bento: media opens the left column, weight falls to the middle.
-  $heading = '';
+  $heading = (string) ($attributes['heading'] ?? '');
+  $lede = (string) ($attributes['lede'] ?? '');
   $r = is_array($attributes['reasons'] ?? null) ? $attributes['reasons'] : array();
   $defaults = array(
     array('t' => 'Six disciplines, one team', 'p' => 'Strategy, brand, experience, engineering, growth and operations sit under one roof, so nothing is handed across a gap between agencies.'),

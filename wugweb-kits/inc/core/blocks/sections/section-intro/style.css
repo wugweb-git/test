@@ -1,6 +1,11 @@
 .services-intro { padding-block:var(--section-y); }
 .services-intro h2 { font-size:var(--t-h2); max-width: 20ch; }
 .services-intro p { margin-top:var(--gap-5); max-width: 65ch; }
+.services-intro-points { list-style:none; margin:var(--gap-8) 0 0; padding:0; display:grid; gap:var(--gap-4); }
+.services-intro-points > li { margin:0; padding:var(--gap-6); border-radius:var(--radius-lg); background:var(--surface); color:var(--fg); }
+.services-intro .services-intro-points h3 { margin:0; font-size:var(--fluid-h5); font-weight:var(--font-weight-semibold); line-height:var(--lh-snug); color:var(--fg); }
+.services-intro .services-intro-points p { margin-top:var(--gap-3); font-size:var(--fluid-body-md); line-height:var(--core-line-height-relaxed); color:var(--fg-muted); }
+@media (min-width:768px) { .services-intro-points { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 .why-wugweb { padding-block:var(--section-y); }
 .why-wugweb h2 { font-size:var(--t-h2); margin-bottom:var(--gap-4); }
 .why-wugweb p { max-width: 65ch; }

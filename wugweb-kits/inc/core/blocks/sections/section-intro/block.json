@@ -54,6 +54,10 @@
     "text": {
       "type": "string",
       "default": ""
+    },
+    "points": {
+      "type": "array",
+      "default": []
     }
   },
   "render": "file:./render.php",
