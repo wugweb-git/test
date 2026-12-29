@@ -39,9 +39,19 @@ function wugweb_core_pillar_case_studies($pillar) {
     $map = wugweb_core_pillar_map();
     $out = array();
     foreach (get_posts(array('post_type' => 'case_study', 'post_status' => 'publish', 'numberposts' => 200, 'orderby' => 'date', 'order' => 'DESC')) as $p) {
-        $ticked = wp_get_post_terms($p->ID, 'services', array('fields' => 'slugs'));
-        if ($ticked && !is_wp_error($ticked)) {
-            if (in_array($pillar, $ticked, true)) { $out[] = $p; }
+        $ticked_terms = wp_get_post_terms($p->ID, 'services');
+        if ($ticked_terms && !is_wp_error($ticked_terms)) {
+            $slugs = array();
+            foreach ($ticked_terms as $term) {
+                $slugs[$term->slug] = true;
+                foreach (get_ancestors($term->term_id, 'services', 'taxonomy') as $anc_id) {
+                    $anc = get_term($anc_id, 'services');
+                    if ($anc && !is_wp_error($anc)) {
+                        $slugs[$anc->slug] = true;
+                    }
+                }
+            }
+            if (isset($slugs[$pillar])) { $out[] = $p; }
             continue;
         }
         // The Services relation in the Notion case study table (synced as wugweb_cs_services, e.g. "Experience, Growth").
