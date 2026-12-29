@@ -430,7 +430,10 @@ What has been changed without going through wp-admin, and how WordPress and its 
 
 | 29 Dec | test only: deleted the second (confirmation) QA test enquiry (Fluent Forms submission ID 9, `form_id` 3, `name` `Wugweb QA Test 2`) after the budget/timeline whitelist fix in v0.9.304 — real Chrome form fill selected budget `$5K - $15K` and pillar `Brand` and returned the in-place success panel (`Your enquiry is in.`). Verified Fluent Forms `response` stored `budget: "$5K - $15K"` and `interests: ["Brand"]` alongside name/email/topic (previous bug fixed and confirmed end-to-end). Backed up row and deleted via Fluent Forms' own model — count back from 2 to baseline **1**, `test_left: 0`, `meta_left: 0`. | Owner approved confirmation test submission followed by deleting that test entry. wugweb.com untouched. | `~/wugweb-test-backups/contact-ff-e2e-test2-20261229/test-submission-before-delete.json` |
 
-136 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
+
+| 29 Dec | test only: updated Fluent Forms Form ID 2 (`Subscription Form`) `formSettings` meta `confirmation.messageToShow` from Fluent Forms' generic default `Thank you for your message. We will get in touch with you shortly` to `Thanks, you are subscribed.` via Fluent Forms' own `Helper::setFormMeta(2, 'formSettings', $s)` so the newsletter confirmation message source of truth lives in Fluent Forms (Settings > Confirmation) and matches the exact copy the site already showed. Verified via `Helper::getFormMeta` and raw `value` column: new message present, `layout` and `restrictions` keys intact (other settings untouched). No newsletter entries created. | Owner approved applying Fluent Forms confirmation-message sync to newsletter signup. wugweb.com untouched. | `~/wugweb-test-backups/sync-newsletter-ff-settings-20261229/` (`formSettings-2-before.json`, `summary-after.json`) |
+
+137 rows in the table above. Theme files were copied to the server by hand (scp) as well as pushed: 9 backups, `theme-*-test-2026121*.tgz`. Changes by other sessions are in `docs/pending.md`.
 
 From now on, an agent that writes to the database outside the editor adds its row to the table above. The log covers anything an agent writes outside the editor, not only heroes and FAQ.
 
