@@ -57,13 +57,13 @@ $wrap = get_block_wrapper_attributes(array('class' => 'svc-stack'));
         <span class="svc-num"><?php echo esc_html($s['n']); ?></span>
         <h2 class="svc-title"><?php echo esc_html($s['title']); ?></h2>
         <?php if (!empty($s['sub'])) : ?><p class="svc-sub"><?php echo esc_html($s['sub']); ?></p><?php endif; ?>
-        <div class="svc-tabs" role="tablist">
-          <?php foreach ($s['tiers'] as $ti => $t) : ?>
-          <button type="button" role="tab" class="svc-tab<?php echo $ti === 0 ? ' active' : ''; ?>" data-tier-btn="<?php echo esc_attr($t['id']); ?>" aria-selected="<?php echo $ti === 0 ? 'true' : 'false'; ?>"><?php echo esc_html($t['name']); ?></button>
+        <div class="svc-tabs" role="tablist" aria-label="<?php echo esc_attr($s['title'] . ' engagement options'); ?>">
+          <?php foreach ($s['tiers'] as $ti => $t) : $tab_id = $slug . '-tab-' . sanitize_html_class($t['id']); ?>
+          <button type="button" role="tab" id="<?php echo esc_attr($tab_id); ?>" class="svc-tab<?php echo $ti === 0 ? ' active' : ''; ?>" data-tier-btn="<?php echo esc_attr($t['id']); ?>" aria-controls="<?php echo esc_attr($slug . '-tier-' . sanitize_html_class($t['id'])); ?>" aria-selected="<?php echo $ti === 0 ? 'true' : 'false'; ?>" tabindex="<?php echo $ti === 0 ? '0' : '-1'; ?>"><?php echo esc_html($t['name']); ?></button>
           <?php endforeach; ?>
         </div>
         <?php foreach ($s['tiers'] as $ti => $t) : ?>
-        <div class="svc-tier" role="tabpanel" data-tier-panel="<?php echo esc_attr($t['id']); ?>"<?php echo $ti !== 0 ? ' hidden' : ''; ?>>
+        <div class="svc-tier" id="<?php echo esc_attr($slug . '-tier-' . sanitize_html_class($t['id'])); ?>" role="tabpanel" aria-labelledby="<?php echo esc_attr($slug . '-tab-' . sanitize_html_class($t['id'])); ?>" data-tier-panel="<?php echo esc_attr($t['id']); ?>"<?php echo $ti !== 0 ? ' hidden' : ''; ?>>
           <p class="svc-desc"><?php echo esc_html($t['body']); ?></p>
           <div class="svc-btns">
             <?php if ($ti === 0) : ?><a href="<?php echo esc_url(home_url('/services/' . $slug . '/')); ?>" class="btn svc-btn">Learn more</a><a href="<?php echo esc_url(home_url('/contact-us/')); ?>" class="btn svc-btn">Get in touch</a>

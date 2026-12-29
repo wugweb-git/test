@@ -12,22 +12,34 @@
         const tier = btn.dataset.tierBtn;
         btns.forEach((b) => { 
           b.classList.toggle('active', b === btn); 
-          b.setAttribute('aria-selected', String(b === btn)); 
+          b.setAttribute('aria-selected', String(b === btn));
+          b.setAttribute('tabindex', b === btn ? '0' : '-1');
         });
         
         tiers.forEach((t) => { 
           if (t.dataset.tierPanel === tier) {
             t.removeAttribute('hidden');
-            t.style.opacity = '0';
-            t.style.transform = 'translateY(6px)';
-            // force browser layout calculation to restart transition
-            t.offsetHeight;
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+              t.style.opacity = '0';
+              t.style.transform = 'translateY(6px)';
+              // force browser layout calculation to restart transition
+              t.offsetHeight;
+            }
             t.style.opacity = '1';
             t.style.transform = 'translateY(0)';
           } else {
             t.setAttribute('hidden', '');
           }
         });
+      });
+      btn.addEventListener('keydown', (event) => {
+        const key = event.key;
+        if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(key)) return;
+        event.preventDefault();
+        const index = btns.indexOf(btn);
+        const next = key === 'Home' ? 0 : key === 'End' ? btns.length - 1 : (index + (key === 'ArrowRight' ? 1 : -1) + btns.length) % btns.length;
+        btns[next].focus();
+        btns[next].click();
       });
     });
   });

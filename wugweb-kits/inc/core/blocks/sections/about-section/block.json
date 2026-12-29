@@ -50,6 +50,10 @@
       ],
       "default": "culture"
     },
+    "unsectioned": {
+      "type": "boolean",
+      "default": false
+    },
     "statsItems": {
       "type": "array",
       "default": [

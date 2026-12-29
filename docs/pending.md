@@ -2,6 +2,16 @@
 
 Updated 29 Dec 2026. Open items first; parked items are in their sections at the bottom; done items are in git history, the governance DB-write log and the dated entries below.
 
+## 29 Dec 2026: Services sections and pillar token sync
+
+Test only; production was not edited. Backup: `~/wugweb-test-backups/services-sections-test-20261229/` (`page-19-before.json`, affected original code files and the prior server `templates/page.html`).
+
+- Page 19 now uses page-owned, labelled block compositions for Section 2 Message (existing video band pattern 4102 with concise statement and supporting line), Section 3 Intro (existing `section-intro` with editable `points` items and three support points), Section 4 Why Wugweb (existing Impact Bento `why` variant with editable heading, lede and four reasons), Blog (three latest posts), Industries and the final CTA. Blog and Industries remain separate sections; the CTA follows Industries. No global-section logic setting was changed, and `theme.json` and saved Styles were untouched.
+- Live counters remain dynamic. An optional `unsectioned` setting on `about-section` renders the Services counter band as a div so it does not create another numbered section or alter About counters elsewhere.
+- Pillar cards keep their six titles, order, tiers, layout and colours. Button and tab typography now use body font, fluid size, weight, line-height and spacing tokens; `min-height` uses `--control-size`. Titles explicitly use the body font family and display/H1 size tokens. Tier tabs now include `aria-controls`, panel labelling, roving tabindex, arrow/Home/End keyboard navigation and reduced-motion-safe switching.
+- FAQ retains its eight approved RankWeb answers and native Accordion. Blog renders three cards, Industries appears once and CTA appears once. Verified flow: `services-hero section-2 services-intro bento-block strategy brand experience engineering growth operations approach-section faq blog-teaser sectors global-final-cta`.
+- Site cache, LiteSpeed and Cloudflare custom purge for `test.wugweb.com` were used. Services returned HTTP 200, and the ten component files on test matched the local SHA-256 hashes. Gallery sparsity on three pillar panels was reported and intentionally left unchanged in this scope.
+
 ## 29 Dec 2026: About title and Accordion sync
 
 Test only. Production is untouched.
