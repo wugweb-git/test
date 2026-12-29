@@ -235,101 +235,92 @@ fieldset.cf-line>.cf-legend{margin-right:var(--gap-4)}
 @media (max-width:767.98px){.contact-v2-body:not(.is-sentence) .chips-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.contact-v2-body:not(.is-sentence) .radio-chip span{justify-content:center;text-align:center;inline-size:100%;block-size:100%}}
 /* Newsletter opt-in: the whole label is the tap target, at least 44px tall (owner, 18 Dec 2026). */
 .contact-form-v2 .checkbox-optin{min-block-size:var(--control-size);cursor:pointer}
-/* Optional detail (owner, 18 Dec 2026): name, email and scope first; pillars, company, phone, budget and timeline in one native disclosure, sent whether open or closed. */
-.cf-more{min-width:0}
-.cf-more-summary{display:flex;align-items:center;justify-content:space-between;gap:var(--gap-3);min-block-size:var(--control-size);padding:var(--gap-3) var(--gap-4);cursor:pointer;list-style:none;font-family:var(--font-body);font-size:var(--t-body);font-weight:var(--font-weight-semibold);color:var(--fg);background:var(--surface-2);border-radius:var(--radius-sm)}
-.cf-more-summary::-webkit-details-marker{display:none}
-.cf-more-summary:focus-visible{outline:var(--focus-input);outline-offset:var(--focus-offset)}
-.cf-more-icon{flex:none;color:var(--fg-muted);transition:transform var(--duration-fast) var(--easing-out)}
-.cf-more[open] .cf-more-icon{transform:rotate(180deg)}
-.cf-more-body{display:flex;flex-direction:column;gap:var(--gap-8);padding-block-start:var(--gap-6)}
-@media (prefers-reduced-motion:reduce){.cf-more-icon{transition:none}}
-
-/* Mobile-only form UX (owner, 29 Dec 2026): expanded fields, contrast-checked grey card, Wugweb yellow brand accents, 44px+ touch targets. Desktop rules above untouched. */
+/* Mobile-only form UX (owner, 29 Dec 2026): always-expanded fields, theme grey card, Wugweb yellow accents, theme tokens only, 48px+ controls. Desktop rules above untouched. */
 @media (max-width: 767.98px) {
-  .contact-v2-body:not(.is-sentence) .contact-v2-grid { gap: 32px; }
+  .contact-v2-body:not(.is-sentence) .contact-v2-grid { gap: var(--gap-8); }
   .contact-v2-body:not(.is-sentence) .form-card {
     background: var(--surface-elevated);
-    border-radius: 14px;
-    padding: 20px;
-    border-top: 3px solid var(--color-yellow, #FFBE1A);
+    border-radius: var(--radius-lg);
+    padding: var(--gap-5);
+    border-top: var(--stroke-medium) solid var(--color-yellow);
     max-width: 100%;
     box-sizing: border-box;
   }
-  .contact-v2-body:not(.is-sentence) .contact-form-v2 { gap: 28px; max-width: 100%; }
-  .contact-v2-body:not(.is-sentence) .form-section { gap: 14px; min-width: 0; }
+  .contact-v2-body:not(.is-sentence) .contact-form-v2 { gap: var(--gap-6); max-width: 100%; }
+  .contact-v2-body:not(.is-sentence) .form-section { gap: var(--gap-3); min-width: 0; }
   .contact-v2-body:not(.is-sentence) .section-title {
-    font-size: 16px;
-    line-height: 1.35;
-    margin: 0 0 4px;
-    padding: 0 0 0 10px;
-    border-left: 3px solid var(--color-yellow, #FFBE1A);
+    font-size: var(--t-h5);
+    line-height: var(--lh-h5);
+    margin: 0 0 var(--gap-1);
+    padding: 0 0 0 var(--gap-3);
+    border-left: var(--stroke-medium) solid var(--color-yellow);
   }
-  .contact-v2-body:not(.is-sentence) .inputs-row { grid-template-columns: minmax(0, 1fr); gap: 16px; min-width: 0; }
-  .contact-v2-body:not(.is-sentence) .field-group { gap: 8px; min-width: 0; }
+  .contact-v2-body:not(.is-sentence) .inputs-row { grid-template-columns: minmax(0, 1fr); gap: var(--gap-4); min-width: 0; }
+  .contact-v2-body:not(.is-sentence) .field-group { gap: var(--gap-2); min-width: 0; }
   .contact-v2-body:not(.is-sentence) .field-group label,
-  .contact-v2-body:not(.is-sentence) .group-label { font-size: 15px; line-height: 1.35; margin: 0; color: var(--fg); }
+  .contact-v2-body:not(.is-sentence) .group-label { font-size: var(--ts-body-sm-size); line-height: var(--lh-s); margin: 0; color: var(--fg); }
   .contact-v2-body:not(.is-sentence) .field-group input,
   .contact-v2-body:not(.is-sentence) .field-group textarea {
     box-sizing: border-box;
     width: 100%;
     max-width: 100%;
     margin: 0;
-    font-size: 16px;
-    min-height: 48px;
-    padding: 12px 14px;
-    line-height: 1.45;
-    background: var(--surface-2);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    border-radius: 10px;
+    font-size: max(var(--input-text-min), var(--fluid-body-md));
+    min-height: var(--control-size-lg);
+    padding: var(--gap-3) var(--gap-4);
+    line-height: var(--lh-body);
+    background: var(--wp--custom--input--background);
+    border: var(--stroke-thin) solid var(--wp--custom--input--border);
+    border-radius: var(--radius-sm);
   }
-  .contact-v2-body:not(.is-sentence) .field-group textarea { min-height: 132px; resize: vertical; }
+  .contact-v2-body:not(.is-sentence) .field-group textarea { min-height: calc(var(--control-size-lg) * 3); resize: vertical; }
   .contact-v2-body:not(.is-sentence) .field-group input:focus-visible,
   .contact-v2-body:not(.is-sentence) .field-group textarea:focus-visible {
-    outline: 2px solid var(--color-yellow, #FFBE1A);
-    outline-offset: 2px;
-    border-color: var(--color-yellow, #FFBE1A);
+    outline: var(--focus-input);
+    outline-offset: var(--focus-offset);
+    border-color: var(--wp--custom--input--borderFocus);
+    background: var(--wp--custom--input--backgroundFocus);
   }
-  .contact-v2-body:not(.is-sentence) .cf-count { margin: 0; font-size: 13px; }
-  .contact-v2-body:not(.is-sentence) .pillar-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; min-width: 0; }
+  .contact-v2-body:not(.is-sentence) .cf-count { margin: 0; font-size: var(--t-micro); }
+  .contact-v2-body:not(.is-sentence) .pillar-grid { grid-template-columns: minmax(0, 1fr); gap: var(--gap-3); min-width: 0; }
   .contact-v2-body:not(.is-sentence) .selector-content {
-    padding: 12px 14px;
+    padding: var(--gap-3) var(--gap-4);
     background: var(--surface-2);
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    border-radius: 10px;
+    border: var(--stroke-thin) solid var(--wp--custom--input--border);
+    border-radius: var(--radius-sm);
   }
-  .contact-v2-body:not(.is-sentence) .pillar-name { font-size: 16px; line-height: 1.35; }
-  .contact-v2-body:not(.is-sentence) .pillar-desc { font-size: 14px; line-height: 1.4; }
+  .contact-v2-body:not(.is-sentence) .pillar-name { font-size: max(var(--input-text-min), var(--fluid-body-md)); line-height: var(--lh-snug); }
+  .contact-v2-body:not(.is-sentence) .pillar-desc { font-size: var(--t-sm); line-height: var(--lh-s); }
   .contact-v2-body:not(.is-sentence) .pillar-selector input:checked + .selector-content {
-    background: color-mix(in srgb, var(--accent-warm, #FFBE1A) 10%, var(--surface-2));
-    border-color: var(--color-yellow, #FFBE1A);
+    background: color-mix(in srgb, var(--color-yellow) 12%, var(--surface-2));
+    border-color: var(--color-yellow);
     box-shadow: none;
   }
-  .contact-v2-body:not(.is-sentence) .chips-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .contact-v2-body:not(.is-sentence) .chips-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-3); }
   .contact-v2-body:not(.is-sentence) .radio-chip { min-width: 0; }
   .contact-v2-body:not(.is-sentence) .radio-chip span {
     box-sizing: border-box;
     width: 100%;
-    min-height: 48px;
-    padding: 8px 10px;
-    font-size: 14px;
-    line-height: 1.3;
+    min-height: var(--control-size-lg);
+    padding: var(--gap-2) var(--gap-3);
+    font-size: var(--ts-body-sm-size);
+    line-height: var(--lh-tight);
     justify-content: center;
     text-align: center;
     white-space: normal;
     background: var(--surface-2);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    border-radius: 10px;
+    border: var(--stroke-thin) solid var(--wp--custom--input--border);
+    border-radius: var(--radius-sm);
   }
   .contact-v2-body:not(.is-sentence) .radio-chip input:checked + span {
-    background: var(--color-yellow, #FFBE1A);
-    border-color: var(--color-yellow, #FFBE1A);
-    color: var(--neutral-9, #050505);
-    font-weight: 600;
+    background: var(--color-yellow);
+    border-color: var(--color-yellow);
+    color: var(--neutral-9);
+    font-weight: var(--font-weight-semibold);
   }
-  .contact-v2-body:not(.is-sentence) .range-group + .range-group { margin-top: 18px; }
-  .contact-v2-body:not(.is-sentence) .form-footer { gap: 18px; margin-top: 0; }
-  .contact-v2-body:not(.is-sentence) .checkbox-optin { font-size: 14px; line-height: 1.45; max-width: none; }
-  .contact-v2-body:not(.is-sentence) .checkbox-optin input[type=checkbox] { width: 22px; height: 22px; margin-top: 1px; flex: none; }
-  .contact-v2-body:not(.is-sentence) .submit-btn { width: 100%; min-height: 52px; font-size: 16px; border-radius: 10px; margin: 0; box-sizing: border-box; background: var(--color-yellow, #FFBE1A); color: var(--neutral-9, #050505); }
+  .contact-v2-body:not(.is-sentence) .range-group + .range-group { margin-top: var(--gap-5); }
+  .contact-v2-body:not(.is-sentence) .form-footer { gap: var(--gap-4); margin-top: 0; }
+  .contact-v2-body:not(.is-sentence) .checkbox-optin { font-size: var(--t-sm); line-height: var(--lh-body); max-width: none; }
+  .contact-v2-body:not(.is-sentence) .checkbox-optin input[type=checkbox] { width: var(--control-check); height: var(--control-check); margin-top: var(--gap-1); flex: none; }
+  .contact-v2-body:not(.is-sentence) .submit-btn { width: 100%; min-height: var(--control-size-lg); font-size: max(var(--input-text-min), var(--fluid-body-md)); border-radius: var(--radius-sm); margin: 0; box-sizing: border-box; background: var(--color-yellow); color: var(--neutral-9); }
 }

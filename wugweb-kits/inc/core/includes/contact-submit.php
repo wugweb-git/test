@@ -199,6 +199,22 @@ function wugweb_subscribe_handle() {
 }
 add_action( 'admin_post_nopriv_wugweb_subscribe', 'wugweb_subscribe_handle' );
 add_action( 'admin_post_wugweb_subscribe', 'wugweb_subscribe_handle' );
+/** Contact page JSON-LD: Rank Math maps slug 'contact' to ContactPage, so 'contact-us' falls back to WebPage. Type it ContactPage here (theme filter, no vendor edit). */
+add_filter( 'rank_math/json_ld', function ( $data ) {
+	if ( is_admin() || ! is_page( 'contact-us' ) || ! is_array( $data ) ) { return $data; }
+	$fix = function ( array $node ) {
+		if ( ( $node['@type'] ?? '' ) === 'WebPage' ) { $node['@type'] = 'ContactPage'; }
+		return $node;
+	};
+	foreach ( $data as $k => $node ) {
+		if ( is_array( $node ) && isset( $node['@type'] ) ) { $data[ $k ] = $fix( $node ); }
+	}
+	if ( isset( $data['@graph'] ) && is_array( $data['@graph'] ) ) {
+		$data['@graph'] = array_map( function ( $n ) use ( $fix ) { return is_array( $n ) ? $fix( $n ) : $n; }, $data['@graph'] );
+	}
+	return $data;
+}, 1000 );
+
 /** Status line for the nl-form forms after the redirect. */
 function wugweb_subscribe_status() {
 	$v = isset( $_GET['nl'] ) ? sanitize_key( wp_unslash( $_GET['nl'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
