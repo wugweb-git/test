@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Testimonial Card: components/PortableTextRenderer.astro quoteBlock (.pt-quote-block). text = quote, title = author, eyebrow = role, meta = company, imageUrl = avatar. */
 $quote = (string) ($attributes['text'] ?? '');
 $author = (string) ($attributes['title'] ?? '');

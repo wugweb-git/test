@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 $paras = !empty($attributes['paragraphs']) ? $attributes['paragraphs'] : array('Wugweb is a UI/UX design agency where design meets engineering to shape what is next. We start with research, design around what people need and engineer the result.', 'We design and build digital products, websites and brand systems that look good and work for the people who use them.');
 $tags = !empty($attributes['tags']) ? $attributes['tags'] : array('strategy', 'technology', 'design', 'we are here');
  // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?><section <?php echo get_block_wrapper_attributes(array('class' => 'wrap intro', 'id' => 'intro', 'data-scroll' => 'rise', 'aria-labelledby' => 'intro-title')); ?>>

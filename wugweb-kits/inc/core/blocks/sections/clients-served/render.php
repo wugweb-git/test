@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 $logos = array(); $fill = array();
 // On a service page (pillar set): the clients ticked on the page (Clients box in the page editor);
 // none ticked, the clients of the case studies that map to the service. Wall order either way; only clients with a Trusted by logo.

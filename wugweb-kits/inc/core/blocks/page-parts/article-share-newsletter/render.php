@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Article Share & Newsletter: the one Share button (native share sheet, else copies the link) and the newsletter signup. The article layout places both (owner, 9 Dec 2026). */
 $url = (string) get_permalink();
 $title = rawurlencode(wp_strip_all_tags(get_the_title()));

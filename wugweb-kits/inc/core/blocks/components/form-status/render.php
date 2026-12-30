@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Form Status: what happens after the enquiry form is sent. state = success | error. Success confirmation text syncs from Fluent Forms Confirmation settings via contact-form/render.php. */
 $ok = ( $attributes['state'] ?? 'success' ) !== 'error';
 $inline = ! empty( $attributes['inline'] );

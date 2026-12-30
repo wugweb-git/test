@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /* Source note: highlights where a stat or claim comes from. Label, source name (linked only when the URL is https) and optional date. No name, no output. */
 $name = trim((string) ($attributes['name'] ?? ''));
 if ($name === '') { return; }

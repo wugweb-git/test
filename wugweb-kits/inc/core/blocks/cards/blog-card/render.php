@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /* Blog Card block: renders the core-block blog card (same markup as the patterns) for the post in context. */
 $id = wugweb_block_post_id($block ?? null, $attributes, array('post'));
 if (!$id) { return; }

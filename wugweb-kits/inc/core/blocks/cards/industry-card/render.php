@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 $tid = (int) ($attributes['termId'] ?? 0); if (!$tid && is_object($block ?? null) && !empty($block->context['termId']) && ($block->context['taxonomy'] ?? 'industry') === 'industry') $tid = (int) $block->context['termId'];
 $name = $attributes['title'] ?? 'Industry'; $text = $attributes['text'] ?? ''; $url = $attributes['url'] ?? '#'; $svg = '';
 if ($tid) { $f = wugweb_fields_industry($tid); if ($f) { $name = $f['name']; $text = $f['sector'] ?: wp_trim_words($f['description'], 10); $url = $f['url']; $svg = $f['icon_svg']; } }

@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Page Hero: heroes of wugweb_site/src/pages/*.astro, one variant per source hero. */
 $a = $attributes; $v = sanitize_key((string) ($a['variant'] ?? 'standard'));
 $pid = wugweb_block_post_id($block ?? null, $a, array());

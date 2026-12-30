@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Yellow CTA Box: components/FooterCTA.astro (markup, copy, button; CSS in style.css; discs in view.js = lib/ball-field.ts). */
 // On a service page (pillar set): the service's closing call to action from service-data.json (closingCta), unless edited in the block.
 $sd = !empty($attributes['pillar']) ? (wugweb_core_service_data($attributes['pillar'])['closingCta'] ?? array()) : array();

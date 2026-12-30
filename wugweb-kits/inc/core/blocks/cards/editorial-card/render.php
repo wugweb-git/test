@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Editorial Card: alias of Card · Blog post, kept for older content. Renders through the Blog Card block so both stay in sync (styles, variants, markup). */
 $id = wugweb_block_post_id($block ?? null, $attributes, array('post'));
 if (!$id) { return; }

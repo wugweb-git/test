@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Contact Form: the enquiry form and the offices / how-we-collaborate sidebar. Posts to admin-post.php, see includes/contact-submit.php. */
 // Wording and options come from the Fluent Forms contact form (edit them there); pillars from the six Services pillars; the rest from this block's settings.
 $opt = wugweb_contact_options();

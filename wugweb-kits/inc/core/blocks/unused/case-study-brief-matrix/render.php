@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Case Study Brief Matrix: pages/work/[slug].astro .work-meta (Client / Partnered by / Timeline / Disciplines / Industry / Team). */
 $id = wugweb_block_post_id($block ?? null, $attributes, array('case_study'));
 if (!$id) { return; }

@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Article Meta & Contents: pages/blog/[slug].astro .article-meta + .article-toc. */
 $id = wugweb_block_post_id($block ?? null, $attributes, array('post'));
 static $wugweb_toc_busy = false;

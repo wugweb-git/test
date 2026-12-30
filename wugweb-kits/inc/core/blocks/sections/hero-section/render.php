@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 $base = 'https://cdn.wugweb.com/assets/';
 $video = $attributes['videoUrl'] ?? ($base . 'site/home/home.mp4'); $poster = $attributes['posterUrl'] ?? ($base . 'site/home/home-poster.webp');
  // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_block_wrapper_attributes() output is escaped by core ?><section <?php echo get_block_wrapper_attributes(array('class' => 'hero', 'id' => 'hero', 'aria-labelledby' => 'hero-title')); ?>>

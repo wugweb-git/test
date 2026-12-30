@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Taxonomy Filter: work/index.astro .work-filters + .filter-chip (blog/index.astro .blog-filters for blog taxonomies). Chips are links, so filtering is server-side. */
 $taxonomy = sanitize_key($attributes['taxonomy'] ?? 'discipline');
 $terms = get_terms(array('taxonomy' => $taxonomy, 'hide_empty' => true));

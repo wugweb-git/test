@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 // What shows comes only from the Content panel (section-query.php): picked items, filtered terms, or the newest case studies.
 $count = wugweb_sq_count($attributes, max(1, min(12, (int) ($attributes['count'] ?? 6))));
 $ids = get_posts(array('post_type' => 'case_study', 'post_status' => 'publish', 'numberposts' => $count, 'fields' => 'ids'));

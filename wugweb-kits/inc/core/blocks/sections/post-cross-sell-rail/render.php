@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Post Cross-Sell Rail: "More insights" under an article, three Blog cards (the core-block card from the blog pattern). */
 $cur = wugweb_block_post_id($block ?? null, $attributes, array());
 $posts = array();

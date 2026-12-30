@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Stat Card: services .stat-card-wrap / about .stat-card (counter) / about .value-card. eyebrow = number, title = label, text = copy. metric = live count. */
 $n = (string) ($attributes['eyebrow'] ?? ''); $label = (string) ($attributes['title'] ?? ''); $copy = (string) ($attributes['text'] ?? '');
 $metric = (string) ($attributes['metric'] ?? '');

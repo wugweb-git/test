@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 if (function_exists('wugweb_faq_rows') && function_exists('wugweb_faq_markup')) {
     $wugweb_faq_pid = ($block instanceof WP_Block && !empty($block->context['postId'])) ? (int) $block->context['postId'] : (int) get_the_ID();
     $rows = $wugweb_faq_pid ? wugweb_faq_rows($wugweb_faq_pid) : array();

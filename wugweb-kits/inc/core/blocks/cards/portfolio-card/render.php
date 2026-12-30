@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Portfolio Card: the one case study card (/work/, home work grid, service pages) via wugweb_work_card_html(). */
 $id = wugweb_block_post_id($block ?? null, $attributes, array('case_study'));
 $c = array('client' => $attributes['eyebrow'] ?? '', 'title' => $attributes['title'] ?? '', 'url' => $attributes['url'] ?? '#', 'media' => $attributes['imageUrl'] ?? '', 'category' => $attributes['meta'] ?? '');

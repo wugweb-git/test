@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /* Also published on: one logo tile per platform link (logo only; the platform name is for screen readers) set on the post (SCF "Also published on": wugweb_pub_medium, wugweb_pub_behance, wugweb_pub_dribbble). No link, no section. */
 $id = (int) (get_the_ID() ?: get_queried_object_id());
 if (!$id) { return; }

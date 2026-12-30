@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 /** Retired block. Kept so old saved content still renders: it prints the Portfolio card (wugweb_work_card_html), the one case study card. */
 $id = wugweb_block_post_id($block ?? null, $attributes, array('case_study'));
 if (!$id) { return; }

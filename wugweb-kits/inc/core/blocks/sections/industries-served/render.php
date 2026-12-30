@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 $items = array();
 // On a service page (pillar set): the sectors and industries ticked on the page, or else those of the case studies that map to the service.
 $pillar = sanitize_key($attributes['pillar'] ?? '');
